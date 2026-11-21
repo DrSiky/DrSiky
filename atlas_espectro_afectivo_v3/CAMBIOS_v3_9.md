@@ -36,3 +36,10 @@
 - Cuerpo de la tabla de disparadores de P185: las listas de la p. 122 se tomaron del texto.
 - Correlaciones genéticas de P183 con otros trastornos (solo figura) y recuentos por ascendencia (suplemento).
 - Resultados numéricos de P192 (solo figuras).
+
+# v3.9.1 · 21 noviembre 2026 (figuras leídas como imagen)
+
+- **P184, figura 2 (matriz 10 × 10).** Leída. Las diagonales coinciden con la tabla 1, pero fuera de ella la figura no concuerda con la tabla (p. ej. fila 4: 47,4 % hacia estados mixtos en la figura frente a 9,8 % en la tabla) y las filas 6 y 9 suman 70,0 % y 81,8 %. La tabla 1 es coherente con los recuentos del texto, así que el atlas la mantiene y lo advierte en la p. 118.
+- **P185, tabla 1.** Leída: tricíclicos, anfetamina y bupropión, corticosterona y sueño hacia la manía; inhibidores de la acetilcolinesterasa hacia la depresión; estaciones en ambos sentidos. La tabla no contiene cifras. La p. 122 distingue ahora lo que está en la tabla de lo que procede solo del texto.
+- **P183, figura 2.** Sin valores impresos: se midieron las posiciones de los 56 marcadores sobre la imagen a 300 ppp (eje calibrado en 0, 0,25, 0,50 y 0,75). Nuevo panel en la p. 121, marcado G, sin errores típicos ni significación.
+- **P192.** No incorporado: gráficos de barras sin valores impresos, en ratones.

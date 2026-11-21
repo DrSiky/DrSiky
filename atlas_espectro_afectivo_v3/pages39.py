@@ -258,8 +258,9 @@ def p118():
             'En registros separados por menos de 12 horas, la depresión predijo los síntomas maníacos posteriores (β 0,077) más que a la '
             'inversa (β 0,026, no significativo). Los autores no lo presentan como relación causal.']),
         dict(title='Cautelas', pill='I · P184', body=[
-            'Diagnóstico autorreferido, reclutamiento por redes sociales y respuesta al 47,4 % de los avisos. La definición exige '
-            'depresión clínica, lo que acerca por construcción los estados depresivos a lo mixto. No son estados DSM.']),
+            'Diagnóstico autorreferido y respuesta al 47,4 % de los avisos. La definición exige depresión clínica, lo que acerca por '
+            'construcción los estados depresivos a lo mixto. La matriz completa de la figura 2 no concuerda con la tabla 1 fuera de la '
+            'diagonal y dos de sus filas no suman 100 %: el atlas usa la tabla 1.']),
     ], t1 + 14, X3, where='p118', bsize=11.0, lead=15.6)
     return it
 
@@ -353,6 +354,11 @@ def p120():
 
 
 # ------------------------------------------------------------------ 121 · genómica 2025
+# orden de valores: bipolar I, clínico, sin autoinforme, bipolar II, comunitario, autoinforme, metaanálisis completo
+RGX = [('Esquizofrenia', (0.66, 0.68, 0.65, 0.56, 0.59, 0.38, 0.54)), ('Depresión mayor', (0.35, 0.42, 0.53, 0.72, 0.73, 0.83, 0.77)),
+       ('Estrés postraumático', (0.26, 0.33, 0.43, 0.55, 0.72, 0.85, 0.73)), ('TDAH', (0.14, 0.19, 0.25, 0.42, 0.48, 0.69, 0.57)),
+       ('Trastorno límite', (0.35, 0.36, 0.39, 0.47, 0.47, 0.58, 0.55)), ('Autismo', (0.14, 0.18, 0.25, 0.33, 0.30, 0.40, 0.37)),
+       ('Obsesivo-compulsivo', (0.29, 0.32, 0.31, 0.50, 0.29, 0.05, 0.17)), ('Anorexia nerviosa', (0.13, 0.17, 0.23, 0.23, 0.29, 0.20, 0.24))]
 GL = ['Clínico', 'Comunitario', 'Autoinforme', 'Bipolar I', 'Bipolar II']
 GV = {(0, 1): 0.95, (1, 2): 0.79, (0, 2): 0.47, (3, 4): 0.88, (1, 3): 0.85, (1, 4): 0.95, (2, 3): 0.42, (2, 4): 0.76}
 
@@ -360,11 +366,11 @@ GV = {(0, 1): 0.95, (1, 2): 0.79, (0, 2): 0.47, (3, 4): 0.88, (1, 3): 0.85, (1, 
 def p121():
     n = 121
     it = new_page('Genómica multiancestral del trastorno bipolar', 'TEXTOS · GENÉTICA',
-                  'E · P183 (158.036 casos, 2,8 millones de controles) | I · la arquitectura depende de cómo se identifica el caso | relación con pp. 100–102 y 110', n)
+                  'E · P183 (158.036 casos, 2,8 millones de controles) | G · panel inferior medido sobre la figura 2, precisión de 0,01, sin errores típicos | relación con pp. 100–102 y 110', n)
     subtitle(it, 'El mayor estudio hasta la fecha cuadruplica los loci y muestra que los casos autorreferidos se parecen genéticamente más al bipolar II.')
-    t0, t1 = 128.0, 520.0
+    t0, t1 = 128.0, 498.0
     panel(it, 50, t0, 600, t1, 'Correlación genética según origen del caso y subtipo', accent=PURPLE)
-    x0, y0, cs = 170.0, t0 + 78, 56.0
+    x0, y0, cs = 170.0, t0 + 68, 54.0
     for j, lab in enumerate(GL):
         ctext(it, x0 + cs * j + cs / 2, y0 - 10, lab, 'Roboto-Bold', 8.2, NAVY)
         it.append(text(68, y0 + cs * j + cs / 2 + 4, lab, 'Roboto-Bold', 9.6, NAVY))
@@ -390,10 +396,10 @@ def p121():
     hrows(it, gx0 + 18, t0 + 60, 24.0, [('Casos clínicos', 22, TEAL), ('Bipolar I', 21, TEAL), ('Bipolar II', 11, AZUL2),
                                          ('Autoinforme', 8, AZUL2), ('Casos comunitarios', 5, AZUL2)], 11.0, 150)
     panel(it, gx0, 330.0, 1141, t1, 'Loci significativos', accent=NAVY)
-    hrows(it, gx0 + 18, 330.0 + 62, 28.0, [('Estudio previo (P106)', 64, AZUL2), ('Europeos sin autoinforme', 88, AZUL2),
+    hrows(it, gx0 + 18, 330.0 + 56, 24.0, [('Estudio previo (P106)', 64, AZUL2), ('Europeos sin autoinforme', 88, AZUL2),
                                             ('Europeos con autoinforme', 221, NAVY), ('Multiancestral', 298, NAVY)], 1.0, 170, suffix='')
     it.append(text(gx0 + 18, t1 - 12, '267 de los 298 son nuevos. Ascendencia europea: 82,3 % del tamaño efectivo.', 'Roboto-Regular', 9.2, GRAY))
-    card_row(it, [
+    bot = card_row(it, [
         dict(title='Genes y tipos celulares', pill='E · P183', body=[
             '36 genes creíbles, apoyados por tres o más de siete métodos (SP4, TTC12, MED24, entre otros); ocho con función sináptica. '
             'La heredabilidad se concentra en interneuronas GABAérgicas y neuronas espinosas medianas, sin señal en células no '
@@ -403,8 +409,29 @@ def p121():
             'intermedio, OR 7,06; AUC mediana 0,70. Los autores afirman que aún no alcanza utilidad clínica.']),
         dict(title='I · Lectura nosológica', pill='I · P183', body=[
             'Con autoinforme, el trastorno que más se correlaciona es la depresión mayor; sin él, la esquizofrenia. La composición de '
-            'subtipos de cada muestra decide qué «frontera» parece más cercana: coherente con el gradiente de la p. 100.']),
-    ], t1 + 14, X3, where='p121', bsize=10.8, lead=15.2)
+            'subtipos de cada muestra decide qué frontera parece más cercana (panel inferior y p. 100).']),
+    ], t1 + 14, X3, where='p121', bsize=10.4, lead=14.4)
+    pt = bot + 12
+    panel(it, 50, pt, 1141, pt + 120, 'Correlación genética con otros trastornos (figura 2, leída por digitalización)', accent=NAVY)
+    ser = [('bipolar I', PURPLE, 0), ('casos clínicos', NAVY, 1), ('bipolar II', OCHRE, 3), ('autoinforme', RED, 5)]
+    lx = 640.0
+    for lab, col, _ in ser:
+        dot(it, lx, pt + 21, 4, col)
+        it.append(text(lx + 8, pt + 25, lab, 'Roboto-Regular', 9.6, INK))
+        lx += 26 + sw(lab, 'Roboto-Regular', 9.6)
+    for c, block in enumerate((RGX[:4], RGX[4:])):
+        lab_x = 68.0 + 545 * c
+        xa, xb = lab_x + 180, lab_x + 500
+        for tck in (0, 0.25, 0.5, 0.75):
+            x = xa + (xb - xa) * tck / 0.9
+            it.append(line_top(x, pt + 46, x, pt + 112, stroke=LINE, lw=0.6))
+            ctext(it, x, pt + 44, num(tck), 'Roboto-Regular', 8, GRAY)
+        for k, (lab, vals) in enumerate(block):
+            yb = pt + 56 + 17 * k
+            it.append(text(lab_x, yb + 4, lab, 'Roboto-Medium', 9.8, INK))
+            it.append(line_top(xa, yb, xb, yb, stroke=LINE, lw=0.6))
+            for _, col, idx in ser:
+                dot(it, xa + (xb - xa) * vals[idx] / 0.9, yb, 4, col)
     return it
 
 
@@ -426,10 +453,10 @@ def p122():
         wv = sw(v, 'Roboto-Bold', 10.5) + 20
         it.append(rect_top(630 - wv, yb - 10, 630, yb + 10, 10, fill=RED))
         ctext(it, 630 - wv / 2, yb + 4, v, 'Roboto-Bold', 10.5, WHITE)
-    it.append(text(68, t1 - 12, 'Cifras citadas por la revisión, de estudios heterogéneos; no son tasas comparables entre sí.', 'Roboto-Regular', 9.2, GRAY))
+    it.append(text(68, t1 - 12, 'Tabla 1 del artículo: tricíclicos, anfetamina y bupropión, corticosterona, sueño y primavera-verano. Cifras: del texto, no comparables.', 'Roboto-Regular', 9.2, GRAY))
     gx0 = 682.0
     panel(it, gx0, t0, 1141, 300.0, 'Hacia la depresión', accent=BLUE)
-    dn = ['Fisostigmina (aumento de acetilcolina)', 'Estrés e hiperactividad del eje suprarrenal', 'Otoño e invierno (fotoperiodo corto)']
+    dn = ['Inhibidores de la acetilcolinesterasa (fisostigmina)', 'Otoño e invierno (fotoperiodo corto)', 'Estrés e hiperactividad suprarrenal (solo en el texto)']
     for k, lab in enumerate(dn):
         yb = t0 + 64 + 36 * k
         it.append(rect_top(gx0 + 18, yb - 14, 1123, yb + 14, 6, fill=PALE))
@@ -438,7 +465,7 @@ def p122():
     lines_block(it, gx0 + 18, 314.0 + 58, ['Lamotrigina y riluzol no aumentaron el viraje en la', 'depresión bipolar; no se describen virajes a manía',
                                             'con ketamina. La revisión considera improbable', 'una vía glutamatérgica del viraje.'],
                 size=10.4, lead=14.4, color=INK)
-    it.append(text(gx0 + 18, t1 - 12, 'La tabla original no pudo leerse: listas tomadas del texto.', 'Roboto-Regular', 9.2, GRAY))
+    it.append(text(gx0 + 18, t1 - 12, 'Tabla 1: inhibidores de la acetilcolinesterasa y otoño-invierno.', 'Roboto-Regular', 9.2, GRAY))
     card_row(it, [
         dict(title='Modelo catecolaminérgico-colinérgico', pill='H · P185', body=[
             'Manía como fallo de la homeostasis catecolaminérgica y depresión como exceso colinérgico. En ratas, una semana de '
