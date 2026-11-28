@@ -4,6 +4,8 @@ Las láminas conservan su maquetación original (A4 apaisado, ampliadas a A3 por
 El anexo lleva una portada general y una portada por ficha, ambas con la estética de la portada del atlas.
 Fuente: anexo_dosieres_v1.pdf (207 láminas, en el orden del PDF que unió el autor el 28-11-2026);
 anexo_dosieres_v1.json guarda, por lámina, el fármaco, el rótulo, el título, la fecha y la versión."""
+
+VERSION = 'v3.13'                          # build_v314 lo cambia a 'v3.14'
 import json
 import os
 
@@ -113,7 +115,7 @@ def annex_cover(cover, n, rows, rng, front_note, links, dests):
         it.append(text(484.0, y, '%d láminas' % nl, 'Roboto-Regular', 11, SOFT))
         links.append(((80.0, y - 5, 560.0, y + 14), did))
     it.append(text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, WHITE))
-    it.append(text(82.0, 157.0, 'Anexo del Atlas clínico-geométrico del espectro afectivo · v3.13 · 28 noviembre 2026', 'Roboto-Regular', 13.0, PALE))
+    it.append(text(82.0, 157.0, 'Anexo del Atlas clínico-geométrico del espectro afectivo · %s · 28 noviembre 2026' % VERSION, 'Roboto-Regular', 13.0, PALE))
     for k, ln in enumerate(_wrap(front_note, 'Roboto-Regular', 12.0, 1026)):
         it.append(text(82.0, 125.0 - 16 * k, ln, 'Roboto-Regular', 12.0, PALE))
     _folio(it, n)
@@ -154,7 +156,7 @@ def dossier_cover(cover, n, did, drug, title, pl, rng, cited, method_page, links
         it.append(text(x + colw - sw(pg, 'Roboto-Regular', fs), y, pg, 'Roboto-Regular', fs, PALE))
         links.append(((x - 2, y - 4, x + colw + 2, y + fs), 'P%d' % (a + k)))
     it.append(text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, WHITE))
-    it.append(text(82.0, 157.0, 'Dosier aportado por el autor · láminas %s · pp. %d–%d del anexo del atlas v3.13' % (d, a, z), 'Roboto-Regular', 13.0, PALE))
+    it.append(text(82.0, 157.0, 'Dosier aportado por el autor · láminas %s · pp. %d–%d del anexo del atlas %s' % (d, a, z, VERSION), 'Roboto-Regular', 13.0, PALE))
     cit = ('Citado como %s en las pp. %s del atlas.' % (did, ', '.join(cited))) if cited else 'Sin citas directas en el cuerpo del atlas.'
     note = ('%s Sus fuentes primarias no se han verificado de nuevo en esta edición (véase la p. %d); algunas curvas son redibujos '
             'aproximados de figuras publicadas, como indican las propias láminas.' % (cit, method_page))
