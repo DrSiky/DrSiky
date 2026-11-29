@@ -133,7 +133,7 @@ DISC = [
 
 def asenatime(n, part):
     it = new_page('Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'PARTE %s  ·  MONOGRAFÍA · ASENAPINA I' % part,
-                  tag_ok('E · P309–P321, P83 | F · N7–N10 | G · P91, P142, P323 | E · manuales L01, L03, L07–L12, fechados | I · cada carril por separado | relación con p. 58 y D11'), n)
+                  tag_ok('E · P309–P321, P83 | F · N7–N10 | G · P91, P142, P323 | E · manuales L01, L03, L07–L12, fechados | I · cada carril por separado | relación con p. 93 y D11'), n)
     subtitle(it, 'Lo probado es antimaníaco y preventivo; lo autorizado lo sigue con años de retraso; el discurso antidepresivo nace del receptorama y se apaga a medias.')
     axis(it, 140)
     lane(it, 158, 424, 'Evidencia', 'Ensayos, post hoc y redes. Año de publicación o de registro.', RED, EVID, width=134)
@@ -209,7 +209,7 @@ def asenareceptors(n, part):
     t2 = 348.0
     panel(it, 50, t2, 470, 548, 'Discrepancia de fuentes · 5-HT1A', accent=OCHRE)
     yy = para(it, 68, t2 + 52, 'Ghaemi la presenta como agonista parcial serotoninérgico, igual que la lurasidona, y de ahí deduce beneficio sobre los '
-              'síntomas depresivos (L03, p. 125, 2019). La ficha de la FDA la describe como antagonista in vitro en 5-HT1A (N7, 2025).', 384,
+              'síntomas depresivos (L03, pág. 125, 2019). La ficha de la FDA la describe como antagonista in vitro en 5-HT1A (N7, 2025).', 384,
               size=10.0, lead=13.8, color=INK)
     yy = para(it, 68, yy + 8, 'En electrofisiología de rata se observó agonismo parcial (P324, 2009; P325, 2015), pero otro estudio en rata halló '
               'antagonismo in vivo y ningún efecto en la natación forzada (P326, 2017), y en membranas de cerebro humano el agonismo fue '
@@ -240,3 +240,10 @@ def asenareceptors(n, part):
 
 
 NEW45 = [asenatime, asenareceptors]
+
+
+# ------------------------------------------------------------------ inserción en la v3.15.1 (numeración de la v3.11)
+# Tras la lámina de manía aguda (v3.11, p. 93). El orden de las inserciones previas se conserva.
+import pages44 as P44  # noqa: E402
+INSERT = sorted(P44.INSERT + [(93, asenatime), (93, asenareceptors)], key=lambda t: t[0])
+assert len(INSERT) == len(P44.INSERT) + len(NEW45)

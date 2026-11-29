@@ -30,3 +30,13 @@ Primer entregable del plan de consolidación (Claude Doc del plan, sección 4). 
 
 Numeración definitiva, parte del libro y remisiones cruzadas (p. 58 y D11); revisar si conviene añadir la
 BAP 2016 (P300) al carril de guías tras cotejar su texto sobre la asenapina.
+
+## Integración en la v3.15.1 (29-nov-2026)
+
+A petición del autor, los dos pliegos se integran también en el atlas vigente mientras se construye la v4.0:
+
+    python3 -I build_v3151.py ATLAS_..._v3_11.pdf ATLAS_..._v3_15_1.pdf
+
+466 pp. Los pliegos quedan en las pp. 126–127 (parte XI), justo después de «Manía aguda: magnitud comparada»
+(p. 125); las 27 fichas nuevas cierran la bibliografía (pp. 238–242). En la versión integrada, la cita de página de
+Ghaemi se escribe «pág. 125» para que el remapeo de remisiones internas no la confunda con una página del atlas.
