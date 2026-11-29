@@ -1,0 +1,32 @@
+"""Referencias P193–P200 y L01 del Atlas v3.10 (Ampliación X). Fichas verificadas en PubMed el 27-nov-2026;
+L01 es un libro sin registro en PubMed (datos de la página de créditos)."""
+
+REFS40 = [
+    ('P193', 'The clinical characterization of the adult patient with bipolar disorder aimed at personalization of management.',
+     'Roger S McIntyre, Martin Alda, Ross J Baldessarini et al.', 'World Psychiatry. 2022 Oct;21(3):364-387.',
+     '10.1002/wps.20997', '36073706'),
+    ('P194', 'Bipolar disorders.',
+     'Eduard Vieta, Michael Berk, Thomas G Schulze et al.', 'Nat Rev Dis Primers. 2018 Mar 8;4:18008.',
+     '10.1038/nrdp.2018.8', '29516993'),
+    ('P195', 'Guidelines for the recognition and management of mixed depression.',
+     'Stephen M Stahl, Debbi A Morrissette, Gianni Faedda et al.', 'CNS Spectr. 2017 Apr;22(2):203-219.',
+     '10.1017/S1092852917000165', '28421980'),
+    ('P196', 'Prevalence and correlates of bipolar spectrum disorder in the world mental health survey initiative.',
+     'Kathleen R Merikangas, Robert Jin, Jian-Ping He et al.', 'Arch Gen Psychiatry. 2011 Mar;68(3):241-51.',
+     '10.1001/archgenpsychiatry.2011.12', '21383262'),
+    ('P197', 'The bipolar spectrum and the antidepressant view of the world.',
+     'S N Ghaemi, J Y Ko, F K Goodwin.', 'J Psychiatr Pract. 2001 Sep;7(5):287-97.',
+     '10.1097/00131746-200109000-00002', '15990539'),
+    ('P198', 'Socio-economic functioning in patients with bipolar disorder and their unaffected siblings - results from a nation-wide population-based longitudinal study.',
+     'Kimie Stefanie Ormstrup Sletved, Simon Christoffer Ziersen, Per Kragh Andersen et al.', 'Psychol Med. 2023 Feb;53(3):706-713.',
+     '10.1017/S0033291721002026', '34034840'),
+    ('P199', 'Functioning in euthymic patients with bipolar disorder: A systematic review and meta-analysis using the Functioning Assessment Short Test.',
+     'Gabriela Léda-Rêgo, Severino Bezerra-Filho, Ângela Miranda-Scippa.', 'Bipolar Disord. 2020 Sep;22(6):569-581.',
+     '10.1111/bdi.12904', '32243046'),
+    ('P200', 'Prevalence and clinical significance of catatonic symptoms in mania.',
+     'P Bräunig, S Krüger, G Shugar.', 'Compr Psychiatry. 1998 Jan-Feb;39(1):35-46.',
+     '10.1016/s0010-440x(98)90030-x', '9472454'),
+    ('L01', 'Mood Disorders: A Practical Guide. Second Edition.',
+     'S Nassir Ghaemi.', 'Philadelphia: Lippincott Williams & Wilkins; 2008. Libro, sin registro en PubMed.',
+     'ISBN 978-0-7817-6763-7', ''),
+]
