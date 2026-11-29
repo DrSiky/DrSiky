@@ -147,7 +147,7 @@ def dualdx(n, part):
               'Al dejar de fumar, vigilar el metabolismo de clozapina y olanzapina.']:
         dot(it, 732, y - 4, 3.2, BLUE)
         y = para(it, 744, y, s, 380, size=10.4, lead=14.4, color=INK) + 8
-    card_row(it, [
+    tq = card_row(it, [
         dict(title='Quetiapina en patología dual', pill='E · P307', body=[
             '28 pacientes con esquizofrenia y consumo, 165 mg/d de media: bajaron PANSS, craving y agresividad a los 3 meses. Abierto, sin grupo '
             'control ni financiación externa: evidencia preliminar.']),
@@ -166,7 +166,7 @@ def dualdx(n, part):
         dict(title='Por qué aquí', pill='I', body=[
             'En la patología dual se suman los riesgos metabólicos del fármaco y los del consumo (tabaco, alcohol, estimulantes); la elección '
             'del antipsicótico se apoya más en su perfil de seguridad que en una eficacia diferencial no demostrada.'])],
-        482, [(50, 781), (792, 1141)], where='dualdx2', bsize=11.2, lead=15.8)
+        tq + 14, [(50, 781), (792, 1141)], where='dualdx2', bsize=11.2, lead=15.8)
     return it
 
 

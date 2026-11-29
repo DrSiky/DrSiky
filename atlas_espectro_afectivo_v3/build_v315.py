@@ -130,6 +130,23 @@ def fix_page(items, tag):
             x['text'] = s
 
 
+# Remisiones partidas entre dos líneas cuyo segundo número no pudo remapearse (auditoría del 29-11-2026).
+# p. 77: el texto original (pages39) decía «pp. 24 y 31» en la numeración v3.8 = exposición (hoy p. 90) y
+# antidepresivos (hoy p. 85); la cabecera de la lámina ya remite a «pp. 75–76, 85, 90 y 112».
+STALE = {77: [('Aporta mecanismos posibles para el curso inducido (p. 90 y',
+               'Aporta mecanismos posibles para el curso inducido (pp. 85 y'),
+              ('31) y los pródromos de sueño (pp. 75–76). En un estudio',
+               '90) y los pródromos de sueño (pp. 75–76). En un estudio')]}
+
+
+def fix_stale(items, n):
+    for a, b in STALE.get(n, []):
+        hit = [x for x in items if x['k'] == 'text' and x['text'] == a]
+        assert len(hit) == 1, (n, a)
+        LOG.append((n, a, b))
+        hit[0]['text'] = b
+
+
 def build(src, out):
     register_fonts()
     L.FOOT = FOOT
@@ -162,6 +179,7 @@ def build(src, out):
             if 4 <= o <= 131:
                 fix_page(items, n)
                 R.fix_pills(items)
+                fix_stale(items, n)
             pages[n] = items
         else:
             fn, after = s[1], s[2]

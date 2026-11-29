@@ -39,3 +39,9 @@ Como en la v3.14, no se ha retocado ninguna lámina anterior; las nuevas se inte
 ## 5. Detalles de edición
 - El último pliego de la bibliografía admite como máximo 3 fichas, para que la nota de cierre no tape el pie (con 4 fichas se solapaban).
 - Rótulos de versión: portada, anexo (`annex313.VERSION = 'v3.15'`), pie y metadatos del PDF a 29-11-2026.
+
+## 6. Revisión del 29-11-2026 (segunda pasada)
+- **p. 96 (patología dual):** la segunda fila de fichas (Solmi P308 y «Por qué aquí») se montaba sobre la primera porque partía de una altura fija; ahora se coloca debajo de la fila anterior.
+- **Remisiones internas:** se cotejaron las 377 remisiones «p./pp.» de las pp. 3–171 con el título de la página de destino. Solo una apuntaba mal: en la p. 77, «curso inducido (p. 90 y 31)» pasa a «(pp. 85 y 90)». El segundo número estaba en otra línea y no se remapeaba desde la v3.9; la cabecera de la lámina ya decía «pp. 75–76, 85, 90 y 112». Se corrige con `STALE`/`fix_stale` en `build_v315.py`.
+- **Números de página del CDDR de la OMS** (p. 5: «N3, p. 240» y «CDDR (p. 235)»; p. 52; p. 171): son páginas del documento externo, no del atlas, y ya figuraban así en la v3.11. Se dejan como están.
+- Los rangos de las partes citados en las pp. 3, 42 y 113 coinciden con las cabeceras reales (I 4–17 … XV 165–170).
