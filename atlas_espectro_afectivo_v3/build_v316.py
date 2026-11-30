@@ -26,6 +26,7 @@ from replay import parse_pdf, register_fonts, draw_page, W, H
 from layout31 import new_page, text, rect_top, line_top, sw, note
 import build_v310 as B
 import reorder_v311 as R
+import pages45 as P45
 import pages47 as P41
 from refs41 import REFS41
 from refs42 import REFS42
@@ -137,20 +138,31 @@ def fix_page(items, tag):
 
 
 # Remisiones partidas entre dos líneas cuyo segundo número no pudo remapearse (auditoría del 29-11-2026).
-# p. 78 (v3.16; era la 77 en v3.15.1): el texto original (pages39) decía «pp. 24 y 31» en la numeración v3.8 = exposición (hoy p. 92) y
-# antidepresivos (hoy p. 87); la cabecera de la lámina ya remite a las mismas páginas.
-STALE = {78: [('Aporta mecanismos posibles para el curso inducido (p. 92 y',
-               'Aporta mecanismos posibles para el curso inducido (pp. 87 y'),
-              ('31) y los pródromos de sueño (pp. 76–77). En un estudio',
-               '92) y los pródromos de sueño (pp. 76–77). En un estudio')]}
+# La lámina «curso inducido» (antigua p. 77 de la v3.15.1) decía «pp. 24 y 31» en la numeración v3.8: exposición (p. 90 de la
+# v3.15.1) y antidepresivos (p. 85 de la v3.15.1). Se recalcula con la numeración final, sea cual sea el número de láminas nuevas.
+def _old_of_151(p151):
+    d = {}
+    for after, fn in P45.INSERT:
+        d.setdefault(after, []).append(fn)
+    k = 0
+    for o in range(1, 132):
+        k += 1
+        if k == p151:
+            return o
+        k += len(d.get(o, []))
+    raise KeyError(p151)
 
 
 def fix_stale(items, n):
-    for a, b in STALE.get(n, []):
-        hit = [x for x in items if x['k'] == 'text' and x['text'] == a]
-        assert len(hit) == 1, (n, a)
-        LOG.append((n, a, b))
-        hit[0]['text'] = b
+    a = [x for x in items if x['k'] == 'text' and x['text'].startswith('Aporta mecanismos posibles para el curso inducido (p')]
+    z = [x for x in items if x['k'] == 'text' and re.match(r'^\d+\) y los pródromos de sueño \(pp\. [\d–]+\)\. En un estudio$', x['text'])]
+    if not a and not z:
+        return
+    assert len(a) == 1 and len(z) == 1, n
+    for x, new in ((a[0], 'Aporta mecanismos posibles para el curso inducido (pp. %d y' % F[_old_of_151(85)]),
+                   (z[0], re.sub(r'^\d+', str(F[_old_of_151(90)]), z[0]['text']))):
+        LOG.append((n, x['text'], new))
+        x['text'] = new
 
 
 def build(src, out):

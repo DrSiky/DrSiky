@@ -88,20 +88,26 @@ _S16 = _seq(P41.INSERT)
 _POS16 = {k: i + 1 for i, k in enumerate(_S16)}
 M151 = {i + 1: _POS16[k] for i, k in enumerate(_S151)}          # página v3.15.1 → página v3.16
 _NEWPG = {fn.__name__: _POS16[('new', fn.__name__)] for fn in P41.NEW47}
-# cada lámina nueva va con la lámina vecina de su capítulo (cap. 6): tras la antigua p. 55 y la antigua p. 62
-_AFTER = {M151[_S151.index(('old', 55)) + 1]: _NEWPG['ageonset'], M151[_S151.index(('old', 62)) + 1]: _NEWPG['longoutcome']}
+# cada lámina nueva va en el capítulo de la lámina que la precede en la secuencia v3.16 (encadenadas si hay varias seguidas)
+_INS = {}
+for _fn in P41.NEW47:
+    _pos = _NEWPG[_fn.__name__]
+    _INS.setdefault(_pos - 1, []).append(_pos)
 CH16 = []
 for _num, _ttl, _lst in CH:
     _l = []
     for p in _lst:
         if isinstance(p, int):
             _l.append(M151[p])
-            if M151[p] in _AFTER:
-                _l.append(_AFTER[M151[p]])
+            _q = M151[p]
+            while _q in _INS:
+                for _x in _INS[_q]:
+                    _l.append(_x)
+                _q = _INS[_q][-1]
         else:
             _l.append(p)
     CH16.append((_num, _ttl, _l))
-assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + 2
+assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW47)
 CH151, CH = CH, CH16
 ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
 assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
