@@ -1,0 +1,58 @@
+# v4.0 · esqueleto de capítulos (fase 1, paso 1) · 29-nov-2026
+
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_0_esqueleto.pdf` (466 pp.). Parte de `build_v3151.py`; la única diferencia de contenido es el orden.
+
+## Qué cambia
+- Las 169 láminas de contenido de la v3.15.1 se reordenan en 16 capítulos y un apéndice según la sección 3 del plan, sin fusionar ninguna (sección 0).
+- Capítulo 1 = antiguas pp. 4–7 + 18–28; capítulos 2 y 3 = antigua parte I dividida (pp. 8–12 y 13–17); los pliegos de asenapina (pp. 126–127) forman el capítulo 14 de monografías (ahora pp. 147–148).
+- Reordenaciones internas del plan: p. 32 junto a p. 30 (definiciones y genealogía), p. 25 tras p. 27 (fenomenología seguida), p. 111 junto a p. 108 (neuroimagen).
+- Cabeceras: «PARTE n ·» pasa a «CAP. n ·» o «APÉNDICE ·». Las menciones en el texto («de la parte IX») pasan a capítulos con su artículo («del cap. 10»).
+- Índice (p. 2), marcadores del PDF, guía de lectura (p. 3) y pie de remisión de la p. 113 rehechos con los rangos de capítulo.
+
+## Comprobación
+- Todas las remisiones «p./pp.» de las 169 láminas se compararon con las de la v3.15.1 a través de la permutación: 0 diferencias. También se actualizaron las listas de páginas de la bibliografía (p. 242), del catálogo (p. 245) y de las portadas de los dosieres («Citado como D11 en las pp. … 147–148»).
+
+## Paso 2 · capítulo 4 (30-nov-2026)
+- Portada (p. 29): pregunta clínica, mapa de las 13 láminas en cuatro bloques (definir, medir, tratar, formas graves) y tres ideas con su lámina y su fuente (P35, P213, P142, P227, P230–P232).
+- Síntesis (p. 43): establecido, propuesta y abierto, cada afirmación con su nivel de la escala de seis (N1 guía … N6 experto) y su clave; nota «Qué prevalece» sobre antidepresivos y prevalencia. No añade datos: resume lo que ya citan las láminas del capítulo.
+- Código: pages46.py (las láminas nuevas no pasan por fix_page; sus remisiones salen ya en numeración final). La corrección heredada de la antigua p. 77 se recalcula con la numeración nueva. El atlas pasa a 468 pp.; remisiones recomprobadas (0 diferencias en las 169 láminas).
+
+## Paso 3 · capítulo 6 (30-nov-2026)
+- Portada (p. 58) y síntesis (p. 85) del capítulo 6, curso, polaridad y residuo. La portada lleva un mapa a dos columnas porque el capítulo tiene 26 láminas; las nueve viñetas de curso 01–09 ocupan una sola fila.
+- Tres ideas: curso subsindrómico y depresivo (P01, P13, 2003), riesgo de recaída temprano y ligado a la polaridad (P180, 2017) y polaridad predominante dependiente de la regla (P291, 2021).
+- Síntesis: establecido (P01, P180, P52, P57, P58), propuesta (P203, P204, P53, P185, P294) y abierto (P287–P289, P288, P238, P217–P220, P295), con su nivel N1–N6. «Qué prevalece»: los metaanálisis en recaída y residuo; en polaridad predominante, ninguna cohorte prevalece.
+- Código: pages46.py gana utilidades comunes (_question, _ideas, _map2, _synth) para los capítulos siguientes. El atlas pasa a 470 pp.; remisiones recomprobadas (solo las diferencias esperadas: páginas del CDDR en pp. 5 y 54, y menciones de partes convertidas a capítulos).
+
+## Paso 4 · capítulos 5, 7 y 8 (30-nov-2026)
+- Portadas y síntesis de los capítulos 5 (evaluación y diagnóstico diferencial; pp. 44 y 59), 7 (riesgo y estadificación; pp. 88 y 92) y 8 (moduladores; pp. 93 y 108). Mismo patrón que los capítulos 4 y 6: pregunta clínica, tres ideas con su lámina, mapa del capítulo y síntesis en tres columnas con nivel N1–N6 y «qué prevalece».
+- Fuentes nuevas en las síntesis: ninguna; todas las claves están ya en las láminas del capítulo. Se comprobó en PubMed el resumen de P217 (Ratheesh 2017; DOI 10.1111/acps.12686): antecedente familiar OR 2,89 y síntomas psicóticos OR 4,76, como en la lámina de conversión.
+- Errata heredada corregida: la cita «CDDR: sección 6A21, pp. 170–176» (lámina de psicosis, catatonía y periparto, ahora p. 55) se renumeraba como si fueran páginas del atlas desde la v3.12 (185–188 y 192–194; 211–214 y 243–245 en la v3.15.1). build_v40.py la restituye (fix_cddr).
+- El atlas pasa a 476 pp.; remisiones recomprobadas (solo las diferencias esperadas).
+
+## Paso 5 · capítulos 9, 10 y 11 (30-nov-2026)
+- Portadas y síntesis de los capítulos 9 (poblaciones especiales; pp. 109 y 116), 10 (biología y marcadores; pp. 117 y 126) y 11 (leer la evidencia y las guías; pp. 127 y 140).
+- Sin fuentes nuevas: todas las claves proceden de las láminas de cada capítulo. «Qué prevalece»: ensayos propios de cada población sobre la extrapolación (cap. 9); grandes estudios genéticos sobre estudios pequeños sin validación externa (cap. 10); la guía más reciente con grados explícitos, leída por fase y población, sin promediar discrepancias (cap. 11).
+- El atlas pasa a 482 pp.; remisiones recomprobadas (solo las diferencias esperadas).
+
+## Paso 6 · capítulos 12, 13 y 14 (30-nov-2026)
+- Portadas y síntesis de los capítulos 12 (eficacia por fase; pp. 141 y 151), 13 (exposición y seguridad; pp. 152 y 166) y 14 (monografías farmacológicas; pp. 167 y 170).
+- Sin fuentes nuevas: todas las claves proceden de las láminas de cada capítulo. «Qué prevalece»: metaanálisis en red por fase (P83, P84) y de mantenimiento (P87, P88) sobre el ensayo aislado y los diseños enriquecidos, con el índice de polaridad como propuesta no validada (P89, P90) (cap. 12); ficha vigente y decisiones de agencia sobre las cifras de ensayo, y P85 solo para el peso a corto plazo (cap. 13); ensayos y ficha FDA sobre el discurso de los manuales (cap. 14).
+- Los datos preclínicos del agonismo 5-HT1A de la asenapina (P324–P327) llevan la etiqueta N5 a falta de un nivel preclínico en la escala N1–N6; conviene decidir si se añade uno.
+- El atlas pasa a 488 pp.; remisiones recomprobadas (solo las diferencias esperadas en pp. 5, 17, 52, 113 y 124 de la v3.15.1).
+
+## Paso 7 · capítulos 15 y 16 y apéndice (30-nov-2026)
+- Portadas y síntesis de los capítulos 15 (cursos farmacológicos; pp. 171 y 181) y 16 (resistencia y suicidio; pp. 182 y 192), y del apéndice (lecturas, glosario y método; pp. 193 y 200). Las utilidades de portada y síntesis rotulan «Apéndice» en lugar de «Capítulo Ap.».
+- Sin fuentes nuevas. «Qué prevalece»: los cursos ilustran un ensayo y no comparan fármacos (prevalecen los metaanálisis del cap. 12 y la ficha y NICE CG185 del cap. 13) (cap. 15); el consenso de 2019 en la resistencia y los metaanálisis de ECA y el registro intraindividual sobre las series antiguas en el litio frente al suicidio, con Li+plus como límite a su uso en crisis (cap. 16); el criterio de inclusión sobre el documento de origen (apéndice).
+- P260 conserva su marca [δ] en la síntesis del cap. 16.
+- El atlas pasa a 494 pp.; remisiones recomprobadas (solo las diferencias esperadas). Faltan los capítulos 1–3.
+
+## Paso 8 · capítulos 1, 2 y 3 (30-nov-2026)
+- Portadas y síntesis de los capítulos 1 (gramática, historia y fenomenología; pp. 4 y 20), 2 (espectro bipolar; pp. 21 y 27) y 3 (modelos de la enfermedad; pp. 28 y 34). Con ello, los dieciséis capítulos y el apéndice tienen portada y síntesis.
+- Sin fuentes nuevas. «Qué prevalece»: los criterios formales vigentes leídos sistema por sistema (cap. 1); las cohortes con entrevista estructurada sobre las propuestas de tipos (cap. 2); ningún modelo, con el factor p como única propuesta apoyada en una cohorte longitudinal (cap. 3).
+- Corregida en la portada del apéndice la clave del DSM-5-TR para el bipolar I: N1 (no N2, que es la ficha de la depresión persistente).
+- El atlas pasa a 500 pp.; la guía de lectura (p. 3) y el índice se remapean solos; remisiones recomprobadas (solo las diferencias esperadas).
+
+## Pendiente (fase 1, pasos siguientes)
+- Revisión del usuario de las 34 láminas de portada y síntesis.
+- Decidir si la escala N1–N6 incorpora un nivel para lo preclínico (hoy, N5).
+- Agrupar la polaridad predominante (pp. 69–73) con la brújula preventiva y reordenar el cap. 8 alrededor del modelo de Fountoulakis, cuando se redacte su lámina.
