@@ -56,3 +56,6 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_0_esque
 - Revisión del usuario de las 34 láminas de portada y síntesis.
 - Decidir si la escala N1–N6 incorpora un nivel para lo preclínico (hoy, N5).
 - Agrupar la polaridad predominante (pp. 69–73) con la brújula preventiva y reordenar el cap. 8 alrededor del modelo de Fountoulakis, cuando se redacte su lámina.
+
+## Actualización del 30-nov-2026 (v3.16 integrada)
+El esqueleto se reconstruye sobre la v3.16: incorpora las dos láminas del cap. 4 de Goodwin y Jamison (L13) en el capítulo 6, pp. 80 (edad de inicio) y 93 (resultado a largo plazo). 503 páginas (500 + 2 láminas + 1 pliego de bibliografía): contenido pp. 3–208, método p. 209, bibliografía pp. 210–279, catálogo pp. 280–282, anexo pp. 283–503. `build_v40.py` importa ahora `pages47` y convierte su tabla de capítulos (escrita con la numeración de la v3.15.1) a la secuencia actual; las remisiones de `pages46` siguen en numeración v3.15.1 y se resuelven con `PG151`. Desde esta versión, las series 3.15.x/3.16 y 4.0 se construyen en la misma rama con los mismos módulos, de modo que una lámina nueva entra en las dos.

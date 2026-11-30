@@ -25,17 +25,19 @@ from replay import parse_pdf, register_fonts, draw_page, W, H
 from layout31 import new_page, text, rect_top, line_top, sw, note
 import build_v310 as B
 import reorder_v311 as R
-import pages45 as P41
+import pages45 as P45
+import pages47 as P41   # v3.16: pages45 + dos láminas del cap. 4 de Goodwin y Jamison
 import pages46 as P46
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
 from refs44 import REFS44
 from refs45 import REFS45
+from refs47 import REFS47
 import annex313 as AX
 AX.VERSION = 'v4.0'
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  29 NOV 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  30 NOV 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -68,6 +70,39 @@ CH = [
     ('16', 'Resistencia y suicidio', [P46.chap16cover] + list(range(158, 167)) + [P46.chap16synth]),
     ('Ap.', 'Lecturas, glosario y método', [P46.chapApcover] + list(range(167, 173)) + [P46.chapApsynth]),
 ]
+# --- v3.16: CH está escrito con la numeración de la v3.15.1; se convierte a la secuencia actual (con las láminas de pages47)
+def _seq(ins_list):
+    d = {}
+    for after, fn in ins_list:
+        d.setdefault(after, []).append(fn)
+    out = []
+    for o in range(1, 132):
+        out.append(('old', o))
+        for fn in d.get(o, []):
+            out.append(('new', fn.__name__))
+    return out
+
+
+_S151 = _seq(P45.INSERT)
+_S16 = _seq(P41.INSERT)
+_POS16 = {k: i + 1 for i, k in enumerate(_S16)}
+M151 = {i + 1: _POS16[k] for i, k in enumerate(_S151)}          # página v3.15.1 → página v3.16
+_NEWPG = {fn.__name__: _POS16[('new', fn.__name__)] for fn in P41.NEW47}
+# cada lámina nueva va con la lámina vecina de su capítulo (cap. 6): tras la antigua p. 55 y la antigua p. 62
+_AFTER = {M151[_S151.index(('old', 55)) + 1]: _NEWPG['ageonset'], M151[_S151.index(('old', 62)) + 1]: _NEWPG['longoutcome']}
+CH16 = []
+for _num, _ttl, _lst in CH:
+    _l = []
+    for p in _lst:
+        if isinstance(p, int):
+            _l.append(M151[p])
+            if M151[p] in _AFTER:
+                _l.append(_AFTER[M151[p]])
+        else:
+            _l.append(p)
+    CH16.append((_num, _ttl, _l))
+assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + 2
+CH151, CH = CH, CH16
 ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
 assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
 _old = SEQ
@@ -79,7 +114,8 @@ for k, p in enumerate(ORDER40):
         nb = next(q for q in ORDER40[k + 1:] + ORDER40[:k][::-1] if isinstance(q, int) and q > 3)
         e = _old[nb - 1]
         SEQ.append(('new', p, e[1] if e[0] == 'old' else e[2]))
-PG151 = {p: k + 1 for k, p in enumerate(ORDER40) if isinstance(p, int)}
+_POSF = {p: k + 1 for k, p in enumerate(ORDER40) if isinstance(p, int)}
+PG151 = {p151: _POSF[m] for p151, m in M151.items()}
 P46.PG = lambda p: PG151[p]
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
@@ -134,7 +170,7 @@ for i, s in enumerate(SEQ):
 METHOD = 132 + K
 BIB0 = METHOD + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 DOSS0 = NEWBIB0 + NCH
 TOTAL = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1
@@ -322,7 +358,7 @@ def build(src, out):
 
     # portada
     b.replace_text(pages[1], 'Modelo del atlas · edición revisada, ampliada y reordenada v3.11 · 27 noviembre 2026',
-                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 29 noviembre 2026')
+                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
 
     # pie de remisión por partes (antigua p. 20)
     hit = [x for n in pages for x in pages[n] if x['k'] == 'text' and x['text'].startswith('Véase también: moduladores (')]
@@ -396,7 +432,7 @@ def build(src, out):
     # método
     m = pages[METHOD]
     i = b.find_text(m, 'CORTE: 27 NOVIEMBRE 2026')
-    m[i]['text'] = 'CORTE: 29 NOVIEMBRE 2026'
+    m[i]['text'] = 'CORTE: 30 NOVIEMBRE 2026'
     m[i]['x'] = 1143 - sw(m[i]['text'], 'Roboto-Medium', 10)
     i = b.find_text(m, 'Se verificaron metadatos', startswith=True)
     m[i]['text'] = m[i]['text'].replace('200 artículos', '307 artículos')
@@ -413,7 +449,7 @@ def build(src, out):
     # bibliografía nueva y dosieres
     tag_src = next(x['text'] for x in old[133] if x['k'] == 'text' and x['text'].startswith('F criterio formal'))
     bib_foot = ('Verificación en PubMed: P01–P18, 28-10-2026; P19–P111, del 3 al 19-11; P112–P177, 20-11; P178–P192, 21-11; P193–P200, 27-11; '
-                'P201–P286, 28-11; P287–P327 y N7–N10, 29-11-2026; L01–L12, libros. Con PMID, enlace a PubMed.')
+                'P201–P286, 28-11; P287–P327 y N7–N10, 29-11-2026; L01–L13, libros. Con PMID, enlace a PubMed.')
     assert sw(bib_foot, 'Roboto-Medium', 10) < 1090, sw(bib_foot, 'Roboto-Medium', 10)
     for o in range(133, 137):
         for x in pages[F[o]]:
@@ -435,7 +471,7 @@ def build(src, out):
             top = 121.0 + 124.0 * len(chunk) + 8
             note(itb, 51, top, 1141, 'Alcance de la verificación ampliada (3, 13, 15, 18–21 y 27–29-nov-2026)',
                  ['Se leyeron en PubMed los metadatos y resúmenes de P19–P327 (P260 no está indexado [δ]). Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
-                  'basadas en textos completos aportados por el autor (pp. %s). L01–L12 son libros o boletines sin registro en PubMed; los juicios de Ghaemi, Stahl y Schatzberg (L01, L03–L05, L07–L12) se citan como opinión de experto fechada. N7–N10 son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
+                  'basadas en textos completos aportados por el autor (pp. %s). L01–L13 son libros o boletines sin registro en PubMed; los juicios de Ghaemi, Stahl y Schatzberg (L01, L03–L05, L07–L13) se citan como opinión de experto fechada. N7–N10 son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
                   'P64, P66, P75–P77, P81 y P82 son trabajos teóricos o propuestas; P85 está financiado por un fabricante; P111 es transversal; P132, P140, P150, P154 y P158 carecen de resumen; P201 es una actualización de autores con conflictos declarados; P214 carece de DOI; P302 y P303 son documentos de consenso financiados por un fabricante. Las cifras D## proceden de los dosieres (anexo, pp. %d–%d); los NNT de las pp. %s son cálculos brutos del atlas. Las afirmaciones DSM-5-TR de la %s siguen sujetas al cotejo con N4.'
                   % (', '.join(R.compress(textos)), AX0, GRAND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
                  kind='info', where='bibcierre')
@@ -521,7 +557,7 @@ def build(src, out):
     c = canvas.Canvas(tmp, pagesize=(W, H))
     c.setTitle('Atlas clínico-geométrico del espectro afectivo | Fernando José Segovia Vera')
     c.setAuthor('Fernando José Segovia Vera')
-    c.setSubject('Edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 29 noviembre 2026')
+    c.setSubject('Edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
     covers = {AXR[d][0]: d for d in AXR}
     for n in range(1, GRAND + 1):
         draw_page(c, pages[n])
