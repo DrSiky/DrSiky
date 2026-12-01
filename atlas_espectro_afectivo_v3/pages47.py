@@ -245,6 +245,150 @@ def maintain(n, part):
     return it
 
 
-NEW47 = [ageonset, longoutcome, suicide_rates, comorbid, maintain]
-INSERT = sorted(P45.INSERT + [(55, ageonset), (62, longoutcome), (73, comorbid), (99, maintain), (125, suicide_rates)], key=lambda t: t[0])
-assert len(INSERT) == len(P45.INSERT) + len(NEW47)
+def _tabla(it, x0, x1, y0, cols, rows, fs=10.0, step=13.2, last_bold=False):
+    """Tabla de texto: cols = [(titulo, x)], rows = lista de filas; devuelve la y final."""
+    y = y0
+    for ttl, x in cols:
+        it.append(text(x, y, ttl, 'Roboto-Bold', 10.4, NAVY))
+    it.append(line_top(x0, y + 8, x1, y + 8, stroke=LINE, lw=0.8))
+    y += 26
+    for ri, r in enumerate(rows):
+        hmax = 1
+        xs = [c[1] for c in cols] + [None]
+        bold = last_bold and ri == len(rows) - 1
+        for k, cell in enumerate(r):
+            w = (xs[k + 1] - xs[k] - 10) if xs[k + 1] else x1 - xs[k]
+            fnt = 'Roboto-Medium' if (k == 0 or bold) else 'Roboto-Regular'
+            lines = wrap(cell, fnt, fs, w) if cell else ['']
+            for j, ln in enumerate(lines):
+                it.append(text(xs[k], y + j * step, ln, fnt, fs, INK if k == 0 else GRAY))
+            hmax = max(hmax, len(lines))
+        y += hmax * step + 6
+        it.append(line_top(x0, y - 11, x1, y - 11, stroke=LINE, lw=0.4))
+    return y
+
+
+# ================================================================== XI · mania aguda: ensayos frente a placebo
+def maniatrials(n, part):
+    it = new_page('Mania aguda: ensayos frente a placebo y respuesta', 'PARTE %s  ·  MANÍA · ENSAYOS CON PLACEBO' % part,
+                  tag_ok('E · L13 (2007; tabla 18–1 y fig. 18–4, de Bowden 2005) | G · respuestas leídas del gráfico | I · las filas no suman el total impreso | relación con p. 94'), n)
+    subtitle(it, 'En 2007, el libro recoge nueve fármacos con ensayos aleatorizados frente a placebo en mania aguda; el placebo respondió en torno al 25 %.')
+    t0, t1 = 128.0, 436.0
+    panel(it, 50, t0, 570, t1, 'Ensayos con placebo, monoterapia (tabla 18–1, pág. 730)', accent=BLUE)
+    rows = [['Litio', '5', '358'], ['Carbamazepina', '4', '600'], ['Valproato', '2', '215'], ['Olanzapina', '2', '254'],
+            ['Risperidona', '2', '549'], ['Ziprasidona', '2', '412'], ['Quetiapina', '2', '386'], ['Aripiprazol', '2', '534'],
+            ['Fenitoína', '1', '27'], ['Total impreso en el libro', '20', '2.137']]
+    _tabla(it, 68, 552, t0 + 52, [('Fármaco', 68), ('Estudios', 260), ('Pacientes*', 380)], rows, fs=10.4, step=13.4, last_bold=True)
+    para(it, 68, t1 - 22, '* Grupos de fármaco y placebo sumados. Las filas suman 22 estudios y 3.335 pacientes (suma del atlas), no los 20 y 2.137 impresos.', 480, size=9.4, lead=12.4)
+    panel(it, 586, t0, 1141, t1, 'Respuesta ≥ 50 % a 3 semanas (fig. 18–4, pág. 730)', accent=RED)
+    bars(it, 604, t0 + 62, [
+        ('Litio 1.950 mg/d · n = 134', 50.0, RED, '≈ 50 %'),
+        ('Divalproato 1.694 mg/d · n = 255', 45.0, RED, '≈ 45 %'),
+        ('Carbamazepina 707 mg/d · n = 223', 50.0, RED, '≈ 50 %'),
+        ('Risperidona 4,9 mg/d · n = 273', 60.0, PURPLE, '≈ 60 %'),
+        ('Olanzapina 16 mg/d · n = 304', 55.0, PURPLE, '≈ 55 %'),
+        ('Quetiapina 575 mg/d · n = 208', 45.0, PURPLE, '≈ 45 %'),
+        ('Ziprasidona 121 mg/d · n = 268', 45.0, PURPLE, '≈ 45 %'),
+        ('Aripiprazol 28 mg/d · n = 260', 43.0, PURPLE, '≈ 43 %'),
+        ('Placebo · n = 1.265', 25.0, GRAY, '≈ 25 %'),
+    ], 65, 520, 250, pitch=24.5, h=14)
+    para(it, 604, t1 - 26, 'Rojo: estabilizadores; violeta: antipsicóticos. Valores leídos del gráfico (±2 puntos); en el texto solo constan el 49 % del litio y el 25 % del placebo.', 520, size=9.2, lead=12.2)
+    card_row(it, [
+        dict(title='El ensayo mayor con litio', pill='E · L13', body=[
+            'Fue diseñado para estudiar el divalproato, con litio y placebo como controles (Bowden 1994; Swann 1997, 2002). Con litio respondió el 49 % de los pacientes '
+            'en tres semanas, frente al 25 % con placebo; cerca de la mitad tenía mala respuesta previa al litio (pág. 730).']),
+        dict(title='Velocidad de acción', pill='E · L13', body=[
+            'Los autores dicen que, a las tres semanas, el litio es tan eficaz como otros antimaníacos y que algunos estudios mostraron inicio en 10 días, '
+            'aunque la variabilidad de dosis y niveles impide fijar el momento exacto de inicio (pág. 730).']),
+        dict(title='Lectura y límites', pill='I', body=[
+            'Los ensayos son anteriores a 2007 y miden la respuesta en tres semanas, no la remisión sostenida. Las escalas y poblaciones varían entre ensayos, así que las barras '
+            'no se comparan fármaco a fármaco; para eso están la red de Cipriani (p. 93) y los NNT (p. 94). Opinión de expertos de 2007.'])],
+        452, X3, where='maniatrials', bsize=10.6, lead=14.8)
+    return it
+
+
+# ================================================================== XI · depresión bipolar: ensayos frente a placebo
+def depresstrials(n, part):
+    it = new_page('Depresión bipolar: ensayos frente a placebo y litio', 'PARTE %s  ·  DEPRESIÓN · ENSAYOS CON PLACEBO' % part,
+                  tag_ok('E · L13 (2007; tablas 19–1 y 19–3, adaptadas de Ghaemi y Hsu 2005) | G · % calculados de las fracciones | I · estudios de 1969 a 1975 con muestras pequeñas | relación con p. 95'), n)
+    subtitle(it, 'Hasta 2005, treinta y un ensayos con placebo (3.005 pacientes) sostenían la eficacia aguda de nueve fármacos; el litio tuvo diez, con 179 pacientes.')
+    t0, t1 = 128.0, 436.0
+    panel(it, 50, t0, 690, t1, 'Ensayos con placebo, monoterapia (tabla 19–1, pág. 759)', accent=BLUE)
+    rows = [['Litio', '10', '179', 'Efecto moderado.'],
+            ['Carbamazepina', '3', '30', 'Efecto pequeño.'],
+            ['Lamotrigina', '3', '432', 'Efecto moderado a grande.'],
+            ['Olanzapina', '1', '833', 'Efecto pequeño; mejora sobre todo insomnio, ansiedad y anorexia.'],
+            ['Valproato', '3', '89', 'Efecto moderado; tendencia (p = 0,1) en un estudio.'],
+            ['Imipramina', '5', '638', 'Efecto similar al del litio.'],
+            ['Desipramina', '1', '12', 'Efecto similar al del litio.'],
+            ['Fluoxetina', '3', '255', 'Problemas metodológicos; quizá equivalente a los tricíclicos.'],
+            ['Moclobemida', '2', '537', 'Bajo viraje a manía (TB II).'],
+            ['Total', '31', '3.005', '']]
+    _tabla(it, 68, 672, t0 + 52, [('Fármaco', 68), ('Ensayos', 200), ('N*', 270), ('Hallazgo que recoge el libro', 330)], rows, fs=9.8, step=12.6, last_bold=True)
+    panel(it, 706, t0, 1141, t1, 'Litio en depresión hospitalaria (%) (tabla 19–3, pág. 760)', accent=RED)
+    bars(it, 724, t0 + 62, [
+        ('TB · 4 estudios con datos, 1969–1975', 79.0, RED, '79 % (64/81)'),
+        ('Unipolar · mismos estudios', 36.0, GRAY, '36 % (20/55)'),
+        ('Goodwin 1972 · TB', 80.0, RED, '80 % (32/40)'),
+        ('Goodwin 1972 · unipolar', 33.0, GRAY, '33 % (4/12)'),
+        ('Baron 1975 · TB', 78.0, RED, '78 % (7/9)'),
+        ('Baron 1975 · unipolar', 21.0, GRAY, '21 % (3/14)'),
+    ], 100, 390, 200, pitch=32, h=16)
+    para(it, 724, t1 - 26, 'Los totales son los del pie de tabla; el resto, cálculo del atlas. Noyes 1974: 6/6 en TB y 7/16 en unipolar.', 400, size=9.2, lead=12.2)
+    card_row(it, [
+        dict(title='Plazo de respuesta', pill='E · L13', body=[
+            'Los estudios de litio en depresión sugerían mayor utilidad en la depresión bipolar que en la unipolar (menos recurrente) y una respuesta más lenta que '
+            'con tricíclicos, de unas 3 a 8 semanas (pág. 759).']),
+        dict(title='El único ensayo comparativo', pill='E · L13', body=[
+            'Nemeroff 2001 es el único ensayo doble ciego de litio en monoterapia frente a antidepresivos de segunda generación: con litemias ≥ 0,8 mEq/l, el litio solo '
+            'igualó a litio más paroxetina o imipramina (análisis secundario). Muchos pacientes ya habían fracasado con litio, así que los autores creen que infravalora su eficacia (pág. 761).']),
+        dict(title='Lectura y límites', pill='I', body=[
+            'Los seis estudios de litio de 1969 a 1975 tenían entre 10 y 52 pacientes; el libro cita críticas por diseños de retirada y pocos sujetos (pág. 761). '
+            'La tabla llega a 2005 (Ghaemi y Hsu). * Fármaco y placebo sumados. Opinión de expertos, no recomendación.'])],
+        452, X3, where='depresstrials', bsize=10.6, lead=14.8)
+    return it
+
+
+# ================================================================== XIV · genética del suicidio: gemelos y adopción
+def suicide_gen(n, part):
+    it = new_page('Genética del suicidio: gemelos y adopción', 'PARTE %s  ·  SUICIDIO · GEMELOS Y ADOPCIÓN' % part,
+                  tag_ok('E · L13 (2007; tablas 8–2 y 8–3, de Baldessarini y Hennen 2004) | G · % calculados de las fracciones | I · no es específico del trastorno bipolar | relación con la parte IX'), n)
+    subtitle(it, 'Los gemelos monocigóticos concuerdan en suicidio o intento en torno al 23 %, pero el cociente de 175 con los dicigóticos se considera poco fiable.')
+    t0, t1 = 128.0, 408.0
+    panel(it, 50, t0, 585, t1, 'Gemelos: suicidio o intento del cogemelo (%) (tabla 8–2, pág. 257)', accent=PURPLE)
+    bars(it, 68, t0 + 62, [
+        ('Siete estudios · monocigóticos · 401/1.704', 23.5, PURPLE, '23,5 %'),
+        ('Siete estudios · dicigóticos · 2/1.486', 0.135, GRAY, '0,135 %'),
+        ('Roy 1991 · monocigóticos · 7/62', 11.3, PURPLE, '11,3 %'),
+        ('Roy 1991 · dicigóticos · 2/114', 1.8, GRAY, '1,8 %'),
+        ('Statham 1998 · monocigóticos · 365/1.538', 23.7, PURPLE, '23,7 %'),
+        ('Statham 1998 · dicigóticos · 0/1.199', 0.0, GRAY, '0 %'),
+    ], 30, 520, 270, pitch=34, h=17)
+    para(it, 68, t1 - 14, 'Roy 1991: solo suicidios consumados; Statham 1998: solo intentos; el total mezcla ambos.', 500, size=9.4, lead=12.4)
+    panel(it, 600, t0, 1141, t1, 'Adopción: suicidio en familiares (%) (tabla 8–3, pág. 258)', accent=TEAL)
+    bars(it, 618, t0 + 62, [
+        ('Kety 1968 · biológicos · 5/156', 3.20, TEAL, '3,2 %'),
+        ('Kety 1968 · adoptivos · 1/83', 1.20, GRAY, '1,2 %'),
+        ('Wender 1986 · biológicos · 15/387', 3.88, TEAL, '3,9 %'),
+        ('Wender 1986 · adoptivos · 1/180', 0.56, GRAY, '0,6 %'),
+        ('Conjunto de ambos · biológicos · 20/543', 3.68, TEAL, '3,7 %'),
+        ('Conjunto de ambos · adoptivos · 2/263', 0.76, GRAY, '0,8 %'),
+    ], 5, 520, 250, pitch=34, h=17)
+    para(it, 618, t1 - 26, 'Cociente de riesgo del conjunto: 4,84 (IC 95 %: 1,14–20,6). Una sola base danesa de adopciones, 1924–1947.', 500, size=9.4, lead=12.4)
+    card_row(it, [
+        dict(title='Por qué el 175 no se sostiene', pill='E · L13', body=[
+            'La tasa de dicigóticos (0,1 %) sale de solo 2 suicidios entre más de mil pares: la captación de casos fue probablemente incompleta. '
+            'Con el 9 % que suelen dar los estudios de hermanos, el cociente baja a 2,6 (pág. 256; 2,62 en la tabla 8–2, pág. 257).']),
+        dict(title='Más allá del trastorno', pill='E · L13', body=[
+            'Qin 2002 (4.262 suicidios de 9 a 45 años, 1981–1997): antecedente familiar de suicidio, cociente 2,58, y de enfermedad psiquiátrica, 1,31, de forma independiente. '
+            'Kety (1987) propuso la impulsividad como factor propio; Swann 2005 la halló en 48 pacientes bipolares con suicidalidad grave (págs. 257–258).']),
+        dict(title='Lectura y límites', pill='I', body=[
+            'Los probandos de Kety 1968 tenían trastornos tipo esquizofrenia; los de Schulsinger 1979, suicidio; los de Wender 1986, trastornos del ánimo. '
+            'Los datos genéticos no son específicos del trastorno bipolar y no sirven para estimar riesgo individual. Opinión de expertos de 2007.'])],
+        424, X3, where='suicidegen', bsize=10.6, lead=14.8)
+    return it
+
+
+NEW47 = [ageonset, longoutcome, suicide_rates, comorbid, maintain, maniatrials, depresstrials, suicide_gen]
+INSERT = sorted(P45.INSERT + [(55, ageonset), (62, longoutcome), (73, comorbid), (99, maintain), (125, suicide_rates),
+                              (94, maniatrials), (95, depresstrials), (125, suicide_gen)], key=lambda t: t[0])
