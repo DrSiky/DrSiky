@@ -391,3 +391,24 @@ Otros cambios:
 - Resultado: **596 páginas**; contenido pp. 3–283, método p. 284, catálogo pp. 373–375, anexo pp. 376–596. Capítulo 14: pp. 228–251.
 
 Pendiente tras el lote 16: brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 17 · Monografía del brexpiprazol (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages62.py`) y catorce referencias nuevas (`refs62.py`). P401–P409 se verificaron en PubMed el 1-dic-2026; Corponi 2019 ya era P276. N29 es la ficha técnica de Rxulti en CIMA (procedimiento centralizado; 26-jul-2018, renovación 26-may-2023); N30, la ficha de la FDA de Rexulti en DailyMed (NDA 205422; aprobación inicial 2015; revisión 4/2026, versión 26); N31, la carta de aprobación del suplemento S-009 (2023, agitación en el Alzheimer); N32 y N33, los resultados de los dos ensayos de fase 3 en la manía en ClinicalTrials.gov (NCT03257865 y NCT03259555). Goodwin y Jamison (2007) y Fountoulakis (2015) no mencionan el fármaco (búsqueda en el texto completo de ambos).
+
+- **p. 250 · Brexpiprazol I: la evidencia, de la depresión mayor a la manía negativa.** Maeda 2014 (preclínico), BEACON y VECTOR (2015), los dos ensayos de Thase en la depresión mayor (2015), el modelo murino de manía (2017), Romeo 2018, los dos ensayos de fase 3 en la manía (cerrados en enero de 2019), el piloto abierto en la depresión bipolar (Brown 2019) y el ensayo en la agitación del Alzheimer (Lee 2023).
+- **p. 251 · Brexpiprazol II: autorizaciones y discurso (2015–2026).** FDA 2015, 2023 (S-009) y 4/2026; EMA y AEMPS 2018 y 2023; discurso de revisiones fechadas (Maeda 2014, Romeo 2018, Corponi 2019) y la ausencia del fármaco en L13 y L14.
+- **p. 252 · Brexpiprazol III: la ficha, el receptorama y tres lecturas.** Ficha de la FDA; receptorama con once Ki de la misma ficha (5-HT1A 0,12 nM a H1 19 nM); las dos fichas frente a frente y tres tarjetas (manía: dos ensayos negativos; depresión: solo un piloto; lecturas de fuente).
+
+Discrepancias y hallazgos señalados en las láminas:
+- Manía: los dos ensayos de fase 3 fueron negativos (YMRS −12,3 frente a −10,7, p = 0,10; −10,6 frente a −10,8, p = 0,88) con más acatisia (8,0 y 5,1 % frente a 2,4 y 1,2 %). No se localiza artículo en PubMed; la ficha FDA cita la manía bipolar solo como parte de la base de seguridad y la AEMPS no la menciona.
+- Ninguna ficha advierte del viraje maníaco; en la FDA la palabra «mania» solo aparece en la base de seguridad y en la guía del paciente.
+- Indicaciones: la FDA concede depresión mayor añadida, esquizofrenia desde los 13 años y agitación en el Alzheimer; la EMA, solo esquizofrenia. Corponi y cols. (2019) agrupan la indicación en la depresión mayor bajo «EMA y/o FDA».
+- Depresión mayor (ficha FDA): diferencia en la MADRS de −3,2 con 2 mg y −2,0 con 3 mg; 1 mg no separó del placebo. La acatisia sube con la dosis (4, 7 y 14 % frente a 2 %).
+- Ki: la FDA da valores; la AEMPS, intervalos (0,1–0,5 nM; 0,2–0,6 nM). M1: 67 % de inhibición a 10 µM (FDA); Ki > 1000 nM en el estudio preclínico.
+
+Otros cambios:
+- Portada del cap. 14: veinticinco láminas, con el grupo «Brexpiprazol» en una línea.
+- Resultado: **602 páginas**; contenido pp. 3–286, método p. 287, catálogo pp. 379–381, anexo pp. 382–602. Capítulo 14: pp. 228–254.
+
+Pendiente tras el lote 17: ISRS por separado, bupropión, clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
