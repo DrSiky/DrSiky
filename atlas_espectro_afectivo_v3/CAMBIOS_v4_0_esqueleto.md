@@ -241,3 +241,30 @@ Pendiente tras el lote 10:
 - Capítulo 14: monografías con el patrón de la asenapina (banda temporal de evidencia, autorizaciones y discurso, y receptorama de la ficha FDA) para el litio, la lamotrigina, la quetiapina y los demás fármacos del plan. Cada una exige fichas técnicas y fuentes primarias verificadas.
 - Goodwin y Jamison: neuropsicología (cap. 9), neurobiología (cap. 14) e hijos de alto riesgo (tabla 6–5).
 - Las síntesis de los caps. 2, 6, 8, 11 y 13 están llenas: un elemento más desborda la columna.
+
+## Lote 11 · Monografía del litio (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages56.py`) y quince referencias nuevas (`refs56.py`). P329–P340 se verificaron en PubMed el 1-dic-2026; N11 es la ficha técnica de Plenur en CIMA (texto de julio de 2024); N12, la ficha de la FDA del carbonato y del citrato de litio (revisión 10/2022); N13, la guía NICE CG185 (2014, actualizada el 2-sep-2025).
+
+- **p. 232 · Litio I: la evidencia, de Cade a los ensayos pragmáticos.** Un solo carril con los ensayos, metaanálisis y redes por año de publicación: Cade 1949, Baastrup 1970, VA-NIMH 1973, Bowden 1994 y 2000, Geddes 2004, BALANCE y EMBOLDEN I 2010, red de antimaníacos 2011, McKnight 2012, LiTMUS 2013, Cipriani 2013, Severus 2014, Findling 2015, Bipolar CHOICE 2016 y el ensayo VA de suicidio 2022.
+- **p. 233 · Litio II: autorizaciones, guías y discurso (1970–2025).** Dos carriles separados: fichas y guías (Plenur y FDA 1970, NICE 2014, BAP 2016, CANMAT 2018, FDA 2022, AEMPS 2024 y NICE 2025) y discurso fechado de manuales y consensos (L13 2007, L14 2015, P302 2023, P303 y P272 2025).
+- **p. 234 · Litio III: la ficha, la litemia y tres discrepancias.** Tabla de la ficha FDA, gráfico de la litemia objetivo según la fuente, comparación de las dos fichas y tres tarjetas: depresión aguda, suicidio y prevención de la depresión.
+
+Discrepancias de fuente señaladas en las láminas:
+- Litemia: FDA 0,8–1,2 mmol/L en la manía y 0,8–1,0 en el mantenimiento; AEMPS 0,5–1,2 (con 0,5–0,8 como mínimo eficaz); NICE 0,6–0,8 al empezar y 0,8–1,0 tras una recaída; L14 0,4–1,2; protocolo BALANCE 0,4–1,0; medias alcanzadas en el ensayo VA de 0,46 a 0,54. Solo la FDA en el mantenimiento y NICE tras una recaída coinciden.
+- Fecha de autorización de Plenur: 10-mar-1970 en la ficha técnica y 28-feb-1970 en la ficha de registro de CIMA.
+- Edad: la FDA autoriza desde los 7 años (tras Findling 2015); la ficha española dice que «no hay experiencia en niños».
+- Indicaciones: solo la ficha española recoge la potenciación en la depresión mayor resistente. El código ATC (N05AN01) lo sitúa entre los antipsicóticos.
+- Depresión bipolar aguda: EMBOLDEN I no separó el litio del placebo; Goodwin y Jamison (2007) lo llamaban «strong choice»; Fountoulakis (2015) dice que «no hay datos»; CANMAT (2018) lo mantiene en primera línea.
+- Suicidio: OR 0,13 en el metaanálisis de 48 ECA (Cipriani 2013) frente a HR 1,10 en el único ECA diseñado para ello, detenido por futilidad (2022).
+- Prevención de la depresión: RR 0,72 (0,49–1,07) en Geddes 2004; 0,78 con efectos aleatorios y 0,73 con fijos en Severus 2014. El resultado depende del modelo.
+
+Otros cambios:
+- `lane()` admite desplazamientos hacia la izquierda (`back=True`) para que los eventos tardíos no desborden el carril; solo se usa en Litio II.
+- Portada del cap. 14: siete láminas, con el grupo «Litio» de cuatro.
+- Síntesis del cap. 14: un elemento establecido (Geddes 2004), uno propuesto (L13 y los consensos italianos) y dos abiertos (depresión aguda y suicidio); «Qué prevalece» reescrito para incluir el litio.
+- Resultado: **566 páginas**; contenido pp. 3–268, método p. 269, catálogo pp. 343–345, anexo pp. 346–566. Capítulos: 1 (4–25), 2 (26–37), 3 (38–49), 4 (50–67), 5 (68–86), 6 (87–121), 7 (122–128), 8 (129–149), 9 (150–160), 10 (161–172), 11 (173–191), 12 (192–210), 13 (211–227), 14 (228–236), 15 (237–247), 16 (248–260), Ap. (261–268).
+
+Pendiente tras el lote 11:
+- Capítulo 14: lamotrigina y quetiapina con el mismo patrón, y después los demás fármacos del plan.
+- La síntesis del cap. 14 está llena: un elemento más desborda la columna.

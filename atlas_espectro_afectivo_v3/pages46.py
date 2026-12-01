@@ -1074,7 +1074,10 @@ def chap13synth(n, part):
 
 MAP14 = [
     [('Asenapina · evidencia y discurso', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I')]),
-     ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I')])],
+     ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
+                     ('lithtime', 'Litio: la evidencia, de Cade a los ensayos pragmáticos', 'E · I'),
+                     ('lithguides', 'Litio: autorizaciones, guías y discurso (1970–2025)', 'E · F · G'),
+                     ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')])],
     [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
 ]
@@ -1099,7 +1102,8 @@ EST14 = [
     (3, 'Añadida a litio o valproato (n = 324) mejoró la manía, sin diferencia con placebo en la MADRS (P317, 2012).'),
     (1, 'CANMAT/ISBD la sitúa en primera línea en la manía y en el mantenimiento; en la depresión del TB-I, en tercera línea y solo '
         'añadida (P91, 2018).'),
-    (3, 'Schou aleatorizó la manía a litio o placebo en 1954 y Baastrup demostró el efecto de mantenimiento en 1964; la autorización preventiva llegó en 1974 (L14, 2015).'),
+    (3, 'Litio en mantenimiento: 5 ECA, RR de cualquier recaída 0,65; de manía 0,62; de depresión 0,72 (0,49–1,07), sin significación (P334, 2004).'),
+    (3, 'Schou aleatorizó la manía a litio o placebo en 1954 y Baastrup demostró el efecto de mantenimiento en 1964 (L14, 2015).'),
 ]
 PROP14 = [
     (6, 'Los manuales la emparentan con la mirtazapina y deducen de ese parentesco un potencial antidepresivo por 5-HT2C, 5-HT7 '
@@ -1108,6 +1112,8 @@ PROP14 = [
         'síntomas depresivos (L03, 2019).'),
     (4, 'Dos análisis post hoc de los ensayos de manía mostraron menor MADRS en los episodios mixtos (P316, 2011; P318, 2015). Son '
         'exploratorios y financiados por el fabricante.'),
+    (6, 'Goodwin y Jamison llaman al litio «strong choice» en la depresión bipolar y «powerful antisuicide agent» (L13, 2007); '
+        'los consensos italianos lo repiten (P302, 2023; P303, 2025).'),
 ]
 OPEN14 = [
     (5, 'Agonismo 5-HT1A. Parcial en electrofisiología de rata (P324, 2009; P325, 2015), antagonismo in vivo sin efecto en la '
@@ -1116,12 +1122,14 @@ OPEN14 = [
         'interrumpió en 2017 sin resultados.'),
     (4, 'Prevención de la depresión. En la retirada aleatorizada, la recurrencia depresiva da HR 0,35 (0,12–1,02) en análisis '
         'post hoc (D11).'),
+    (3, 'Litio en la depresión bipolar aguda: no separó del placebo en EMBOLDEN I (P336, 2010), y CANMAT lo mantiene en primera línea (P91, 2018).'),
+    (3, 'Litio y suicidio: OR 0,13 en 48 ECA (P100, 2013), pero el único ECA diseñado para ello se detuvo por futilidad, HR 1,10 (P101, 2022).'),
 ]
 
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cuatro láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, y la historia del litio y de los demás fármacos del trastorno.',
+                  'Siete láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, la monografía del litio en cuatro y el origen de los demás fármacos.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1129,11 +1137,11 @@ def chap14cover(n, part):
 
 def chap14synth(n, part):
     return _synthpage(n, part, '14', 'monografías farmacológicas',
-                      'Lo establecido son los ensayos de manía y de mantenimiento; lo propuesto, el discurso antidepresivo; lo abierto, el agonismo 5-HT1A.',
+                      'Lo establecido son los ensayos de manía y de mantenimiento; lo propuesto, el discurso antidepresivo y antisuicida; lo abierto, la depresión aguda y el 5-HT1A.',
                       EST14, PROP14, OPEN14,
-                      ['Prevalecen los ensayos aleatorizados (N3) y la ficha FDA vigente, fuente única del receptorama, sobre el discurso '
-                       'de los manuales. El efecto antidepresivo y el agonismo 5-HT1A, que ni la ficha ni los ensayos sostienen, se '
-                       'presentan como opinión fechada (L03, L07, L11) junto a su contraste preclínico discordante.'])
+                      ['Prevalecen los ensayos (N3) y las fichas vigentes sobre el discurso de los manuales: el efecto antidepresivo de la '
+                       'asenapina y el antisuicida del litio se dan como opinión fechada (L03, L07, L11, L13). En el litio, la FDA, la AEMPS '
+                       'y NICE difieren en edad, indicaciones y litemia.'])
 
 
 for _f in (chap12cover, chap12synth, chap13cover, chap13synth, chap14cover, chap14synth):
