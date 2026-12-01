@@ -456,3 +456,12 @@ Otros cambios:
 - Resultado: **614 páginas**; contenido pp. 3–292, método p. 293, catálogo pp. 391–393, anexo pp. 394–614. Capítulo 14: pp. 228–260.
 
 Pendiente tras el lote 19: clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 20 · Monografía de la clonidina (1-dic-2026)
+
+- pages65.py (clontime, clonguides, clonfile) y refs65.py (P429–P446, N44–N47), tras el bupropión en el cap. 14.
+- Evidencia: series abiertas de 1980–1991, dos ensayos negativos frente a placebo (1989), dos cruzados perdidos frente a verapamilo y litio, un ensayo positivo añadido al litio (2022), dexmedetomidina sublingual en la agitación (2022) y la revisión de Singal (2023).
+- Fichas: FDA clonidina LI (hipertensión) y LP (TDAH), Igalmi (agitación aguda; NDA 215390, PDUFA 5-abr-2022) y AEMPS Catapresan (1972; texto de 07/2013). Ninguna menciona la manía.
+- Discrepancias señaladas: el resumen de Singal dice «valproato» donde el texto y el ensayo citado dicen verapamilo; Singal fecha en 1999 el estudio rumano de 1991; G&J (Box 14-3, p. 484) citan solo casos y abiertos como prueba de eficacia. CANMAT/ISBD 2018 no evalúa la clonidina.
+- MAP14: nueva línea en la columna 2 y descripciones de la columna 2 acortadas a dos líneas. Portada: treinta y cuatro láminas.
+- Resultado: 621 pp.; contenido 3–295, método 296, catálogo 398–400, anexo 401–621. Cap. 14: clonidina 259–261, orígenes 262, síntesis 263.

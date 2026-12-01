@@ -45,6 +45,7 @@ import pages61 as P61   # lote 16: monografía de la clozapina (cap. 14)
 import pages62 as P62   # lote 17: monografía del brexpiprazol (cap. 14)
 import pages63 as P63   # lote 18: los ISRS por separado (cap. 14)
 import pages64 as P64   # lote 19: monografía del bupropión (cap. 14)
+import pages65 as P65   # lote 20: monografía de la clonidina (cap. 14)
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -61,6 +62,7 @@ from refs61 import REFS61
 from refs62 import REFS62
 from refs63 import REFS63
 from refs64 import REFS64
+from refs65 import REFS65
 import annex313 as AX
 AX.VERSION = 'v4.0'
 
@@ -138,7 +140,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -205,6 +207,8 @@ P63.PG = P46.PG
 P63.POS = POS48
 P64.PG = P46.PG
 P64.POS = POS48
+P65.PG = P46.PG
+P65.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
@@ -258,7 +262,7 @@ for i, s in enumerate(SEQ):
 METHOD = 132 + K
 BIB0 = METHOD + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 DOSS0 = NEWBIB0 + NCH
 TOTAL = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1

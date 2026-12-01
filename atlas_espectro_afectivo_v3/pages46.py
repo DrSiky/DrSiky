@@ -1082,16 +1082,12 @@ MAP14 = [
      ('Bupropión', RED, [(('buptime', 'bupfile'), 'De las series al metaanálisis; fichas y viraje',
                           'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
-    [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'Evidencia de Múnich a los metaanálisis; autorizaciones y guías; ficha '
-                              'y seguridad', 'E · F · G · I')]),
-     ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'Evidencia de la manía a la réplica juvenil; autorizaciones y guías; '
-                               'ficha y receptorama', 'E · F · G · I')]),
-     ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'Evidencia de la esquizofrenia resistente a los registros; autorizaciones '
-                           'y guías; ficha y receptorama', 'E · F · G · I')]),
-     ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'Evidencia de la depresión mayor a la manía negativa; autorizaciones '
-                              'y discurso; ficha y receptorama', 'E · F · I')]),
-     ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado: evidencia, autorizaciones y discurso; fichas y '
-                       'viraje por brazo', 'E · F · G · I')])],
+    [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis; guías; ficha y seguridad', 'E · F · G · I')]),
+     ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil; guías; ficha y receptorama', 'E · F · G · I')]),
+     ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'De la esquizofrenia resistente a los registros; guías; receptorama', 'E · F · G · I')]),
+     ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'De la depresión mayor a la manía negativa; discurso; receptorama', 'E · F · I')]),
+     ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado; discurso; fichas y viraje por brazo', 'E · F · G · I')]),
+     ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina; fichas y dosis', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1141,7 +1137,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Treinta y una láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS y bupropión (tres) y orígenes.',
+                  'Treinta y cuatro láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS, bupropión y clonidina (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
