@@ -268,3 +268,27 @@ Otros cambios:
 Pendiente tras el lote 11:
 - Capítulo 14: lamotrigina y quetiapina con el mismo patrón, y después los demás fármacos del plan.
 - La síntesis del cap. 14 está llena: un elemento más desborda la columna.
+
+## Lote 12 · Monografía de la lamotrigina (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages57.py`) y quince referencias nuevas (`refs57.py`). P341–P352 se verificaron en PubMed el 1-dic-2026. N14 es la ficha técnica de Lamictal en CIMA (reg. 61568, texto de junio de 2025); N15, la ficha de Lamictal en DailyMed (recuadro revisado en 10/2025); N16, la revisión clínica de la FDA del suplemento S017 (2003). Goodwin y Jamison (L13) y Fountoulakis (L14) se leyeron de nuevo en las págs. 753, 764, 811 y 834, y 468, 533 y 559.
+
+- **p. 235 · Lamotrigina I: la evidencia, de 1999 a CEQUEL.** Escala lineal 1993–2026 y un solo carril: Calabrese 1999 y 2000, Bowden 2003, Calabrese 2003, análisis conjunto de 2004, STEP-BD y olanzapina-fluoxetina 2006, los cinco ECA de depresión (2008), Geddes 2009, LamLit 2009, Findling 2015 y CEQUEL 2016.
+- **p. 236 · Lamotrigina II: autorizaciones, guías y discurso (1994–2025).** FDA 1994 y 2003, España 1998, NICE 2014 (rec. 1.6.3), CANMAT 2018, FDA 4/2025 y 10/2025, AEMPS 6/2025; y el discurso de L13 (2007) y L14 (2015).
+- **p. 237 · Lamotrigina III: la ficha, el exantema y tres discrepancias.** Ficha de la FDA, exantema grave según la fuente en escala logarítmica, las dos fichas frente a frente y tres tarjetas.
+
+Discrepancias de fuente señaladas en las láminas:
+- Depresión aguda: el resumen de Calabrese 1999 da la lamotrigina por superior en la HAM-D; la publicación conjunta de los cinco ensayos (Calabrese 2008) dice que ninguno separó en la variable primaria, tampoco ese. L13 (2007) los lee como «quite suggestive»; L14 (2015), como negativos con posible señal débil.
+- Indicación: la FDA autoriza el mantenimiento del TB-I para retrasar cualquier episodio, incluida la manía; la AEMPS solo la prevención de episodios depresivos en el TB-I con predominio depresivo. La tabla 7 de la ficha española no da significación en la prevención de la manía (p = 0,339 y 0,280).
+- Prevención de la manía: el análisis conjunto sin ajustar (Goodwin 2004) favorece a la lamotrigina, y L13 lo cita así; ajustado por la polaridad índice, solo el litio supera al placebo.
+- Retirada en el TB: la FDA pide reducirla en al menos 2 semanas (2 crisis tras retirada brusca); la AEMPS permite suspenderla sin reducción gradual.
+- Menores: la AEMPS no la recomienda por el estudio de retirada (conducta suicida en 4 pacientes, 5 %, frente a 0); el artículo (Findling 2015) da un 7 % de efectos relacionados con suicidalidad.
+- Exantema grave: FDA 0,08–0,3 % en adultos y 0,3–0,8 % de 2 a 17 años; FDA 2003, 0,08 % en monoterapia y 0,13 % añadida; AEMPS, 1/1000 en ensayos de TB, 1/500 en epilepsia y 1/300–1/100 de ingreso en niños; registro alemán, en torno a 1/5000 (L13). Cifras con denominadores distintos.
+- Meningitis aséptica: L14 (pág. 468) la sitúa en un recuadro de la FDA desde 2010; en la ficha vigente es el aviso 5.7 y el recuadro trata solo del exantema.
+
+Otros cambios:
+- Portada del cap. 14: diez láminas, con el grupo «Lamotrigina».
+- La síntesis del cap. 14 no cambia, porque está llena.
+- Resultado: **572 páginas**; contenido pp. 3–271, método p. 272, catálogo pp. 349–351, anexo pp. 352–572. Capítulos: 1 (4–25), 2 (26–37), 3 (38–49), 4 (50–67), 5 (68–86), 6 (87–121), 7 (122–128), 8 (129–149), 9 (150–160), 10 (161–172), 11 (173–191), 12 (192–210), 13 (211–227), 14 (228–239), 15 (240–250), 16 (251–263), Ap. (264–271).
+
+Pendiente tras el lote 12: quetiapina y los demás fármacos del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.

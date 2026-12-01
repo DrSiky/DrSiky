@@ -1079,6 +1079,9 @@ MAP14 = [
                      ('lithguides', 'Litio: autorizaciones, guías y discurso (1970–2025)', 'E · F · G'),
                      ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')])],
     [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
+     ('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
+                            ('lamoguides', 'Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'E · F · G'),
+                            ('lamofile', 'Lamotrigina: la ficha, el exantema y tres discrepancias', 'E · F · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
 ]
 
@@ -1129,7 +1132,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Siete láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, la monografía del litio en cuatro y el origen de los demás fármacos.',
+                  'Diez láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina en tres y el origen de los demás fármacos.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
