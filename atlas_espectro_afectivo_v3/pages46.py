@@ -479,7 +479,9 @@ def chap5synth(n, part):
 MAP7 = [
     [('Riesgo familiar', BLUE, [(82, 'Descendencia de alto riesgo y estadios', 'E · H'),
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I')])],
-    [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I')])],
+    [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
+                            ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
+                            ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H')])],
 ]
 
 IDEAS7 = [
@@ -504,6 +506,8 @@ EST7 = [
         'inicio del espectro; al comienzo del seguimiento, ni los síntomas maníacos ni el sueño lo predijeron (P181, 2016).'),
     (4, 'En un modelo empírico de cinco estadios, de 224 pacientes completaron tres años 129; al progresar aumentaron el '
         'deterioro funcional y el número de fármacos (P122, 2020).'),
+    (4, 'En EMBLEM (3.115 pacientes), el primer episodio logró más recuperación completa, y la respuesta antimaníaca a la olanzapina fue del 52–69 % '
+        'con uno a cinco episodios previos frente al 29–59 % con más de cinco (L14, 2015).'),
 ]
 PROP7 = [
     (6, 'Nomenclatura común de los modelos de estadiaje, del riesgo a los estadios clínicos. El propio grupo advierte que en '
@@ -520,12 +524,14 @@ OPEN7 = [
         'perfil bajo, con pocos casos de bipolar I o II (P181, 2016).'),
     (4, 'Estabilidad del estadio. Que casi un cuarto de los pacientes retroceda a tres años cuestiona una progresión lineal '
         '(P122, 2020).'),
+    (6, 'Base del estadiaje. Cinco modelos (2007–2014) coinciden en el riesgo y en la fase tardía, pero se apoyan sobre todo en datos transversales y '
+        'muestras pequeñas (L14, 2015).'),
 ]
 
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Tres láminas sobre quién está en riesgo, qué anuncia el inicio y si la enfermedad avanza por estadios.',
+                  'Cinco láminas sobre quién está en riesgo, qué anuncia el inicio y si la enfermedad avanza por estadios, con cinco modelos comparados.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '

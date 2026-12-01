@@ -114,3 +114,11 @@ Otros cambios:
 - Portadas: cap. 2, seis láminas; cap. 6, veintinueve; cap. 8, diecisiete, con el grupo «Comorbilidad».
 - Síntesis: un elemento en PROP2, en EST6, en OPEN6, en EST8 y en OPEN8.
 - Capítulos: 1 (4–20), 2 (21–28), 6 (73–105), 8 (111–129), 12 (162–180)… Ap. (224–231); 526 pp.
+
+## Lote 7 · estadificación según Fountoulakis (2015) en el capítulo 7 (528 pp.)
+
+- Nuevo módulo `pages52.py`, con dos láminas en el cap. 7, que tenía solo tres:
+  - **p. 110 · Cinco modelos alineados por fase.** Transcribe la tabla 15.2 (págs. 447–448): Berk 2007, Kapczinski 2009, Cosci y Fava 2013, Post 2010/2012 y Frank 2014 frente a seis fases. Anota los huecos de cada modelo y que la tabla no recoge el estadio 3a de Berk.
+  - **p. 111 · Qué cambia en cada fase y qué la sostiene.** Recoge los hallazgos clínicos, neurobiológicos (H), terapéuticos y de discapacidad por fase, más los datos de tratamiento (EMBLEM; olanzapina agrupada; psicoeducación de cuidadores; rehabilitación funcional) y los marcadores (número de episodios; ansiedad en adolescentes de riesgo) (págs. 440–451).
+- Portada del cap. 7: cinco láminas. Síntesis: un elemento en EST7 y otro en OPEN7.
+- Capítulos: 7 (106–112), 8 (113–131), 12 (164–182)… Ap. (226–233); 528 pp.
