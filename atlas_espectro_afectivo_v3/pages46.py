@@ -287,10 +287,11 @@ MAP6 = [
                                          (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   (79, 'Síntomas residuales y función en la eutimia', 'E · H'),
-                                  (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
-                                  (81, 'Carga social y factores protectores', 'E · I'),
                                   ('cogphase', 'Cognición por dominio y fase', 'E · I'),
-                                  ('cogmeds', 'Cognición y tratamiento', 'E')])],
+                                  ('cogmeds', 'Cognición y tratamiento', 'E'),
+                                  ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
+                                  (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
+                                  (81, 'Carga social y factores protectores', 'E · I')])],
 ]
 
 IDEAS6 = [
@@ -311,7 +312,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Treinta láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Treinta y una láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -403,7 +404,8 @@ def _synthpage(n, part, num, title, sub, est, prop, opn, note_lines):
 MAP5 = [
     [('Caracterizar y cribar', BLUE, [(42, 'Caracterización clínica en dieciséis dominios', 'E · I · G'),
                                       (43, 'Cribado de bipolaridad: qué detecta cada instrumento', 'E · I'),
-                                      (44, 'Escalas de gravedad y de temperamento', 'E · I')]),
+                                      (44, 'Escalas de gravedad y de temperamento', 'E · I'),
+                                      ('scales', 'Escalas por dominio según Fountoulakis', 'E')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
@@ -471,7 +473,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Dieciséis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Diecisiete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -820,6 +822,8 @@ MAP11 = [
                                   (116, 'Cuando los ensayos discrepan', 'F · I'),
                                   (117, 'Qué es un estabilizador: Ghaemi, 2001–2022', 'E · I')])],
     [('Fichas y guías', OCHRE, [(118, 'Mapa de autorizaciones', 'F · I'),
+                                ('guidehist', 'Guías de 1994 a 2014', 'E · I'),
+                                ('guidecomp', 'NICE, CANMAT y WFSBP en 2014', 'F · I'),
                                 (119, 'Posición en las guías por fase', 'F · I · G'),
                                 (120, 'Jerarquía CANMAT/ISBD 2018', 'F · I'),
                                 (121, 'Primera línea según la población', 'F · I'),
@@ -875,7 +879,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Quince láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Diecisiete láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1069,8 +1073,10 @@ def chap13synth(n, part):
 # ───────────────────────── Capítulo 14 · Monografías farmacológicas ─────────────────────────
 
 MAP14 = [
-    [('Asenapina · evidencia y discurso', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I')])],
-    [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')])],
+    [('Asenapina · evidencia y discurso', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I')]),
+     ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I')])],
+    [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
+     ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
 ]
 
 IDEAS14 = [
@@ -1093,6 +1099,7 @@ EST14 = [
     (3, 'Añadida a litio o valproato (n = 324) mejoró la manía, sin diferencia con placebo en la MADRS (P317, 2012).'),
     (1, 'CANMAT/ISBD la sitúa en primera línea en la manía y en el mantenimiento; en la depresión del TB-I, en tercera línea y solo '
         'añadida (P91, 2018).'),
+    (3, 'Schou aleatorizó la manía a litio o placebo en 1954 y Baastrup demostró el efecto de mantenimiento en 1964; la autorización preventiva llegó en 1974 (L14, 2015).'),
 ]
 PROP14 = [
     (6, 'Los manuales la emparentan con la mirtazapina y deducen de ese parentesco un potencial antidepresivo por 5-HT2C, 5-HT7 '
@@ -1114,7 +1121,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Dos pliegos de la asenapina, prototipo del patrón monográfico: evidencia, autorizaciones y discurso, y receptorama.',
+                  'Cuatro láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, y la historia del litio y de los demás fármacos del trastorno.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1355,7 +1362,8 @@ for _f in (chap15cover, chap15synth, chap16cover, chap16synth, chapApcover, chap
 
 MAP1 = [
     [('Criterios formales', NAVY, [(4, 'Gramática diagnóstica y límites', 'F'),
-                                   (5, 'Precisiones temporales y terminológicas', 'F · E · I')]),
+                                   (5, 'Precisiones temporales y terminológicas', 'F · E · I'),
+                                   ('icddsm', 'CIE-10 frente a DSM-5 en 2015', 'F · E')]),
      ('Historia y nosología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
                                        (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G')]),
      ('Matriz y geometría', BLUE, [((18, 20), 'Matriz fenomenológica: bandas A, B y C', 'I'),
@@ -1421,7 +1429,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Diecinueve láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la vivencia y la clínica clásica de la manía y la depresión bipolar.',
+                  'Veinte láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la vivencia y la clínica clásica de la manía y la depresión bipolar.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
@@ -1448,7 +1456,8 @@ MAP2 = [
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
-                           ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H')])],
+                           ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
+                           ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
 ]
 
 IDEAS2 = [
@@ -1498,7 +1507,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Nueve láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Diez láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)

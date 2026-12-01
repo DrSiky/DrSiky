@@ -35,6 +35,7 @@ import pages51 as P51   # lote 6: cognición, ciclación rápida, temperamento y
 import pages52 as P52   # lote 7: estadificación (Fountoulakis 2015, cap. 15)
 import pages53 as P53   # lote 8: Goodwin y Jamison (L13) en caps. 1, 2, 4, 5, 10 y 13
 import pages54 as P54   # lote 9: Goodwin y Jamison (L13) en caps. 2, 6, 8, 9, 10, 11 y 13
+import pages55 as P55   # lote 10: Fountoulakis (L14) en caps. 1, 2, 5, 6, 11 y 14
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -119,7 +120,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -166,6 +167,8 @@ P53.PG = P46.PG
 P53.POS = POS48
 P54.PG = P46.PG
 P54.POS = POS48
+P55.PG = P46.PG
+P55.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}

@@ -212,3 +212,32 @@ Pendiente tras el lote 9:
 - Goodwin y Jamison: neuropsicología (cap. 9), neurobiología (cap. 14), hijos de alto riesgo (tabla 6–5) y escalas.
 - Fountoulakis (L14): guías (cap. 18), CIE-10 frente a DSM-5 (tabla 11.3), creatividad (cap. 20) y escalas (tablas 14.1–14.2).
 - Capítulo 14 (monografías): sigue con la asenapina como único fármaco.
+
+## Lote 10 · Fountoulakis (L14, 2015): clasificación, escalas, creatividad, guías e historia de los fármacos (1 dic. 2026)
+
+Ocho láminas nativas nuevas (`pages55.py`), todas con la tabla o la sección y la página impresa de L14 en la cabecera. El texto se ha leído de nuevo del PDF de la carpeta Libros.
+
+- **p. 7 (cap. 1) · CIE-10 frente a DSM-5: la clasificación en 2015.** Tabla 11.3 (pág. 347) y las dos definiciones de lo mixto (págs. 346–347). Remite a las pp. 5–6 para el DSM-5-TR y la CIE-11.
+- **p. 36 (cap. 2) · Creatividad: los estudios de 2005 a 2014.** Simeonova 2005, Tremblay 2010, MacCabe 2010, Kyaga 2011 y 2013, Rybakowski y Soeiro-de-Souza 2011 y McCraw 2013 (págs. 693–696), con las hipótesis de selección y de reserva génica marcadas H.
+- **p. 72 (cap. 5) · Escalas psicométricas por dominio.** Tabla 14.1 (págs. 423–424): 46 instrumentos en diez dominios, y cinco escalas comentadas (HAM-D, MADRS, YMRS, HCL-32 y TEMPS-A).
+- **p. 117 (cap. 6) · Pruebas neuropsicológicas por dominio.** Tabla 14.2 (pág. 433), doce dominios.
+- **p. 183 (cap. 11) · Guías de 1994 a 2014.** Tabla 18.1 (pág. 645) como diagrama de ediciones por organismo, con la adherencia a la guía de la APA de 1994 (Lim 2001) y las ideas propias de APA, TMAP y BAP.
+- **p. 184 (cap. 11) · NICE, CANMAT/ISBD y WFSBP en 2014.** Rejilla de línea por fármaco y fase (manía, depresión y mantenimiento) a partir de las págs. 646–653; las casillas las asigna el atlas a partir del texto.
+- **p. 231 (cap. 14) · Litio: del urato a la profilaxis, 1800–1976.** Cronología de §16.1.1 (págs. 461–466) y datos prácticos (litemia, interacciones, SILENT).
+- **p. 232 (cap. 14) · Los demás fármacos del trastorno bipolar: orígenes.** Valproato, carbamazepina, lamotrigina, clorpromazina, isoniazida e iproniazida, el primer tricíclico y la fluoxetina (págs. 466–470).
+
+Discrepancias de fuente señaladas en las láminas:
+- Tabla 11.3 frente a tabla 11.1: la primera dice que la CIE-10 no tiene especificadores de remisión; la segunda recoge el código F31.7 («actualmente en remisión»).
+- Andreasen (1987): L14 da un 30 % de bipolar I o II en los escritores; la tabla 12–4 de Goodwin y Jamison da un 43 % (13 % I y 30 % II).
+- Guías: el resumen de L14 (pág. 651) pone olanzapina, quetiapina, litio, valproato y risperidona en primera línea de la manía en las tres guías, y la TEC en tercera línea en la WFSBP. La sección de la WFSBP (pág. 649) da olanzapina, quetiapina y litio como segunda elección y la TEC en la cuarta. La rejilla sigue las secciones.
+- APA: el texto sitúa un borrador en 2008 y una tercera versión en 2010, ninguno publicado; la tabla 18.1 dice «interrumpida en 2008».
+
+Otros cambios:
+- Portadas: cap. 1, veinte láminas (CIE-10 frente a DSM-5 en «Criterios formales»); cap. 2, diez; cap. 5, diecisiete; cap. 6, treinta y una (el grupo «Residuo y función» se ordena por página); cap. 11, diecisiete; cap. 14, cuatro, con los grupos «Litio» y «Orígenes» y el subtítulo nuevo.
+- Síntesis: un elemento nuevo en EST14 (Schou 1954, Baastrup 1964, autorización preventiva en 1974). El redactado para EST11 desbordaba la columna y se retiró.
+- Resultado: **560 páginas**; contenido pp. 3–265, método p. 266, catálogo pp. 337–339, anexo pp. 340–560. Capítulos: 1 (4–25), 2 (26–37), 3 (38–49), 4 (50–67), 5 (68–86), 6 (87–121), 7 (122–128), 8 (129–149), 9 (150–160), 10 (161–172), 11 (173–191), 12 (192–210), 13 (211–227), 14 (228–233), 15 (234–244), 16 (245–257), Ap. (258–265).
+
+Pendiente tras el lote 10:
+- Capítulo 14: monografías con el patrón de la asenapina (banda temporal de evidencia, autorizaciones y discurso, y receptorama de la ficha FDA) para el litio, la lamotrigina, la quetiapina y los demás fármacos del plan. Cada una exige fichas técnicas y fuentes primarias verificadas.
+- Goodwin y Jamison: neuropsicología (cap. 9), neurobiología (cap. 14) e hijos de alto riesgo (tabla 6–5).
+- Las síntesis de los caps. 2, 6, 8, 11 y 13 están llenas: un elemento más desborda la columna.
