@@ -465,3 +465,24 @@ Pendiente tras el lote 19: clonidina, tamoxifeno/endoxifeno, pramipexol, levotir
 - Discrepancias señaladas: el resumen de Singal dice «valproato» donde el texto y el ensayo citado dicen verapamilo; Singal fecha en 1999 el estudio rumano de 1991; G&J (Box 14-3, p. 484) citan solo casos y abiertos como prueba de eficacia. CANMAT/ISBD 2018 no evalúa la clonidina.
 - MAP14: nueva línea en la columna 2 y descripciones de la columna 2 acortadas a dos líneas. Portada: treinta y cuatro láminas.
 - Resultado: 621 pp.; contenido 3–295, método 296, catálogo 398–400, anexo 401–621. Cap. 14: clonidina 259–261, orígenes 262, síntesis 263.
+
+## Lote 21 · Trastorno límite, identidad y TOC (1-dic-2026)
+
+Primer bloque de la integración del lote de 66 PDF que el autor añadió el 1-dic-2026 a «Bipolaridad y otras güías» (revisión en `/mnt/project-files/atlas/bipolaridad/revision_lote_2026-12-01.md`, propuesta §3.1–3.3).
+
+- pages66.py y refs66.py (P447–P466, verificadas en PubMed el 1-dic-2026). Tres láminas nuevas en el cap. 5, tras «Bipolar II frente a trastorno límite» (p. 81):
+  - **Límite frente a bipolar: los criterios DSM uno por uno** (p. 82): tablas 2 y 3 del texto completo de Bayes y Parker (2020): prevalencia de cada criterio en 53 pacientes con límite y 83 con bipolar, sensibilidad, especificidad, VPP, VPN y exactitud; plano sensibilidad–especificidad.
+  - **Bipolar y límite: solapamiento, orden de aparición y coste** (p. 83): BRIDGE 2013 (9,3 % de límite; bipolaridad 72,6 % frente a 44,5 % con el especificador), rasgos frente a categoría (86,2 % y ≈20 %), edad de inicio (OR 0,91 por año), efecto de estado (H), escalera de clasificación de Bayes 2016 (81–84 → 88 → 92–95 %), DSM frente a juicio clínico (2017), desempleo (MIDAS 2012), revisión de 2024 y marco de Leichsenring (2024).
+  - **TOC y trastorno bipolar: comorbilidad o síntoma del ánimo** (p. 84): prevalencias de 1947 a 2014 (revisión de Amerio y Ghaemi; Turín; NIMH; Boston pediátrico; Gotemburgo como contrapunto fechado) y validadores (curso episódico 75 % frente a 3 %, viraje con antidepresivo 39 % frente a 9 %, 8,9 frente a 4,1 episodios depresivos).
+- Cap. 1, «Fenomenología diferencial y frontera con el trastorno límite» (p. 22, lámina replayada de la v3.15.1 p. 27): el tercio inferior vacío se llena con un panel sobre identidad y autoconcepto (Wright 2022), la hipótesis de MacKinnon y Pies (2006, H), la definición de 2024 y el límite como nodo histeriforme (Scotti-Muzzi 2026). La línea de fuentes de la lámina añade P456, P458, P459 y P457. `build_v40.py` admite añadidos a láminas replayadas (`P66.ADD_OLD`, por título; comprobado con un `assert`).
+- Las tres láminas nuevas llevan `nofix`: sus remisiones ya salen en numeración v4.0.
+- Portada del cap. 5: veinte láminas; tres líneas nuevas en «Diagnóstico diferencial».
+
+Discrepancias y hallazgos señalados:
+- En la tabla 3 de Bayes y Parker (2020), el VPP de la impulsividad (0,79) y el del vacío crónico (0,78) no cuadran con su sensibilidad, especificidad y prevalencias (cálculo del atlas: ≈0,57 y ≈0,73). Se reproducen las cifras impresas con [δ] y la comprobación en una tarjeta.
+- Años: Wiley fecha los PDF por la publicación en línea; se citan con el año impreso (Bayes 2016, 2017 y 2020; Saunders 2021; Wright 2022, no 2021).
+- BRIDGE: con los criterios DSM-IV-TR sin modificar, la diferencia de bipolaridad entre deprimidos con y sin límite no fue significativa (18,9 % frente a 15,8 %).
+
+- Resultado: **628 páginas**; contenido pp. 3–298, método p. 299, catálogo pp. 405–407, anexo pp. 408–628. Capítulo 5: pp. 68–89.
+
+Pendiente del mismo lote (propuesta §3.4–3.12): genealogía de la depresión mixta (cap. 4), curso del bipolar II y funcionamiento (cap. 6), historia familiar en la depresión unipolar (cap. 2), ciclación rápida, y alta en `indice_archivos_bipolaridad.tsv`.

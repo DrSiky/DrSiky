@@ -414,7 +414,10 @@ MAP5 = [
                                           (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G')])],
     [('Diagnóstico diferencial', OCHRE, [(49, 'Causas médicas y farmacológicas', 'E · I · H'),
                                          (50, 'Diferencial y comorbilidad: preguntas clave', 'E · I · F'),
-                                         (51, 'Bipolar II frente a trastorno límite', 'E · I')]),
+                                         (51, 'Bipolar II frente a trastorno límite', 'E · I'),
+                                         ('bpdcrit', 'Límite frente a bipolar: los criterios uno por uno', 'E · I'),
+                                         ('bpdcourse', 'Bipolar y límite: solapamiento y orden de aparición', 'E · H'),
+                                         ('ocdbp', 'TOC y trastorno bipolar', 'E · I')]),
      ('Psicosis', PURPLE, [(52, 'Psicosis, catatonía y contexto perinatal', 'F · E · I · H'),
                            (53, 'Psicosis cicloide de Leonhard en el diferencial', 'E · I · G'),
                            (54, 'Trastorno esquizoafectivo: estabilidad y fiabilidad', 'E · I · H'),
@@ -473,7 +476,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Diecisiete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veinte láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
