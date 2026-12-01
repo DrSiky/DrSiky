@@ -1077,7 +1077,10 @@ MAP14 = [
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lithtime', 'Litio: la evidencia, de Cade a los ensayos pragmáticos', 'E · I'),
                      ('lithguides', 'Litio: autorizaciones, guías y discurso (1970–2025)', 'E · F · G'),
-                     ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')])],
+                     ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')]),
+     ('Quetiapina', NAVY, [('quettime', 'Quetiapina: la evidencia, de la manía al ensayo 144', 'E · I'),
+                           ('quetguides', 'Quetiapina: autorizaciones, guías y discurso (1997–2025)', 'E · F · G'),
+                           ('quetfile', 'Quetiapina: la ficha, el receptorama y tres discrepancias', 'E · F · I')])],
     [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
      ('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
                             ('lamoguides', 'Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'E · F · G'),
@@ -1132,7 +1135,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Diez láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina en tres y el origen de los demás fármacos.',
+                  'Trece láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina y la quetiapina en tres cada una y el origen de los demás fármacos.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

@@ -292,3 +292,30 @@ Otros cambios:
 - Resultado: **572 páginas**; contenido pp. 3–271, método p. 272, catálogo pp. 349–351, anexo pp. 352–572. Capítulos: 1 (4–25), 2 (26–37), 3 (38–49), 4 (50–67), 5 (68–86), 6 (87–121), 7 (122–128), 8 (129–149), 9 (150–160), 10 (161–172), 11 (173–191), 12 (192–210), 13 (211–227), 14 (228–239), 15 (240–250), 16 (251–263), Ap. (264–271).
 
 Pendiente tras el lote 12: quetiapina y los demás fármacos del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 13 · Monografía de la quetiapina (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages58.py`) y diecisiete referencias nuevas (`refs58.py`). P353–P364 se verificaron en PubMed el 1-dic-2026. N17 y N18 son las fichas técnicas de Seroquel (reg. 63055) y Seroquel Prolong (reg. 69647) en CIMA, ambas con texto de julio de 2024; N19 y N20, las fichas de la FDA de Seroquel (NDA 020639) y Seroquel XR (NDA 022047) en DailyMed, con el cambio mayor de 4/2025 en el aviso 5.15 (hiperprolactinemia); N21, el historial de suplementos de eficacia en Drugs@FDA. Goodwin y Jamison (L13) se releyeron en las págs. 740, 752 y 782, y Fountoulakis (L14) en las págs. 492, 536–537, 563 y 572.
+
+- **p. 238 · Quetiapina I: la evidencia, de la manía al ensayo 144.** Un solo carril: Sachs 2004 (adyuvante en manía), Bowden 2005 y McIntyre 2005 (monoterapia en manía), BOLDER I (2005) y II (2006), ensayos 126 (2008) y 127 (2009) de mantenimiento adyuvante, EMBOLDEN I y II (2010), Suppes 2010 (forma XR en depresión), ensayo 144 (2011), Findling 2014 (XR en jóvenes, negativo) y los metaanálisis ya citados (P340, P352).
+- **p. 239 · Quetiapina II: autorizaciones, guías y discurso (1997–2025).** FDA 1997, 2004, 2006, 2008, 2009 y 4/2025; España 2000 y 2008; y el discurso de L13 (2007) y L14 (2015).
+- **p. 240 · Quetiapina III: la ficha, el receptorama y tres discrepancias.** Ficha de la FDA; receptorama en escala logarítmica con las Ki de quetiapina y norquetiapina de la ficha de la FDA (la Ki del transportador de noradrenalina, 12 nM, procede de Jensen 2008 y no de la ficha); las dos fichas frente a frente y tres tarjetas.
+
+Discrepancias de fuente señaladas en las láminas:
+- Dosis en la depresión bipolar: la FDA fija 300 mg/día como dosis recomendada; la AEMPS también, pero admite 600 mg en algunos pacientes.
+- Mantenimiento: la FDA solo autoriza el uso adyuvante al litio o al valproato y declara que la monoterapia «no se ha evaluado sistemáticamente»; la AEMPS autoriza la prevención de recaídas en pacientes que respondieron a la quetiapina y cita el ensayo 144 (recaída del 22,5 % con quetiapina, 51,5 % con placebo y 26,1 % con litio).
+- El ensayo 144 está enriquecido con respondedores a la quetiapina: no puede leerse como una comparación neutral con el litio.
+- Menores: la FDA autoriza la manía de 10 a 17 años y la esquizofrenia de 13 a 17 (2009); la AEMPS no la recomienda en menores de 18 años. El ensayo de la forma XR en la depresión bipolar juvenil fue negativo (Findling 2014).
+- Mecanismo: la ficha de la FDA atribuye la eficacia solo a D2 y 5-HT2; la AEMPS añade que la inhibición del transportador de noradrenalina y el agonismo parcial 5-HT1A de la norquetiapina «pueden contribuir». La Ki 5-HT1A de la norquetiapina es 191 nM en la ficha de la FDA y del orden de 10–100 nM en Jensen 2008.
+- Semivida: unas 6 h según la FDA y unas 7 h según la AEMPS.
+- Fecha de autorización en España: el registro de CIMA da el 12-abr-2000; el apartado 9 de la ficha dice «marzo de 2000».
+- L13 (pág. 782) habla de «dos ensayos» con 506 pacientes, pero las cifras que da son las de BOLDER I (542 aleatorizados).
+- L14 (pág. 537) da −16,9, −16 y −11,9 para EMBOLDEN II; el artículo da −16,19 (300 mg), −16,31 (600 mg), −13,76 (paroxetina) y −12,60 (placebo).
+
+Otros cambios:
+- Portada del cap. 14: trece láminas, con el grupo «Quetiapina».
+- La síntesis del cap. 14 no cambia, porque está llena.
+- Corrección interna: en las lecturas de L13 y L14 se fijó el desfase entre página del texto extraído y página impresa (L13 = índice − 26; L14 = índice − 13); las páginas citadas en este lote ya usan el valor corregido.
+- Resultado: **578 páginas**; contenido pp. 3–274, método p. 275, catálogo pp. 355–357, anexo pp. 358–578. Capítulo 14: pp. 228–242.
+
+Pendiente tras el lote 13: los demás fármacos del plan (oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS por separado, bupropión…); la síntesis del cap. 14 necesitará una segunda página o reescribirse.
