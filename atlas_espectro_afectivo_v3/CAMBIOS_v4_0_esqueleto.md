@@ -75,3 +75,16 @@ Los estados (Apoyada, Parcial, Sin probar, No apoyada, Sin diferencias, Marco, P
 La portada del capítulo 3 (p. 28) pasa de cinco a diez láminas y su mapa gana el grupo «Hipótesis con pruebas parciales»; la síntesis (p. 39) incorpora dos hallazgos (registro danés, ensayo IPSRT), tres propuestas y una cuestión abierta. Las remisiones a páginas de `pages48` se resuelven por nombre (`POS`) y por `PG151`.
 
 Resultado: **514 páginas**; contenido pp. 3–219, método p. 220, catálogo pp. 291–293, anexo pp. 294–514. Capítulos: 1 (4–20), 2 (21–27), 3 (28–39), 4 (40–54), 5 (55–70), 6 (71–100), 7 (101–105), 8 (106–122), 9 (123–130), 10 (131–140), 11 (141–154), 12 (155–168), 13 (169–183), 14 (184–187), 15 (188–198), 16 (199–211), Ap. (212–219). Las páginas citadas en el lote anterior (edad de inicio, resultado a largo plazo, etc.) se han desplazado cinco páginas desde el capítulo 3 en adelante.
+
+## Lote 4 (1-dic-2026): mapa de evidencia por fase según Fountoulakis (2014)
+
+Cuatro láminas nativas de la v4.0 (módulo `pages49.py`) transcriben celda a celda las tablas 16.1–16.9 del capítulo 16 de Fountoulakis KN, *Bipolar Disorder: An Evidence-Based Guide to Manic Depression* (Springer, 2015; búsqueda hasta agosto de 2014), referencia nueva **L14** (`refs49.py`). El autor gradúa por eficacia con un método PORT modificado (A, B, Eq, C, D, Neg) y una clasificación binaria por dominio (sí/no). El atlas traduce, ordena alfabéticamente y, en las tablas de combinación, omite las filas sin datos (se enumeran al pie). Los grados se fechan en 2014 y se rotulan como fuente única; no son recomendaciones.
+
+- **Manía aguda** (p. 160, cap. 12; tablas 16.1–16.3, págs. 471–472): 27 fármacos o modalidades en monoterapia, con día de inicio y dominios; combinaciones.
+- **Depresión bipolar aguda** (p. 163, cap. 12; tablas 16.4, 16.5 y 16.9, págs. 473, 474 y 478): monoterapia por subtipo, ansiedad comórbida, ciclación rápida y riesgo de viraje; combinaciones.
+- **Mantenimiento** (p. 169, cap. 12; tablas 16.6–16.7, págs. 475–476): episodio índice, muestra enriquecida, polaridad prevenida, viraje, combinaciones y ciclación rápida.
+- **Episodios mixtos y ciclación rápida** (p. 52, cap. 4; tablas 16.8–16.9, págs. 477–478), con la advertencia de que el episodio mixto del DSM-IV no equivale al especificador del DSM-5.
+
+Otros cambios: las portadas de los caps. 4 y 12 incluyen las láminas nuevas (el mapa del cap. 12 incorpora también las tres láminas de Goodwin y Jamison, que antes no figuraban); las síntesis de los caps. 4 y 12 añaden la graduación de 2014 y el riesgo de viraje; `build_v40.py` admite como ancla de `PLACE` una lámina de `pages47` por su nombre y resuelve esas láminas por nombre en los mapas; corregida la tilde de «Manía aguda» en el título de la lámina de Goodwin y Jamison; la nota de verificación de la bibliografía pasa a L01–L14.
+
+Resultado: **518 páginas**; contenido pp. 3–223, método p. 224, catálogo pp. 295–297, anexo pp. 298–518. Capítulos: 1 (4–20), 2 (21–27), 3 (28–39), 4 (40–55), 5 (56–71), 6 (72–101), 7 (102–106), 8 (107–123), 9 (124–131), 10 (132–141), 11 (142–155), 12 (156–172), 13 (173–187), 14 (188–191), 15 (192–202), 16 (203–215), Ap. (216–223).

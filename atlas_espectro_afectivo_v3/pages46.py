@@ -39,6 +39,7 @@ MAP4 = [
                       (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
+                       ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis, 2014', 'E · I'),
                        (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I')]),
     ('Formas graves', PURPLE, [(41, 'Seis subtipos fenomenológicos de los mixtos graves (2014)', 'E · I')]),
 ]
@@ -62,7 +63,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Trece láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Catorce láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -133,6 +134,8 @@ PROP4 = [
         'DSM-5 (L05, 2015 y 2017; L03, 2019).'),
     (4, 'En los mixtos graves hospitalizados, seis de cada diez pacientes tienen un factor dominante distinto de la manía o la '
         'depresión: psicosis, ansiedad, síntomas negativos o desorientación (P293, 2014; 202 pacientes).'),
+    (6, 'En la graduación de Fountoulakis, con datos hasta 2014 y el episodio mixto del DSM-IV, solo el aripiprazol y la carbamazepina constan como '
+        'eficaces sobre los componentes maníaco y depresivo (L14).'),
 ]
 OPEN4 = [
     (4, 'Qué umbral es válido. Con tres síntomas hipomaníacos, la especificidad para el bipolar II fue del 92,1 % y la '
@@ -849,13 +852,19 @@ for _f in (chap9cover, chap9synth, chap10cover, chap10synth, chap11cover, chap11
 MAP12 = [
     [('Fase aguda', BLUE, [(125, 'Manía aguda: magnitud comparada', 'E · I'),
                            (128, 'Fase aguda: número necesario a tratar', 'E · G · I'),
-                           (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I')]),
+                           ('maniatrials', 'Manía aguda: ensayos frente a placebo y respuesta', 'E · G'),
+                           ('fk_mania', 'Manía aguda: grados según Fountoulakis, 2014', 'E · I'),
+                           (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I'),
+                           ('depresstrials', 'Depresión bipolar: ensayos frente a placebo y litio', 'E · G'),
+                           ('fk_dep', 'Depresión bipolar: grados según Fountoulakis, 2014', 'E · I')]),
      ('Cursos ilustrativos', OCHRE, [(134, 'Curso 17 · Mantenimiento con litio: antes y después', 'G · E · I'),
                                      (135, 'Curso 18 · Lamotrigina: titulación y prevención depresiva', 'G · E · I')])],
     [('Mantenimiento', TEAL, [(130, 'Mantenimiento: prevención por polaridad', 'E · I'),
                               (131, 'Índice de polaridad de los tratamientos de mantenimiento', 'E · I'),
                               (132, 'Brújula preventiva: manía frente a depresión', 'E · G · I'),
-                              (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I')])],
+                              (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I'),
+                              ('maintain', 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia', 'E · G'),
+                              ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis, 2014', 'E · I')])],
 ]
 
 IDEAS12 = [
@@ -880,6 +889,8 @@ EST12 = [
         '(P85, 2021).'),
     (2, 'En el mantenimiento (41 ECA, 9.821 participantes, 70,5 semanas de media), la superioridad frente a placebo se estima por '
         'separado para cualquier episodio, para la depresión y para la manía (P87, 2021).'),
+    (6, 'En la graduación de Fountoulakis, con datos hasta agosto de 2014, trece fármacos tienen grado A en la manía aguda en monoterapia y cuatro en la '
+        'depresión bipolar; solo litio, lamotrigina, olanzapina y quetiapina previenen las dos polaridades en monoterapia (L14).'),
     (3, 'En EMBOLDEN I, el litio no superó al placebo en la depresión bipolar: MADRS −13,60 frente a −11,81, p = 0,123 (D01).'),
     (3, 'Ninguno de los cinco ensayos de lamotrigina en depresión bipolar superó al placebo en su objetivo primario, aunque los '
         'datos individuales dan un RR de respuesta de 1,22–1,27 (D04).'),
@@ -897,12 +908,14 @@ OPEN12 = [
         'que abarata el NNT; no equivale al de iniciar el fármaco en un paciente no seleccionado (D07).'),
     (3, 'Cariprazina en mantenimiento. En MD-25, 17,9 % frente a 19,7 %, HR 0,89 (0,52–1,51), sin diferencia significativa (D10).'),
     (3, 'Escalas. YMRS y MRS no son intercambiables, y el cambio bruto de dos ensayos pivotales no se compara entre sí (D01–D13).'),
+    (6, 'Riesgo de viraje. La graduación de 2014 lo marca para desipramina, imipramina y venlafaxina en la depresión aguda y para imipramina y '
+        'perfenazina en el mantenimiento, y no para bupropión, escitalopram ni paroxetina (L14).'),
 ]
 
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Nueve láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención.',
+                  'Quince láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)

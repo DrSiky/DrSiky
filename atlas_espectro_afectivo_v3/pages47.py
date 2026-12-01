@@ -270,7 +270,7 @@ def _tabla(it, x0, x1, y0, cols, rows, fs=10.0, step=13.2, last_bold=False):
 
 # ================================================================== XI · mania aguda: ensayos frente a placebo
 def maniatrials(n, part):
-    it = new_page('Mania aguda: ensayos frente a placebo y respuesta', 'PARTE %s  ·  MANÍA · ENSAYOS CON PLACEBO' % part,
+    it = new_page('Manía aguda: ensayos frente a placebo y respuesta', 'PARTE %s  ·  MANÍA · ENSAYOS CON PLACEBO' % part,
                   tag_ok('E · L13 (2007; tabla 18–1 y fig. 18–4, de Bowden 2005) | G · respuestas leídas del gráfico | I · las filas no suman el total impreso | relación con p. 94'), n)
     subtitle(it, 'En 2007, el libro recoge nueve fármacos con ensayos aleatorizados frente a placebo en mania aguda; el placebo respondió en torno al 25 %.')
     t0, t1 = 128.0, 436.0

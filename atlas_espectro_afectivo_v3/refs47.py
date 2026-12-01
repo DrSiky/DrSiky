@@ -9,6 +9,6 @@ Formato: (clave, título, autores, cita, DOI o identificador, PMID).
 REFS47 = [
     ('L13', 'Manic-Depressive Illness: Bipolar Disorders and Recurrent Depression. Second edition.',
      'Frederick K Goodwin, Kay Redfield Jamison; con S Nassir Ghaemi y otros colaboradores.',
-     'New York: Oxford University Press; 2007 (caps. 4, 7, 8 y 20; páginas citadas en cada lámina). Libro, sin registro en PubMed.',
+     'New York: Oxford University Press; 2007 (páginas citadas en cada lámina). Libro, sin registro en PubMed.',
      'ISBN 978-0-19-513579-4', ''),
 ]
