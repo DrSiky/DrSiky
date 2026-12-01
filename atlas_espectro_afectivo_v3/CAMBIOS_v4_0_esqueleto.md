@@ -319,3 +319,28 @@ Otros cambios:
 - Resultado: **578 páginas**; contenido pp. 3–274, método p. 275, catálogo pp. 355–357, anexo pp. 358–578. Capítulo 14: pp. 228–242.
 
 Pendiente tras el lote 13: los demás fármacos del plan (oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS por separado, bupropión…); la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 14 · Monografía de la oxcarbazepina (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages59.py`) y quince referencias nuevas (`refs59.py`). P365–P377 se verificaron en PubMed el 1-dic-2026. N22 es la ficha técnica de Trileptal en CIMA (reg. 63093; primera autorización 22-may-2000, renovación 12-jul-2017, texto de octubre de 2025); N23, la ficha de Trileptal en DailyMed (NDA 021014 y 021285; aprobación inicial 2000; cambio mayor 2.8 en 9/2025; versión 40, 28-oct-2026). NICE CG185 (N13) se revisó en las recomendaciones 1.5–1.7. Goodwin y Jamison (L13) se leyeron en las págs. 734–735, 763, 810–811, 831, 918 y 927, y Fountoulakis (L14) en las págs. 471–476, 509–510, 522, 528, 546, 551, 574 y 579.
+
+- **p. 241 · Oxcarbazepina I: la evidencia, de Múnich a los metaanálisis.** Escala propia 1980–2026, porque los primeros datos son de 1983: Emrich 1983 y 1985, Hummel 2002, Wagner 2006, Suppes 2007, Cochrane 2008, Vieta 2008, Juruena 2009, Kakkar 2009, Rosa 2011, Cochrane 2011, índice de polaridad 2012, Talaei 2022 y el metaanálisis en red pediátrico de 2025.
+- **p. 242 · Oxcarbazepina II: autorizaciones, guías y discurso (1983–2025).** FDA 2000 y 9/2025, España 2000, 2017 y 10/2025, NICE 2014 (sin la oxcarbazepina en manía, depresión ni largo plazo); y el discurso de L13 (2007) y L14 (2015), con los grados de Fountoulakis.
+- **p. 243 · Oxcarbazepina III: la ficha, la seguridad y tres discrepancias.** Ficha de la FDA; cifras de seguridad según la fuente (hiponatremia, abandonos, hipersensibilidad cruzada, pequeño para la edad gestacional); las dos fichas frente a frente y tres tarjetas. No hay receptorama: las dos fichas declaran que no hay interacción significativa con receptores.
+
+Discrepancias de fuente señaladas en las láminas:
+- Ninguna agencia ha autorizado la oxcarbazepina en el trastorno bipolar; el único ensayo con placebo en la manía (juvenil, Wagner 2006) fue negativo, y no hay ninguno en adultos (Cochrane 2011).
+- Kakkar 2009: Fountoulakis da el divalproato por superior a la oxcarbazepina (pág. 509) y llama «fallido» al mismo ensayo (pág. 510); el artículo describe eficacia comparable (remisión 80 frente a 90 %, sin diferencia).
+- Wagner 2006: Goodwin y Jamison sitúan la variable principal en 6 semanas (pág. 927); el artículo, en 7. Su tabla 23–2 (pág. 918) dice «case reports» para la manía juvenil, aunque el texto de la pág. 927 describe el ensayo aleatorizado.
+- Goodwin y Jamison (pág. 831, 2007): «no ha habido ensayos controlados de profilaxis»; el ensayo de Vieta se publicó en 2008 y fue negativo salvo en la impulsividad.
+- Fountoulakis (págs. 546 y 551) considera «apropiado» añadir oxcarbazepina en la depresión con litio a partir de un ensayo de 52 pacientes sin placebo, comparado con carbamazepina (Juruena 2009).
+- Hiponatremia (sodio < 125 mmol/L): FDA, 2,5 % (38/1524) en 14 ensayos de epilepsia; AEMPS, «hasta» 2,7 %. La AEMPS fija un calendario de control; la FDA, no.
+- HLA: la FDA trata solo B*1502; la AEMPS añade A*3101, con datos insuficientes para pedirlo de rutina.
+- Embarazo: las dos fichas citan datos nórdicos con desenlaces distintos (malformaciones, RR ajustado 1,09 frente a lamotrigina, en la FDA; pequeño para la edad gestacional, 15,2 frente a 10,9 %, en la AEMPS).
+
+Otros cambios:
+- Portada del cap. 14: dieciséis láminas, con el grupo «Oxcarbazepina».
+- La síntesis del cap. 14 no cambia, porque está llena.
+- Resultado: **584 páginas**; contenido pp. 3–277, método p. 278, catálogo pp. 361–363, anexo pp. 364–584. Capítulo 14: pp. 228–245.
+
+Pendiente tras el lote 14: ziprasidona, clozapina, brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.

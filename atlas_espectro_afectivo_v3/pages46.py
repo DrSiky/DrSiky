@@ -1085,6 +1085,9 @@ MAP14 = [
      ('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
                             ('lamoguides', 'Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'E · F · G'),
                             ('lamofile', 'Lamotrigina: la ficha, el exantema y tres discrepancias', 'E · F · I')]),
+     ('Oxcarbazepina', RED, [('oxctime', 'Oxcarbazepina: la evidencia, de Múnich a los metaanálisis', 'E · I'),
+                             ('oxcguides', 'Oxcarbazepina: autorizaciones, guías y discurso (1983–2025)', 'E · F · G'),
+                             ('oxcfile', 'Oxcarbazepina: la ficha, la seguridad y tres discrepancias', 'E · F · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
 ]
 
@@ -1135,7 +1138,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Trece láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina y la quetiapina en tres cada una y el origen de los demás fármacos.',
+                  'Dieciséis láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina, la quetiapina y la oxcarbazepina en tres cada una y el origen de los demás fármacos.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
