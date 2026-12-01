@@ -344,3 +344,27 @@ Otros cambios:
 - Resultado: **584 páginas**; contenido pp. 3–277, método p. 278, catálogo pp. 361–363, anexo pp. 364–584. Capítulo 14: pp. 228–245.
 
 Pendiente tras el lote 14: ziprasidona, clozapina, brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 15 · Monografía de la ziprasidona (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages60.py`) y quince referencias nuevas (`refs60.py`). P378–P389 se verificaron en PubMed el 1-dic-2026. N24 es la ficha técnica de Zeldox en CIMA (reg. 64851–64854; primera autorización 19 y 24-jun-2002; renovación 1-ago-2010; texto de oct. 2022); N25, la ficha de la FDA de Geodon en DailyMed (versión 50, 13-ene-2025); N26, los suplementos de Drugs@FDA (S-021, S-034, S-053, S-065). Las recomendaciones de CANMAT/ISBD 2018 (P91) se comprobaron en el texto completo de PMC.
+
+- **p. 244 · Ziprasidona I: la evidencia, de la manía a la réplica juvenil.** Keck 2003, Potkin 2005, extensión de 52 semanas (2009), Bowden 2010 (mantenimiento añadido), Vieta 2010 (12 semanas, con haloperidol) y 2011 (por países), ZODIAC 2011, Cipriani 2011, Sachs 2011 y 2012, Kemp 2012, Lombardo 2012, Patkar 2012, Gao 2013, Findling 2013 y 2022.
+- **p. 245 · Ziprasidona II: autorizaciones, guías y discurso (2001–2025).** FDA 2001, 2007 (S-021), 20-nov-2009 (S-034), 2014 (DRESS) y 1/2025 (síndrome serotoninérgico e IMAO); España 2002, 2010 y 10/2022; CANMAT 2013 (según Fountoulakis) y 2018; NICE (no comercializada en el Reino Unido); y el discurso de Goodwin y Jamison (2007) y de Fountoulakis (2015).
+- **p. 246 · Ziprasidona III: la ficha, el receptorama y tres discrepancias.** Ficha de la FDA; receptorama con las Ki de la misma ficha (5-HT2A 0,4 nM a H1 47 nM); las dos fichas frente a frente y tres tarjetas (manía eficaz y relegada; depresión y prevención; errores de fuente).
+
+Discrepancias de fuente señaladas en las láminas:
+- Manía de 10 a 17 años: la AEMPS la autoriza con dos ensayos positivos (2013 y 2022); la FDA la da por no establecida y menciona solo el primero.
+- Mantenimiento: la FDA lo autoriza añadido a litio o valproato desde 2009 (Bowden 2010); la AEMPS dice que la prevención no está establecida y que no hay ensayos a largo plazo en adultos.
+- Síndrome serotoninérgico: contraindicación con IMAO en la ficha FDA desde 1/2025; la AEMPS (texto de 2022) solo menciona casos aislados.
+- QTc > 500 ms: FDA, 2/2988 (0,06 %) frente a 1/440; AEMPS, 3/3266 (0,1 %) frente a 1/538. Semivida de 7 h y Vd 1,5 L/kg (FDA) frente a 6,6 h y 1,1 L/kg (AEMPS). ZODIAC: 18 239 pacientes en la AEMPS y 18 154 en el artículo.
+- Goodwin y Jamison (págs. 740–741) atribuyen el primer ensayo a la YMRS; usó la escala de manía del SADS-C. Su afirmación de que 40 mg/día fue ineficaz y 160 mg/día mejor no casa con unos ensayos de dosis flexible de 80–160 mg/día [∆]. Citan un ensayo añadido al litio (Weisler 2004, 99 frente a 99) que Fountoulakis da como 101 frente a 103 y negativo (págs. 519–520) [∆].
+- Fountoulakis invierte las tasas de respuesta del ensayo de 12 semanas en la pág. 497 (correctas en las págs. 487 y 513), llama «no publicados» a los ensayos de Lombardo (pág. 539), publicados en 2012, y en la pág. 520 concluye que todas las combinaciones con litio, ziprasidona incluida, fueron superiores, tras describir en la pág. 519 un ensayo negativo.
+- El ensayo de 12 semanas (Vieta 2010): el haloperidol superó a la ziprasidona; en la red de Cipriani 2011 la ziprasidona es la última de los antimaníacos eficaces.
+
+Otros cambios:
+- Portada del cap. 14: diecinueve láminas; los dos pliegos de la asenapina pasan a un solo grupo, «Orígenes» sube a la primera columna y se añade el grupo «Ziprasidona».
+- La síntesis del cap. 14 no cambia, porque está llena.
+- Resultado: **590 páginas**; contenido pp. 3–280, método p. 281, catálogo pp. 367–369, anexo pp. 370–590. Capítulo 14: pp. 228–248.
+
+Pendiente tras el lote 15: clozapina, brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.

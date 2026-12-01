@@ -1073,22 +1073,25 @@ def chap13synth(n, part):
 # ───────────────────────── Capítulo 14 · Monografías farmacológicas ─────────────────────────
 
 MAP14 = [
-    [('Asenapina · evidencia y discurso', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I')]),
+    [('Asenapina', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
+                          (127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lithtime', 'Litio: la evidencia, de Cade a los ensayos pragmáticos', 'E · I'),
                      ('lithguides', 'Litio: autorizaciones, guías y discurso (1970–2025)', 'E · F · G'),
                      ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')]),
      ('Quetiapina', NAVY, [('quettime', 'Quetiapina: la evidencia, de la manía al ensayo 144', 'E · I'),
                            ('quetguides', 'Quetiapina: autorizaciones, guías y discurso (1997–2025)', 'E · F · G'),
-                           ('quetfile', 'Quetiapina: la ficha, el receptorama y tres discrepancias', 'E · F · I')])],
-    [('Asenapina · receptores', PURPLE, [(127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
-     ('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
+                           ('quetfile', 'Quetiapina: la ficha, el receptorama y tres discrepancias', 'E · F · I')]),
+     ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
+    [('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
                             ('lamoguides', 'Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'E · F · G'),
                             ('lamofile', 'Lamotrigina: la ficha, el exantema y tres discrepancias', 'E · F · I')]),
      ('Oxcarbazepina', RED, [('oxctime', 'Oxcarbazepina: la evidencia, de Múnich a los metaanálisis', 'E · I'),
                              ('oxcguides', 'Oxcarbazepina: autorizaciones, guías y discurso (1983–2025)', 'E · F · G'),
                              ('oxcfile', 'Oxcarbazepina: la ficha, la seguridad y tres discrepancias', 'E · F · I')]),
-     ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
+     ('Ziprasidona', PURPLE, [('ziptime', 'Ziprasidona: la evidencia, de la manía a la réplica juvenil', 'E · I'),
+                              ('zipguides', 'Ziprasidona: autorizaciones, guías y discurso (2001–2025)', 'E · F · G'),
+                              ('zipfile', 'Ziprasidona: la ficha, el receptorama y tres discrepancias', 'E · F · I')])],
 ]
 
 IDEAS14 = [
@@ -1138,7 +1141,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Dieciséis láminas: los dos pliegos de la asenapina, prototipo del patrón monográfico, el litio en cuatro, la lamotrigina, la quetiapina y la oxcarbazepina en tres cada una y el origen de los demás fármacos.',
+                  'Diecinueve láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina y ziprasidona (tres cada una) y el origen de los demás.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
