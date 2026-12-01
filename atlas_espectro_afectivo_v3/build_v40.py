@@ -1,0 +1,674 @@
+"""Atlas clínico-geométrico del espectro afectivo — v4.0, esqueleto de la fase 1: el contenido de la v3.15.1 reordenado en dieciséis
+capítulos (plan de consolidación, secciones 0 y 3). Sin fusiones; los pliegos de asenapina pasan al capítulo 14 de monografías.
+
+v3.15: v3.14 + siete láminas de los artículos añadidos a la
+carpeta «Bipolaridad y otras güías» el 28 y el 29-nov-2026: polaridad predominante, mixtos graves, funcionamiento y residuo,
+patología dual, marcadores, guía BAP 2016 y consenso sobre el litio).
+
+Uso:  python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_0_esqueleto.pdf
+
+Igual que build_v314, con pages44 (láminas nuevas, numeración de la v3.11) y refs44 (P287–P308).
+"""
+import re
+import sys
+import os
+
+import pypdf
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_v3 as b
+import layout31 as L
+from replay import parse_pdf, register_fonts, draw_page, W, H
+from layout31 import new_page, text, rect_top, line_top, sw, note
+import build_v310 as B
+import reorder_v311 as R
+import pages45 as P45
+import pages47 as P41   # v3.16: pages45 + dos láminas del cap. 4 de Goodwin y Jamison
+import pages46 as P46
+import pages48 as P48   # láminas nativas de la v4.0 (solo existen en esta serie)
+import pages49 as P49   # mapa de evidencia por fase (Fountoulakis 2015)
+import pages50 as P50   # modelo de círculos y perfil de receptores (Fountoulakis 2012, 2015)
+import pages51 as P51   # lote 6: cognición, ciclación rápida, temperamento y comorbilidad (Fountoulakis 2015)
+import pages52 as P52   # lote 7: estadificación (Fountoulakis 2015, cap. 15)
+from refs41 import REFS41
+from refs42 import REFS42
+from refs43 import REFS43
+from refs44 import REFS44
+from refs45 import REFS45
+from refs47 import REFS47
+from refs49 import REFS49
+import annex313 as AX
+AX.VERSION = 'v4.0'
+
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  30 NOV 2026'
+ROMANS = [p[0] for p in R.PARTS]
+
+# ------------------------------------------------------------------ nueva secuencia
+ins = {}
+for after, fn in P41.INSERT:
+    ins.setdefault(after, []).append(fn)
+SEQ = []                                   # ('old', n) | ('new', fn, after)
+for o in range(1, 132):
+    SEQ.append(('old', o))
+    for fn in ins.get(o, []):
+        SEQ.append(('new', fn, o))
+K = len(P41.INSERT)
+# capítulos: (número, título, rótulo breve, páginas v3.15.1 en el orden nuevo)
+CH = [
+    ('1', 'Gramática, historia y fenomenología', [P46.chap1cover, 4, 5, 6, 7, 18, 19, 20, 21, 22, 23, 24, 26, 27, 25, 28, P46.chap1synth]),
+    ('2', 'El espectro bipolar', [P46.chap2cover] + list(range(8, 13)) + [P46.chap2synth]),
+    ('3', 'Modelos de la enfermedad', [P46.chap3cover] + list(range(13, 18)) + [P46.chap3synth]),
+    ('4', 'Mixticidad', [P46.chap4cover, 29, 30, 32, 31] + list(range(33, 42)) + [P46.chap4synth]),
+    ('5', 'Evaluación y diagnóstico diferencial', [P46.chap5cover] + list(range(42, 56)) + [P46.chap5synth]),
+    ('6', 'Curso, polaridad y residuo', [P46.chap6cover] + list(range(56, 82)) + [P46.chap6synth]),
+    ('7', 'Riesgo y estadificación', [P46.chap7cover] + list(range(82, 85)) + [P46.chap7synth]),
+    ('8', 'Moduladores: antidepresivos, sustancias, minorías', [P46.chap8cover] + list(range(85, 99)) + [P46.chap8synth]),
+    ('9', 'Poblaciones especiales', [P46.chap9cover] + list(range(99, 105)) + [P46.chap9synth]),
+    ('10', 'Biología y marcadores', [P46.chap10cover] + [105, 106, 107, 108, 111, 109, 110, 112] + [P46.chap10synth]),
+    ('11', 'Leer la evidencia y las guías', [P46.chap11cover] + list(range(113, 125)) + [P46.chap11synth]),
+    ('12', 'Eficacia por fase', [P46.chap12cover, 125] + list(range(128, 136)) + [P46.chap12synth]),
+    ('13', 'Exposición y seguridad', [P46.chap13cover] + list(range(136, 149)) + [P46.chap13synth]),
+    ('14', 'Monografías farmacológicas', [P46.chap14cover, 126, 127, P46.chap14synth]),
+    ('15', 'Cursos farmacológicos', [P46.chap15cover] + list(range(149, 158)) + [P46.chap15synth]),
+    ('16', 'Resistencia y suicidio', [P46.chap16cover] + list(range(158, 167)) + [P46.chap16synth]),
+    ('Ap.', 'Lecturas, glosario y método', [P46.chapApcover] + list(range(167, 173)) + [P46.chapApsynth]),
+]
+# --- v3.16: CH está escrito con la numeración de la v3.15.1; se convierte a la secuencia actual (con las láminas de pages47)
+def _seq(ins_list):
+    d = {}
+    for after, fn in ins_list:
+        d.setdefault(after, []).append(fn)
+    out = []
+    for o in range(1, 132):
+        out.append(('old', o))
+        for fn in d.get(o, []):
+            out.append(('new', fn.__name__))
+    return out
+
+
+_S151 = _seq(P45.INSERT)
+_S16 = _seq(P41.INSERT)
+_POS16 = {k: i + 1 for i, k in enumerate(_S16)}
+M151 = {i + 1: _POS16[k] for i, k in enumerate(_S151)}          # página v3.15.1 → página v3.16
+_NEWPG = {fn.__name__: _POS16[('new', fn.__name__)] for fn in P41.NEW47}
+# cada lámina nueva va en el capítulo de la lámina que la precede en la secuencia v3.16 (encadenadas si hay varias seguidas)
+_INS = {}
+for _fn in P41.NEW47:
+    _pos = _NEWPG[_fn.__name__]
+    _INS.setdefault(_pos - 1, []).append(_pos)
+CH16 = []
+for _num, _ttl, _lst in CH:
+    _l = []
+    for p in _lst:
+        if isinstance(p, int):
+            _l.append(M151[p])
+            _q = M151[p]
+            while _q in _INS:
+                for _x in _INS[_q]:
+                    _l.append(_x)
+                _q = _INS[_q][-1]
+        else:
+            _l.append(p)
+    CH16.append((_num, _ttl, _l))
+assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW47)
+CH151, CH = CH, CH16
+# --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
+_byc = {c[0]: c for c in CH}
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE:
+    _lst = _byc[_ch][2]
+    if isinstance(_anchor, int):
+        _a = M151[_anchor]
+        _i = _lst.index(_a)
+    elif _anchor in _NEWPG:          # lámina de pages47 (entero en la numeración v3.16)
+        _i = _lst.index(_NEWPG[_anchor])
+    else:
+        _hit = [k for k, f in enumerate(_lst) if getattr(f, '__name__', None) == _anchor]
+        if not _hit:   # lámina nueva de una versión anterior (pages41–44): entero en la secuencia v3.16
+            _hit = [k for k, q in enumerate(_lst) if isinstance(q, int) and SEQ[q - 1][0] == 'new'
+                    and SEQ[q - 1][1].__name__ == _anchor]
+        _i = _hit[0]
+    _lst.insert(_i + 1, _fn)
+ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
+assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
+_old = SEQ
+SEQ = []
+for k, p in enumerate(ORDER40):
+    if isinstance(p, int):
+        SEQ.append(_old[p - 1])
+    else:   # lámina nueva de la v4.0: toma la parte (para la cabecera provisional) de la lámina vecina
+        nb = next(q for q in ORDER40[k + 1:] + ORDER40[:k][::-1] if isinstance(q, int) and q > 3)
+        e = _old[nb - 1]
+        SEQ.append(('new', p, e[1] if e[0] == 'old' else e[2]))
+_POSF = {p: k + 1 for k, p in enumerate(ORDER40) if isinstance(p, int)}
+PG151 = {p151: _POSF[m] for p151, m in M151.items()}
+POS48 = {p.__name__: k + 1 for k, p in enumerate(ORDER40) if not isinstance(p, int)}
+POS48.update({nm: _POSF[pg] for nm, pg in _NEWPG.items()})   # láminas de pages47 por nombre
+for _p in ORDER40:   # láminas nuevas de versiones anteriores (pages41–44), también por nombre
+    if isinstance(_p, int) and _old[_p - 1][0] == 'new':
+        POS48.setdefault(_old[_p - 1][1].__name__, _POSF[_p])
+P46.PG = lambda p: POS48[p] if isinstance(p, str) else PG151[p]
+P48.PG = P46.PG
+P48.POS = POS48
+P49.PG = P46.PG
+P49.POS = POS48
+P50.PG = P46.PG
+P50.POS = POS48
+P51.PG = P46.PG
+P51.POS = POS48
+P52.PG = P46.PG
+P52.POS = POS48
+INV151 = {v: k for k, v in PG151.items()}
+K = len(SEQ) - 131
+CHR, CHAP_OF = {}, {}
+_n = 4
+for c in CH:
+    CHR[c[0]] = (_n, _n + len(c[2]) - 1)
+    for k in range(len(c[2])):
+        CHAP_OF[_n + k] = c[0]
+    _n += len(c[2])
+# partes v3.15 → capítulos, para las menciones en el texto («parte VII» → «cap. 8»)
+PART2CH = {'I': ['1', '2', '3'], 'II': ['1'], 'III': ['4'], 'IV': ['5'], 'V': ['6'], 'VI': ['7'], 'VII': ['8'], 'VIII': ['9'],
+           'IX': ['10'], 'X': ['11'], 'XI': ['12'], 'XII': ['13'], 'XIII': ['15'], 'XIV': ['16'], 'XV': ['Ap.']}
+PARTE_RE = re.compile(r'\b(partes?) ([IVX]+)(?:–([IVX]+))?\b')
+
+
+def caps(roman_a, roman_z=None):
+    rs = ROMANS[ROMANS.index(roman_a): ROMANS.index(roman_z or roman_a) + 1]
+    cs = [c for r in rs for c in PART2CH[r]]
+    nums = sorted({int(c) for c in cs if c.isdigit()})
+    segs = R.compress(nums)
+    txt = R.join(segs)
+    one = len(nums) == 1
+    return ('cap. ' if one else 'caps. ') + txt
+
+
+def fix_partes(items, n):
+    for x in items:
+        if x['k'] != 'text' or abs(x['y'] - 810.0) < 0.6:
+            continue
+        s0 = x['text']
+        s1 = PARTE_RE.sub(lambda m: caps(m.group(2), m.group(3)), s0)
+        for x0, x1 in (('de las caps.', 'de los caps.'), ('de la caps.', 'de los caps.'), ('de la cap.', 'del cap.'),
+                       ('a la cap.', 'al cap.'), ('las caps.', 'los caps.'), ('la caps.', 'los caps.'), ('la cap.', 'el cap.')):
+            s1 = re.sub(r'\b' + re.escape(x0), x1, s1)
+        if s1 != s0:
+            LOG.append((n, s0, s1))
+            x['text'] = s1
+
+
+def fix_head(items, n):
+    hs = [x for x in items if x['k'] == 'text' and abs(x['y'] - 810.0) < 0.6 and x['font'] == 'Roboto-Medium' and x['text'].startswith('PARTE ')]
+    assert len(hs) == 1, n
+    c = CHAP_OF[n]
+    hs[0]['text'] = re.sub(r'^PARTE [IVX]+', 'CAP. %s' % c if c[0].isdigit() else 'APÉNDICE', hs[0]['text'])
+    hs[0]['x'] = 1143 - sw(hs[0]['text'], hs[0]['font'], hs[0]['size'])
+LAST = 131 + K
+F = {}
+for i, s in enumerate(SEQ):
+    if s[0] == 'old':
+        F[s[1]] = i + 1
+METHOD = 132 + K
+BIB0 = METHOD + 1                          # cuatro pliegos antiguos (P01–P20)
+NEWBIB0 = BIB0 + 4
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49
+NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
+DOSS0 = NEWBIB0 + NCH
+TOTAL = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1
+AX0 = TOTAL + 1
+AXSEQ, AXR = AX.layout(AX0, B.DOSSIERS)
+GRAND = AX0 + len(AXSEQ) - 1
+DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
+for o in range(132, 174):
+    F[o] = o + K
+for o in range(174, 177):
+    F[o] = DOSS0 + (o - 174)
+
+GRP = R.GRP
+
+
+def remap_group(group):
+    toks = re.split(r',\s|\sy\s', group)
+    old = [n for t in toks for n in R.expand(t)]
+    if any(n < 1 or n > 176 for n in old):
+        return None
+    new = [F[n] for n in old]
+    return ('p.' if len(new) == 1 else 'pp.'), R.join(R.compress(new))
+
+
+def remap_text(s):
+    def f(m):
+        r = remap_group(m.group(2))
+        return m.group(0) if r is None else '%s %s' % r
+    return R.REF.sub(f, s)
+
+
+LOG = []
+INTERNAL = {}
+
+_bib_card = B.bib_card
+
+
+def _bib_card_sin_doi(items, links, pageno, k, ref):
+    """Ficha bibliográfica con PMID y sin DOI (P214): «PMID … | sin DOI en PubMed» en lugar de «DOI  | PMID …»."""
+    n0 = len(items)
+    _bib_card(items, links, pageno, k, ref)
+    if not ref[4] and ref[5]:
+        hit = [x for x in items[n0:] if x['k'] == 'text' and x['text'] == 'DOI   |  PMID %s' % ref[5]]
+        assert len(hit) == 1
+        hit[0]['text'] = 'PMID %s  |  sin DOI en PubMed' % ref[5]
+
+
+B.bib_card = _bib_card_sin_doi
+
+
+def fix_page(items, tag):
+    ts = [x for x in items if x['k'] == 'text']
+    for k, x in enumerate(ts):
+        s0 = x['text']
+        if x.get('_split'):
+            m = re.match(GRP, s0)
+            s = s0[:m.end()] + remap_text(s0[m.end():]) if m else remap_text(s0)
+        elif re.search(r'\bpp?\.$', s0) and k + 1 < len(ts) and re.match(GRP, ts[k + 1]['text']):
+            nx = ts[k + 1]
+            m = re.match(GRP, nx['text'])
+            r = remap_group(m.group(0))
+            s = remap_text(s0)
+            if r:
+                s = re.sub(r'\bpp?\.$', r[0], s)
+                nt = r[1] + nx['text'][m.end():]
+                if nt != nx['text']:
+                    nx.setdefault('_orig', nx['text'])
+                    LOG.append((tag, nx['text'], nt))
+                    nx['text'] = nt
+                nx['_split'] = True
+        else:
+            s = remap_text(s0)
+        if s != s0:
+            LOG.append((tag, s0, s))
+            x.setdefault('_orig', s0)
+            x['text'] = s
+
+
+# Remisiones partidas entre dos líneas cuyo segundo número no pudo remapearse (auditoría del 29-11-2026).
+# p. 77: el texto original (pages39) decía «pp. 24 y 31» en la numeración v3.8 = exposición (hoy p. 90) y
+# antidepresivos (hoy p. 85); la cabecera de la lámina ya remite a «pp. 75–76, 85, 90 y 112».
+def fix_stale(items, n):
+    """Corrección heredada de la v3.15 (antigua p. 77): la remisión partida debe apuntar al viraje (p. 85 de la v3.15.1) y a la
+    lámina 11 (p. 90). En la v4.0 se recalcula con la numeración final."""
+    if INV151.get(n) != 77:
+        return
+    a = [x for x in items if x['k'] == 'text' and x['text'].startswith('Aporta mecanismos posibles para el curso inducido (p')]
+    z = [x for x in items if x['k'] == 'text' and re.match(r'^\d+\) y los pródromos de sueño \(pp\. [\d–]+\)\. En un estudio$', x['text'])]
+    assert len(a) == 1 and len(z) == 1, n
+    for x, new in ((a[0], 'Aporta mecanismos posibles para el curso inducido (pp. %d y' % PG151[85]),
+                   (z[0], re.sub(r'^\d+', str(PG151[90]), z[0]['text']))):
+        LOG.append((n, x['text'], new))
+        x['text'] = new
+
+
+def fix_cddr(items, n):
+    """Corrección de una errata heredada desde la v3.12: la cita «CDDR: sección 6A21, pp. 170–176» remite a páginas del
+    documento de la OMS, no del atlas, pero fix_page la renumeraba en cada versión (185–188 y 192–194 en la v3.12; 211–214
+    y 243–245 en la v3.15.1). Se restituye el texto de la v3.11, que es el de origen."""
+    for x in items:
+        if x['k'] == 'text' and 'CDDR: sección 6A21, pp. ' in x['text']:
+            new = re.sub(r'6A21, pp\. [\d–]+(?: y [\d–]+)? \(N3\)', '6A21, pp. 170–176 (N3)', x['text'])
+            if new != x['text']:
+                LOG.append((n, x['text'], new))
+                x['text'] = new
+
+
+def build(src, out):
+    register_fonts()
+    L.FOOT = FOOT
+    pdfmetrics.registerFont(TTFont('DejaVuSans', '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'))
+    pdfmetrics.registerFont(TTFont('DejaVuSans-Bold', '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'))
+    old = {i + 1: it for i, it in enumerate(parse_pdf(src))}
+    assert len(old) == 176
+    links_old = {}
+    rd = pypdf.PdfReader(src)
+    for i, pg in enumerate(rd.pages):
+        for a in pg.get('/Annots') or []:
+            a = a.get_object()
+            links_old.setdefault(i + 1, []).append(([float(v) for v in a['/Rect']], str(a['/A']['/URI'])))
+
+    # parte de cada página v3.11 (por su cabecera)
+    part_of_old = {}
+    for o in range(4, 132):
+        k = [x['text'] for x in old[o] if x['k'] == 'text' and abs(x['y'] - 810.0) < 0.6 and x['font'] == 'Roboto-Medium']
+        m = re.match(r'PARTE ([IVX]+)  ·', k[0])
+        part_of_old[o] = m.group(1)
+
+    pages, links = {}, {}
+    for i, s in enumerate(SEQ):
+        n = i + 1
+        if s[0] == 'old':
+            o = s[1]
+            if o == 3:
+                continue
+            items = old[o]
+            if 4 <= o <= 131:
+                fix_page(items, n)
+                R.fix_pills(items)
+                fix_stale(items, n)
+                fix_cddr(items, n)
+            pages[n] = items
+        else:
+            fn, after = s[1], s[2]
+            items = fn(n, part_of_old[after])
+            if not getattr(fn, 'nofix', False):
+                fix_page(items, n)
+            pages[n] = items
+    for o in range(132, 177):
+        if o <= 136:
+            pages[F[o]] = old[o]
+            links[F[o]] = links_old.get(o, [])
+            if o == 132:
+                fix_page(old[o], F[o])
+    # cabeceras de capítulo y menciones de partes
+    for n in range(4, LAST + 1):
+        fix_head(pages[n], n)
+        fix_partes(pages[n], n)
+    # pies y números de página
+    for n, items in pages.items():
+        for x in items:
+            if x['k'] != 'text':
+                continue
+            if x['text'].startswith('FERNANDO JOSÉ SEGOVIA VERA'):
+                x['text'] = FOOT
+            if abs(x['y'] - 28.0) < 0.6 and x['font'] == 'Roboto-Bold' and x['text'].isdigit():
+                x['text'] = '%02d' % n
+                x['x'] = 1143 - sw(x['text'], 'Roboto-Bold', 10)
+
+    # rangos de las partes
+    PR = {}
+    for i, s in enumerate(SEQ):
+        n = i + 1
+        o = s[1] if s[0] == 'old' else s[2]
+        if 4 <= o <= 131:
+            p = part_of_old[o]
+            a, z = PR.get(p, (n, n))
+            PR[p] = (min(a, n), max(z, n))
+    assert sorted(PR, key=ROMANS.index) == ROMANS
+    # composición de la numeración v3.10 → v3.12 para la guía
+    R.NEW = {o10: F[n11] for o10, n11 in R.NEW.items()}
+    # en la guía, cada parte remite ahora al rango de su capítulo
+    R.PART_RANGE = {r: (CHR[PART2CH[r][0]][0], CHR[PART2CH[r][-1]][1]) for r in ROMANS}
+    CR = lambda c: 'pp. %d–%d' % CHR[c]
+
+    # portada
+    b.replace_text(pages[1], 'Modelo del atlas · edición revisada, ampliada y reordenada v3.11 · 27 noviembre 2026',
+                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
+
+    # pie de remisión por partes (antigua p. 20)
+    hit = [x for n in pages for x in pages[n] if x['k'] == 'text' and x['text'].startswith('Véase también: moduladores (')]
+    assert len(hit) == 1
+    hit[0]['text'] = ('Véase también: moduladores (cap. 8, %s) · poblaciones (cap. 9, %s) · farmacología '
+                      '(caps. 12–14, pp. %d–%d) · cursos (cap. 15, %s) · resistencia y suicidio (cap. 16, %s).'
+                      % (CR('8'), CR('9'), CHR['12'][0], CHR['14'][1], CR('15'), CR('16')))
+    assert sw(hit[0]['text'], 'Roboto-Medium', 10) < 1090
+
+    # RANZCP frente a CANMAT: la lista de primera línea es la de 2018 (2023 añade cariprazina, p. de jerarquía)
+    pg = pages[F[91]]
+    t1 = [x for x in pg if x['k'] == 'text' and x['text'] == 'En CANMAT, litio, lamotrigina, quetiapina y lurasidona comparten la']
+    t2 = [x for x in pg if x['k'] == 'text' and x['text'].startswith('primera línea de la depresión bipolar I (p. ') and x['text'].endswith('la RANZCP los ordena')]
+    assert len(t1) == 1 and len(t2) == 1
+    t1[0]['text'] = 'CANMAT 2018: litio, lamotrigina, quetiapina y lurasidona comparten'
+    t2[0]['text'] = t2[0]['text'].replace('primera línea de la depresión bipolar I', 'la primera línea en depresión bipolar I')
+
+    # guía (p. 3)
+    pages[3] = R.guide(3)
+    for x in pages[3]:
+        if x['k'] == 'text':
+            x['text'] = (x['text'].replace('en el orden de las quince partes del atlas', 'en el orden de los dieciséis capítulos del atlas')
+                         .replace('orden de lectura del atlas por partes', 'orden de lectura del atlas por capítulos'))
+
+    # índice (p. 2)
+    it2 = pages[2]
+    drop = [k for k, x in enumerate(it2)
+            if (x['k'] == 'text' and 340 < H - x['y'] < 760 and x['size'] in (11.5, 15.0, 16.0))
+            or (x['k'] == 'path' and x['lw'] == 0.7)]
+    assert len(drop) == 17 * 3 + 15, len(drop)
+    for k in sorted(drop, reverse=True):
+        del it2[k]
+    DESC = {
+        '1': 'criterios, historia, categorías y dimensiones, matriz de perfiles, fenomenología, temperamento',
+        '2': 'cuatro propuestas, prototipos, carga, Ghaemi, tipos 0–VI',
+        '3': 'HiTOP, RDoC y estadificación, ACE, mapa de modelos, eje maníaco-depresivo',
+        '4': 'definiciones, genealogía, ACE, correlatos, umbral, dinámica, tratamiento',
+        '5': 'dieciséis dominios, cribado, marcadores, infradiagnóstico, diferencial, psicosis',
+        '6': 'láminas 01–10, curso semanal, polaridad, recaída, pródromo, residuo',
+        '7': 'descendencia de alto riesgo, pródromo dimensional, estadiaje MNF',
+        '8': 'antidepresivos, ciclación y viraje, periparto, sustancias, minorías',
+        '9': 'infancia, edad avanzada, embarazo y lactancia, comorbilidad médica',
+        '10': 'heredabilidad, genómica, neuroimagen, microbiota, biomarcadores',
+        '11': 'psicoterapias, cómo leer la evidencia, guías y jerarquías',
+        '12': 'manía, NNT, depresión, mantenimiento, índice de polaridad',
+        '13': 'mecanismos, PK/PD, interacciones, monitorización, viraje, fichas',
+        '14': 'asenapina (prototipo); el resto, en preparación',
+        '15': 'índice de miniaturas y láminas 19–26',
+        '16': 'resistencia, clozapina, riesgo suicida, litio',
+        'Ap.': 'adherencia, auditoría, glosario, lecturas',
+    }
+    rows = [('03', 'Guía de lectura: veinte preguntas y sus páginas', None)]
+    for num, title, _ in CH:
+        a, z = CHR[num]
+        rows.append(('%02d–%02d' % (a, z) if a != z else '%02d' % a, ('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, DESC[num]))
+    rows.append(('%d–%d' % (METHOD, TOTAL), 'Método, fuentes normativas, bibliografía verificada y catálogo de dosieres', None))
+    rows.append(('%d–%d' % (AX0, GRAND), 'Anexo · Fichas técnicas', 'trece monoterapias bipolares del Atlas Glífico'))
+    hd = [x for x in it2 if x['k'] == 'text' and x['text'] == 'ESTRUCTURA PROGRESIVA EN QUINCE PARTES']
+    assert len(hd) == 1
+    hd[0]['text'] = 'DIECISÉIS CAPÍTULOS, UN APÉNDICE Y UN ANEXO'
+    for k, (num, ttl, desc) in enumerate(rows):
+        bs = 352.0 + 20.6 * k
+        it2.append(text(54.0, bs, num, 'Roboto-Bold', 14, b.TEAL))
+        it2.append(text(160.0, bs, ttl, 'Roboto-Medium', 13.5, b.NAVY))
+        if desc:
+            x0 = 160.0 + sw(ttl, 'Roboto-Medium', 13.5) + 12
+            it2.append(text(x0, bs, desc, 'Roboto-Regular', 11, b.GRAY))
+            assert x0 + sw(desc, 'Roboto-Regular', 11.5) < 1138, (ttl, desc)
+        it2.append(line_top(51.0, bs + 7.0, 1140.0, bs + 7.0, stroke=b.LINE, lw=0.7))
+
+    # método
+    m = pages[METHOD]
+    i = b.find_text(m, 'CORTE: 27 NOVIEMBRE 2026')
+    m[i]['text'] = 'CORTE: 30 NOVIEMBRE 2026'
+    m[i]['x'] = 1143 - sw(m[i]['text'], 'Roboto-Medium', 10)
+    i = b.find_text(m, 'Se verificaron metadatos', startswith=True)
+    m[i]['text'] = m[i]['text'].replace('200 artículos', '307 artículos')
+    i = b.find_text(m, 'Cifras P##', startswith=True)
+    m[i]['text'] = ('Cifras P##: resúmenes de PubMed; las páginas basadas en textos completos (21, 27, 28 y 29 nov 2026) se enumeran en la p. %d. '
+                    'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (DOSS0 - 1, AX0, GRAND))
+    assert sw(m[i]['text'], 'Roboto-Regular', 12) < 1060
+
+    for o in range(133, 137):
+        for x in pages[F[o]]:
+            if x['k'] == 'text' and x['text'].startswith('Verificación en PubMed'):
+                x['text'] = 'BIBFOOT'
+
+    # bibliografía nueva y dosieres
+    tag_src = next(x['text'] for x in old[133] if x['k'] == 'text' and x['text'].startswith('F criterio formal'))
+    bib_foot = ('Verificación en PubMed: P01–P18, 28-10-2026; P19–P111, del 3 al 19-11; P112–P177, 20-11; P178–P192, 21-11; P193–P200, 27-11; '
+                'P201–P286, 28-11; P287–P327 y N7–N10, 29-11-2026; L01–L14, libros. Con PMID, enlace a PubMed.')
+    assert sw(bib_foot, 'Roboto-Medium', 10) < 1090, sw(bib_foot, 'Roboto-Medium', 10)
+    for o in range(133, 137):
+        for x in pages[F[o]]:
+            if x['k'] == 'text' and x['text'] == 'BIBFOOT':
+                x['text'] = bib_foot
+    textos = sorted(set([R.NEW[o] for o in range(113, 131)] + [n for n, s in enumerate(SEQ, 1) if s[0] == 'new'
+                                                                     and s[1].__name__ not in ('mixtx', 'psychdep', 'reading1', 'reading2')]))
+    chunks = [REST[k:k + 5] for k in range(0, len(REST), 5)]
+    if len(chunks[-1]) >= 4:
+        chunks.append([])
+    for c, chunk in enumerate(chunks):
+        n = NEWBIB0 + c
+        itb = new_page('Bibliografía verificada · %d' % (5 + c), 'P = PUBLICACIÓN / N = FUENTE NORMATIVA', tag_src, n)
+        lk = {}
+        for k, r in enumerate(chunk):
+            B.bib_card(itb, lk, n, k, r)
+        if c == len(chunks) - 1:
+            assert len(chunk) < 5
+            top = 121.0 + 124.0 * len(chunk) + 8
+            note(itb, 51, top, 1141, 'Alcance de la verificación ampliada (3, 13, 15, 18–21 y 27–29-nov-2026)',
+                 ['Se leyeron en PubMed los metadatos y resúmenes de P19–P327 (P260 no está indexado [δ]). Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
+                  'basadas en textos completos aportados por el autor (pp. %s). L01–L14 son libros o boletines sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. N7–N10 son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
+                  'P64, P66, P75–P77, P81 y P82 son trabajos teóricos o propuestas; P85 está financiado por un fabricante; P111 es transversal; P132, P140, P150, P154 y P158 carecen de resumen; P201 es una actualización de autores con conflictos declarados; P214 carece de DOI; P302 y P303 son documentos de consenso financiados por un fabricante. Las cifras D## proceden de los dosieres (anexo, pp. %d–%d); los NNT de las pp. %s son cálculos brutos del atlas. Las afirmaciones DSM-5-TR de la %s siguen sujetas al cotejo con N4.'
+                  % (', '.join(R.compress(textos)), AX0, GRAND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
+                 kind='info', where='bibcierre')
+        itb.append(text(51, 777, bib_foot, 'Roboto-Medium', 10, b.GRAY))
+        pages[n] = itb
+        links[n] = lk.get(n, [])
+    assert NEWBIB0 + len(chunks) - 1 == DOSS0 - 1
+    pharm = ', '.join(R.compress([R.NEW[o] for o in range(56, 72)] + [F[o] for o in (93, 94, 95, 96, 97, 98, 99, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112)]))
+    dch = [B.DOSSIERS[k:k + 5] for k in range(0, len(B.DOSSIERS), 5)]
+    for c, chunk in enumerate(dch):
+        n = DOSS0 + c
+        itd = new_page('Dosieres monográficos · %d' % (c + 1), 'D = DOSIER DEL ATLAS GLÍFICO', tag_src, n)
+        for k, (did, drug, nl, title) in enumerate(chunk):
+            t0 = 121.0 + 124.0 * k
+            itd.append(rect_top(51, t0, 1141, t0 + 111, 8, fill=b.WHITE, stroke=b.LINE, lw=1.0))
+            itd.append(text(67, t0 + 26, did, 'Roboto-Bold', 14, b.NAVY))
+            itd.append(text(139, t0 + 25, drug, 'Roboto-Medium', 13, b.INK))
+            itd.append(text(139, t0 + 48, title + '.', 'Roboto-Regular', 10.5, b.GRAY))
+            cv, a1, z1 = AXR[did]
+            itd.append(text(139, t0 + 96, 'Atlas Glífico · monoterapias bipolares · v1.0 · noviembre 2026 · %d láminas · fuente aportada por el autor'
+                            '  ·  ficha técnica en el anexo, pp. %d–%d' % (nl, cv, z1), 'Roboto-Regular', 10, b.TEAL))
+            INTERNAL.setdefault(n, []).append(((51.0, H - (t0 + 111), 1141.0, H - t0), did))
+        if c == len(dch) - 1:
+            t0 = 121.0 + 124.0 * len(chunk) + 8
+            note(itd, 51, t0, 1141, 'Cómo se citan los dosieres',
+                 ['Las páginas de farmacología (pp. %s) citan cada dato como D## seguido, entre corchetes, del código de fuente primaria del dosier (R ficha '
+                  'técnica CIMA/FDA, G guía, T/L ensayo, E síntesis, P farmacología, S seguridad). Las fuentes primarias de los dosieres no se '
+                  'han verificado de nuevo en esta edición, salvo las síntesis transversales P83–P91. Varias curvas de los dosieres son '
+                  'redibujos aproximados de figuras publicadas, como indican sus propias láminas. Las fichas completas forman el anexo (pp. %d–%d); '
+                  'cada cita D## del atlas enlaza con la portada de su ficha.' % (pharm, AX0, GRAND)], kind='info', where='dosscierre')
+        itd.append(text(51, 777, 'Dosieres monográficos aportados por el autor del atlas (10–18 nov 2026). No son publicaciones indexadas; '
+                        'su contenido se cita con su código interno.', 'Roboto-Medium', 10, b.GRAY))
+        pages[n] = itd
+
+    assert sorted(pages) == list(range(1, TOTAL + 1)), (len(pages), TOTAL)
+
+    # citas D## del cuerpo: enlace interno a la portada de su ficha y lista de páginas que citan cada ficha
+    CITED = {}
+    for n in range(1, TOTAL + 1):
+        for x in pages[n]:
+            if x['k'] != 'text':
+                continue
+            for m in DRE.finditer(x['text']):
+                did = m.group(0)
+                x0 = x['x'] + sw(x['text'][:m.start()], x['font'], x['size'])
+                x1 = x['x'] + sw(x['text'][:m.end()], x['font'], x['size'])
+                INTERNAL.setdefault(n, []).append(((x0 - 1, x['y'] - 0.28 * x['size'], x1 + 1, x['y'] + 0.85 * x['size']), did))
+                if n < DOSS0:
+                    CITED.setdefault(did, set()).add(n)
+
+    # anexo
+    front_note = ('Las láminas se reproducen tal como las maquetó el autor (A4 apaisado, ampliadas a A3 sin recorte ni retoque); las portadas son del atlas. '
+                  'Son dosieres aportados por el autor, no publicaciones indexadas: el atlas los cita como D## y su catálogo está en las pp. %d–%d.' % (DOSS0, TOTAL))
+    cover = old[1]
+    dmeta = {d[0]: d for d in B.DOSSIERS}
+    plates = {}
+    for i, (kind, did, p) in enumerate(AXSEQ):
+        n = AX0 + i
+        lk = INTERNAL.setdefault(n, [])
+        if kind == 'acover':
+            pages[n] = AX.annex_cover(cover, n, [(d[0], d[1], d[2]) for d in B.DOSSIERS], AXR, front_note, lk, [])
+        elif kind == 'dcover':
+            _, drug, nl, title = dmeta[did]
+            pl = [q for q in AX.PLATES if q['drug'] == AX.KEY[did]]
+            cited = R.compress(sorted(CITED.get(did, ())))
+            pages[n] = AX.dossier_cover(cover, n, did, drug, title, pl, AXR, cited, METHOD, lk)
+        else:
+            pages[n] = AX.plate_overlay(n)
+            plates[n] = p['i']
+    assert sorted(pages) == list(range(1, GRAND + 1))
+
+    # marcadores (esquema del PDF) y destinos
+    marks = {1: [('Portada', 0)], 2: [('Método e índice', 0)], 3: [('Guía de lectura', 0)]}
+    for num, title, _ in CH:
+        marks.setdefault(CHR[num][0], []).append((('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, 0))
+    marks.setdefault(METHOD, []).append(('Método, fuentes y bibliografía', 0))
+    marks.setdefault(DOSS0, []).append(('Catálogo de dosieres', 0))
+    marks.setdefault(AX0, []).append(('Anexo · Fichas técnicas', 0))
+    for d in B.DOSSIERS:
+        marks.setdefault(AXR[d[0]][0], []).append(('%s · %s' % (d[0], d[1]), 1))
+
+    tmp = out + '.front.pdf'
+    c = canvas.Canvas(tmp, pagesize=(W, H))
+    c.setTitle('Atlas clínico-geométrico del espectro afectivo | Fernando José Segovia Vera')
+    c.setAuthor('Fernando José Segovia Vera')
+    c.setSubject('Edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
+    covers = {AXR[d][0]: d for d in AXR}
+    for n in range(1, GRAND + 1):
+        draw_page(c, pages[n])
+        if n in covers:
+            c.bookmarkPage(covers[n])
+        if n == AX0:
+            c.bookmarkPage('ANEXO')
+        if n in plates:
+            c.bookmarkPage('P%d' % n)
+        for k, (ttl, lvl) in enumerate(marks.get(n, [])):
+            key = 'M%d_%d' % (n, k)
+            c.bookmarkPage(key)
+            c.addOutlineEntry(ttl, key, level=lvl)
+        for rect, uri in links.get(n, []):
+            c.linkURL(uri, tuple(rect), relative=0, thickness=0)
+        for rect, dest in INTERNAL.get(n, []):
+            c.linkRect('', dest, tuple(rect), relative=0, thickness=0)
+        c.showPage()
+    c.save()
+
+    # láminas: el dosier original queda debajo del folio del atlas
+    src = pypdf.PdfReader(AX.SRC)
+    wr = pypdf.PdfWriter(clone_from=tmp)
+    for n, i in plates.items():
+        pg = wr.pages[n - 1]
+        sp = src.pages[i]
+        w0, h0 = float(sp.mediabox.width), float(sp.mediabox.height)
+        dx, dy = (W - w0 * AX.S) / 2, (H - h0 * AX.S) / 2
+        pg.merge_transformed_page(sp, pypdf.Transformation().scale(AX.S, AX.S).translate(dx, dy), over=False)
+    # los enlaces internos de cada dosier (índice «Entradas al dosier») apuntan a sus páginas de origen: se reorientan a las del anexo
+    src_ix = {pg.indirect_reference.idnum: k for k, pg in enumerate(src.pages)}
+    inv = {i: n for n, i in plates.items()}
+    fixed = 0
+    for n, i in plates.items():
+        sa = [x.get_object() for x in (src.pages[i].get('/Annots') or [])]
+        na = [x.get_object() for x in (wr.pages[n - 1].get('/Annots') or [])]
+        assert len(sa) == len(na), (n, len(sa), len(na))
+        for x, y in zip(sa, na):
+            act = x.get('/A')
+            d = x.get('/Dest') or (act.get('/D') if act is not None and act.get('/S') == '/GoTo' else None)
+            if d is None or not isinstance(d, pypdf.generic.ArrayObject):
+                continue
+            tgt = inv[src_ix[d[0].idnum]]
+            nd = pypdf.generic.ArrayObject([wr.pages[tgt - 1].indirect_reference] + list(d[1:]))
+            if '/A' in y:
+                y['/A'][pypdf.generic.NameObject('/D')] = nd
+            if '/Dest' in y:
+                y[pypdf.generic.NameObject('/Dest')] = nd
+            fixed += 1
+    print('enlaces internos de los dosieres reorientados', fixed)
+    wr.page_mode = '/UseOutlines'
+    wr.compress_identical_objects()
+    with open(out, 'wb') as f:
+        wr.write(f)
+    os.remove(tmp)
+    for w in L.WARN:
+        print('AVISO:', w)
+    print('páginas', GRAND, 'contenido 3–%d' % LAST, 'método', METHOD, 'catálogo', DOSS0, '–', TOTAL, 'anexo', AX0, '–', GRAND)
+    print('fichas', {d: AXR[d] for d in AXR})
+    print('citas D##', sum(len(v) for v in INTERNAL.values()))
+    print('capítulos', CHR)
+    import json
+    json.dump(PG151, open(out + '.pg151.json', 'w'))
+    print('nuevas', [(n, s[1].__name__) for n, s in enumerate(SEQ, 1) if s[0] == 'new'])
+    with open(out + '.log.tsv', 'w') as f:
+        for n, a, z in LOG:
+            f.write('%d\t%s\t%s\n' % (n, a, z))
+
+
+if __name__ == '__main__':
+    build(sys.argv[1], sys.argv[2])
