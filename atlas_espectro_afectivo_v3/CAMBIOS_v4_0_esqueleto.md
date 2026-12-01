@@ -122,3 +122,47 @@ Otros cambios:
   - **p. 111 · Qué cambia en cada fase y qué la sostiene.** Recoge los hallazgos clínicos, neurobiológicos (H), terapéuticos y de discapacidad por fase, más los datos de tratamiento (EMBLEM; olanzapina agrupada; psicoeducación de cuidadores; rehabilitación funcional) y los marcadores (número de episodios; ansiedad en adolescentes de riesgo) (págs. 440–451).
 - Portada del cap. 7: cinco láminas. Síntesis: un elemento en EST7 y otro en OPEN7.
 - Capítulos: 7 (106–112), 8 (113–131), 12 (164–182)… Ap. (226–233); 528 pp.
+
+## Lote 8 · Goodwin y Jamison (2007) en los capítulos 1, 2, 4, 5, 10 y 13 (539 pp.)
+
+Se cotejó el libro de Goodwin y Jamison (L13, 2.ª ed., 2007) con el atlas ya compilado, buscando tablas con datos que no estuvieran en ninguna lámina. Se eligieron las que llenan capítulos delgados. Nuevo módulo `pages53.py`, con once láminas; todas citan L13 con su tabla y su página impresa.
+
+Capítulo 1 (fenomenología clásica, tras «Fenomenología más allá de los criterios»):
+- **p. 16 · Manía: síntomas afectivos y cognitivos.** Tablas 2–1 y 2–3 (págs. 41 y 44): medias ponderadas de 16 y 13 series (1.121 y 968 pacientes). Irritabilidad 71 %, euforia 63 %, ánimo depresivo 46 %; fuga de ideas 76 %, grandiosidad 73 %, confusión 29 %.
+- **p. 17 · Manía: actividad, conducta y psicosis.** Tablas 2–9 y 2–7 (págs. 54–62): hiperactividad 90 %, catatonía 24 %; psicosis presente o en la historia 61 %, delirios 53 %, síntomas de primer rango 18 %.
+- **p. 18 · Las tres fases de la manía (Carlson y Goodwin, 1973).** Tabla 2–2 y fig. 2–2 (págs. 42–43): rejilla de ánimo, cognición y conducta por fase, más el caso de los días 93 a 115.
+- **p. 19 · Depresión bipolar: síntomas somáticos y psicosis.** Tabla 2–12 (pág. 73) y tabla 2–8 (pág. 59), con delirios y alucinaciones por polo en los mismos pacientes.
+
+Capítulo 2:
+- **p. 29 · Bipolar I en la población: siete países, 1980–2005.** Tablas 5–3, 5–7 y 5–8 (págs. 166 y 170): prevalencia vital del 0,3 % (Taiwán) al 1,7 % (NCS), razón entre sexos, edad de inicio e intentos de suicidio con y sin bipolar I (OR 5,5 a 25,7).
+
+Capítulo 4:
+- **p. 50 · Las seis formas mixtas de Kraepelin.** Tabla 2–13 (págs. 75–76): polo del ánimo, la actividad y el pensamiento en cada forma, tras la genealogía de las definiciones.
+- **p. 52 · Estados mixtos: frecuencia y síntomas, 1969–2003.** Tabla 2–14 (18 estudios; media ponderada del 28 % en 2.497 pacientes; 26 % sin Perugi) y tabla 2–15 (Winokur 1969). Abre el grupo «Medir».
+
+Capítulo 5:
+- **p. 69 · Depresión bipolar frente a unipolar.** Tabla 1–3 (págs. 16–17) como gráfico divergente: número de estudios que apoyan cada rasgo, con los estudios en contra.
+- **p. 70 · Bipolar I frente a bipolar II.** Tabla 1–4 (pág. 19) y págs. 17–19: herencia del subtipo y umbral de la hipomanía.
+
+Capítulo 10:
+- **p. 151 · Gemelos y adopción.** Tablas 13–3 y 13–4 (págs. 420–422): concordancias MZ/DZ, heredabilidad de Holzinger y tasas en padres biológicos y adoptivos.
+
+Capítulo 13:
+- **p. 203 · Adherencia al litio.** Tabla 21–2 (pág. 856; 25 estudios, mediana del 42 % según Perlick 2004) y tabla 21–4 (Jamison 1979, motivos de pacientes y clínicos).
+
+Discrepancias de fuente señaladas en las láminas:
+- Gemelos: el texto (pág. 420) da para «tres estudios» de trastorno bipolar MZ 63 %, DZ 13 % y h² 0,78, que no coinciden con las medias de la tabla 13–3 (79 %, 17 %, 0,74).
+- Psicosis en la depresión: L13 cita Goes (en prensa en 2007) con OR 5,13; el artículo publicado (P234, 2007) da OR 4,61. La lámina da las dos.
+- Estados mixtos: Perugi (1997) usó criterios europeos ampliados; el libro asume el mínimo del 50 % y la media sin él baja al 26 %.
+
+Otros cambios:
+- Portadas: cap. 1, diecinueve láminas, con el grupo «Clínica clásica (Goodwin y Jamison)»; cap. 2, siete; cap. 4, dieciséis (Kraepelin en «Definir», frecuencias al frente de «Medir»; el mapa se compacta para no invadir el pie); cap. 5, dieciséis; cap. 10, nueve; cap. 13, catorce, con la adherencia en «Vigilar».
+- Síntesis: un elemento nuevo en EST1, EST2, EST5, EST10 y EST13. El de EST4 se retiró porque desbordaba la columna.
+- Corrección: en las portadas, el número de la síntesis se toma ahora de la propia lámina de síntesis. Antes se calculaba como «última lámina de la v3.15.1 más uno» y salía mal cuando el capítulo terminaba en una lámina nativa (cap. 2 decía 32 en vez de 33; cap. 7, 119 en vez de 121).
+- Resultado: **539 páginas**; contenido pp. 3–244, método p. 245, catálogo pp. 316–318, anexo pp. 319–539. Capítulos: 1 (4–24), 2 (25–33), 3 (34–45), 4 (46–63), 5 (64–81), 6 (82–114), 7 (115–121), 8 (122–140), 9 (141–148), 10 (149–159), 11 (160–173), 12 (174–192), 13 (193–208), 14 (209–212), 15 (213–223), 16 (224–236), Ap. (237–244).
+
+Pendiente tras el lote 8:
+- Capítulos de Goodwin y Jamison aún sin aprovechar por tablas: niños y adolescentes (caps. 6 y 23 del libro), neuropsicología (cap. 9), personalidad (cap. 10), creatividad (cap. 12), neurobiología (cap. 14), neuroanatomía y neuroimagen (cap. 15), sueño y ritmos circadianos (cap. 16) y psicoterapia (cap. 22).
+- Fountoulakis (L14): guías (cap. 18), CIE-10 frente a DSM-5 (tabla 11.3), creatividad (cap. 20) y escalas (tablas 14.1–14.2).
+- Capítulo 14 (monografías): sigue con la asenapina como único fármaco.
+- Revisión de las portadas por el autor.

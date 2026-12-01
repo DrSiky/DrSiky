@@ -31,8 +31,10 @@ MAP4 = [
     ('Definir', BLUE, [(29, 'Cuatro definiciones, cuatro conjuntos de casos', 'F · E · H'),
                        (30, 'Tres maneras de definir lo mixto y la cronología ACE', 'F · H · G'),
                        (32, 'Genealogía y definiciones, de Kraepelin al índice cuantitativo', 'E · G'),
+                       ('kraepmixed', 'Las seis formas mixtas de Kraepelin', 'H · G'),
                        (31, 'Estados mixtos en ACE: dominios fuera de sincronía', 'H · G')]),
-    ('Medir', GREEN, [(33, 'Correlatos clínicos', 'E'),
+    ('Medir', GREEN, [('mixedrates', 'Frecuencia y síntomas, 1969–2003', 'E · I'),
+                      (33, 'Correlatos clínicos', 'E'),
                       (34, 'Síntomas maníacos subumbrales en la depresión bipolar', 'E · H'),
                       (35, 'El umbral cambia el diagnóstico', 'E · I'),
                       (36, 'Dinámica momentánea de las configuraciones mixtas', 'E · G'),
@@ -63,7 +65,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Catorce láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Dieciséis láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -89,7 +91,7 @@ def chap4cover(n, part):
     y = 186
     for gname, col, rows in MAP4:
         chip(it, X0 + 18, y, gname, col, size=10.4)
-        y += 26
+        y += 24
         for old, ttl, pills in rows:
             num = '%d' % PG(old)
             it.append(text(X0 + 22, y, num, 'Roboto-Bold', 13, col))
@@ -97,10 +99,10 @@ def chap4cover(n, part):
             for k, ln in enumerate(lines):
                 it.append(text(X0 + 64, y + k * 16, ln, 'Roboto-Regular', 12, INK))
             it.append(text(X1 - 18 - sw(pills, 'Roboto-Medium', 9.6), y, pills, 'Roboto-Medium', 9.6, GRAY))
-            y += 16 * len(lines) + 9
+            y += 16 * len(lines) + 5
         it.append(line_top(X0 + 18, y - 2, X1 - 18, y - 2, LINE, 0.8))
-        y += 18
-    num = '%d' % (PG(41) + 1)
+        y += 14
+    num = '%d' % PG('chap4synth')
     chip(it, X0 + 18, y, 'Síntesis', NAVY, size=10.4)
     it.append(text(X0 + 22, y + 26, num, 'Roboto-Bold', 13, NAVY))
     it.append(text(X0 + 64, y + 26, 'Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 12, INK))
@@ -210,7 +212,7 @@ def _ideas(it, x0, x1, ideas, where):
     _bottom(where, t - 12)
 
 
-def _map2(it, X0, X1, cols, synth_old, where):
+def _map2(it, X0, X1, cols, synth_old, where, num=None):
     """Mapa en dos columnas: cols = [[(grupo, color, filas), ...], [...]]."""
     panel(it, X0, 140, X1, 786, 'Mapa del capítulo', BLUE)
     mid = (X0 + X1) / 2
@@ -241,10 +243,15 @@ def _map2(it, X0, X1, cols, synth_old, where):
         ends.append((cx0, cx1, y))
     cx0, cx1, y = ends[1]
     chip(it, cx0, y, 'Síntesis', NAVY, size=10)
-    it.append(text(cx0 + 2, y + 24, '%d' % (PG(synth_old) + 1), 'Roboto-Bold', 12, NAVY))
-    for k, ln in enumerate(wrap('Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 11, cx1 - cx0 - 30)):
+    try:
+        _sp = PG('chap%ssynth' % num.replace('.', '')) if num else PG(synth_old) + 1
+    except Exception:
+        _sp = PG(synth_old) + 1
+    it.append(text(cx0 + 2, y + 24, '%d' % _sp, 'Roboto-Bold', 12, NAVY))
+    _sl = wrap('Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 11, cx1 - cx0 - 30)
+    for k, ln in enumerate(_sl):
         it.append(text(cx0 + 30, y + 24 + k * 14, ln, 'Roboto-Regular', 11, INK))
-    y = max(e[2] for e in ends) + 54
+    y = max(max(e[2] for e in ends) + 54, y + 24 + 14 * (len(_sl) - 1) + 30)
     y = para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
              'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial.', X1 - X0 - 36, size=10, lead=14)
     _bottom(where, y)
@@ -378,7 +385,7 @@ def _cover(n, part, num, title, sub, q, qnote, ideas, mapcols, synth_old):
     subtitle(it, sub)
     _question(it, 48, 560, q, qnote)
     _ideas(it, 48, 560, ideas, 'portada cap. %s (ideas)' % num)
-    _map2(it, 590, 1143, mapcols, synth_old, 'portada cap. %s (mapa)' % num)
+    _map2(it, 590, 1143, mapcols, synth_old, 'portada cap. %s (mapa)' % num, num)
     return it
 
 
@@ -397,6 +404,8 @@ MAP5 = [
                                       (43, 'Cribado de bipolaridad: qué detecta cada instrumento', 'E · I'),
                                       (44, 'Escalas de gravedad y de temperamento', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
+                                          ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
+                                          ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           (46, 'Predictores, marcadores y bienestar', 'E · H'),
                                           (47, 'Infradiagnóstico: las cifras de 1994–2000', 'E · I'),
                                           (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G')])],
@@ -435,6 +444,8 @@ EST5 = [
         'en 4.724 sujetos de estudios familiares (P234, 2007).'),
     (2, 'El trastorno esquizoafectivo es el diagnóstico menos estable y fiable del espectro psicótico-afectivo (P125, P126, '
         'P127; 2015–2016).'),
+    (4, 'En los estudios comparativos de 1959 a 2006, la depresión bipolar I mostró más psicosis, enlentecimiento y estados mixtos, '
+        'y la unipolar más ansiedad, agitación y quejas somáticas; son diferencias de grupo (L13, 2007, tabla 1–3).'),
 ]
 PROP5 = [
     (6, 'Describir a cada paciente adulto en dieciséis dominios para personalizar el manejo. Es una revisión narrativa sin grados '
@@ -459,7 +470,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Catorce láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Dieciséis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -714,6 +725,7 @@ def chap9synth(n, part):
 # ================================================================== capítulo 10 · biología y marcadores
 MAP10 = [
     [('Genética', BLUE, [(105, 'Heredabilidad y arquitectura genética', 'E · I'),
+                         ('twins', 'Gemelos y adopción: la heredabilidad clásica', 'E · I'),
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
@@ -747,6 +759,8 @@ EST10 = [
         'sin señal en células no neuronales (P183, 2025).'),
     (2, 'La actividad media es menor y el sueño está alterado en manía, depresión y eutimia (P108, 2017; 13 estudios, 821 '
         'participantes).'),
+    (4, 'En los estudios de gemelos con trastorno bipolar, la concordancia media fue del 79 % en monocigóticos y del 17 % en '
+        'dicigóticos, con una heredabilidad de 0,74 (L13, 2007, tabla 13–3).'),
 ]
 PROP10 = [
     (4, 'Un locus del cromosoma 21 asociado a la respuesta al litio en 2.563 pacientes; en la validación prospectiva con 73 pacientes, '
@@ -771,7 +785,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Ocho láminas sobre genética, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Nueve láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
@@ -963,7 +977,8 @@ MAP13 = [
                                          (138, 'Titulación hasta la dosis de referencia', 'F · G'),
                                          (139, 'Interacciones que cambian la exposición', 'E · I · G')]),
      ('Vigilar', OCHRE, [(140, 'Monitorización: qué se controla y cuándo', 'F · I'),
-                         (141, 'Seguridad: alertas por fármaco y carga motora', 'E · I')])],
+                         (141, 'Seguridad: alertas por fármaco y carga motora', 'E · I'),
+                         ('adherence', 'Adherencia al litio: cifras y motivos', 'E · I')])],
     [('Seguridad y elección', GREEN, [(142, 'Seguridad, tolerabilidad y viraje por fármaco', 'F · I'),
                                       (143, 'Antipsicóticos en depresión bipolar: NNT y juicio de experto', 'E · H'),
                                       (144, 'Carga metabólica y endocrina comparada', 'E · F · I'),
@@ -996,6 +1011,7 @@ EST13 = [
         'duplicaron aproximadamente (D04).'),
     (4, 'La ficha del valproato, con datos de madres con epilepsia en monoterapia, da un ≈11 % de malformaciones mayores frente al '
         '2–3 % de la población general, y retrasos del desarrollo temprano hasta en el 30–40 % (D02).'),
+    (4, 'En 25 estudios de 1976 a 2003, la mediana de falta de adherencia al litio fue del 42 % (Perlick 2004, según L13).'),
 ]
 PROP13 = [
     (6, 'El efecto «antidepresivo» de los antipsicóticos sería sobre todo antimixto, porque la mayoría de las depresiones bipolares '
@@ -1019,7 +1035,7 @@ OPEN13 = [
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Trece láminas sobre receptores, exposición, interacciones, monitorización y seguridad, con las fichas sintéticas y la hoja de caso.',
+                  'Catorce láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',
@@ -1332,8 +1348,12 @@ MAP1 = [
                                    (21, 'Conectores entre perfiles y capas', 'I'),
                                    (22, 'Cartografía de dimensiones, no de gravedad', 'G · I · E'),
                                    (23, 'La identidad se conserva al cambiar de plano', 'G · I')])],
-    [('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F'),
-                               (26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
+    [('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')]),
+     ('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
+                                                   ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
+                                                   ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
+                                                   ('bpdepsx', 'Depresión bipolar: síntomas somáticos y psicosis', 'E · I')]),
+     ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
                                (27, 'Fenomenología diferencial y frontera con el trastorno límite', 'F · E · I'),
                                (25, 'Bipolos de síntomas: depresión y manía en espejo', 'I · G'),
                                (28, 'Temperamentos afectivos', 'E · H · I')])],
@@ -1361,6 +1381,8 @@ EST1 = [
         'caía en los estudios más recientes y sólidos (P73, 2012).'),
     (4, 'Con trastorno límite comórbido, se estabilizaron 3 de 12 pacientes con bipolar I (25 %), frente a 43 de 58 sin esa '
         'comorbilidad (74 %) (P117, 2005).'),
+    (5, 'En las series clínicas de 1965 a 2005, la irritabilidad (71 %) fue más frecuente que la euforia (63 %), y el 61 % de los '
+        'pacientes maníacos tenía o había tenido psicosis (L13, 2007, tablas 2–1 y 2–7).'),
 ]
 PROP1 = [
     (6, 'La melancolía como desacoplamiento temporal entre organismo y entorno, con una «terapia resincronizadora» esbozada '
@@ -1385,7 +1407,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Quince láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica y la vivencia.',
+                  'Diecinueve láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la vivencia y la clínica clásica de la manía y la depresión bipolar.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
@@ -1406,7 +1428,8 @@ def chap1synth(n, part):
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
-                                      (10, 'Espectro: epidemiología y carga depresiva', 'E · I')])],
+                                      (10, 'Espectro: epidemiología y carga depresiva', 'E · I'),
+                                      ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')])],
@@ -1434,6 +1457,8 @@ EST2 = [
         'difirió (P162, 2023).'),
     (4, 'La BSDS suma diecinueve frases y una casilla global; con 13 puntos o más, la probabilidad de bipolaridad es moderada o '
         'alta (P21, 2005).'),
+    (4, 'En las encuestas transnacionales con entrevistadores legos, la prevalencia vital del bipolar I fue del 0,3 % en Taiwán al '
+        '1,7 % en Estados Unidos, y el riesgo de intento de suicidio se multiplicó entre 5,5 y 25,7 veces (Weissman 1996, según L13).'),
 ]
 PROP2 = [
     (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV ilustrados por casos prototípicos '
@@ -1457,7 +1482,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Seis láminas sobre las propuestas del espectro, sus prevalencias, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Siete láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
