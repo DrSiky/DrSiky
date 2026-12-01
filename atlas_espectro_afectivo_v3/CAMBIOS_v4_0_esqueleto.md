@@ -166,3 +166,49 @@ Pendiente tras el lote 8:
 - Fountoulakis (L14): guías (cap. 18), CIE-10 frente a DSM-5 (tabla 11.3), creatividad (cap. 20) y escalas (tablas 14.1–14.2).
 - Capítulo 14 (monografías): sigue con la asenapina como único fármaco.
 - Revisión de las portadas por el autor.
+
+## Lote 9 · Goodwin y Jamison (L13, 2007): infancia, personalidad, creatividad, estacionalidad, neuroimagen, psicoterapia y cronoterapia (1 dic. 2026)
+
+Trece láminas nativas nuevas (`pages54.py`), todas con la tabla y la página del libro en la cabecera. Las páginas son las de esta compilación.
+
+Capítulo 2:
+- **p. 33 · Creatividad: escritores y artistas.** Tabla 12–3 (Ludwig 1992, pág. 389) por grupo creativo y tabla 12–4 (Andreasen 1987, pág. 391), con las series biográficas (Jamison 1989 y 1993; Czeizel 2001).
+- **p. 34 · Creatividad: familiares y adoptados.** Tabla 12–5 (pág. 395) y tabla 12–6 (McNeil 1971, pág. 396). Nuevo grupo «Creatividad» en la portada.
+
+Capítulo 6:
+- **p. 105 · Patrón estacional.** Tabla 16–2 (Rosenthal 1984 frente a DSM-IV, pág. 683) y franjas aproximadas del esquema anual de Zis y Goodwin (1979, pág. 681).
+
+Capítulo 8:
+- **p. 142 · Trastornos de la personalidad en el bipolar I.** Tabla 10–1 (pág. 335): doce filas de once estudios (1990–2003), del 22 al 62 %, frente a la banda poblacional del 10–23 %.
+- **p. 144 · Apoyo social y emoción expresada.** Tabla 10–2 (págs. 342–343), once estudios de 1985 a 2004, con el polo afectado.
+
+Capítulo 9:
+- **p. 149 · Manía en la infancia.** Tabla 6–1 (Geller 2002, pág. 189) y tasas de paso de la depresión infantil al trastorno bipolar (pág. 191).
+- **p. 150 · Comorbilidad pediátrica.** Tablas 6–2, 6–3 y 6–4 (págs. 192, 202 y 203) como rejilla de siete muestras.
+- **p. 151 · Fármacos en la manía pediátrica, 2007.** Tabla 23–2 (pág. 918) y tabla 23–4 (pág. 922).
+
+Capítulo 10:
+- **p. 163 · Ventrículos y surcos.** Tabla 15–2 (Elkis 1995, pág. 615) y McDonald (2004) (págs. 614–616).
+
+Capítulo 11:
+- **pp. 172–173 · Psicoterapias (1) y (2).** Tablas 22–1 a 22–4 (págs. 890–897): 23 ensayos con casillas de recaída y adherencia asignadas por el atlas a partir del texto de la tabla, y un recuento por modalidad.
+- **p. 174 · Cronoterapia.** Tabla 16–1 (Wirz-Justice 2005, pág. 674) como diagrama ordinal de latencia y duración, con las cifras de la ISAD (2004), Wu y Bunney (1990), Wiegand y Colombo (1999).
+
+Capítulo 13:
+- **p. 216 · Litio, productividad y creatividad.** Tabla 12–9 (Marshall 1970; Schou 1979; pág. 405) y otros estudios de las págs. 403–404.
+
+Discrepancias de fuente señaladas en las láminas:
+- Geller (1998), tabla 23–4: el texto da 21 pacientes que completaron el estudio, pero los brazos suman 22 (10 + 12), y 1 de 12 es un 8,3 %, no el 9,3 % impreso.
+- McNeil/Andreasen, tabla 12–5: la tabla imprime n = 121 para los hermanos de los controles, la misma cifra que para todos sus familiares.
+- TDAH en la manía pediátrica: el texto da un 98 % para la muestra de Geller (2000) y la tabla un 87 % para Tillman (2003), de 93 niños; el libro no aclara si las muestras se solapan.
+
+Otros cambios:
+- Portadas: cap. 2, nueve láminas (grupo «Creatividad»); cap. 6, treinta; cap. 8, diecinueve; cap. 9, nueve; cap. 10, diez; cap. 11, quince (subtítulo ampliado a psicoterapia y cronoterapia); cap. 13, quince.
+- Síntesis: un elemento nuevo en EST9, EST10 y EST11. Los redactados para EST2, EST6, EST8 y EST13 se retiraron porque desbordaban la columna.
+- Corrección interna: la referencia cruzada a los ritmos sociales apuntaba a la p. 40 (mapa de modelos); ahora apunta a la lámina de ritmos (p. 44).
+- Resultado: **552 páginas**; contenido pp. 3–257, método p. 258, catálogo pp. 329–331, anexo pp. 332–552. Capítulos: 1 (4–24), 2 (25–35), 3 (36–47), 4 (48–65), 5 (66–83), 6 (84–117), 7 (118–124), 8 (125–145), 9 (146–156), 10 (157–168), 11 (169–185), 12 (186–204), 13 (205–221), 14 (222–225), 15 (226–236), 16 (237–249), Ap. (250–257).
+
+Pendiente tras el lote 9:
+- Goodwin y Jamison: neuropsicología (cap. 9), neurobiología (cap. 14), hijos de alto riesgo (tabla 6–5) y escalas.
+- Fountoulakis (L14): guías (cap. 18), CIE-10 frente a DSM-5 (tabla 11.3), creatividad (cap. 20) y escalas (tablas 14.1–14.2).
+- Capítulo 14 (monografías): sigue con la asenapina como único fármaco.

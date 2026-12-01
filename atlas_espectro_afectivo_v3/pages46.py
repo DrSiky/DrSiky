@@ -274,7 +274,8 @@ MAP6 = [
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
-                                ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I')]),
+                                ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
+                                ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G')]),
      ('Recaída y viraje', OCHRE, [(74, 'Riesgo de un nuevo episodio tras el índice', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
                                   (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
@@ -310,7 +311,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Veintinueve láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Treinta láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -573,10 +574,12 @@ MAP8 = [
      ('Sustancias', GREEN, [(95, 'Sustancias emergentes, chemsex y episodios afectivos', 'E · F · I'),
                             (96, 'Patología dual: psicosis, ánimo y consumo', 'F · E · I'),
                             (97, 'Rasgos límite y trayectorias de consumo', 'E · I')]),
-     ('Contexto', TEAL, [(98, 'Estrés de minorías: personas LGTB', 'E · H · I')]),
+     ('Contexto', TEAL, [(98, 'Estrés de minorías: personas LGTB', 'E · H · I'),
+                         ('socialpred', 'Apoyo social y emoción expresada', 'E · I')]),
      ('Comorbilidad', RED, [('comorbid', 'Alcohol y ansiedad, con su fecha', 'E · I'),
                             ('psycom', 'Comorbilidad psiquiátrica agrupada, 2014', 'E · I'),
-                            ('medcom', 'Comorbilidad médica agrupada, 2014', 'E · I')])],
+                            ('medcom', 'Comorbilidad médica agrupada, 2014', 'E · I'),
+                            ('persdis', 'Trastornos de la personalidad en el bipolar I', 'E · I')])],
 ]
 
 IDEAS8 = [
@@ -633,7 +636,7 @@ OPEN8 = [
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Diecisiete láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
+                  'Diecinueve láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
@@ -656,6 +659,9 @@ for _f in (chap5cover, chap5synth, chap7cover, chap7synth, chap8cover, chap8synt
 MAP9 = [
     [('Edad', BLUE, [(99, 'Infancia y adolescencia', 'E · I'),
                      (100, 'Curso 15: inicio en la adolescencia', 'G · E · I'),
+                     ('kidmania', 'Manía infantil: síntomas y paso desde la depresión', 'E · I'),
+                     ('kidcomorb', 'Comorbilidad en siete muestras pediátricas', 'E · I'),
+                     ('kidtx', 'Fármacos en la manía pediátrica, 2007', 'F · E'),
                      (101, 'Edad avanzada: manía en mayores de 60 años', 'E · I'),
                      (102, 'Curso 16: manía de inicio tardío con litio', 'G · E · I')])],
     [('Embarazo y cuerpo', PURPLE, [(103, 'Embarazo y lactancia: litio y antipsicóticos', 'E'),
@@ -687,6 +693,7 @@ EST9 = [
         'neonatal (aOR 1,62), en seis cohortes con 727 expuestos (P95, 2018).'),
     (2, 'Un tercio de las personas con trastorno mental grave (32,6 %) cumple criterios de síndrome metabólico, sin diferencias '
         'entre esquizofrenia y trastorno bipolar (P97, 2015; 198 estudios).'),
+    (4, 'En siete muestras clínicas de manía pediátrica (1997–2003), el TDAH comórbido fue del 21 al 93 % y el trastorno negativista desafiante, del 38 al 100 % (L13, 2007).'),
 ]
 PROP9 = [
     (4, 'Sopesar el riesgo de malformaciones del litio frente a su eficacia para prevenir la recaída, que es alta en el posparto '
@@ -706,7 +713,7 @@ OPEN9 = [
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Seis láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Nueve láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
@@ -728,7 +735,8 @@ MAP10 = [
                          ('twins', 'Gemelos y adopción: la heredabilidad clásica', 'E · I'),
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
-    [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
+    [('Neurobiología y marcadores', PURPLE, [('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
+                                             (108, 'Genética compartida y neuroimagen', 'E · H'),
                                              (111, 'Autorregistro diario y neuroimagen', 'E · H · I'),
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I')]),
@@ -761,6 +769,7 @@ EST10 = [
         'participantes).'),
     (4, 'En los estudios de gemelos con trastorno bipolar, la concordancia media fue del 79 % en monocigóticos y del 17 % en '
         'dicigóticos, con una heredabilidad de 0,74 (L13, 2007, tabla 13–3).'),
+    (2, 'En el metaanálisis de Elkis (1995), los trastornos del ánimo tuvieron más dilatación ventricular (efecto 0,437) y más prominencia de surcos (0,421) que los controles, menos que en la esquizofrenia (L13, 2007).'),
 ]
 PROP10 = [
     (4, 'Un locus del cromosoma 21 asociado a la respuesta al litio en 2.563 pacientes; en la validación prospectiva con 73 pacientes, '
@@ -785,7 +794,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Nueve láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Diez láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
@@ -804,6 +813,9 @@ def chap10synth(n, part):
 MAP11 = [
     [('Leer la evidencia', BLUE, [(113, 'Moduladores y tratamiento: capa separada', 'I'),
                                   (114, 'Intervenciones psicosociales: línea y evidencia', 'F · E · I'),
+                                  ('psytrials1', 'Ensayos de psicoeducación y TCC', 'E · I'),
+                                  ('psytrials2', 'Ensayos de IPSRT y terapia familiar', 'E · I'),
+                                  ('chrono', 'Cronoterapia: sueño, fase y luz', 'E · F'),
                                   (115, 'Cómo leer la evidencia farmacológica', 'I · E · G'),
                                   (116, 'Cuando los ensayos discrepan', 'F · I'),
                                   (117, 'Qué es un estabilizador: Ghaemi, 2001–2022', 'E · I')])],
@@ -839,6 +851,7 @@ EST11 = [
     (1, 'NICE (2014) y la BAP (2016) coinciden en el litio como primera línea a largo plazo (P300, 2016).'),
     (1, 'La RANZCP sitúa el litio en primera posición y deja la olanzapina fuera de las elecciones por su riesgo metabólico, pese '
         'a su eficacia (P136, 2020).'),
+    (3, 'En los ensayos controlados reunidos hasta 2006, la psicoeducación de grupo (Colom 2003), la TCC individual (Lam 2003) y la terapia focalizada en la familia (Miklowitz 2003) redujeron las recaídas; el ensayo más grande de TCC (Scott 2006, 253 pacientes) fue negativo (L13, 2007).'),
 ]
 PROP11 = [
     (6, 'Estabilizador es lo que previene episodios: litio, valproato, carbamazepina y lamotrigina, no los antipsicóticos por su '
@@ -862,7 +875,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Doce láminas sobre cómo se lee un ensayo, una ficha técnica y una guía antes de llegar a los fármacos.',
+                  'Quince láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -978,7 +991,8 @@ MAP13 = [
                                          (139, 'Interacciones que cambian la exposición', 'E · I · G')]),
      ('Vigilar', OCHRE, [(140, 'Monitorización: qué se controla y cuándo', 'F · I'),
                          (141, 'Seguridad: alertas por fármaco y carga motora', 'E · I'),
-                         ('adherence', 'Adherencia al litio: cifras y motivos', 'E · I')])],
+                         ('adherence', 'Adherencia al litio: cifras y motivos', 'E · I'),
+                         ('lithcreat', 'Litio, productividad y creatividad', 'E · I')])],
     [('Seguridad y elección', GREEN, [(142, 'Seguridad, tolerabilidad y viraje por fármaco', 'F · I'),
                                       (143, 'Antipsicóticos en depresión bipolar: NNT y juicio de experto', 'E · H'),
                                       (144, 'Carga metabólica y endocrina comparada', 'E · F · I'),
@@ -1035,7 +1049,7 @@ OPEN13 = [
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Catorce láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
+                  'Quince láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',
@@ -1432,7 +1446,9 @@ MAP2 = [
                                       ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
-                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')])],
+                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')]),
+     ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
+                           ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H')])],
 ]
 
 IDEAS2 = [
@@ -1482,7 +1498,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Siete láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Nueve láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
