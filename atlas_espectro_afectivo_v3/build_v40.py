@@ -28,6 +28,7 @@ import reorder_v311 as R
 import pages45 as P45
 import pages47 as P41   # v3.16: pages45 + dos láminas del cap. 4 de Goodwin y Jamison
 import pages46 as P46
+import pages48 as P48   # láminas nativas de la v4.0 (solo existen en esta serie)
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -109,6 +110,16 @@ for _num, _ttl, _lst in CH:
     CH16.append((_num, _ttl, _l))
 assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW47)
 CH151, CH = CH, CH16
+# --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
+_byc = {c[0]: c for c in CH}
+for _ch, _anchor, _fn in P48.PLACE:
+    _lst = _byc[_ch][2]
+    if isinstance(_anchor, int):
+        _a = M151[_anchor]
+        _i = _lst.index(_a)
+    else:
+        _i = next(k for k, f in enumerate(_lst) if getattr(f, '__name__', None) == _anchor)
+    _lst.insert(_i + 1, _fn)
 ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
 assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
 _old = SEQ
@@ -122,7 +133,10 @@ for k, p in enumerate(ORDER40):
         SEQ.append(('new', p, e[1] if e[0] == 'old' else e[2]))
 _POSF = {p: k + 1 for k, p in enumerate(ORDER40) if isinstance(p, int)}
 PG151 = {p151: _POSF[m] for p151, m in M151.items()}
-P46.PG = lambda p: PG151[p]
+POS48 = {p.__name__: k + 1 for k, p in enumerate(ORDER40) if not isinstance(p, int)}
+P46.PG = lambda p: POS48[p] if isinstance(p, str) else PG151[p]
+P48.PG = P46.PG
+P48.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}

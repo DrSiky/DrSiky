@@ -180,6 +180,8 @@ chap4synth.nofix = True
 
 # ================================================================== utilidades comunes (capítulos con muchas láminas)
 def _num(old):
+    if isinstance(old, str):
+        return '%d' % PG(old)
     if isinstance(old, tuple):
         return '%d–%d' % (PG(old[0]), PG(old[1]))
     return '%d' % PG(old)
@@ -1435,9 +1437,14 @@ def chap2synth(n, part):
 MAP3 = [
     [('Dimensiones, mecanismos y curso', TEAL, [(13, 'Modelos jerárquicos: HiTOP y el factor p', 'E · H · G'),
                                                 (14, 'RDoC y estadificación clínica', 'E · H · G'),
-                                                (15, 'El modelo ACE: actividad, cognición y emoción', 'H · E · I')])],
-    [('Situar los modelos', NAVY, [(16, 'Mapa de los modelos y lugar del atlas', 'I · G'),
+                                                (15, 'El modelo ACE: actividad, cognición y emoción', 'H · E · I')]),
+     ('Situar los modelos', NAVY, [(16, 'Mapa de los modelos y lugar del atlas', 'I · G'),
                                    (17, 'Modelos del eje maníaco-depresivo: una, dos o un sistema', 'H · I · G')])],
+    [('Hipótesis con pruebas parciales', OCHRE, [('kindling', 'Kindling y sensibilización: cuatro predicciones', 'E · H · I'),
+                                                ('primacy', 'Primacía de la manía (Koukopoulos)', 'H · E · I'),
+                                                ('rhythms', 'Ritmos sociales y circadianos', 'E · H · I'),
+                                                ('reward', 'Activación conductual y recompensa', 'E · H · I'),
+                                                ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E')])],
 ]
 
 IDEAS3 = [
@@ -1460,6 +1467,9 @@ EST3 = [
     (6, 'El NIMH inició RDoC en 2009 y lo presenta como marco para la investigación, no como sistema diagnóstico clínico '
         '(P81, 2013).'),
     (6, 'Weygandt describió en la clínica de Kraepelin estados mixtos de ánimo, conducta y pensamiento (P74, 2002).'),
+    (4, 'En el registro danés, el riesgo de recurrencia aumentó un 15 % por episodio en unipolares y un 9 % en bipolares (Kessing y Andersen 1999, según L13).'),
+    (3, 'En un ensayo aleatorizado de 175 pacientes agudos con dos años de seguimiento, la terapia interpersonal y de ritmos sociales no acortó el tiempo hasta la recaída frente a otras estrategias, '
+        'pero los tratados con ella en la fase aguda pasaron más tiempo sin episodio (Frank 2005, según L13).'),
 ]
 PROP3 = [
     (6, 'HiTOP agrupa los síntomas que covarían en componentes, síndromes y espectros, descritos de forma dimensional '
@@ -1469,6 +1479,8 @@ PROP3 = [
     (6, 'ACE describe cada trastorno del ánimo como combinación de actividad, cognición y emoción, que cambian por separado hacia la '
         'excitación o la inhibición (P75, 2018; P76, 2019).'),
     (6, 'El DSM-III no fue neokraepeliniano: al separar bipolar y unipolar por la polaridad siguió a Leonhard (P262; P263, 2013).'),
+    (6, 'El kindling propone que cada episodio sensibiliza al siguiente; de sus cuatro predicciones, el libro de 2007 da dos por apoyadas y dos por parciales (Post 1986 y 1990, según L13).'),
+    (6, 'Para Koukopoulos, la manía es primaria y la depresión su consecuencia; es una hipótesis contrastable sin prueba directa (Koukopoulos 2006, según L13).'),
 ]
 OPEN3 = [
     (6, 'Dos enfermedades o un espectro. La primera posición es un artículo teórico sin datos (P240, 1999); la segunda, un ensayo de '
@@ -1477,15 +1489,16 @@ OPEN3 = [
         '(P239, 2025).'),
     (6, 'Qué cuenta como categoría. Categoría frente a continuo es una de seis dimensiones conceptuales para clasificar '
         '(P242, 2007).'),
+    (6, 'Si el temperamento de aproximación a la recompensa predice la manía. Un estudio de 39 pacientes a seis meses apoyó la tendencia al logro y no la extraversión (Lozano y Johnson 2001, según L13).'),
 ]
 
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Cinco láminas sobre HiTOP, RDoC, la estadificación, el modelo ACE y las teorías del eje maníaco-depresivo.',
+                  'Diez láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y cuatro hipótesis con pruebas parciales.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
-                  'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 17)
+                  'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')
 
 
 def chap3synth(n, part):
@@ -1493,7 +1506,7 @@ def chap3synth(n, part):
                       'Lo establecido es poco y está fechado; lo propuesto, los marcos de cada modelo; lo abierto, qué une la manía y la depresión.',
                       EST3, PROP3, OPEN3,
                       ['Ningún modelo prevalece: los criterios formales (N1, N3) siguen siendo el lenguaje común. Entre las propuestas, '
-                       'solo el factor p descansa en una cohorte longitudinal (P80); HiTOP, RDoC, la estadificación y ACE son marcos, y '
+                       'solo el factor p (P80) y, parcialmente, el kindling (registros y cohortes recogidos en L13) descansan en datos longitudinales; HiTOP, RDoC, la estadificación y ACE son marcos, y '
                        'el mapa de modelos es una lectura editorial.'])
 
 

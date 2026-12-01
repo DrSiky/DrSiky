@@ -59,3 +59,19 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_0_esque
 
 ## Actualización del 1-dic-2026 (v3.16 integrada, ocho láminas de L13)
 El esqueleto se reconstruye sobre la v3.16 e incorpora ocho láminas de Goodwin y Jamison (L13): edad de inicio (p. 80) y resultado a largo plazo (p. 93) en el capítulo 6; comorbilidad (p. 114) en el capítulo 8; manía aguda frente a placebo (p. 153), depresión bipolar frente a placebo y litio (p. 155) y profilaxis (p. 160) en el capítulo 12; suicidio bipolar (p. 200) y genética del suicidio (p. 201) en el capítulo 16. 509 páginas (500 + 8 láminas + 1 pliego de bibliografía): contenido pp. 3–214, método p. 215, catálogo pp. 286–288, anexo pp. 289–509. `build_v40.py` importa `pages47` y convierte su tabla de capítulos (escrita con la numeración de la v3.15.1) a la secuencia actual; las remisiones de `pages46` siguen en numeración v3.15.1 y se resuelven con `PG151`. Desde esta versión, las series 3.15.x/3.16 y 4.0 se construyen en la misma rama con los mismos módulos, de modo que una lámina nueva entra en las dos.
+
+## Lote 3 (1-dic-2026): solo serie 4.0; capítulo 3 con cuatro hipótesis y una matriz
+
+Por decisión del usuario, la serie 3.x queda detenida en la v3.16 (475 pp.) y el trabajo sigue solo en la v4.0. Se añaden cinco láminas nativas de la v4.0 en el capítulo 3, módulo `pages48.py` (funciones marcadas `nofix`, que no pasan por la reasignación «p. N» de la v3.11), todas con fuente primaria L13 (Goodwin y Jamison, 2.ª ed., 2007) y con cada afirmación fechada y paginada ("pág. N"):
+
+- **Kindling y sensibilización** (pp. 34; L13 págs. 128–131): cuatro predicciones de Post con sus pruebas (Angst y Selloro 2000, Cusin 2000, Kessing 2004, Kessing y Andersen 1999, Kendler y Karkowski-Shuman 1997, Baldessarini 1999, Gitlin 1995) y la falacia de Slater. Estado: Parcial.
+- **Primacía de la manía** (p. 35; L13 pág. 15): hipótesis de Koukopoulos (2006) y datos que el libro cita junto a ella. Estado: Sin probar.
+- **Ritmos sociales y circadianos** (p. 36; L13 págs. 671–672, 693, 901–902): IPSRT, Frank 1999/2000 y 2005. Estado: Parcial.
+- **Activación conductual y recompensa** (p. 37; L13 págs. 331–333). Estado: Parcial.
+- **Matriz de modelos** (p. 38): nueve modelos con tipo, pruebas, implicación terapéutica en la fuente y estado.
+
+Los estados (Apoyada, Parcial, Sin probar, No apoyada, Sin diferencias, Marco, Propuesta) los asigna el atlas a partir de lo que cada fuente dice y se declaran con la pastilla I.
+
+La portada del capítulo 3 (p. 28) pasa de cinco a diez láminas y su mapa gana el grupo «Hipótesis con pruebas parciales»; la síntesis (p. 39) incorpora dos hallazgos (registro danés, ensayo IPSRT), tres propuestas y una cuestión abierta. Las remisiones a páginas de `pages48` se resuelven por nombre (`POS`) y por `PG151`.
+
+Resultado: **514 páginas**; contenido pp. 3–219, método p. 220, catálogo pp. 291–293, anexo pp. 294–514. Capítulos: 1 (4–20), 2 (21–27), 3 (28–39), 4 (40–54), 5 (55–70), 6 (71–100), 7 (101–105), 8 (106–122), 9 (123–130), 10 (131–140), 11 (141–154), 12 (155–168), 13 (169–183), 14 (184–187), 15 (188–198), 16 (199–211), Ap. (212–219). Las páginas citadas en el lote anterior (edad de inicio, resultado a largo plazo, etc.) se han desplazado cinco páginas desde el capítulo 3 en adelante.
