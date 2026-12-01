@@ -412,3 +412,26 @@ Otros cambios:
 - Resultado: **602 páginas**; contenido pp. 3–286, método p. 287, catálogo pp. 379–381, anexo pp. 382–602. Capítulo 14: pp. 228–254.
 
 Pendiente tras el lote 17: ISRS por separado, bupropión, clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 18 · Los ISRS por separado (cap. 14; pages63.py, refs63.py)
+
+Tres láminas tras el brexpiprazol, con el patrón de las monografías anteriores:
+- **ISRS I · evidencia** (p. 253): un carril 1980–2026 con catorce eventos, cada uno encabezado por el fármaco: Cohn 1989 (vía L13), Peet 1994, Amsterdam 1998 y 2010, Nemeroff 2001, Vieta 2002, olanzapina-fluoxetina 2003, Post 2006, Parker 2006, Schaffer 2006, STEP-BD 2007, EMBOLDEN II 2010, Viktorin 2014 y McGirr 2016.
+- **ISRS II · autorizaciones y discurso** (p. 254): primeras aprobaciones de la FDA y de la AEMPS de los seis ISRS y de la combinación olanzapina-fluoxetina (FDA 2003; sin registro en CIMA); discurso de Gijsman 2004, Goodwin y Jamison 2007, Tondo 2010, Sidor 2011, ISBD 2013, NICE 2014, Fountoulakis 2015 y CANMAT/ISBD 2018.
+- **ISRS III · fichas y viraje** (p. 255): las seis fichas frente a frente (tasa de manía o hipomanía de la FDA y frecuencia de la AEMPS), un gráfico de viraje por brazo en cinco ensayos aleatorizados y tres lecturas.
+
+Referencias nuevas: P410–P418 (PubMed, 1-dic-2026), N34–N39 (fichas FDA de fluoxetina, paroxetina, sertralina, citalopram, escitalopram y fluvoxamina en DailyMed), N40 (olanzapina-fluoxetina, DailyMed) y N41 (las seis fichas españolas de CIMA).
+
+Discrepancias y hallazgos señalados en las láminas:
+- Las tasas de manía de las fichas FDA proceden de ensayos en la depresión unipolar y otros trastornos, con el TB excluido: fluoxetina 0,1 % (igual que el placebo), paroxetina ~1 % (placebo 0,3 %), sertralina 0,4 %, citalopram 0,1 %, escitalopram 1/715, fluvoxamina ~1 % (4 % en un ensayo pediátrico de TOC).
+- Las seis fichas de la FDA piden cribar el TB antes de empezar; ninguna ficha española usa la palabra «bipolar» (la del citalopram habla de «enfermedad maníaco-depresiva»).
+- El informe ISBD (2013) atribuye las cifras de viraje de 9 % (sertralina), 10 % (bupropión) y 29 % (venlafaxina) a un ensayo de 12 meses; Fountoulakis (L14, p. 549) y Post 2006 las sitúan en la fase aguda de 10 semanas.
+- El informe ISBD cuenta 197 pacientes con placebo en STEP-BD; el artículo, 187.
+- Goodwin y Jamison (tabla 19-8A, p. 775) llaman abierto al ensayo de Vieta 2002; el artículo lo describe como simple ciego.
+- En L14, la tabla 16.4 da a la fluoxetina en monoterapia la nota A, mientras el texto (p. 540) llama no concluyentes los datos de fluoxetina y escitalopram.
+
+Otros cambios:
+- Portada del cap. 14: veintiocho láminas, con el grupo «ISRS» en una línea.
+- Resultado: **608 páginas**; contenido pp. 3–289, método p. 290, catálogo pp. 385–387, anexo pp. 388–608. Capítulo 14: pp. 228–257.
+
+Pendiente tras el lote 18: bupropión, clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.

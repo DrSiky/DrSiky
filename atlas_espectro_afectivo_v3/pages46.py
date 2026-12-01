@@ -1090,7 +1090,9 @@ MAP14 = [
      ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'Evidencia de la esquizofrenia resistente a los registros; autorizaciones '
                            'y guías; ficha y receptorama', 'E · F · G · I')]),
      ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'Evidencia de la depresión mayor a la manía negativa; autorizaciones '
-                              'y discurso; ficha y receptorama', 'E · F · I')])],
+                              'y discurso; ficha y receptorama', 'E · F · I')]),
+     ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado: evidencia, autorizaciones y discurso; fichas y '
+                       'viraje por brazo', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1140,7 +1142,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Veinticinco láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina y brexpiprazol (tres) y orígenes.',
+                  'Veintiocho láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol e ISRS (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
