@@ -12,4 +12,8 @@ REFS49 = [
      'Berlin y Heidelberg: Springer-Verlag; 2015 (cap. 16, «Biological Therapies», tablas 16.1–16.9, págs. 470–478; búsqueda hasta agosto de 2014). '
      'Libro, sin registro en PubMed.',
      'ISBN 978-3-642-37215-5', ''),
+    ('P328', 'The pharmacodynamic properties of lurasidone and their role in its antidepressant efficacy in bipolar disorder.',
+     'Konstantinos N Fountoulakis, Maria Gazouli, John Kelsoe, Hagop Akiskal.',
+     'Eur Neuropsychopharmacol. 2015;25(3):335-42.',
+     '10.1016/j.euroneuro.2014.11.010', '25596883'),
 ]

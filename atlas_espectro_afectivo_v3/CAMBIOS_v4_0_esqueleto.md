@@ -88,3 +88,12 @@ Cuatro láminas nativas de la v4.0 (módulo `pages49.py`) transcriben celda a ce
 Otros cambios: las portadas de los caps. 4 y 12 incluyen las láminas nuevas (el mapa del cap. 12 incorpora también las tres láminas de Goodwin y Jamison, que antes no figuraban); las síntesis de los caps. 4 y 12 añaden la graduación de 2014 y el riesgo de viraje; `build_v40.py` admite como ancla de `PLACE` una lámina de `pages47` por su nombre y resuelve esas láminas por nombre en los mapas; corregida la tilde de «Manía aguda» en el título de la lámina de Goodwin y Jamison; la nota de verificación de la bibliografía pasa a L01–L14.
 
 Resultado: **518 páginas**; contenido pp. 3–223, método p. 224, catálogo pp. 295–297, anexo pp. 298–518. Capítulos: 1 (4–20), 2 (21–27), 3 (28–39), 4 (40–55), 5 (56–71), 6 (72–101), 7 (102–106), 8 (107–123), 9 (124–131), 10 (132–141), 11 (142–155), 12 (156–172), 13 (173–187), 14 (188–191), 15 (192–202), 16 (203–215), Ap. (216–223).
+
+## Lote 5 · modelo de dianas antidepresivas de Fountoulakis (520 pp.)
+
+- Nuevo módulo `pages50.py`, con dos láminas en el capítulo 12, tras los grados de la depresión bipolar:
+  - **p. 164 · Depresión bipolar: el modelo de círculos de Fountoulakis.** Redibuja la fig. 1 de P328 (2015) sobre las medidas del original: tres círculos (niveles), tres óvalos (puentes ACh/DA, NA/ACh y NA/5-HT) y el eje antimaníaco/antidepresivo. La ficha recoge el tipo (H inductiva), el método (P322, 2012), los tres niveles, los tratamientos de partida, el estado y la implicación.
+  - **p. 165 · Perfil de receptores de los tratamientos con y sin eficacia.** Transcribe la tabla 1 de P328: 28 dianas por 10 tratamientos, con los porcentajes y la diferencia. Señala dos discrepancias de la fuente: el orden por diferencia (α1, D1 y H1 primero) frente a la relectura de 2015, que pone en el centro la recaptación de NA y el 5-HT1A; y el bloqueo muscarínico de la lurasidona, que figura en la tabla pero que el texto llama despreciable. Anota que el 5-HT7 queda fuera del modelo.
+- Bibliografía: se añade P328 (Eur Neuropsychopharmacol 2015;25:335-42; PMID 25596883).
+- Capítulo 12: la portada pasa a diecisiete láminas, con el grupo «Mecanismo antidepresivo», y la síntesis suma el modelo a la columna de propuestas (N2, hipótesis derivada de una revisión sistemática).
+- Capítulos: 12 (156–174), 13 (175–189)… Ap. (218–225); 520 pp.

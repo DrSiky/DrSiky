@@ -864,7 +864,9 @@ MAP12 = [
                               (132, 'Brújula preventiva: manía frente a depresión', 'E · G · I'),
                               (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I'),
                               ('maintain', 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia', 'E · G'),
-                              ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis, 2014', 'E · I')])],
+                              ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis, 2014', 'E · I')]),
+     ('Mecanismo antidepresivo', PURPLE, [('fkcircles', 'Depresión bipolar: el modelo de círculos de Fountoulakis', 'H · E'),
+                                          ('fkreceptors', 'Perfil de receptores con y sin eficacia', 'E · I')])],
 ]
 
 IDEAS12 = [
@@ -900,6 +902,8 @@ PROP12 = [
         'risperidona a 0,40 con lamotrigina; el litio queda en 1,39 y la quetiapina en 1,14 (P89, 2012).'),
     (2, 'Valproato y oxcarbazepina quedan fuera del índice porque sus ensayos de mantenimiento fracasaron y no permiten un cálculo '
         'fiable (P89, 2012).'),
+    (2, 'Modelo de dianas (hipótesis mecanicista derivada de una revisión sistemática): recaptación de noradrenalina y agonismo 5-HT1A en el '
+        'centro, y bloqueos 5-HT2A, muscarínico, D2/D3, α1 y D1 alrededor; la recaptación de serotonina no distingue a los eficaces (P322, 2012; P328, 2015).'),
 ]
 OPEN12 = [
     (4, 'Validez del índice. En 653 pacientes italianos, el índice medio de lo prescrito no difirió según la polaridad '
@@ -915,7 +919,7 @@ OPEN12 = [
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Quince láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014.',
+                  'Diecisiete láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)

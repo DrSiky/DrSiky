@@ -30,6 +30,7 @@ import pages47 as P41   # v3.16: pages45 + dos láminas del cap. 4 de Goodwin y 
 import pages46 as P46
 import pages48 as P48   # láminas nativas de la v4.0 (solo existen en esta serie)
 import pages49 as P49   # mapa de evidencia por fase (Fountoulakis 2015)
+import pages50 as P50   # modelo de círculos y perfil de receptores (Fountoulakis 2012, 2015)
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -114,7 +115,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -144,6 +145,8 @@ P48.PG = P46.PG
 P48.POS = POS48
 P49.PG = P46.PG
 P49.POS = POS48
+P50.PG = P46.PG
+P50.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
