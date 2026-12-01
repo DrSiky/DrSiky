@@ -97,3 +97,20 @@ Resultado: **518 páginas**; contenido pp. 3–223, método p. 224, catálogo pp
 - Bibliografía: se añade P328 (Eur Neuropsychopharmacol 2015;25:335-42; PMID 25596883).
 - Capítulo 12: la portada pasa a diecisiete láminas, con el grupo «Mecanismo antidepresivo», y la síntesis suma el modelo a la columna de propuestas (N2, hipótesis derivada de una revisión sistemática).
 - Capítulos: 12 (156–174), 13 (175–189)… Ap. (218–225); 520 pp.
+
+## Lote 6 · el libro de Fountoulakis (2015) en los capítulos 2, 6 y 8 (526 pp.)
+
+Se repasó el libro capítulo a capítulo frente al atlas. Sus 20 capítulos ya tenían reflejo en el atlas salvo cuatro huecos con datos tabulados: la ciclación rápida, la cognición por fase, la relación entre temperamento y forma clínica, y las tasas agrupadas de comorbilidad. Nuevo módulo `pages51.py`, con seis láminas (fuente única L14, con páginas impresas):
+
+- **p. 27 · Temperamento y rasgo clínico** (cap. 2). Matriz de la tabla 5.3 (pág. 172): 20 rasgos por 6 temperamentos. Recoge los datos opuestos sobre la hipertimia en familiares.
+- **p. 93 · Ciclación rápida: prevalencia, curso, sexo y tiroides** (cap. 6). Tabla 3.2 (pág. 93): 18,1 % actual (8.230 pacientes) y 31,5 % de por vida (934). Curso según Koukopoulos, 72 % de mujeres, y una relación con el tiroides que no confirma el metaanálisis (págs. 87–94).
+- **p. 100 · Cognición por dominio y fase** (cap. 6). Tabla 4.2 (pág. 115): 17 dominios por 5 columnas, coloreados por el punto medio del intervalo de d, más la comparación con la esquizofrenia y con la psicosis (págs. 126–128).
+- **p. 101 · Cognición y tratamiento** (cap. 6). Efecto del litio (d global 0,30; psicomotor 0,62), antipsicóticos, topiramato, benzodiacepinas, y el déficit que ya existe sin fármacos (págs. 123–125).
+- **p. 125 · Comorbilidad psiquiátrica agrupada** (cap. 8). Tasas actuales y de por vida de 7 trastornos de ansiedad, más el TDAH y los trastornos de la conducta alimentaria (págs. 227–257). Señala la incoherencia entre el pánico (15,4 %) y «cualquier ansiedad» (13,9 %).
+- **p. 126 · Comorbilidad médica agrupada** (cap. 8). 22 afecciones con su relación con la población general (págs. 261–306).
+
+Otros cambios:
+- `build_v40.py`: las láminas nuevas de las versiones 3.x (pages41–44) se resuelven por nombre, como anclas y en `POS48`.
+- Portadas: cap. 2, seis láminas; cap. 6, veintinueve; cap. 8, diecisiete, con el grupo «Comorbilidad».
+- Síntesis: un elemento en PROP2, en EST6, en OPEN6, en EST8 y en OPEN8.
+- Capítulos: 1 (4–20), 2 (21–28), 6 (73–105), 8 (111–129), 12 (162–180)… Ap. (224–231); 526 pp.

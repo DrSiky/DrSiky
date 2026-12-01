@@ -31,6 +31,7 @@ import pages46 as P46
 import pages48 as P48   # láminas nativas de la v4.0 (solo existen en esta serie)
 import pages49 as P49   # mapa de evidencia por fase (Fountoulakis 2015)
 import pages50 as P50   # modelo de círculos y perfil de receptores (Fountoulakis 2012, 2015)
+import pages51 as P51   # lote 6: cognición, ciclación rápida, temperamento y comorbilidad (Fountoulakis 2015)
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -115,7 +116,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -123,7 +124,11 @@ for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE:
     elif _anchor in _NEWPG:          # lámina de pages47 (entero en la numeración v3.16)
         _i = _lst.index(_NEWPG[_anchor])
     else:
-        _i = next(k for k, f in enumerate(_lst) if getattr(f, '__name__', None) == _anchor)
+        _hit = [k for k, f in enumerate(_lst) if getattr(f, '__name__', None) == _anchor]
+        if not _hit:   # lámina nueva de una versión anterior (pages41–44): entero en la secuencia v3.16
+            _hit = [k for k, q in enumerate(_lst) if isinstance(q, int) and SEQ[q - 1][0] == 'new'
+                    and SEQ[q - 1][1].__name__ == _anchor]
+        _i = _hit[0]
     _lst.insert(_i + 1, _fn)
 ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
 assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
@@ -140,6 +145,9 @@ _POSF = {p: k + 1 for k, p in enumerate(ORDER40) if isinstance(p, int)}
 PG151 = {p151: _POSF[m] for p151, m in M151.items()}
 POS48 = {p.__name__: k + 1 for k, p in enumerate(ORDER40) if not isinstance(p, int)}
 POS48.update({nm: _POSF[pg] for nm, pg in _NEWPG.items()})   # láminas de pages47 por nombre
+for _p in ORDER40:   # láminas nuevas de versiones anteriores (pages41–44), también por nombre
+    if isinstance(_p, int) and _old[_p - 1][0] == 'new':
+        POS48.setdefault(_old[_p - 1][1].__name__, _POSF[_p])
 P46.PG = lambda p: POS48[p] if isinstance(p, str) else PG151[p]
 P48.PG = P46.PG
 P48.POS = POS48
@@ -147,6 +155,8 @@ P49.PG = P46.PG
 P49.POS = POS48
 P50.PG = P46.PG
 P50.POS = POS48
+P51.PG = P46.PG
+P51.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}

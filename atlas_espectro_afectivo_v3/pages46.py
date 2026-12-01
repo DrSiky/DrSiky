@@ -8,7 +8,7 @@ no pasan por fix_page (sus remisiones ya salen en la numeración final).
 from pages41 import panel, subtitle, para, chip, GREEN
 import layout31 as L
 from layout31 import new_page, text, rect_top, line_top, sw, wrap, note
-from layout31 import PURPLE, OCHRE, WHITE, NAVY, INK, GRAY, LINE, TEAL, BLUE
+from layout31 import PURPLE, OCHRE, WHITE, NAVY, INK, GRAY, LINE, TEAL, BLUE, RED
 
 PG = None
 
@@ -266,7 +266,8 @@ MAP6 = [
                                  (65, 'Transiciones y revisión diagnóstica', 'I · G')]),
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
-                                (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I')]),
+                                (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
+                                ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I')]),
      ('Recaída y viraje', OCHRE, [(74, 'Riesgo de un nuevo episodio tras el índice', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
                                   (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
@@ -279,7 +280,9 @@ MAP6 = [
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   (79, 'Síntomas residuales y función en la eutimia', 'E · H'),
                                   (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
-                                  (81, 'Carga social y factores protectores', 'E · I')])],
+                                  (81, 'Carga social y factores protectores', 'E · I'),
+                                  ('cogphase', 'Cognición por dominio y fase', 'E · I'),
+                                  ('cogmeds', 'Cognición y tratamiento', 'E')])],
 ]
 
 IDEAS6 = [
@@ -300,7 +303,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Veintiséis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Veintinueve láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -321,6 +324,8 @@ EST6 = [
         'explicados por los síntomas residuales ni por el tratamiento (P57, 2013).'),
     (4, 'En 15 años de seguimiento de 291 pacientes, la discapacidad aumentó con cada escalón de gravedad depresiva, y la '
         'depresión incapacitó al menos tanto como la manía de gravedad equivalente (P58, 2005).'),
+    (4, 'La ciclación rápida promedia el 18,1 % en el momento del estudio (8.230 pacientes) y el 31,5 % a lo largo de la vida (934); unas siete '
+        'de cada diez personas que ciclan rápido son mujeres (L14, 2015).'),
 ]
 PROP6 = [
     (6, 'Continuo de cinco fenotipos, de la depresión unipolar a la manía unipolar, según la proporción de episodios de cada polo. '
@@ -343,6 +348,8 @@ OPEN6 = [
         'P218, 2018; P219, P220, 2025), y no se pueden promediar.'),
     (4, 'Qué es residuo relevante. El 79,8 % de 773 pacientes en remisión tenía algún síntoma residual, pero con un umbral de '
         '1 punto, que no equivale a síntoma clínicamente relevante (P295, 2021).'),
+    (4, 'Tiroides y ciclación rápida. Varios estudios hallan hipotiroidismo en la mitad de quienes ciclan rápido; el metaanálisis de Kupka '
+        '(2003) no lo confirma (L14, 2015).'),
 ]
 
 
@@ -549,7 +556,10 @@ MAP8 = [
      ('Sustancias', GREEN, [(95, 'Sustancias emergentes, chemsex y episodios afectivos', 'E · F · I'),
                             (96, 'Patología dual: psicosis, ánimo y consumo', 'F · E · I'),
                             (97, 'Rasgos límite y trayectorias de consumo', 'E · I')]),
-     ('Contexto', TEAL, [(98, 'Estrés de minorías: personas LGTB', 'E · H · I')])],
+     ('Contexto', TEAL, [(98, 'Estrés de minorías: personas LGTB', 'E · H · I')]),
+     ('Comorbilidad', RED, [('comorbid', 'Alcohol y ansiedad, con su fecha', 'E · I'),
+                            ('psycom', 'Comorbilidad psiquiátrica agrupada, 2014', 'E · I'),
+                            ('medcom', 'Comorbilidad médica agrupada, 2014', 'E · I')])],
 ]
 
 IDEAS8 = [
@@ -575,6 +585,8 @@ EST8 = [
         'asoció con mucha menos recaída (P41, 2016).'),
     (2, 'En personas LGB, el intento de suicidio a lo largo de la vida fue 2,47 veces más frecuente que en heterosexuales '
         '(P68, 2008; 25 estudios poblacionales).'),
+    (4, 'Según las tasas agrupadas de 2014, dos de cada tres pacientes tienen otro trastorno mental, la mitad otra enfermedad médica (48,7 %) '
+        'y casi un tercio síndrome metabólico (29,5 %) (L14, 2015).'),
 ]
 PROP8 = [
     (6, 'Disforia irritable crónica asociada a antidepresivos (ACID), con mejoría a los seis u ocho meses de retirarlos. Es un '
@@ -597,12 +609,14 @@ OPEN8 = [
         'califican las conclusiones de preliminares (P50, 2015).'),
     (2, 'Antipsicótico en la psicosis inducida. Una revisión de alcance solo halló ensayos en cannabis y metanfetamina, y no '
         'permiten preferir uno (P306, 2025).'),
+    (6, 'Promedios de comorbilidad. Las tasas agrupadas de 2014 no son un metaanálisis: mezclan muestras solapadas y controles no '
+        'representativos, y el pánico (15,4 %) supera a «cualquier ansiedad» (13,9 %) (L14, 2015).'),
 ]
 
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Catorce láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias y contexto social.',
+                  'Diecisiete láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
@@ -1388,7 +1402,8 @@ MAP2 = [
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       (10, 'Espectro: epidemiología y carga depresiva', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
-                                          (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I')])],
+                                          (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
+                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')])],
 ]
 
 IDEAS2 = [
@@ -1421,6 +1436,8 @@ PROP2 = [
         'cerebro; el tipo 0 es una extensión del autor (P206, 2008).'),
     (6, 'Cuatro definiciones de estabilizador, de la estricta (solo litio) a la liberal; Ghaemi prefiere la simple: eficacia en dos '
         'de las tres fases, una de ellas la profilaxis (L01, 2008).'),
+    (6, 'Temperamento y forma clínica: el hipertímico con la manía clásica; el ciclotímico con el TB II, la ansiedad y la suicidalidad; el '
+        'depresivo con el TB III. Es un resumen narrativo, sin magnitudes (L14, 2015).'),
 ]
 OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
@@ -1434,7 +1451,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Cinco láminas sobre las propuestas del espectro, sus prevalencias, su carga depresiva y los intentos de operativizarlo.',
+                  'Seis láminas sobre las propuestas del espectro, sus prevalencias, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
