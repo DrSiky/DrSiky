@@ -1073,15 +1073,14 @@ def chap13synth(n, part):
 # ───────────────────────── Capítulo 14 · Monografías farmacológicas ─────────────────────────
 
 MAP14 = [
-    [('Asenapina', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
-                          (127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
+    [('Asenapina', BLUE, [(126, 'Evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
+                          (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
-                     (('lithtime', 'lithfile'), 'Evidencia de Cade a los ensayos pragmáticos; autorizaciones y guías; la ficha '
-                      'y la litemia', 'E · F · G · I')]),
-     ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'Evidencia de 1999 a CEQUEL; autorizaciones y guías; la ficha y el '
-                             'exantema', 'E · F · G · I')]),
-     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'Evidencia de la manía al ensayo 144; autorizaciones y guías; ficha y '
-                            'receptorama', 'E · F · G · I')]),
+                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos; guías; ficha y litemia', 'E · F · G · I')]),
+     ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; guías; ficha y exantema', 'E · F · G · I')]),
+     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; guías; ficha y receptorama', 'E · F · G · I')]),
+     ('Bupropión', RED, [(('buptime', 'bupfile'), 'De las series al metaanálisis; fichas y viraje',
+                          'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
     [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'Evidencia de Múnich a los metaanálisis; autorizaciones y guías; ficha '
                               'y seguridad', 'E · F · G · I')]),
@@ -1142,7 +1141,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Veintiocho láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol e ISRS (tres) y orígenes.',
+                  'Treinta y una láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS y bupropión (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

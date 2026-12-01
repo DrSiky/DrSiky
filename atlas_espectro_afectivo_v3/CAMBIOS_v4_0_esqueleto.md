@@ -435,3 +435,24 @@ Otros cambios:
 - Resultado: **608 páginas**; contenido pp. 3–289, método p. 290, catálogo pp. 385–387, anexo pp. 388–608. Capítulo 14: pp. 228–257.
 
 Pendiente tras el lote 18: bupropión, clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 19 · Monografía del bupropión (cap. 14; pages64.py, refs64.py)
+
+Tres láminas tras los ISRS:
+- **Bupropión I · evidencia** (p. 256): trece eventos 1983–2023: Shopsin 1983, Haykal y Akiskal 1990, Fogelson 1992, Sachs 1994, Grossman 1999, McIntyre 2002, Erfurth 2002, Post 2006 y Leverich 2006, STEP-BD 2007, Sepede 2014, Li 2016 (metaanálisis) y Fakhri 2023.
+- **Bupropión II · autorizaciones y discurso** (p. 257): FDA 1985; AEMPS Zyntabac 2000 (tabaquismo) y Elontril 2007 (depresión mayor); fichas vigentes; discurso de Haykal y Akiskal, Fogelson, Goodwin y Jamison, ISBD, Fountoulakis, Li y CANMAT/ISBD.
+- **Bupropión III · fichas y viraje** (p. 258): FDA (Wellbutrin XL) frente a AEMPS (Elontril, Zyntabac); viraje en series y ensayos (0 a 54,5 %) y tres lecturas. No hay receptorama: ninguna ficha da afinidades.
+
+Referencias nuevas: P419–P428 (PubMed, 1-dic-2026), N42 (Wellbutrin XL, DailyMed) y N43 (Elontril y Zyntabac, CIMA).
+
+Discrepancias y hallazgos señalados:
+- Solo la ficha española afirma que datos limitados con eutimizantes «sugieren una menor frecuencia de viraje a manía»; la de la FDA dice que no está aprobado en la depresión bipolar.
+- La ficha de Wellbutrin XL fija el máximo en 300 mg en el apartado 5.3 y habla de limitar la dosis a 450 mg en los destacados.
+- Goodwin y Jamison describen el ensayo de Sachs (1994) con 15 pacientes (p. 768); el artículo aleatorizó 19, cifra que ellos mismos recogen en la tabla 19-8A (p. 775).
+- La supuesta ventaja en el viraje descansa en un piloto de 19 pacientes y en la comparación con la venlafaxina; frente a sertralina o placebo no vira menos, y el metaanálisis de Li (2016) no halla diferencia con otros antidepresivos.
+
+Otros cambios:
+- Portada del cap. 14: treinta y una láminas; grupo «Bupropión» en la primera columna y descripciones del mapa acortadas para que quepan.
+- Resultado: **614 páginas**; contenido pp. 3–292, método p. 293, catálogo pp. 391–393, anexo pp. 394–614. Capítulo 14: pp. 228–260.
+
+Pendiente tras el lote 19: clonidina, tamoxifeno/endoxifeno, pramipexol, levotiroxina/T3 y combinaciones frecuentes; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
