@@ -368,3 +368,26 @@ Otros cambios:
 - Resultado: **590 páginas**; contenido pp. 3–280, método p. 281, catálogo pp. 367–369, anexo pp. 370–590. Capítulo 14: pp. 228–248.
 
 Pendiente tras el lote 15: clozapina, brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.
+
+## Lote 16 · Monografía de la clozapina (cap. 14) (1 dic. 2026)
+
+Tres láminas nativas nuevas (`pages61.py`) y trece referencias nuevas (`refs61.py`). P390–P400 se verificaron en PubMed el 1-dic-2026; la revisión de Li 2015 ya era P99. N27 es la ficha técnica de Leponex en CIMA (reg. 59547, 59548 y 90232; primera autorización 8-jul-1993; renovación 16-jul-2014; texto de feb. 2026); N28, la ficha de la FDA de Clozaril en DailyMed (versión 21, en vigor el 6-jun-2025; aprobación inicial 1989). Ninguna agencia ha autorizado la clozapina en el trastorno bipolar.
+
+- **p. 247 · Clozapina I: la evidencia, de la esquizofrenia resistente a los registros.** Escala 1980–2026. Kane 1988, Calabrese 1996, Barbini 1997, Suppes 1999, Green 2000, InterSePT (Meltzer 2003), Chang 2006, Nielsen 2012, Li 2015 (P99), Delgado 2020, Forte 2021 y Lähteenvuo 2023.
+- **p. 248 · Clozapina II: autorizaciones, guías y discurso (1989–2026).** FDA 1989 y 6/2025; España 1993, 2014 y 2/2026; WFSBP 2009 y CANMAT 2013 (según Fountoulakis); CANMAT 2018 (nivel 4, tercera línea); discurso de Goodwin y Jamison (2007) y de Fountoulakis (2015).
+- **p. 249 · Clozapina III: la ficha, el receptorama y tres discrepancias.** Ficha de la FDA; receptorama con trece Ki de la misma ficha (H1 1,1 nM a D3 555 nM, escala 1–1000); las dos fichas frente a frente (indicaciones, vigilancia de neutrófilos, agranulocitosis, dosis y cinética) y tres tarjetas (eficacia solo abierta; suicidio fuera del TB; errores de fuente).
+
+Discrepancias de fuente señaladas en las láminas:
+- Indicaciones: la FDA reconoce la reducción de la conducta suicida recurrente en la esquizofrenia o el trastorno esquizoafectivo (InterSePT); la AEMPS no, y en cambio autoriza la psicosis en la enfermedad de Parkinson.
+- Vigilancia de neutrófilos: FDA, semanal 6 meses, quincenal hasta el mes 12 y mensual; AEMPS, semanal 18 semanas, mensual hasta la 52, cada 12 semanas y anual tras 24 meses sin neutropenia. El recuadro de la FDA de 6/2025 ya no menciona el programa REMS (constatado en el texto de la ficha).
+- InterSePT: 980 aleatorizados en el artículo; 956 tratados en la ficha FDA. Solo el 26,8 % era resistente; los criterios no incluían el trastorno bipolar.
+- Cinética: unión a proteínas del 97 % y semivida de 4 a 66 h (FDA) frente al 95 % y de 6 a 26 h (AEMPS).
+- Goodwin y Jamison (pág. 736) dan a la clorpromazina del ensayo de Barbini una dosis media de «3,10 mg/día» (310 mg/día en el artículo) y dicen que los grupos se igualaron «a las 4 semanas», en un ensayo de 3. En la pág. 727 describen un inicio de 25–50 mg cada 6 h hasta 1000 mg/día, frente a 12,5 mg/día y 300–800 mg/día en la pág. 813; ambas fichas fijan el máximo en 900 mg/día.
+- Calabrese 1996: Goodwin y Jamison precisan 10 bipolares y 15 esquizoafectivos, como el resumen; la mejoría marcada en la YMRS (72 %) no se acompaña de la misma en la BPRS (32 %).
+
+Otros cambios:
+- Portada del cap. 14: veintidós láminas. Para que quepa el grupo «Clozapina» y los próximos, el mapa agrupa cada monografía de tres láminas en una sola línea con el intervalo de páginas (p. ej., 247–249); el litio conserva su lámina histórica aparte.
+- La síntesis del cap. 14 no cambia, porque está llena.
+- Resultado: **596 páginas**; contenido pp. 3–283, método p. 284, catálogo pp. 373–375, anexo pp. 376–596. Capítulo 14: pp. 228–251.
+
+Pendiente tras el lote 16: brexpiprazol, ISRS por separado, bupropión y el resto del plan; la síntesis del cap. 14 necesitará una segunda página o reescribirse.

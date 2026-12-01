@@ -1076,22 +1076,19 @@ MAP14 = [
     [('Asenapina', BLUE, [(126, 'Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
                           (127, 'Asenapina: origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
-                     ('lithtime', 'Litio: la evidencia, de Cade a los ensayos pragmáticos', 'E · I'),
-                     ('lithguides', 'Litio: autorizaciones, guías y discurso (1970–2025)', 'E · F · G'),
-                     ('lithfile', 'Litio: la ficha, la litemia y tres discrepancias', 'E · F · I')]),
-     ('Quetiapina', NAVY, [('quettime', 'Quetiapina: la evidencia, de la manía al ensayo 144', 'E · I'),
-                           ('quetguides', 'Quetiapina: autorizaciones, guías y discurso (1997–2025)', 'E · F · G'),
-                           ('quetfile', 'Quetiapina: la ficha, el receptorama y tres discrepancias', 'E · F · I')]),
+                     (('lithtime', 'lithfile'), 'Evidencia de Cade a los ensayos pragmáticos; autorizaciones y guías; la ficha '
+                      'y la litemia', 'E · F · G · I')]),
+     ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'Evidencia de 1999 a CEQUEL; autorizaciones y guías; la ficha y el '
+                             'exantema', 'E · F · G · I')]),
+     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'Evidencia de la manía al ensayo 144; autorizaciones y guías; ficha y '
+                            'receptorama', 'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
-    [('Lamotrigina', TEAL, [('lamotime', 'Lamotrigina: la evidencia, de 1999 a CEQUEL', 'E · I'),
-                            ('lamoguides', 'Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'E · F · G'),
-                            ('lamofile', 'Lamotrigina: la ficha, el exantema y tres discrepancias', 'E · F · I')]),
-     ('Oxcarbazepina', RED, [('oxctime', 'Oxcarbazepina: la evidencia, de Múnich a los metaanálisis', 'E · I'),
-                             ('oxcguides', 'Oxcarbazepina: autorizaciones, guías y discurso (1983–2025)', 'E · F · G'),
-                             ('oxcfile', 'Oxcarbazepina: la ficha, la seguridad y tres discrepancias', 'E · F · I')]),
-     ('Ziprasidona', PURPLE, [('ziptime', 'Ziprasidona: la evidencia, de la manía a la réplica juvenil', 'E · I'),
-                              ('zipguides', 'Ziprasidona: autorizaciones, guías y discurso (2001–2025)', 'E · F · G'),
-                              ('zipfile', 'Ziprasidona: la ficha, el receptorama y tres discrepancias', 'E · F · I')])],
+    [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'Evidencia de Múnich a los metaanálisis; autorizaciones y guías; ficha '
+                              'y seguridad', 'E · F · G · I')]),
+     ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'Evidencia de la manía a la réplica juvenil; autorizaciones y guías; '
+                               'ficha y receptorama', 'E · F · G · I')]),
+     ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'Evidencia de la esquizofrenia resistente a los registros; autorizaciones '
+                           'y guías; ficha y receptorama', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1141,7 +1138,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Diecinueve láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina y ziprasidona (tres cada una) y el origen de los demás.',
+                  'Veintidós láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona y clozapina (tres cada una) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
