@@ -306,6 +306,7 @@ MAP6 = [
                                   ('cogphase', 'Cognición por dominio y fase', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
+                                  ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
                                   (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
                                   (81, 'Carga social y factores protectores', 'E · I'),
                                   ('socload', 'Empleo, estudios e ingresos', 'E · I')])],
@@ -329,7 +330,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Treinta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Treinta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -693,7 +694,8 @@ MAP9 = [
                      ('agesex', 'Edad de inicio, edad avanzada y sexo', 'E · I'),
                      (102, 'Curso 16: manía de inicio tardío con litio', 'G · E · I')])],
     [('Embarazo y cuerpo', PURPLE, [(103, 'Embarazo y lactancia: litio y antipsicóticos', 'E'),
-                                    (104, 'Comorbilidad médica y carga metabólica', 'E · G · I')])],
+                                    (104, 'Comorbilidad médica y carga metabólica', 'E · G · I'),
+                                    ('isbd9', 'ISBD: grupo pediátrico y vínculo vascular', 'E · I')])],
 ]
 
 IDEAS9 = [
@@ -741,7 +743,7 @@ OPEN9 = [
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Diez láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Once láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
@@ -1031,6 +1033,7 @@ MAP13 = [
     [('Seguridad y elección', GREEN, [(142, 'Seguridad, tolerabilidad y viraje por fármaco', 'F · I'),
                                       (143, 'Antipsicóticos en depresión bipolar: NNT y juicio de experto', 'E · H'),
                                       (144, 'Carga metabólica y endocrina comparada', 'E · F · I'),
+                                      ('metab4', 'Peso de cuatro antipsicóticos nuevos, 2012', 'E · I'),
                                       (145, 'Seguridad reproductiva, anticoncepción y periparto', 'F · E · I')]),
      ('Integrar', NAVY, [(146, 'Fichas sintéticas por fármaco · 1', 'F · E'),
                          (147, 'Fichas sintéticas por fármaco · 2', 'F · E'),
@@ -1084,7 +1087,7 @@ OPEN13 = [
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Quince láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
+                  'Dieciséis láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',
@@ -1108,7 +1111,8 @@ MAP14 = [
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos; guías; ficha y litemia', 'E · F · G · I')]),
+                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos; guías; ficha y litemia', 'E · F · G · I'),
+                     ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
      ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; guías; ficha y exantema', 'E · F · G · I')]),
      ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; guías; ficha y receptorama', 'E · F · G · I')]),
      ('Bupropión', RED, [(('buptime', 'bupfile'), 'De las series al metaanálisis; fichas y viraje',
@@ -1118,6 +1122,7 @@ MAP14 = [
      ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil; guías; ficha y receptorama', 'E · F · G · I')]),
      ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'De la esquizofrenia resistente a los registros; guías; receptorama', 'E · F · G · I')]),
      ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'De la depresión mayor a la manía negativa; discurso; receptorama', 'E · F · I')]),
+     ('Cariprazina', RED, [('cari', 'De la manía aguda al mantenimiento, 2015–2024', 'E · I')]),
      ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado; discurso; fichas y viraje por brazo', 'E · F · G · I')]),
      ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina; fichas y dosis', 'E · F · G · I')])],
 ]
@@ -1169,7 +1174,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Treinta y cinco láminas: asenapina (dos), litio (cinco), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS, bupropión y clonidina (tres) y orígenes.',
+                  'Treinta y siete láminas: asenapina (dos), litio (seis), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, cariprazina, ISRS, bupropión y clonidina (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

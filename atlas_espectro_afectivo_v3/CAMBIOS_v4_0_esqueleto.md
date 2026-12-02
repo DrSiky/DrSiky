@@ -538,4 +538,16 @@ Referencia L15: Maj, Akiskal, López-Ibor y Sartorius (eds.), *Bipolar Disorder*
 - cap. 2 · `wpa1`: límites del espectro (Akiskal, cap. 1, págs. 37–39, opinión de experto) y pronóstico (Marneros y Brieger, cap. 2, págs. 135–136).
 - cap. 11 · `wpa2`: fármacos (Bowden, cap. 3, págs. 212–213), psicoterapias (Bauer, cap. 4, págs. 303–304), sexo y edad (Shulman y cols., cap. 5, págs. 386–387) y costes (Goldberg y Ernst, cap. 6, pág. 443).
 
-`Bipolar spectrum atlas.pdf` (32 láminas en imagen) y `Espectro_M-D_WKL_v2_completisimo.html` son modelos propios del autor (23 subtipos, escala 0,25–7, ocho dimensiones sin datos); su integración queda pendiente de decisión. Resultado: 671 pp.
+`Bipolar spectrum atlas.pdf` (32 láminas en imagen) y `Espectro_M-D_WKL_v2_completisimo.html` son modelos propios del autor (23 subtipos, escala 0,25–7, ocho dimensiones sin datos); el autor decidió no incluirlos (2-dic-2026). Resultado: 671 pp.
+
+## Lote 25 (2-dic-2026): lo que quedaba de iCloud
+
+Cinco láminas nuevas (pages71.py) y 15 referencias (refs70.py, P573–P587), verificadas en PubMed el 2-dic-2026:
+
+- cap. 6 · `cogbp`: bipolar I frente a II (Dittmann 2008; Simonsen 2008) y cognición y función (Depp 2012; Baune y Malhi 2015).
+- cap. 9 · `isbd9`: grupo pediátrico de la ISBD (Goldstein 2017) con la revisión de validez de Youngstrom 2008, y grupo vascular (Goldstein 2020).
+- cap. 13 · `metab4`: peso y metabolismo de asenapina, iloperidona, lurasidona y paliperidona (De Hert 2012).
+- cap. 14 · `lithcirc`: cronotipo y ritmo (Melo 2017), respuesta al litio (McCarthy 2019) y metaanálisis de Xu 2021.
+- cap. 14 · `cari`: cariprazina, ensayos de manía (Durgam 2015; Sachs 2015), metaanálisis (Pinto 2020) y mantenimiento negativo (McIntyre 2024).
+
+Mapas y portadas de los capítulos 6, 9, 13 y 14 actualizados. Resultado: 679 pp.
