@@ -621,3 +621,12 @@ Seis referencias nuevas (refs76.py, P663–P668, verificadas en PubMed el 2-dic-
 - p. 322, «Suicidio bipolar: mortalidad estandarizada y riesgo vital»: riesgo absoluto en el registro danés (Nordentoft 2011), razones de mortalidad por causa en 31 estudios (Hayes 2015) y tentativa a lo largo de la vida en 79 estudios (Dong 2019). Discrepancia señalada: el riesgo vital del 19 % de las series antiguas baja al 4,8–7,8 % en el registro, y la razón metaanalítica (14,4) queda por debajo del intervalo clásico de 15–22.
 
 La bibliografía crece otra página: 710 pp. (catálogo 487–489, anexo 490–710).
+
+## Lote 34 (2-dic-2026): genética del suicidio y carga metabólica
+
+Cuatro referencias nuevas (refs76.py, P669–P672, verificadas en PubMed el 2-dic-2026):
+
+- p. 323, «Genética del suicidio: gemelos y adopción»: agregación familiar del suicidio en la población sueca (Tidemalm 2011; hermanos OR 3,1, hijos 2,0, medio hermanos maternos 1,7) y primer GWAS grande de la tentativa en el PGC (Mullins 2019; tres loci sin replicar; la carga de depresión mayor explica un 0,24 % en el bipolar).
+- p. 244, «Carga metabólica y endocrina comparada»: síndrome metabólico en 6983 pacientes bipolares (Vancampfort 2013; 37,3 %; 45,3 % con antipsicótico frente a 32,4 % sin él) y diabetes tipo 2 (Vancampfort 2015; 9,4 %, RR 1,98), con la advertencia de que el diseño transversal no permite atribuirlo solo al fármaco.
+
+Resultado: 711 pp. (catálogo 488–490, anexo 491–711).

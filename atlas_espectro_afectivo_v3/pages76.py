@@ -399,3 +399,99 @@ def add_suic(items, n):
 
 
 ADD_NEW[T_SUIC] = add_suic
+
+# ------------------------------------------------------------------ cap. 16 · genética del suicidio (lote 34)
+T_SUIGEN = 'Genética del suicidio: gemelos y adopción'
+
+
+def add_suigen(items, n):
+    t0, t1 = 566.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; tablas 8–2 y 8–3', '| G · % calculados', '| E · P669–P670 (2011–2019) | G · % calculados')
+    panel(items, 50, t0, 1141, t1, 'Del gemelo al genoma: un registro nacional y un GWAS (2011–2019)', accent=PURPLE)
+    xl, xb0, xb1 = 68, 300, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 4.0
+    items.append(text(xl, t0 + 50, 'Suicidio en familiares de 83 951 suicidas, Suecia 1952–2003 (OR frente a controles; P669)',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 60
+    for lab, v, txt in (('Hermanos completos (50 % genético)', 3.1, '3,1 [2,8–3,5]'), ('Hijos (50 % genético)', 2.0, '2,0 [1,9–2,2]'),
+                        ('Medio hermanos maternos (25 %)', 1.7, '1,7 [1,1–2,7]')):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=PURPLE))
+        items.append(text(X(v) + 5, y + 10, txt, 'Roboto-Regular', 8.4, INK))
+        y += 15
+    items.append(line_top(X(1), t0 + 60, X(1), y, stroke=GRAY, lw=0.6))
+    y = para(items, xl, y + 10, 'A igual parentesco genético, los hermanos (más ambiente compartido) tenían más riesgo que los hijos; '
+             'a igual ambiente, los hermanos completos más que los medio hermanos. Los autores concluyen que la agregación es '
+             'sobre todo genética, con una parte de ambiente familiar compartido. Población total de 11,4 millones; la línea '
+             'marca OR = 1.', 470, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_suigen: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('El primer GWAS grande de la tentativa', 'El Psychiatric Genomics Consortium comparó, dentro de cada diagnóstico, a '
+         'quienes habían hecho una tentativa con quienes no: en el trastorno bipolar, 3264 frente a 5500. Halló tres loci '
+         'significativos, uno de ellos en el bipolar, que no se replicaron en UK Biobank ni en iPSYCH. La carga poligénica de '
+         'depresión mayor se asoció con la tentativa en los tres trastornos, pero explicó muy poco: un 0,24 % de la varianza '
+         'en el bipolar (Mullins 2019, P670).'),
+        ('Lectura', 'Los dos trabajos coinciden con la lámina en que la conducta suicida tiene un componente heredable en parte '
+         'distinto del propio trastorno. Ninguno ofrece un marcador individual, y ambos usan definiciones distintas (suicidio '
+         'consumado en el registro, tentativa en el GWAS).'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_suigen: texto hasta %.0f' % y)
+
+
+ADD_NEW[T_SUIGEN] = add_suigen
+
+# ------------------------------------------------------------------ cap. 13 · carga metabólica (lote 34)
+T_METAB = 'Carga metabólica y endocrina comparada'
+
+
+def add_metab(items, n):
+    t0, t1 = 574.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · red de Kadakia (P85)', '| I · ensayos cortos', '| E · P671–P672 (2013–2015) | I · ensayos cortos')
+    panel(items, 50, t0, 1141, t1, 'Fuera de los ensayos: síndrome metabólico y diabetes en el trastorno bipolar (2013–2015)',
+          accent=OCHRE)
+    xl, xb0, xb1 = 68, 300, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 70.0
+    items.append(text(xl, t0 + 50, 'Síndrome metabólico, 37 publicaciones, 6983 pacientes (%) (P671)', 'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 60
+    for lab, v, txt, col in (('Global', 37.3, '37,3', OCHRE), ('Con antipsicótico', 45.3, '45,3', OCHRE),
+                             ('Sin antipsicótico', 32.4, '32,4', GRAY), ('Australia y Nueva Zelanda', 64.2, '64,2', OCHRE),
+                             ('Norteamérica', 49.3, '49,3', OCHRE)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+        items.append(text(X(v) + 5, y + 10, txt + ' %', 'Roboto-Regular', 8.4, INK))
+        y += 14
+    y = para(items, xl, y + 8, 'Cualquier criterio estandarizado. Frente a la población general, OR 1,98 (IC 95 % 1,74–2,25); con '
+             'antipsicótico frente a sin él, OR 1,72 (1,24–2,38). La región fue el moderador más fuerte.', 470, size=8.4,
+             lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_metab: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('Diabetes tipo 2', 'En 19 estudios con 18 060 personas, la prevalencia fue del 9,4 % (IC 95 % 6,5–12,7), el doble que en '
+         'controles de igual edad y sexo (RR 1,98; 1,6–2,4). No se encontraron moderadores; la prevalencia seguía a la de la '
+         'población de fondo (Vancampfort 2015, P672).'),
+        ('Lectura con los ensayos de arriba', 'Los ensayos de 6–8 semanas miden kilos ganados; estos estudios transversales '
+         'miden el resultado acumulado de años de enfermedad, tratamiento y estilo de vida. Que el síndrome metabólico sea '
+         'más frecuente con antipsicótico es coherente con el gradiente de la red, pero un diseño transversal no permite '
+         'atribuirlo solo al fármaco.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_metab: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_METAB] = add_metab

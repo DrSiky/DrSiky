@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P668).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P672).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -34,4 +34,15 @@ REFS76 = [
      'Arch Gen Psychiatry. 2011;68(10):1058-64.', '10.1001/archgenpsychiatry.2011.113', '21969462'),
     ('P668', 'Prevalence of suicide attempts in bipolar disorder: a systematic review and meta-analysis of observational studies.',
      'M Dong, L Lu, L Zhang et al.', 'Epidemiol Psychiatr Sci. 2019;29:e63.', '10.1017/S2045796019000593', '31648654'),
+    ('P669', 'Familial clustering of suicide risk: a total population study of 11.4 million individuals.',
+     'D Tidemalm, B Runeson, M Waern et al.', 'Psychol Med. 2011;41(12):2527-34.', '10.1017/S0033291711000833', '21733212'),
+    ('P670', 'GWAS of suicide attempt in psychiatric disorders and association with major depression polygenic risk scores.',
+     'N Mullins, T B Bigdeli, A D Børglum et al.', 'Am J Psychiatry. 2019;176(8):651-660.', '10.1176/appi.ajp.2019.18080957',
+     '31164008'),
+    ('P671', 'Metabolic syndrome and metabolic abnormalities in bipolar disorder: a meta-analysis of prevalence rates and '
+     'moderators.', 'D Vancampfort, K Vansteelandt, C U Correll et al.', 'Am J Psychiatry. 2013;170(3):265-74.',
+     '10.1176/appi.ajp.2012.12050620', '23361837'),
+    ('P672', 'Prevalence and predictors of type 2 diabetes mellitus in people with bipolar disorder: a systematic review and '
+     'meta-analysis.', 'D Vancampfort, A J Mitchell, M De Hert et al.', 'J Clin Psychiatry. 2015;76(11):1490-9.',
+     '10.4088/JCP.14r09635', '26214054'),
 ]
