@@ -486,3 +486,34 @@ Discrepancias y hallazgos señalados:
 - Resultado: **628 páginas**; contenido pp. 3–298, método p. 299, catálogo pp. 405–407, anexo pp. 408–628. Capítulo 5: pp. 68–89.
 
 Pendiente del mismo lote (propuesta §3.4–3.12): genealogía de la depresión mixta (cap. 4), curso del bipolar II y funcionamiento (cap. 6), historia familiar en la depresión unipolar (cap. 2), ciclación rápida, y alta en `indice_archivos_bipolaridad.tsv`.
+
+## Lote 22 · Artículos del 2-dic-2026 (pages67.py, refs67.py)
+
+Segundo lote de «Bipolaridad y otras güías» (2-dic-2026). Se integran todos los artículos de bipolaridad nuevos; los ya citados se reutilizan con su clave (Judd 2003 IJNP = P01, Akiskal 2000 = P06, Bauer 2008 = P11).
+
+- refs67.py: P467–P500 (34 referencias verificadas en PubMed el 2-dic-2026; año impreso).
+- Ocho láminas nuevas (`nofix`):
+  - **Conversión e incidencia: registros, comunidad y juventud** (cap. 6, p. 106): registro finlandés 1996–2011 (P469), EDSP de Múnich (P470), COBY (P471), registro danés de predictores farmacológicos (P472) y Joyce (P512).
+  - **Bipolar I frente a II: tiempo en cada polo, 2001–2025** (cap. 6, p. 108): autorregistro diario de la Stanley Foundation (P467), Jorvi Bipolar Study (P511), cronología de cortes y sustrato de recompensa (P541).
+  - **Ciclación rápida y estación** (cap. 6, p. 118): concepto (P523, P11), venlafaxina frente a litio (P473), debate del litio (P149, P474, P524), estacionalidad en 1.702 pacientes (P475), adversidad infantil (P525) y desencadenantes (P537).
+  - **Impulsividad rasgo** (cap. 8, p. 157): BIS-11 (P476, P477, P531, P532), agresión y sustancias (P479), mecanismos compartidos (P478, H).
+  - **Sustancias en el bipolar** (cap. 8, p. 158): cifras basales 2000–2001 (P529, P530), sobrediagnóstico (P480), quetiapina en dependencia de cocaína (P481), sexo (P482). Cifras históricas, señaladas como tales.
+  - **Lamotrigina y anticonvulsivos** (cap. 12, p. 225): metaanálisis de Haenen 2024 (P483), tres definiciones de eutimizante (P486, P487, P488), anticonvulsivos en 2005 (P484) y 1999 (P485), quetiapina combinada (P489), cariprazina (P544), Frye 2004 (P522).
+  - **Litio: mortalidad, suicidio, prevención y riñón** (cap. 16, p. 301): Taiwán 2000–2016 (P490), diseño espejo de Roma (P491), revisiones de 2018 y 2000 (P492, P493), Maj 2003 y Rihmer 2002 (P494, P495), GLP-1 y riñón (P496, 2026).
+  - **Personalidad y límite: desarrollo, eje II y fármacos** (cap. 5, p. 88): metarrevisión de 2022 (P497), brexpiprazol (P498, P499), Parker 2004 (P500), eje II en remisión (P526, P527), endofenotipo (P528, H).
+
+## Lote 23 · Pendientes del lote 21 y del catálogo (pages68.py, refs68.py)
+
+Todos los pendientes de la propuesta §3.4–3.12 del 1-dic y los artículos que solo estaban catalogados. Reutilizados: P63, P118, P120, P149 (Walden), P455.
+
+- refs68.py: P501–P546 (46 referencias verificadas en PubMed el 2-dic-2026). Cassidy 2001b y Feldman-Naim 1998 no tienen DOI.
+- Seis láminas nuevas (`nofix`):
+  - **Lo mixto: definiciones de Kraepelin a 2008 y su curso** (cap. 4, p. 59): cronología de definiciones (P505, P501, P539, P510, P504, P502), episodios mixtos a lo largo del curso en el registro danés (P503; la línea de varones es esquemática, [δ]), personalidad y sexo (P506, P482) y editorial de Goodwin y Ghaemi (P540, opinión).
+  - **Espectro y bipolaridad subumbral: historia familiar y propuestas** (cap. 2, p. 30): historia familiar e intentos (P518, P120), propuestas y objeciones 2005–2011 (P515, P519, P516, P517), prevalencia del espectro (P508).
+  - **Depresión bipolar o unipolar: gradiente de gravedad y cribado** (cap. 5, p. 76): NESARC (P520, P521), entrevista para la hipomanía (P513), HIGH-SAD (P514), enfoque probabilístico (P63) y Frye (P522).
+  - **Edad de inicio, edad avanzada y sexo** (cap. 9, p. 170): registro danés (P533), inicio precoz (P534), sexo (P482), curso mixto (P503), sustancias en mayores (P529); el capítulo de Blazer (2002) se cita con [∆ edición].
+  - **Carga social: empleo, estudios e ingresos** (cap. 6, p. 131): cohorte danesa 1955–1990 (P536), MIDAS (P535, P455), BipolaR (P509).
+  - **Biología del curso: poligenicidad, inflamación y sistemas dinámicos** (cap. 10, p. 185): Feng 2026 (P546), Halaris 2023 (P545), Scheffer 2024 (P543, H), recompensa en el bipolar II (P541).
+- Mapas y portadas: caps. 2, 4, 5, 6, 8, 9, 10, 12 y 16 actualizados (once, diecisiete, veintidós, treinta y cinco, veintiuna, diez, once, dieciocho y diez láminas). En el cap. 8, el grupo «Sustancias» pasa a la columna izquierda del mapa. `_map2` compacta el espaciado cuando el mapa no cabe.
+- Comprobación: sin solapamientos de texto ni desbordes en las 14 láminas nuevas (extracción de palabras con pdfplumber y revisión de las imágenes).
+- Resultado: **658 páginas**; contenido pp. 3–312, método p. 313, catálogo pp. 435–437, anexo pp. 438–658.
