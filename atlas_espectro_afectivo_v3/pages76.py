@@ -2103,3 +2103,127 @@ def add_deppla(items, n):
 
 
 ADD_NEW[T_DEPPLA] = add_deppla
+
+
+# ------------------------------------------------------------------ p. 228 · mantenimiento y NNT (lote 47)
+T_MANTNNT = 'Mantenimiento: tiempo hasta la recaída y NNT'
+
+
+def add_mantnnt(items, n):
+    t0, t1 = 628.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · medianas y proporciones', '| G/I · NNT bruto', '| E · P724 (2017) | G/I · NNT bruto')
+    panel(items, 50, t0, 1141, t1, 'Antipsicóticos de segunda generación en mantenimiento: 15 ECA, 6142 pacientes (Lindström y colaboradores, 2017; P724)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Recaída con el antipsicótico añadido a litio o valproato (RR, IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 1.0, (
+        ('Quetiapina', 0.38, '0,38 [0,32–0,46]'),
+        ('Ziprasidona', 0.62, '0,62 [0,40–0,96]'),
+        ('Aripiprazol', 0.65, '0,65 [0,50–0,85]'),
+    ), TEAL)
+    if y > t1 - 4:
+        L.WARN.append('add_mantnnt: barras hasta %.0f' % y)
+    _cols(items, t0 - 4, t1, 600, 522, (
+        ('El diseño enriquecido, cuantificado', 'Todos los ECA salvo dos estabilizaron antes a los pacientes con el fármaco '
+         'estudiado. Ninguno pasó de 2 años y casi todos incluyeron solo bipolares I. Los autores señalan sesgos de '
+         'selección, de abandono y de publicación.'),
+        ('Por polo', 'Añadida, solo la quetiapina redujo los episodios maníacos y los depresivos. En monoterapia, olanzapina, '
+         'quetiapina y risperidona superaron al placebo en recaídas globales.'),
+    ), 'add_mantnnt')
+
+
+ADD_OLD[T_MANTNNT] = add_mantnnt
+
+
+# ------------------------------------------------------------------ p. 229 · profilaxis (lote 47)
+T_PROFIL = 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia'
+
+
+def add_profil(items, n):
+    t0, t1 = 593.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; tablas 20–10', 'E · opinión de expertos, 2007', 'E · experto, 2007; P725 (2016)')
+    panel(items, 50, t0, 1141, t1, 'En la práctica clínica: monoterapia de mantenimiento en historias del Reino Unido (Hayes y colaboradores, 2016; P725)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Años hasta que fracasó el 75 % de las monoterapias (IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 2.6, (
+        ('Litio (n = 1505)', 2.05, '2,05 [1,63–2,51]'),
+        ('Olanzapina (n = 1366)', 1.13, '1,13 [1,00–1,31]'),
+        ('Valproato (n = 1173)', 0.98, '0,98 [0,84–1,18]'),
+        ('Quetiapina (n = 1075)', 0.76, '0,76 [0,64–0,84]'),
+    ), PURPLE)
+    y = para(items, xl + 10, y + 6, 'Fracaso: suspender el fármaco o añadir otro estabilizador, antipsicótico, antidepresivo o '
+             'benzodiacepina. 5089 pacientes.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_profil: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia con la tabla de 2007', 'El litio, con más ensayos y la máxima fuerza de evidencia en la tabla 20–12, fue '
+         'también la monoterapia más duradera en la práctica. La ventaja se mantuvo con emparejamiento por propensión, con '
+         'una definición más restrictiva de fracaso y excluyendo los tres primeros meses.'),
+        ('Qué mide', 'Un estudio de cohorte no aleatorizado mide la persistencia de la monoterapia, no la prevención de '
+         'episodios, y puede conservar confusión por indicación pese al emparejamiento.'),
+    ), 'add_profil')
+
+
+ADD_NEW[T_PROFIL] = add_profil
+
+
+# ------------------------------------------------------------------ p. 243 · antipsicóticos en depresión (lote 47)
+T_APDEP = 'Antipsicóticos en depresión bipolar: NNT y juicio de experto'
+
+
+def add_apdep(items, n):
+    t0, t1 = 612.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P255 (2003)', 'P243 (2025) |', 'P243 (2025), P726 (2018) |')
+    panel(items, 50, t0, 1141, t1, 'Red bayesiana de 14 ECA de monoterapia, 6221 pacientes (Ostacher y colaboradores, 2018; P726)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Diferencia en MADRS a favor de la lurasidona (intervalo de credibilidad 95 %)', 'Roboto-Medium',
+                      8.8, NAVY))
+    y = _tab(items, xl, t0 + 64, (200, 260), ('Comparador', 'Diferencia'), (
+        ('Placebo', '−4,70 [−7,20 a −2,21]'),
+        ('Aripiprazol', '−3,62 [−7,04 a −0,20]'),
+        ('Ziprasidona', '−3,38 [−6,68 a −0,11]'),
+        ('Olanzapina', '−0,15 [−3,12 a 2,74], no significativa'),
+        ('Quetiapina', '0,10 [−2,68 a 2,84], no significativa'),
+    ), size=8.6, lead=11.0, pad=4, hsize=8.8, where='add_apdep', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('Tolerabilidad', 'Menos aumento de peso con lurasidona que con olanzapina (−2,54 kg) y quetiapina (−0,83 kg), y menos '
+         'somnolencia que con quetiapina y ziprasidona; sin diferencias en abandonos ni en síntomas extrapiramidales.'),
+        ('Concordancia y cautela', 'Coincide con la preferencia de Ghaemi por la lurasidona por su perfil metabólico. Dos de '
+         'los seis autores pertenecían a Sunovion, fabricante de la lurasidona, y otros tres a consultoras (afiliaciones en '
+         'PubMed).'),
+    ), 'add_apdep')
+
+
+ADD_NEW[T_APDEP] = add_apdep
+
+
+# ------------------------------------------------------------------ p. 250 · fichas 2 (lote 47)
+T_FICH2 = 'Fichas sintéticas por fármaco · 2'
+
+
+def add_fich2(items, n):
+    t0, t1 = 635.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'F · indicación CIMA', '| E · dato nuclear', '| E · P727 (2013) | E · dato nuclear')
+    panel(items, 50, t0, 1141, t1, 'Aripiprazol en la manía aguda: revisión Cochrane, 10 ECA y 3340 participantes (Brown y colaboradores, 2013; P727)',
+          accent=NAVY)
+    xl = 68
+    y = _tab(items, xl, t0 + 50, (210, 250), ('Comparación', 'Resultado'), (
+        ('Frente a placebo, YMRS a 3 semanas*', 'DM −3,66 [−5,82 a −2,05]; no a 6 semanas'),
+        ('Frente a litio o haloperidol, 3 semanas', 'DM 0,07 [−1,24 a 1,37]'),
+        ('Anticolinérgicos, frente a placebo', 'RR 3,28 [1,82–5,91]'),
+        ('Acatisia referida, frente a litio', 'RR 2,97 [1,37–6,43] a 12 semanas'),
+    ), size=8.4, lead=10.6, pad=3, hsize=8.6, where='add_fich2', ymax=t1 - 4)
+    _cols(items, t0 - 4, t1, 600, 522, (
+        ('Complemento de la ficha D09', 'La diferencia con placebo es modesta y no se mantuvo a 6 semanas. A 12 semanas, el '
+         'haloperidol produjo más trastornos del movimiento que el aripiprazol, y el litio menos acatisia referida.'),
+        ('Calidad', 'Riesgo de sesgo incierto y abandonos superiores al 20 % por brazo en ocho de los diez ensayos. *Incluye adultos, niños y adolescentes.'),
+    ), 'add_fich2')
+
+
+ADD_OLD[T_FICH2] = add_fich2

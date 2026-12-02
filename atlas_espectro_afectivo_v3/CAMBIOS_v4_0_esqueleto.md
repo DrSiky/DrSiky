@@ -754,3 +754,12 @@ Huecos medios de las pp. 205, 206, 217 y 220, con cuatro referencias nuevas (P72
 - p. 206 · «WPA 2002»: coste del trastorno bipolar I en EE. UU. en 2015 (Cloutier y colaboradores, 2018; P721). Total de 202.100 millones de dólares y exceso de 119.800 millones (cuidado 36 %, asistencia directa 21 %, desempleo 20 %). Se compara con el 17/83 % citado en 2002.
 - p. 217 · «Manía aguda: ensayos frente a placebo»: respuesta al placebo del 31,2 % en 21 ensayos de 1991–2005 (Sysko y Walsh, 2007; P722), frente al ≈ 25 % de la figura de L13.
 - p. 220 · «Depresión bipolar: ensayos frente a placebo y litio»: metaanálisis de tratamientos múltiples de Taylor y colaboradores (2014; P723), con 29 ECA. Discrepancia fechada sobre la lamotrigina respecto a la tabla 19–1 de L13.
+
+## Lote 47 (722 pp.)
+
+Huecos medios de las pp. 228, 229, 243 y 250, con cuatro referencias nuevas (P724–P727, verificadas en PubMed el 2-dic-2026).
+
+- p. 228 · «Mantenimiento: tiempo hasta la recaída y NNT»: metaanálisis de antipsicóticos de segunda generación en mantenimiento (Lindström y colaboradores, 2017; P724). RR de recaída con quetiapina 0,38, ziprasidona 0,62 y aripiprazol 0,65 añadidos. Diseño enriquecido en 13 de los 15 ECA.
+- p. 229 · «Profilaxis: ensayos frente a placebo»: cohorte británica de Hayes y colaboradores (2016; P725). El litio fue la monoterapia más duradera (75 % de fracasos a los 2,05 años, frente a 0,76–1,13 con los demás). Concordancia con la tabla de 2007.
+- p. 243 · «Antipsicóticos en depresión bipolar»: red bayesiana de la lurasidona (Ostacher y colaboradores, 2018; P726). Se indican las afiliaciones de los autores según PubMed.
+- p. 250 · «Fichas sintéticas · 2»: revisión Cochrane del aripiprazol en la manía (Brown y colaboradores, 2013; P727). Diferencia modesta a 3 semanas, que no se mantiene a 6; más anticolinérgicos y más acatisia.

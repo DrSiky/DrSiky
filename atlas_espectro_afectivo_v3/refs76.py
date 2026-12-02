@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P723).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P727).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -180,4 +180,15 @@ REFS76 = [
     ('P723', 'Comparative efficacy and acceptability of drug treatments for bipolar depression: a multiple-treatments '
      'meta-analysis.', 'D M Taylor, V Cornelius, L Smith, A H Young', 'Acta Psychiatr Scand. 2014;130(6):452-69.',
      '10.1111/acps.12343', '25283309'),
+    ('P724', 'Maintenance therapy with second generation antipsychotics for bipolar disorder - A systematic review and '
+     'meta-analysis.', 'L Lindström, E Lindström, M Nilsson, M Höistad', 'J Affect Disord. 2017;213:138-150.',
+     '10.1016/j.jad.2017.02.012', '28222360'),
+    ('P725', 'Lithium vs. valproate vs. olanzapine vs. quetiapine as maintenance monotherapy for bipolar disorder: a '
+     'population-based UK cohort study using electronic health records.', 'J F Hayes, L Marston, K Walters et al.',
+     'World Psychiatry. 2016;15(1):53-8.', '10.1002/wps.20298', '26833609'),
+    ('P726', 'Lurasidone compared to other atypical antipsychotic monotherapies for bipolar depression: A systematic review '
+     'and network meta-analysis.', 'M Ostacher, D Ng-Mak, P Patel et al.', 'World J Biol Psychiatry. 2018;19(8):586-601.',
+     '10.1080/15622975.2017.1285050', '28264635'),
+    ('P727', 'Aripiprazole alone or in combination for acute mania.', 'R Brown, M J Taylor, J Geddes',
+     'Cochrane Database Syst Rev. 2013;(12):CD005000.', '10.1002/14651858.CD005000.pub2', '24346956'),
 ]
