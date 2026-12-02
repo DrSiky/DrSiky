@@ -736,3 +736,12 @@ Huecos medios de las pp. 176, 177, 181 y 182, con cuatro referencias nuevas (P71
 - p. 177 · «Comorbilidad médica y carga metabólica»: metaanálisis cardiovascular de Correll y colaboradores (2017; P713) en 3,2 millones de pacientes con trastorno mental grave. Se precisa qué parte del resumen corresponde específicamente al trastorno bipolar (muerte cardiovascular).
 - p. 181 · «Heredabilidad y arquitectura genética»: heredabilidad del 60,4 % con gemelos suecos (Johansson y colaboradores, 2019; P714). Concuerda con el 58 % familiar de P104.
 - p. 182 · «Gemelos y adopción»: gemelos finlandeses de Kieseppä y colaboradores (2004; P715). Concordancia por probando de 0,43 frente a 0,06 y heredabilidad de 0,93, comparadas con las medias de la tabla 13–3 de L13.
+
+## Lote 45 (720 pp.)
+
+Huecos medios de las pp. 185, 187, 189 y 199, con cuatro referencias nuevas (P716–P719, verificadas en PubMed el 2-dic-2026).
+
+- p. 185 · «Genética compartida y neuroimagen»: volúmenes subcorticales en ENIGMA (Hibar y colaboradores, 2016; P716), con 1710 bipolares y 2594 controles. Ventrículos mayores (|d| 0,26), hipocampo (0,23) y tálamo (0,15) menores; sin diferencias entre el tipo II y los controles. Se señala la incoherencia del signo de d en el resumen.
+- p. 187 · «Marcadores en investigación»: datos de móvil de Faurholt-Jepsen y colaboradores (2025; P717). La inestabilidad del ánimo no separó el trastorno bipolar de la depresión unipolar; el nivel de actividad, sí. Contraste con Mood Zoom (P297).
+- p. 189 · «Marco transdiagnóstico»: metaanálisis de citocinas de Goldsmith y colaboradores (2016; P718). IL-6, TNF-α, sIL-2R e IL-1RA elevadas en fase aguda en los tres diagnósticos.
+- p. 199 · «Cómo leer la evidencia farmacológica»: factores que modifican la respuesta al placebo en 38 ECA de manía (Yildiz y colaboradores, 2011; P719).

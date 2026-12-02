@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P715).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P719).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -159,4 +159,15 @@ REFS76 = [
     ('P715', 'High concordance of bipolar I disorder in a nationwide sample of twins.',
      'T Kieseppä, T Partonen, J Haukka, J Kaprio, J Lönnqvist', 'Am J Psychiatry. 2004;161(10):1814-21.', '10.1176/ajp.161.10.1814',
      '15465978'),
+    ('P716', 'Subcortical volumetric abnormalities in bipolar disorder.', 'D P Hibar, L T Westlye, T G van Erp et al.',
+     'Mol Psychiatry. 2016;21(12):1710-1716.', '10.1038/mp.2015.227', '26857596'),
+    ('P717', 'Mood, Activity, and Instability in Bipolar Disorder and Unipolar Disorder-An Exploratory Post Hoc Study Using '
+     'Digital Data.', 'M Faurholt-Jepsen, J Busk, M L Tønning et al.', 'Acta Psychiatr Scand. 2025;151(3):426-433.',
+     '10.1111/acps.13771', '39617464'),
+    ('P718', 'A meta-analysis of blood cytokine network alterations in psychiatric patients: comparisons between schizophrenia, '
+     'bipolar disorder and depression.', 'D R Goldsmith, M H Rapaport, B J Miller', 'Mol Psychiatry. 2016;21(12):1696-1709.',
+     '10.1038/mp.2016.3', '26903267'),
+    ('P719', 'Factors modifying drug and placebo responses in randomized trials for bipolar mania.',
+     'A Yildiz, E Vieta, M Tohen, R J Baldessarini', 'Int J Neuropsychopharmacol. 2011;14(7):863-75.',
+     '10.1017/S1461145710001641', '21299919'),
 ]

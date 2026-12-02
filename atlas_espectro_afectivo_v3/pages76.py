@@ -1859,3 +1859,122 @@ def add_gemel(items, n):
 
 
 ADD_NEW[T_GEMEL] = add_gemel
+
+
+# ------------------------------------------------------------------ p. 185 · neuroimagen (lote 45)
+T_NEUROI = 'Genética compartida y neuroimagen'
+
+
+def add_neuroi(items, n):
+    t0, t1 = 580.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P112–P115', '| H · ningún', '| E · P716 (2016) | H · ningún')
+    panel(items, 50, t0, 1141, t1, 'Volúmenes subcorticales en el consorcio ENIGMA: 1710 bipolares y 2594 controles (Hibar y colaboradores, 2016; P716)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Diferencias frente a controles (|d| de Cohen)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 0.4, (
+        ('Ventrículos laterales, mayores', 0.260, '0,26'),
+        ('Hipocampo, menor', 0.232, '0,23'),
+        ('Tálamo, menor', 0.148, '0,15'),
+    ), PURPLE)
+    y = para(items, xl + 10, y + 6, 'El resumen publica d = −0,260 para unos ventrículos descritos como agrandados; se representa el '
+             'valor absoluto. Sin efecto de la edad de inicio.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_neuroi: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Tipo I y tipo II', 'Frente a controles, el tipo I tuvo ventrículos mayores e hipocampo y amígdala menores; el tipo II, '
+         'en la mayor comparación hasta esa fecha, no difirió. Entre sí, los dos tipos no se diferenciaron.'),
+        ('Litio', 'En un análisis exploratorio, quienes tomaban litio tenían tálamos mayores que quienes no lo tomaban.'),
+        ('Lectura para la lámina', 'Son efectos pequeños, de grupo, con solapamiento amplio entre pacientes y controles: '
+         'como el clasificador de arriba, no sirven para diagnosticar a una persona.'),
+    ), 'add_neuroi')
+
+
+ADD_OLD[T_NEUROI] = add_neuroi
+
+
+# ------------------------------------------------------------------ p. 187 · marcadores (lote 45)
+T_MARCAD = 'Marcadores en investigación: autorregistro diario y neuroimagen'
+
+
+def add_marcad(items, n):
+    t0, t1 = 598.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P297 (48 TB', '| H · endofenotipo', '| E · P717 (2025) | H · endofenotipo')
+    panel(items, 50, t0, 1141, t1, 'Inestabilidad diaria frente a depresión unipolar: datos de móvil, Copenhague (Faurholt-Jepsen y colaboradores, 2025; P717)',
+          accent=TEAL)
+    xl = 68
+    y = _tab(items, xl, t0 + 52, (230, 230), ('Comparación', 'Resultado'), (
+        ('Muestra', '47 TB y 59 trastorno unipolar; 6 meses'),
+        ('Registros diarios de ánimo y actividad', 'más de 13.000'),
+        ('Nivel de actividad, TB frente a unipolar', 'menor: B −0,61 [−0,98 a −0,24]'),
+        ('Inestabilidad del ánimo', 'sin diferencia significativa'),
+        ('Inestabilidad de la actividad', 'sin diferencia significativa'),
+    ), size=8.6, lead=11.0, pad=4, hsize=8.8, where='add_marcad', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('Contraste con Mood Zoom', 'En Oxford (P297) la variabilidad diaria separó el TB del trastorno límite; en esta muestra '
+         'danesa, la inestabilidad no separó el TB de la depresión unipolar y sí lo hizo el nivel de actividad. Los grupos de '
+         'comparación y las medidas son distintos, por lo que los resultados no se contradicen directamente.'),
+        ('Límites', 'Análisis exploratorio y a posteriori de dos estudios combinados, con muestra modesta; la inestabilidad se '
+         'calculó como raíz de la diferencia cuadrática sucesiva y se corrigió por comparaciones múltiples.'),
+    ), 'add_marcad')
+
+
+ADD_NEW[T_MARCAD] = add_marcad
+
+
+# ------------------------------------------------------------------ p. 189 · citocinas (lote 45)
+T_TRANSD = 'Marco transdiagnóstico y biomarcadores candidatos, 2019–2026'
+
+
+def add_transd(items, n):
+    t0, t1 = 637.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P283 (2025)', '| H · P249 (2026)', '| E · P718 (2016) | H · P249 (2026)')
+    panel(items, 50, t0, 1141, t1, 'Citocinas en sangre: 68 estudios en fase aguda y 46 en fase crónica (Goldsmith y colaboradores, 2016; P718)',
+          accent=OCHRE)
+    xl = 68
+    y = _tab(items, xl, t0 + 50, (170, 290), ('Fase', 'Elevadas frente a controles'), (
+        ('Aguda (esquizofrenia, manía, TDM)', 'IL-6, TNF-α, sIL-2R e IL-1RA en los tres'),
+        ('Tras tratar la manía', 'baja la IL-1RA'),
+        ('Crónica · TB eutímico', 'IL-6, IL-1β y sIL-2R (no en el TB deprimido)'),
+    ), size=8.4, lead=10.6, pad=3, hsize=8.6, where='add_transd', ymax=t1 - 4)
+    _cols(items, t0 - 4, t1, 600, 522, (
+        ('Un patrón compartido', 'El perfil se parece entre diagnósticos en las fases aguda y crónica, lo que los autores leen '
+         'como posibles vías inmunitarias comunes: un ejemplo biológico del marco de esta lámina, de 2016.'),
+        ('Límite', 'La manía aguda tenía solo 10 estudios y su respuesta al tratamiento está menos estudiada.'),
+    ), 'add_transd')
+
+
+ADD_NEW[T_TRANSD] = add_transd
+
+
+# ------------------------------------------------------------------ p. 199 · método (lote 45)
+T_METODO = 'Cómo leer la evidencia farmacológica'
+
+
+def add_metodo(items, n):
+    t0, t1 = 634.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'I · advertencias comunes', '| E · ejemplos', '| E · P719 (2011) | E · ejemplos')
+    panel(items, 50, t0, 1141, t1, 'Qué modifica la respuesta al placebo en los ensayos de manía: 38 ECA (Yildiz y colaboradores, 2011; P719)',
+          accent=NAVY)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Mejoría media en la escala de manía en los brazos de placebo (IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 10.0, (
+        ('Ensayos de fármacos eficaces', 6.77, '6,77 [5,77–7,76]'),
+        ('Ensayos de fármacos ineficaces', 7.61, '7,61 [5,47–8,75]'),
+    ), NAVY)
+    y = para(items, xl + 10, y + 6, '3812 pacientes con placebo y 6988 con fármaco.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_metodo: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Factores del diseño y de la muestra', 'Menos centros, pacientes más jóvenes y más varones se asociaron con menor '
+         'respuesta al placebo y mayor diferencia frente al fármaco. Más psicosis inicial y más pacientes que completaban el '
+         'brazo activo aumentaron la mejoría con fármaco; más estados mixtos la redujeron.'),
+        ('Para leer un ensayo', 'El tamaño del efecto depende también de quién y dónde se reclutó, no solo del fármaco.'),
+    ), 'add_metodo')
+
+
+ADD_OLD[T_METODO] = add_metodo
