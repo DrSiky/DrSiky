@@ -512,7 +512,7 @@ def moodstab(n, part):
     rows = [('2001', GRAY, 'Propone invertir la polifarmacia habitual: mucho estabilizador, antipsicótico atípico frecuente y poco antidepresivo.', 'L04, cap. 2'),
             ('2002', BLUE, 'Kahn y Chaplan: dos familias de «estabilizadores», por segundos mensajeros (litio, anticonvulsivos) o por monoaminas '
                          '(antipsicóticos atípicos); ninguna terapia ideal única.', 'P279'),
-            ('2007', TEAL, 'Definición por la profilaxis: «agente con eficacia profiláctica» (pág. 70). Cuatro estabilizadores primarios: litio, valproato, '
+            ('2008', TEAL, 'Definición por la profilaxis: «agente con eficacia profiláctica» (pág. 70). Cuatro estabilizadores primarios: litio, valproato, '
                          'carbamazepina y lamotrigina (pág. 158). Olanzapina y aripiprazol no lo son pese a su indicación (pág. 208). Su algoritmo '
                          'prefiere lamotrigina para prevenir depresión (pág. 241).', 'L01'),
             ('2017', OCHRE, '«Estabilizar desde abajo» es una expresión comercial que confunde.', 'L05, ene. 2017'),

@@ -12,7 +12,7 @@ con hueco grande y 52 con hueco medio. Este lote rellena tres de las grandes, en
 
 No se añaden claves nuevas. No prescriptivo.
 """
-from pages41 import panel, para
+from pages41 import panel, para, chip
 from layout31 import text, rect_top, line_top, sw
 from layout31 import OCHRE, NAVY, INK, GRAY, TEAL, RED, PURPLE, LINE
 from pages54 import _tab
@@ -26,6 +26,19 @@ def _retag(items, prefix, old, new):
     tags[0]['text'] = tags[0]['text'].replace(old, new, 1)
     assert sw(tags[0]['text'], tags[0]['font'], tags[0]['size']) < 1095, tags[0]['text']
 
+
+
+# Páginas citadas con número literal (escritas sobre la paginación del lote 49): se desplazan con cada lámina insertada después.
+SHIFT_AT = [145]   # lote 50: lámina de apertura de antidepresivos (cap. 8)
+
+
+def _sh(p):
+    return p + sum(1 for a in SHIFT_AT if p >= a)
+
+
+def _pg(key):
+    import pages46 as P46
+    return P46.PG(key)
 
 def _free(items, t0, n):
     low = [x for x in items if x['k'] == 'text' and t0 - 4 < (842 - x['y']) < 790]
@@ -1406,7 +1419,7 @@ def add_carga(items, n):
     assert len(hit) == 1, len(hit)
     hit[0]['text'] = 'se cotejan abajo con dos fuentes primarias.'
     _retag(items, 'E · P196 (prevalencia mundial)', '| E/I · P193', '| E · P666, P667 | E/I · P193')
-    panel(items, 50, t0, 1141, t1, 'Cotejo del riesgo de suicidio con dos fuentes primarias (véase la p. 322)', accent=RED)
+    panel(items, 50, t0, 1141, t1, 'Cotejo del riesgo de suicidio con dos fuentes primarias (véase la p. %d)' % _sh(322), accent=RED)
     xl = 68
     items.append(text(xl, t0 + 50, 'Riesgo relativo de suicidio según cada fuente', 'Roboto-Medium', 8.8, NAVY))
     y = _bars(items, xl, t0 + 58, 300, 520, 60.0, (
@@ -1793,7 +1806,7 @@ def add_comed(items, n):
          'resumen solo precisa que el trastorno bipolar, como los otros dos, aumentó el riesgo de muerte cardiovascular; '
          'los aumentos de cardiopatía, ictus e insuficiencia cardiaca los especifica solo para la esquizofrenia o la depresión mayor.'),
         ('Moduladores', 'La incidencia cardiovascular creció con el uso de antipsicóticos, el IMC más alto y una prevalencia '
-         'basal mayor. Une la carga metabólica de arriba con la mortalidad de la p. 320.'),
+         'basal mayor. Une la carga metabólica de arriba con la mortalidad de la p. %d.' % _sh(320)),
     ), 'add_comed')
 
 
@@ -1825,7 +1838,7 @@ def add_hered(items, n):
          'heredabilidad coincide en torno al 60 %. El modelo de gemelos tuvo en cuenta la edad, el sexo, el truncamiento y '
          'la censura del seguimiento.'),
         ('Sin efecto del sexo', 'Aunque había más mujeres afectadas, la heredabilidad no difirió por sexo ni aparecieron '
-         'efectos genéticos específicos de sexo. Los estudios clásicos de gemelos, con cifras más altas, están en la p. 182.'),
+         'efectos genéticos específicos de sexo. Los estudios clásicos de gemelos, con cifras más altas, están en la p. %d.' % _sh(182)),
     ), 'add_hered')
 
 
@@ -2017,7 +2030,7 @@ T_WPA = 'WPA 2002: tratamiento, sexo y edad, psicoterapia y costes'
 def add_wpa(items, n):
     t0, t1 = 580.0, 781.0
     _free(items, t0, n)
-    _retag(items, 'E · L15 (2002)', '| relación con pp. 203 y 205', '| E · P721 (2018) | relación con pp. 203 y 205')
+    _retag(items, 'E · L15 (2002)', '| relación con pp. %d y %d' % (_sh(203), _sh(205)), '| E · P721 (2018) | relación con pp. %d y %d' % (_sh(203), _sh(205)))
     panel(items, 50, t0, 1141, t1, 'El coste revisado: trastorno bipolar I en EE. UU., 2015 (Cloutier y colaboradores, 2018; P721)',
           accent=OCHRE)
     xl = 68
@@ -2096,7 +2109,7 @@ def add_deppla(items, n):
     _cols(items, t0, t1, 600, 522, (
         ('La muestra', '29 ensayos doble ciego de 4 a 16 semanas con 8331 adultos. Olanzapina con fluoxetina y olanzapina '
          'encabezaron el tamaño del efecto; ziprasidona y quetiapina tuvieron el menor viraje a manía.'),
-        ('Discrepancia fechada', 'La lamotrigina, la única con evidencia consistente en 2002 (p. 206) y con efecto «moderado a '
+        ('Discrepancia fechada', 'La lamotrigina, la única con evidencia consistente en 2002 (p. %d) y con' % _sh(206) + ' efecto «moderado a '
          'grande» en 2005, queda en 2014 entre los fármacos que no recomiendan, por eficacia menos sólida y riesgo de viraje. '
          'Son conclusiones de los autores, no de una guía.'),
     ), 'add_deppla')
@@ -2285,7 +2298,7 @@ def add_litmort(items, n):
          'parecida. La tasa de suicidio bajó a medida que aumentaba el número de recetas, sin interacción con el sexo ni con '
          'la edad. Quienes compraban litio tenían más suicidio que la población general.'),
         ('Mismo límite', 'Compararse con quienes compraron una sola vez no elimina la confusión por adherencia y gravedad. El '
-         'único ensayo aleatorizado diseñado para ello (P101, 2022) se detuvo por futilidad; está en la p. 324.'),
+         'único ensayo aleatorizado diseñado para ello (P101, 2022) se detuvo por futilidad; está en la p. %d.' % _sh(324)),
     ), 'add_litmort')
 
 
@@ -2317,8 +2330,8 @@ def add_litdel(items, n):
         ('El contexto del consenso', 'Los documentos italianos defienden el litio en un momento en que, al menos en EE. UU., los '
          'antipsicóticos de segunda generación han desplazado en gran parte a los estabilizadores (OR ajustada 0,18 para '
          'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen.'),
-        ('Antidepresivos', 'Su prescripción persistió (57,5 % de las visitas en 2013–2016) pese a la falta de pruebas de '
-         'eficacia en el trastorno bipolar, según los autores (pp. 145 y 220).'),
+        ('Antidepresivos', 'Su prescripción persistió (57,5 %% de las visitas en 2013–2016) pese a la falta de pruebas de '
+         'eficacia en el trastorno bipolar, según los autores (pp. %d y %d).' % (_pg(85), _pg('depresstrials'))),
     ), 'add_litdel')
 
 
@@ -2374,6 +2387,104 @@ def add_metodo_niveles(items, n):
         x = chip(items, x, 645, lab, col, size=8.0, pad=5)
     if x > 1145:
         L.WARN.append('add_metodo_niveles: chips hasta %.0f' % x)
-    items.append(text(50, 661, 'N7, añadido el 2-dic-2026: datos preclínicos (en animales, in vitro o en tejido humano fuera del paciente). '
-                      'Estas claves de nivel no son las claves N## de fuente normativa de esta página.', 'Roboto-Regular', 8.0, GRAY))
+    items.append(text(50, 661, 'Niveles E1–E7 desde el 2-dic-2026 (antes N1–N6, que chocaban con las claves N## de esta página). E7: datos en animales, '
+                      'in vitro o en tejido humano fuera del paciente. Cifra tomada de un manual (L##): nivel del estudio primario que cita; '
+                      'juicio del propio manual: E6.', 'Roboto-Regular', 7.6, GRAY))
+    if sw(items[-1]['text'], 'Roboto-Regular', 7.6) > 1090:
+        L.WARN.append('add_metodo_niveles: nota demasiado larga')
 
+
+
+# ------------------------------------------------------------------ cap. 8 · lámina de apertura del bloque de antidepresivos (lote 50)
+def fkadrule(n, part):
+    """Fountoulakis 2008 (P206, págs. 763 y 771–772, leído en el original): la regla del antidepresivo acompañado y su contraste."""
+    import pages46 as P46
+    from layout31 import new_page
+    from pages41 import subtitle
+    PG = P46.PG
+    it = new_page('Antidepresivos en el bipolar: la regla de Fountoulakis (2008)', 'PARTE %s  ·  MODULADORES · ANTIDEPRESIVOS · MARCO' % part,
+                  'E (experto) · P206 (2008), págs. 763 y 771–772 | E · P38, P39, P202, P210, P212, P214, P256 | I · cada afirmación remite '
+                  'a la lámina que la contrasta', n)
+    subtitle(it, 'En 2008 Fountoulakis resumió el uso del antidepresivo en una regla: nunca solo, siempre con un antimaníaco. '
+                 'Las láminas del bloque la contrastan.')
+    t0, t1 = 140, 556
+    panel(it, 48, t0, 452, t1, 'La posición de 2008 (P206)', accent=OCHRE)
+    y = t0 + 52
+    for k, s in enumerate((
+            'Los antidepresivos no deben usarse nunca en monoterapia, sino siempre junto a un estabilizador o un antipsicótico '
+            'atípico, por el riesgo de inducir el polo opuesto, episodios mixtos y ciclación rápida (pág. 771).',
+            'Con antidepresivo y estabilizador, en torno al 14 % vira a manía o hipomanía; sin antimaníaco, en torno al 25 %. La '
+            'venlafaxina vira más que los ISRS. STEP-BD discute que exista ese efecto adverso (pág. 771).',
+            'La fluoxetina tiene eficacia probada en la depresión bipolar, sobre todo combinada con olanzapina, combinación que no '
+            'se asoció a viraje. Otros estudios no apoyan la utilidad de los antidepresivos en general (pág. 771).',
+            'Parte de los estados mixtos, la ciclación rápida y la mala recuperación interepisódica de hoy podría ser iatrogénica, '
+            'por una prescripción equivocada de antidepresivos y de antipsicóticos típicos (pág. 763).')):
+        chip(it, 66, y + 10, str(k + 1), OCHRE, size=9.0)
+        y = para(it, 92, y + 10, s, 344, size=9.6, lead=12.8, color=INK) + 12
+    if y > t1 - 6:
+        L.WARN.append('fkadrule: posición hasta %.0f' % y)
+
+    panel(it, 466, t0, 1143, t1, 'Qué mostraron los datos sobre cada afirmación, y dónde', accent=NAVY)
+    rows = [
+        ('1 · Nunca en monoterapia', 'Registro sueco de 3.240 pacientes bipolares: más manía con antidepresivo solo (HR 2,83); '
+         'con estabilizador, ningún aumento en los tres primeros meses (HR 0,79) (P38, 2014).', 'p. %d' % PG(85)),
+        ('2 · Viraje del 14 % frente al 25 %', 'El 14 % procede del análisis intermedio de 2001 con los tres fármacos agrupados '
+         '(P214); el 25 %, de una serie retrospectiva (Bottlender y colaboradores, 2001, según P206). En ensayos aleatorizados: '
+         '3,8 % con antidepresivo frente a 4,7 % con placebo (P212, 2004).', 'p. %d' % PG('switchrates')),
+        ('', 'Atribuir un viraje a un fármaco exige una cronología: exposición, síntomas, retirada y seguimiento. Tres cursos '
+         'ilustrativos.', 'pp. %d–%d' % (PG(90), PG(92))),
+        ('3 · Ciclación rápida iatrogénica', 'Atribuida al antidepresivo en el 26–35 % de tres series de los noventa (P202, 2000) '
+         'y en el 23 % de 85 pacientes no seleccionados (P210, 2000); muestras terciarias y diseños no controlados.',
+         'p. %d' % PG('adcycling')),
+        ('4 · Eficacia', 'En STEP-BD, añadir un antidepresivo no mejoró la recuperación duradera: 23,5 % frente a 27,3 % con '
+         'placebo (P256, 2007). La lectura de Ghaemi, más restrictiva, está en la misma lámina.', 'p. %d' % PG('adghaemi')),
+        ('', 'Por qué los ensayos de depresión bipolar pueden no separar del placebo: 6 frente a 8 semanas.',
+         'p. %d' % PG('trialdur')),
+    ]
+    y = _tab(it, 484, t0 + 50, (176, 380, 76), ('Afirmación de 2008', 'Qué mostraron los datos (fechados)', 'Lámina'), rows,
+             size=9.0, lead=11.6, hsize=9.2, pad=6.0, where='fkadrule', ymax=t1 - 6)
+
+    t2, t3 = 570, 788
+    _cols3 = (
+        ('Siete años después (L14, 2015)', TEAL,
+         'En su tratado, la tabla 16.4 da a la fluoxetina en monoterapia la nota A, mientras el texto la llama no concluyente '
+         '(págs. 473 y 540). Los grados de 2014 por fármaco están en la p. %d.' % PG('fk_dep')),
+        ('El otro modelo de Fountoulakis (2012)', PURPLE,
+         'No trata del viraje sino del efecto antidepresivo de los antipsicóticos: un esquema de receptores en círculos '
+         'concéntricos (p. %d).' % PG('fkcircles')),
+        ('Conflictos declarados (P206)', RED,
+         'Miembro de consejos consultivos de Wyeth (desvenlafaxina) y de Solvay (agomelatina); honorarios de AstraZeneca, '
+         'Eli Lilly y Janssen-Cilag; investigación financiada por AstraZeneca y Pfizer.'),
+    )
+    xs = [48, 418, 788, 1143]
+    for k, (ttl, col, body) in enumerate(_cols3):
+        x0, x1 = xs[k], xs[k + 1] - 14 if k < 2 else xs[k + 1]
+        panel(it, x0, t2, x1, t3, ttl, accent=col)
+        yy = para(it, x0 + 18, t2 + 52, body, x1 - x0 - 36, size=9.6, lead=12.8, color=INK)
+        if yy > t3 - 6:
+            L.WARN.append('fkadrule: tarjeta %d hasta %.0f' % (k, yy))
+    return it
+
+
+fkadrule.nofix = True
+PLACE = [('8', 'chap8cover', fkadrule)]
+
+
+# ------------------------------------------------------------------ cap. 6 ↔ cap. 12 · polaridad predominante y brújula preventiva (lote 50)
+T_BRUJ = 'Brújula preventiva: manía frente a depresión'
+T_POLV = 'Polaridad predominante: cohortes, definiciones y contradicciones'
+
+
+def add_bruj(items, n):
+    old = '| I · relación con pp. 113 y %d–%d' % (_sh(225), _sh(226))
+    _retag(items, 'E · HR/RR por polo', old,
+           '| I · relación con pp. 113–117 (polaridad predominante) y %d–%d; Fountoulakis 2014, p. %d' % (_sh(225), _sh(226), _pg('fk_maint')))
+
+
+def add_polv(items, n):
+    _retag(items, 'E · P287 (2008)', '| relación con p. 113',
+           '| relación con p. 113 y, para la prevención por polo, pp. %d–%d' % (_sh(225), _pg('fk_maint')))
+
+
+ADD_OLD[T_BRUJ] = add_bruj
+ADD_NEW[T_POLV] = add_polv

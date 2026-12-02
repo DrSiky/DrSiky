@@ -161,7 +161,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -175,6 +175,31 @@ for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLA
                     and SEQ[q - 1][1].__name__ == _anchor]
         _i = _hit[0]
     _lst.insert(_i + 1, _fn)
+# --- lote 50: reordenación dentro de capítulos (por identidad de lámina; las demás conservan su lugar)
+def _ckey(p):
+    if isinstance(p, int):
+        e = SEQ[p - 1]
+        return ('old', e[1]) if e[0] == 'old' else e[1].__name__
+    return p.__name__
+
+
+REORDER = {
+    '8': ['fkadrule', 'switchrates', ('old', 67), ('old', 68), ('old', 69), ('old', 70), 'adcycling', 'adghaemi', 'trialdur'],
+    '12': [('old', 96), ('old', 97), ('old', 98), 'fk_maint', ('old', 99), 'maintain'],
+}
+for _ch, _want in REORDER.items():
+    _lst = _byc[_ch][2]
+    _keys = [_ckey(p) for p in _lst]
+    assert all(k in _keys for k in _want), (_ch, [k for k in _want if k not in _keys])
+    _slots = sorted(_keys.index(k) for k in _want)
+    _items = {k: _lst[_keys.index(k)] for k in _want}
+    for _s, _k in zip(_slots, _want):
+        _lst[_s] = _items[_k]
+import os as _os
+if _os.environ.get('DUMPCH'):
+    for _c in CH:
+        if _c[0] in _os.environ['DUMPCH'].split(','):
+            print('CH', _c[0], [(p if not isinstance(p, int) else (p, SEQ[p-1][0], SEQ[p-1][1] if SEQ[p-1][0]=='old' else SEQ[p-1][1].__name__)) if isinstance(p, int) else p.__name__ for p in _c[2]])
 ORDER40 = [1, 2, 3] + [p for c in CH for p in c[2]]
 assert sorted(p for p in ORDER40 if isinstance(p, int)) == list(range(1, len(SEQ) + 1)), 'el orden debe ser una permutación de la v3.15.1'
 _old = SEQ
@@ -586,6 +611,10 @@ def build(src, out):
                     'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (DOSS0 - 1, AX0, GRAND))
     assert sw(m[i]['text'], 'Roboto-Regular', 12) < 1060
     P76.add_metodo_niveles(m, METHOD)   # lote 49: escala N1–N7
+    for _items in pages.values():   # lote 50: la cabecera de las síntesis remite a la página real del método
+        for _x in _items:
+            if _x['k'] == 'text' and 'véase la p. METODO' in _x['text']:
+                _x['text'] = _x['text'].replace('véase la p. METODO', 'véase la p. %d' % METHOD)
 
     for o in range(133, 137):
         for x in pages[F[o]]:
