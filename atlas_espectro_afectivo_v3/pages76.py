@@ -1086,3 +1086,130 @@ def add_mixtx(items, n):
 
 
 ADD_OLD[T_MIXTX] = add_mixtx
+
+
+# ================================================================== lote 39 · huecos medios de los caps. 4 y 5
+# ------------------------------------------------------------------ p. 68 · Ghaemi frente a una revisión sistemática
+T_GHMIX = 'Estados mixtos según Ghaemi, 2015–2019'
+
+
+def add_ghmix(items, n):
+    t0, t1 = 612.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L05 (feb. 2015', '| I · definiciones amplias', '| E · P693 (2018) | I · definiciones amplias')
+    panel(items, 50, t0, 1141, t1, 'La opinión de experto frente a una síntesis: 17 estudios y 19 198 pacientes (Vázquez y colaboradores, 2018; P693)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Tres o más síntomas de la polaridad opuesta (%; IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 500, 60.0, (
+        ('Depresión bipolar', 35.2, '35,2 [33,8–36,5]'),
+        ('Manía o hipomanía bipolar', 35.1, '35,1 [32,9–37,3]'),
+        ('Depresión mayor unipolar', 23.8, '23,8 [23,0–24,5]'),
+        ('Todos los episodios', 27.8, '27,8 [27,2–28,5]'),
+    ), PURPLE)
+    if y > t1 - 4:
+        L.WARN.append('add_ghmix: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué contó la revisión', 'Vázquez, Tondo, Baldessarini y colaboradores reunieron estudios de 13 regiones del mundo '
+         'publicados hasta julio de 2017, con dos criterios: el DSM-5 (tres o más síntomas opuestos no solapados) o tres o '
+         'más síntomas opuestos de cualquier tipo. Las cifras de la izquierda son las del segundo criterio, el más amplio.'),
+        ('Discrepancia con la lámina', 'Incluso con el criterio amplio, la síntesis da en torno a un tercio de episodios mixtos '
+         'en el trastorno bipolar y una cuarta parte en la depresión unipolar, por debajo del 50–60 % que estima Ghaemi. '
+         'Su cifra sigue siendo opinión de experto.'),
+    ), 'add_ghmix')
+
+
+ADD_NEW[T_GHMIX] = add_ghmix
+
+# ------------------------------------------------------------------ p. 69 · TEC en mixtos graves
+T_MIXGR = 'Estados mixtos graves: seis subtipos fenomenológicos (2014)'
+
+
+def add_mixgr(items, n):
+    t0, t1 = 598.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P293 (202 TB I', '| I · más que la suma', '| E · P694 (2015) | I · más que la suma')
+    panel(items, 50, t0, 1141, t1, 'Qué pasó con la TEC: 197 pacientes con estado mixto grave y resistente, Pisa 2006–2011 (Medda y colaboradores, 2015; P694)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Resultado al final del ciclo de TEC (%)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 260, 500, 50.0, (
+        ('Remisión (60)', 30.5, '30,5'),
+        ('Respuesta sin remisión (82)', 41.6, '41,6'),
+        ('Sin respuesta (55)', 27.9, '27,9'),
+    ), TEAL)
+    y = para(items, xl, y + 12, 'Evaluación antes y después con HDRS-17, YMRS, BPRS y CGI; criterios DSM-IV-TR de episodio mixto. '
+             'Se analizaron 197 de 203 pacientes consecutivos.', 470, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_mixgr: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Predictores de no remisión', 'En la regresión logística predijeron la falta de remisión un episodio actual más '
+         'largo, la comorbilidad de por vida con trastorno obsesivo-compulsivo y una puntuación basal más alta en la YMRS, '
+         'es decir, un mixto prolongado con síntomas excitatorios.'),
+        ('Relación con los subtipos', 'Procede del mismo servicio y de un periodo parecido al del análisis factorial de 202 '
+         'pacientes de arriba, por lo que es probable que las muestras se solapen. Es un estudio observacional sin grupo '
+         'de control.'),
+    ), 'add_mixgr')
+
+
+ADD_NEW[T_MIXGR] = add_mixgr
+
+# ------------------------------------------------------------------ p. 80 · PCR
+T_PRED = 'Predictores de bipolaridad, marcadores y bienestar'
+
+
+def add_pred(items, n):
+    t0, t1 = 642.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P06 (texto completo), P189', '| H · estudios pequeños', '| E · P695 (2016) | H · estudios pequeños')
+    panel(items, 50, t0, 1141, t1, 'Un marcador inflamatorio en las tres fases: proteína C reactiva en 27 estudios (Fernandes y colaboradores, 2016; P695)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 48, 'PCR frente a controles sanos (g de Hedges)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 56, 230, 430, 1.0, (
+        ('Manía', 0.87, '0,87 [0,58–1,15]'),
+        ('Depresión', 0.67, '0,67 [0,23–1,11]'),
+        ('Eutimia', 0.65, '0,65 [0,40–0,90]'),
+    ), TEAL)
+    if y > t1 - 4:
+        L.WARN.append('add_pred: barras hasta %.0f' % y)
+    _cols(items, t0 - 2, t1, 600, 522, (
+        ('Resultado', '2161 pacientes bipolares frente a 81 932 controles. La elevación no se relacionó con la gravedad, y la '
+         'PCR bajó al resolverse el episodio maníaco (g −0,36) y algo menos tras el depresivo (g −0,18).'),
+        ('Por qué no es un predictor', 'La PCR está alta en todas las fases, incluida la eutimia, y el metaanálisis no la '
+         'compara con la depresión unipolar; no sirve, por tanto, para distinguir una depresión bipolar.'),
+    ), 'add_pred')
+
+
+ADD_OLD[T_PRED] = add_pred
+
+# ------------------------------------------------------------------ p. 92 · esquizoafectivo frente a unipolar
+T_SCHAF = 'Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco'
+
+
+def add_schaf(items, n):
+    t0, t1 = 580.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P116, P125–P131, P177', '| I · categoría de frontera', '| E · P696 (2016) | I · categoría de frontera')
+    panel(items, 50, t0, 1141, t1, 'Entre la depresión unipolar y la esquizofrenia: 24 estudios y 3714 pacientes (Rink y colaboradores, 2016; P696)',
+          accent=PURPLE)
+    rows = [
+        ['Edad de inicio (años)', '33,0', '25,2', '23,4'],
+        ['Mujeres', '59 %', '57 %', '39 %'],
+        ['Casados', '53 %', '39 %', '27 %'],
+    ]
+    _tab(items, 68, t0 + 50, [180, 100, 110, 110], ['Medias combinadas', 'Unipolar', 'Esquizoafectivo', 'Esquizofrenia'], rows,
+         size=9.0, lead=11.0, pad=4.0, hsize=9.0, where='schaf', ymax=t1 - 4)
+    para(items, 68, t0 + 140, 'La psicopatología de los unipolares fue menos grave en la BPRS, la GAS y la HAMD. Diagnósticos con '
+         'RDC, DSM-III, DSM-III-R, DSM-IV o CIE-10; ningún estudio usó el DSM-5.', 490, size=8.6, lead=11.0, color=GRAY)
+    _cols(items, t0, t1, 600, 522, (
+        ('Hallazgo principal', 'En casi todas las características, las muestras esquizoafectivas quedaron entre la depresión '
+         'unipolar y la esquizofrenia, más cerca de esta. El grupo de Baethge había encontrado antes el mismo patrón frente '
+         'al trastorno bipolar, y los autores lo leen como apoyo a la validez del concepto.'),
+        ('Heterogeneidad y fiabilidad', 'Contra lo esperado, la variabilidad no fue mayor en el trastorno esquizoafectivo '
+         'que en la depresión unipolar (esta fue un 5 % mayor) ni mucho mayor que en la esquizofrenia. La baja fiabilidad '
+         'del diagnóstico (κ 0,57 y 0,50, arriba) no se explica, por tanto, por una población más dispersa.'),
+    ), 'add_schaf')
+
+
+ADD_OLD[T_SCHAF] = add_schaf

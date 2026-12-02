@@ -676,3 +676,14 @@ Cuatro referencias nuevas (refs76.py, P689–P692, verificadas en PubMed el 2-di
 - p. 65, «Estados mixtos: tratamiento»: ensayo de lurasidona en depresión unipolar con rasgos mixtos (Suppes 2016, P692): MADRS −20,5 frente a −13,0, con un tamaño del efecto de 0,80. Se señala que la mayoría de los autores trabajaban para el fabricante.
 
 Resultado: 715 pp. (catálogo 492–494, anexo 495–715).
+
+## Lote 39 (2-dic-2026): huecos medios de los caps. 4 y 5
+
+Cuatro referencias nuevas (refs76.py, P693–P696, verificadas en PubMed el 2-dic-2026):
+
+- p. 68, «Estados mixtos según Ghaemi»: revisión sistemática de 17 estudios con 19 198 pacientes (Vázquez 2018, P693). Con tres o más síntomas opuestos de cualquier tipo, el 35,2 % de las depresiones bipolares y el 23,8 % de las unipolares tenían rasgos mixtos. Discrepancia señalada con el 50–60 % que estima Ghaemi.
+- p. 69, «Estados mixtos graves»: TEC en 197 mixtos graves y resistentes de Pisa (Medda 2015, P694), con remisión del 30,5 %, respuesta del 41,6 % y ausencia de respuesta del 27,9 %. Se advierte de un probable solapamiento con la muestra de P293.
+- p. 80, «Predictores de bipolaridad, marcadores y bienestar»: proteína C reactiva en 27 estudios (Fernandes 2016, P695). Está elevada en la manía (g 0,87), en la depresión (0,67) y en la eutimia (0,65); no sirve para distinguir la depresión bipolar.
+- p. 92, «Trastorno esquizoafectivo»: metaanálisis de 24 estudios con 3714 pacientes frente a la depresión unipolar y la esquizofrenia (Rink 2016, P696).
+
+Resultado: 716 pp. (catálogo 493–495, anexo 496–716).

@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P692).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P696).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -96,4 +96,15 @@ REFS76 = [
     ('P692', 'Lurasidone for the treatment of major depressive disorder with mixed features: a randomized, double-blind, '
      'placebo-controlled study.', 'T Suppes, R Silva, J Cucchiaro et al.', 'Am J Psychiatry. 2016;173(4):400-7.',
      '10.1176/appi.ajp.2015.15060770', '26552942'),
+    ('P693', 'Mixed symptoms in major depressive and bipolar disorders: a systematic review.',
+     'G H Vázquez, M Lolich, C Cabrera et al.', 'J Affect Disord. 2018;225:756-760.', '10.1016/j.jad.2017.09.006', '28922738'),
+    ('P694', 'Electroconvulsive therapy in 197 patients with a severe, drug-resistant bipolar mixed state: treatment outcome and '
+     'predictors of response.', 'P Medda, C Toni, M G Mariani et al.', 'J Clin Psychiatry. 2015;76(9):1168-73.',
+     '10.4088/JCP.14m09181', '25938268'),
+    ('P695', 'C-reactive protein concentrations across the mood spectrum in bipolar disorder: a systematic review and '
+     'meta-analysis.', 'B S Fernandes, J Steiner, M L Molendijk et al.', 'Lancet Psychiatry. 2016;3(12):1147-1156.',
+     '10.1016/S2215-0366(16)30370-4', '27838212'),
+    ('P696', 'Characteristics and heterogeneity of schizoaffective disorder compared with unipolar depression and schizophrenia: '
+     'a systematic literature review and meta-analysis.', 'L Rink, T Pagel, J Franklin, C Baethge',
+     'J Affect Disord. 2016;191:8-14.', '10.1016/j.jad.2015.10.045', '26599364'),
 ]
