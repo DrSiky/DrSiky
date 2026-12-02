@@ -434,7 +434,7 @@ def build(src, out):
 
     pages, links = {}, {}
     ADDED = []
-    ADD_ALL = {**P66.ADD_OLD, **P76.ADD_OLD}
+    ADD_ALL = {**P66.ADD_OLD, **P76.ADD_OLD}   # P76.ADD_OLD se completa al importar pages76
     assert len(ADD_ALL) == len(P66.ADD_OLD) + len(P76.ADD_OLD)
     for i, s in enumerate(SEQ):
         n = i + 1

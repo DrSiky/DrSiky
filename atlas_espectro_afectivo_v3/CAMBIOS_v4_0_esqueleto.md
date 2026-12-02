@@ -605,3 +605,10 @@ Errata corregida: el índice de la p. 2 ya no dice que el resto de monografías 
 ## Lote 31 (2-dic-2026): comorbilidad con fecha actualizada
 
 p. 157, «Comorbilidad bipolar: alcohol y ansiedad, con su fecha»: panel nuevo con tres metaanálisis de 2015–2016 (refs76.py, P657–P659, verificados en PubMed el 2-dic-2026): trastornos por sustancias en encuestas de población (Hunt 2016, 9 encuestas) y en pacientes (Hunt 2016, 78 estudios) y ansiedad a lo largo de la vida (Pavlova 2015, 40 estudios), con las razones frente a la población general y lo que cambia respecto a las cifras de 2007 (L13). Discrepancia señalada: Mantere 2006 halla más ansiedad en el TB II, y el metaanálisis no encuentra diferencia entre subtipos. Resultado: 708 pp.
+
+## Lote 32 (2-dic-2026): periparto y redes de metaanálisis
+
+- p. 153, «Periparto: ventana, riesgo y vigilancia»: panel con tres estudios que fechan el riesgo (refs76.py, P660–P662, verificados en PubMed el 2-dic-2026): riesgo por embarazo y posparto en bipolar I, bipolar II y depresión recurrente (Di Florio 2013), recaída en la gestación al retirar o mantener el eutimizante (Viguera 2007) y días de más riesgo de ingreso tras el parto (Munk-Olsen 2006). Se aclara que el 66/23 % de P41 (posparto) y el 71 % de Viguera (gestación) son ventanas distintas.
+- p. 222, «Metaanálisis en red: manía (2022) y depresión bipolar (2024)»: tabla de cinco redes por orden de publicación (P83, P86, P559, P84, P560; claves existentes) con lo que concluía la de 2011 y las discrepancias entre ellas (divalproato, lurasidona, antidepresivos como clase).
+
+La bibliografía crece una página: 709 pp. (catálogo 486–488, anexo 489–709).

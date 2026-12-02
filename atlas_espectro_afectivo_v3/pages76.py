@@ -219,3 +219,88 @@ def add_comor(items, n):
 
 
 ADD_NEW[T_COMOR] = add_comor
+
+# ------------------------------------------------------------------ cap. 8 · periparto (lote 32)
+T_PERI = 'Periparto: ventana, riesgo y vigilancia'
+
+
+def add_peri(items, n):
+    t0, t1 = 568.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'F · ventana según el sistema', '| I · qué registra', '| E · P660–P662 (2006–2013) | I · qué registra')
+    panel(items, 50, t0, 1141, t1, 'Cuándo y para quién: tres estudios que fechan el riesgo (2006–2013)', accent=PURPLE)
+    xl, xb0, xb1 = 68, 290, 530
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 80.0
+    items.append(text(xl, t0 + 52, 'Riesgo de un episodio afectivo mayor por embarazo y posparto (P661)', 'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 62
+    for lab, v, col in (('Bipolar I (980 mujeres)', 50, PURPLE), ('Bipolar II (232 mujeres)', 40, PURPLE),
+                        ('Depresión recurrente (573)', 40, GRAY)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+        items.append(text(X(v) + 5, y + 10, '≈ %d %%' % v, 'Roboto-Regular', 8.4, INK))
+        y += 15
+    y = para(items, xl, y + 8, 'Cohorte del Reino Unido, 1785 mujeres con 3017 nacidos vivos. Más de dos tercios tuvieron al menos un '
+             'episodio perinatal en la vida. La mayoría empezó en el primer mes tras el parto, y la manía o la psicosis, antes '
+             'que la depresión.', 470, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_peri: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 48
+    for head, body in (
+        ('Durante el embarazo', 'En 89 embarazadas con trastorno bipolar, eutímicas al concebir, el 71 % tuvo al menos una '
+         'recaída en la gestación. Dejar el eutimizante duplicó el riesgo, acortó más de cuatro veces la latencia y multiplicó '
+         'por cinco las semanas de enfermedad; la retirada brusca acortó la latencia once veces respecto a la gradual. El 74 % '
+         'de las recaídas fue depresiva o mixta y el 47 %, en el primer trimestre (Viguera 2007, P660).'),
+        ('Los días de más riesgo', 'En el registro danés de 1973–2005, las primíparas tuvieron el mayor riesgo de un primer '
+         'ingreso psiquiátrico entre los días 10 y 19 tras el parto (RR 7,31; IC 95 % 5,44–9,81); en los padres no hubo '
+         'exceso (Munk-Olsen 2006, P662).'),
+        ('Lectura con las cifras de arriba', 'El 66 % frente al 23 % del metaanálisis (P41) se refiere al posparto según se '
+         'tomara o no profilaxis en el embarazo; el 71 % de Viguera, a la gestación. Son ventanas distintas y no se suman.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 7
+    if y > t1 - 4:
+        L.WARN.append('add_peri: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_PERI] = add_peri
+
+# ------------------------------------------------------------------ cap. 12 · redes (lote 32)
+T_NMA = 'Metaanálisis en red: manía (2022) y depresión bipolar (2024)'
+
+
+def add_nma(items, n):
+    t0, t1 = 552.0, 780.0
+    _free(items, t0, n)
+    _retag(items, 'E · P559 (2022), P560 (2024)', 'P560 (2024) |', 'P560 (2024); P83 (2011), P86 (2020), P84 (2023) |')
+    panel(items, 50, t0, 1141, t1, 'Cinco redes en orden de publicación: qué se mantiene y qué cambia (2011–2024)', accent=NAVY)
+    rows = [
+        ['2011 · Cipriani (P83)', 'Manía', '68 · 16 073', 'Diez fármacos superan al placebo; el haloperidol encabeza (DME −0,56). '
+         'Gabapentina, lamotrigina y topiramato, no.'],
+        ['2020 · Bahji (P86)', 'Depresión', '50 · 11 448', 'Divalproato, olanzapina con fluoxetina, olanzapina, quetiapina, '
+         'cariprazina y lamotrigina, sí; litio, aripiprazol e ISRS, no.'],
+        ['2022 · Kishi (P559)', 'Manía', '72 · 16 442', 'Trece fármacos superan al placebo en respuesta.'],
+        ['2023 · Yildiz (P84)', 'Depresión', '101 · 20 081', 'Con confianza moderada, siete opciones: de olanzapina con fluoxetina '
+         '(DME 0,41) a lamotrigina (0,16).'],
+        ['2024 · Li (P560)', 'Depresión', '16 · 7 234', 'Solo los cinco antipsicóticos aprobados por la FDA.'],
+    ]
+    _tab(items, 68, t0 + 46, [140, 70, 80, 400], ['Red', 'Fase', 'ECA · pacientes', 'Resultado principal'], rows, size=8.6,
+         lead=10.6, pad=3.0, where='nma', ymax=t1 - 6)
+    x, w = 838, 286
+    y = t0 + 46
+    for head, body in (
+        ('Lo que concluía la red de 2011', 'En la manía, los antipsicóticos superaron en conjunto a los eutimizantes, y la '
+         'olanzapina, la quetiapina y la risperidona causaron menos abandonos que el litio.'),
+        ('Discrepancias', 'El divalproato es eficaz en la red de 2020, pero no figura entre las opciones con confianza '
+         'moderada en la de 2023. La lurasidona no alcanza el umbral en el conjunto de 2020, pero sí en el bipolar I. '
+         'En 2023, los antidepresivos parecen eficaces como clase, con más viraje que los antipsicóticos.'),
+    ):
+        y = para(items, x, y, head, w, size=9.6, lead=12.2, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=8.8, lead=11.2, color=INK) + 7
+    if y > t1 - 4:
+        L.WARN.append('add_nma: texto hasta %.0f' % y)
+
+
+ADD_NEW[T_NMA] = add_nma
