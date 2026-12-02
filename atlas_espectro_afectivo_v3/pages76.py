@@ -1461,3 +1461,137 @@ def add_hijos(items, n):
 
 
 ADD_OLD[T_HIJOS] = add_hijos
+
+
+# ------------------------------------------------------------------ p. 138 · pródromo (lote 42)
+T_PROD = 'Pródromo dimensional en descendencia de riesgo'
+
+
+def add_prod(items, n):
+    t0, t1 = 614.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P181 (cohorte BIOS', '| H · solo riesgo familiar', '| E · P704 (2016) | H · solo riesgo familiar')
+    panel(items, 50, t0, 1141, t1, 'Cuánto dura el pródromo: metaanálisis de 21 estudios (Van Meter y colaboradores, 2016; P704)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Duración media del periodo sintomático previo, en meses (media ± DT)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 30.0, (
+        ('Antes del primer episodio (11 estudios)', 27.1, '27,1 ± 23,1'),
+        ('Antes de una recurrencia (10 estudios)', 1.0, '1,0 ± 0,9'),
+    ), TEAL)
+    y = para(items, xl + 10, y + 6, 'Intervalos: 4,6–130 meses antes del primer episodio (n = 1078) y 0,5–1,3 meses antes de una '
+             'recurrencia (n = 1000). Heterogeneidad significativa, con pocos moderadores.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_prod: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia con BIOS', 'El metaanálisis halla, como la cohorte de arriba, un pródromo largo antes del primer episodio '
+         'y síntomas que anticipan la polaridad del episodio siguiente. BIOS sigue a hijos de riesgo de forma prospectiva; '
+         'el metaanálisis reúne estudios prospectivos y retrospectivos de poblaciones diversas.'),
+        ('Dos ventanas distintas', 'Antes de una recurrencia, los síntomas subumbrales duran en torno a un mes. Los autores '
+         'concluyen que la detección precoz es viable en el primer episodio y que en las recurrencias depende de la '
+         'psicoeducación, de vigilar sueño y actividad y de visitas frecuentes.'),
+    ), 'add_prod')
+
+
+ADD_OLD[T_PROD] = add_prod
+
+
+# ------------------------------------------------------------------ p. 145 · antidepresivos y manía (lote 42)
+T_ADACT = 'Antidepresivos, activación y reclasificación'
+
+
+def add_adact(items, n):
+    t0, t1 = 624.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P37, P38, P39', 'P39 |', 'P39, P706 (2015) |')
+    panel(items, 50, t0, 1141, t1, 'En la depresión unipolar: registro clínico del sur de Londres, 2006–2014 (Patel y colaboradores; P706)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Incidencia de manía o trastorno bipolar, por 1000 personas-año (21.012 adultos)', 'Roboto-Medium',
+                      8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 20.0, (
+        ('Toda la cohorte', 10.9, '10,9'),
+        ('Pico de edad, 26–35 años', 12.3, '12,3'),
+        ('Con antidepresivo previo', 19.1, '13,1 a 19,1 según el fármaco'),
+    ), RED)
+    y = para(items, xl + 10, y + 6, 'Cox ajustado por edad y sexo: ISRS HR 1,34 [1,18–1,52]; venlafaxina HR 1,35 [1,07–1,70].',
+             450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_adact: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué añade a los datos de arriba', 'P38 y P39 estudian a pacientes ya bipolares o ensayos clínicos; este registro sigue a '
+         'pacientes diagnosticados de depresión unipolar hasta un diagnóstico posterior de manía o trastorno bipolar. La '
+         'asociación con el antidepresivo es moderada (HR en torno a 1,3).'),
+        ('Límites del diseño', 'Cohorte retrospectiva de historias electrónicas, ajustada solo por edad y sexo: no distingue el '
+         'efecto del fármaco de una diátesis bipolar previa no reconocida ni de la gravedad que motivó el tratamiento.'),
+    ), 'add_adact')
+
+
+ADD_OLD[T_ADACT] = add_adact
+
+
+# ------------------------------------------------------------------ p. 146 · antidepresivos y ciclación (lote 42)
+T_ADCICL = 'Antidepresivos y ciclación rápida: de la sospecha a la medida'
+
+
+def add_adcicl(items, n):
+    t0, t1 = 597.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P207, P210, P202', '| I · muestras', '| E · P705 (2010) | I · muestras')
+    panel(items, 50, t0, 1141, t1, 'Retirada aleatorizada de antidepresivos modernos: STEP-BD, 2000–2007 (Ghaemi y colaboradores, 2010; P705)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Episodios depresivos al año entre quienes continuaron el antidepresivo', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 1.5, (
+        ('Con ciclación rápida', 1.29, '1,29'),
+        ('Sin ciclación rápida', 0.42, '0,42 (p = 0,04)'),
+    ), PURPLE)
+    y = para(items, xl + 10, y + 6, '70 bipolares (70 % tipo I; 72,5 % sin ciclación rápida) que habían respondido a antidepresivo '
+             'más estabilizador y llevaban 2 meses eutímicos, asignados de forma abierta a continuar o retirar el antidepresivo '
+             'durante 1–3 años; el estabilizador se mantuvo en ambos grupos.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_adcicl: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Resultado global', 'Continuar el antidepresivo se asoció con una tendencia a menos síntomas depresivos (diferencia '
+         'de −1,84 criterios DSM-IV) y con una recaída depresiva algo más tardía (HR 2,13 [1,00–4,56]), sin más síntomas '
+         'maníacos. No mejoró los episodios nuevos ni el tiempo en remisión. El intervalo publicado de la diferencia '
+         '(−0,08 a 3,77) no contiene la estimación puntual; se reproduce tal como figura en el resumen.'),
+        ('Lectura para la lámina', 'Los autores lo presentan como el primer estudio aleatorizado de retirada con antidepresivos modernos. Con ese diseño, la ciclación rápida vuelve a señalar a los pacientes que '
+         'empeoran con la continuación, en la línea de las series de arriba; la muestra es pequeña y el ensayo, abierto.'),
+    ), 'add_adcicl')
+
+
+ADD_NEW[T_ADCICL] = add_adcicl
+
+
+# ------------------------------------------------------------------ p. 147 · duración del ensayo (lote 42)
+T_DURENS = 'Duración del ensayo y depresión bipolar: 6 frente a 8 semanas'
+
+
+def add_durens(items, n):
+    t0, t1 = 628.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P250 (2008)', 'P251–P254 |', 'P251–P254, P707 (2015) |')
+    panel(items, 50, t0, 1141, t1, 'Respuesta al placebo en 17 ensayos de monoterapia, 1980–2013 (Nierenberg y colaboradores, 2015; P707)',
+          accent=NAVY)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Tasa de respuesta agrupada (12 artículos y un póster)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 60.0, (
+        ('Fármaco activo', 55.1, '55,1 %'),
+        ('Placebo', 39.2, '39,2 %'),
+    ), NAVY)
+    y = para(items, xl + 10, y + 6, 'Razón de riesgo de respuesta, fármaco frente a placebo: 1,29 (p < 0,001).', 450, size=8.4,
+             lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_durens: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('La duración, entre los predictores', 'La probabilidad de recibir placebo y la duración del ensayo se correlacionaron '
+         'con la respuesta al placebo; en la metarregresión, la duración y la gravedad basal se correlacionaron con la '
+         'razón de riesgo fármaco-placebo.'),
+        ('Relación con el argumento de Ghaemi', 'Un análisis agregado muestra que la duración se asocia con la respuesta al '
+         'placebo y con la separación fármaco-placebo, que es el supuesto de la lámina. El resumen no da el sentido de '
+         'la relación, y el atlas no lo deduce.'),
+    ), 'add_durens')
+
+
+ADD_NEW[T_DURENS] = add_durens

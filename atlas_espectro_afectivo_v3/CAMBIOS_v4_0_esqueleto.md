@@ -709,3 +709,12 @@ Tres referencias nuevas (refs76.py, P701–P703, verificadas en PubMed el 2-dic-
 - p. 137, «Descendencia de alto riesgo»: metaanálisis de 33 estudios de familias de alto riesgo (Rasic 2014, P703). El 32 % de los hijos desarrolla un trastorno grave al pasar de los 20 años, y los hijos de padres bipolares tienen más esquizofrenia (RR 6,42).
 
 Resultado: 717 pp. (catálogo 494–496, anexo 497–717).
+
+## Lote 42 (718 pp.)
+
+Huecos medios de las pp. 138, 145, 146 y 147, con cuatro referencias nuevas (P704–P707, verificadas en PubMed el 2-dic-2026).
+
+- p. 138 · «Pródromo dimensional en descendencia de riesgo»: panel con el metaanálisis de Van Meter y colaboradores (2016; P704). Pródromo de 27,1 ± 23,1 meses antes del primer episodio (11 estudios, n = 1078) frente a 1,0 ± 0,9 meses antes de una recurrencia (10 estudios, n = 1000). Concordancia con BIOS (P181).
+- p. 145 · «Antidepresivos, activación y reclasificación»: registro del sur de Londres de Patel y colaboradores (2015; P706). Incidencia de manía o trastorno bipolar de 10,9 por 1000 personas-año en 21.012 adultos con depresión unipolar; ISRS HR 1,34 y venlafaxina HR 1,35. Límites del diseño.
+- p. 146 · «Antidepresivos y ciclación rápida»: ensayo de retirada de STEP-BD (Ghaemi y colaboradores, 2010; P705). Con continuación, 1,29 frente a 0,42 episodios depresivos al año con y sin ciclación rápida. Se señala que el intervalo publicado de la diferencia no contiene la estimación puntual.
+- p. 147 · «Duración del ensayo y depresión bipolar»: predictores de respuesta al placebo de Nierenberg y colaboradores (2015; P707). Respuesta del 55,1 % frente al 39,2 %, RR 1,29. La duración se asocia con la respuesta al placebo y con la separación fármaco-placebo; el resumen no da el sentido.

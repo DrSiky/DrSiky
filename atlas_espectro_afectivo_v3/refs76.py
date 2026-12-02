@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P703).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P707).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -126,4 +126,16 @@ REFS76 = [
     ('P703', 'Risk of mental illness in offspring of parents with schizophrenia, bipolar disorder, and major depressive '
      'disorder: a meta-analysis of family high-risk studies.', 'D Rasic, T Hajek, M Alda, R Uher',
      'Schizophr Bull. 2014;40(1):28-38.', '10.1093/schbul/sbt114', '23960245'),
+    ('P704', 'The Bipolar Prodrome: Meta-Analysis of Symptom Prevalence Prior to Initial or Recurrent Mood Episodes.',
+     'A R Van Meter, C Burke, E A Youngstrom, G L Faedda, C U Correll', 'J Am Acad Child Adolesc Psychiatry. 2016;55(7):543-55.',
+     '10.1016/j.jaac.2016.04.017', '27343882'),
+    ('P705', 'Antidepressant discontinuation in bipolar depression: a Systematic Treatment Enhancement Program for Bipolar '
+     'Disorder (STEP-BD) randomized clinical trial of long-term effectiveness and safety.',
+     'S N Ghaemi, M M Ostacher, R S El-Mallakh et al.', 'J Clin Psychiatry. 2010;71(4):372-80.', '10.4088/JCP.08m04909gre', '20409444'),
+    ('P706', 'Do antidepressants increase the risk of mania and bipolar disorder in people with depression? A retrospective '
+     'electronic case register cohort study.', 'R Patel, P Reiss, H Shetty, M Broadbent, R Stewart, P McGuire, M Taylor',
+     'BMJ Open. 2015;5(12):e008341.', '10.1136/bmjopen-2015-008341', '26667012'),
+    ('P707', 'Predictors of placebo response in bipolar depression.',
+     'A A Nierenberg, S D Østergaard, N Iovieno, R S Walker, M Fava, G I Papakostas', 'Int Clin Psychopharmacol. 2015;30(2):59-66.',
+     '10.1097/YIC.0000000000000058', '25438027'),
 ]
