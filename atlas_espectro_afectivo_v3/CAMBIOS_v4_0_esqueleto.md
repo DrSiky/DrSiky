@@ -809,3 +809,13 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - **Los dos trabajos de Ghaemi que aportó el usuario ya tenían clave:** P202 (Ghaemi, Sachs y Goodwin, World J Biol Psychiatry 2000) y P264 (Ghaemi et al., guía diagnóstica de la ISBD, Bipolar Disord 2008). P202 ya se usaba en las pp. 84 y en el cap. 8; P264 solo figuraba en la p. 46 y en las lecturas.
 - **Lámina nueva p. 82** (cap. 5): «La guía diagnóstica de la ISBD (2008)». Tabla 1 completa (validadores por subtipo, consenso y disenso), propuestas de definición (hipomanía de 2 días e hipomanía mixta, polaridad predominante, ciclación rápida, supresión del esquizoafectivo, bipolar no especificado con signos), rasgos de bipolaridad en la depresión y DIGFAST (P202), con el contraste con el DSM-5.
 - SHIFT_AT = [32, 76, 80, 145, 202]. Portada del cap. 5: veinticuatro láminas.
+
+## Lote 54 (736 pp.)
+
+- **Monografía del valproato** (cap. 14, pp. 268–270), primera de las siete monografías clásicas del plan. Once artículos nuevos (P734–P744: Pope 1991, Bowden 2006 ER, Tohen 2002 y 2008, Wagner 2009, Bond 2010, Cipriani Cochrane 2013, NEAD 2013, Christensen 2013, EURAP 2018, Hirschfeld 2010), con metadatos verificados en PubMed y usados por su resumen; cinco documentos regulatorios (N60–N64: ficha de Depakote en DailyMed, versión de 31-mar-2026; EMA 2014, 2018 y 2024; Drugs@FDA 2003 y 2009).
+- p. 268, «De Pope (1991) a EURAP (2018)»: carril de ensayos y revisiones (eje 1990–2026) y carril de cohortes (NEAD, Dinamarca, Suecia, Reino Unido, EURAP).
+- p. 269, «Autorizaciones, guías y discurso (2003–2026)»: FDA, EMA, AEMPS (vía D02) y CANMAT, separados del discurso de Goodwin y Jamison (2007) y Fountoulakis (2015), con su página.
+- p. 270, «La ficha, los niveles y tres discrepancias»: tabla de la ficha de la FDA, bandas de niveles con los umbrales de trombocitopenia (110/135 µg/mL) y la fracción libre, las dos fichas frente a frente (FDA y AEMPS según D02) y tres tarjetas: antimaníaco con ensayos fallidos, prevención sin objetivo principal y cifras de Pope que no casan entre manuales.
+- No consta con fuente primaria el año exacto de la aprobación de Depakote en la manía; se usa la revisión de la FDA de 2003 (N64).
+- Portada del cap. 14: cincuenta y tres láminas, catorce monografías. El mapa de doble columna admite un último grado de compactación (pages46).
+- `lane` (pages57) acepta un desplazamiento fijado a mano por evento, para evitar guías que crucen otras cajas.

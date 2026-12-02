@@ -219,16 +219,16 @@ def _ideas(it, x0, x1, ideas, where):
 def _map2(it, X0, X1, cols, synth_old, where, num=None):
     """Mapa en dos columnas: cols = [[(grupo, color, filas), ...], [...]].
     Si el mapa no cabe con el espaciado normal, se compacta (lote 22)."""
-    for _gap, _ggap in ((8, 16), (4, 8), (2, 4), (0, 2)):
+    for _gap, _ggap, _tail in ((8, 16, 54), (4, 8, 54), (2, 4, 54), (0, 2, 54), (0, 2, 34), (0, 0, 24)):
         _tmp = []
-        _y = _map2_draw(_tmp, X0, X1, cols, synth_old, num, _gap, _ggap)
+        _y = _map2_draw(_tmp, X0, X1, cols, synth_old, num, _gap, _ggap, _tail)
         if _y <= 786:
             break
     it.extend(_tmp)
     _bottom(where, _y)
 
 
-def _map2_draw(it, X0, X1, cols, synth_old, num, gap, ggap):
+def _map2_draw(it, X0, X1, cols, synth_old, num, gap, ggap, tail=54):
     panel(it, X0, 140, X1, 786, 'Mapa del capítulo', BLUE)
     mid = (X0 + X1) / 2
     ends = []
@@ -266,7 +266,7 @@ def _map2_draw(it, X0, X1, cols, synth_old, num, gap, ggap):
     _sl = wrap('Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 11, cx1 - cx0 - 30)
     for k, ln in enumerate(_sl):
         it.append(text(cx0 + 30, y + 24 + k * 14, ln, 'Roboto-Regular', 11, INK))
-    y = max(max(e[2] for e in ends) + 54, y + 24 + 14 * (len(_sl) - 1) + 30)
+    y = max(max(e[2] for e in ends) + tail, y + 24 + 14 * (len(_sl) - 1) + tail - 24)
     y = para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
              'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial.', X1 - X0 - 36, size=10, lead=14)
     return y
@@ -1122,10 +1122,11 @@ MAP14 = [
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos y la práctica', 'E · F · G · I'),
+                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
                      ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
+     ('Valproato', OCHRE, [(('valtime', 'valfile'), 'De Pope a EURAP; PRAC; niveles', 'E · F · G · I')]),
      ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; ficha y exantema', 'E · F · G · I')]),
-     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; receptorama', 'E · F · G · I')]),
+     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'Manía, ensayo 144 y receptorama', 'E · F · G · I')]),
      ('Bupropión', RED, [(('buptime', 'bupfile'), 'Series, metaanálisis y viraje',
                           'E · F · G · I')]),
      ('Tamoxifeno', PURPLE, [(('tamtime', 'tamfile'), 'Del NIMH al endoxifeno; fichas y guías', 'E · F · G · I')]),
@@ -1193,7 +1194,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cincuenta láminas: asenapina (dos), litio (siete), cariprazina (una), trece monografías de tres láminas y una de orígenes.',
+                  'Cincuenta y tres láminas: asenapina (dos), litio (siete), cariprazina (una), catorce monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

@@ -64,7 +64,7 @@ def lane(it, t0, t1, label, sub, col, events, width=170, size=9.2, lead=11.2):
         lines = wrap(s, 'Roboto-Regular', size, width - 8)
         h = 13 + len(lines) * lead + 2
         best = None
-        for dx in shifts:
+        for dx in ((ev[3],) if len(ev) > 3 else shifts):   # lote 54: desplazamiento fijado a mano
             xx = max(TX0 - 4, min(x + dx, 1136 - width))
             top = t0 + 8
             moved = True
