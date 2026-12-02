@@ -687,3 +687,14 @@ Cuatro referencias nuevas (refs76.py, P693–P696, verificadas en PubMed el 2-di
 - p. 92, «Trastorno esquizoafectivo»: metaanálisis de 24 estudios con 3714 pacientes frente a la depresión unipolar y la esquizofrenia (Rink 2016, P696).
 
 Resultado: 716 pp. (catálogo 493–495, anexo 496–716).
+
+## Lote 40 (2-dic-2026): huecos medios del cap. 6 (curso)
+
+Cuatro referencias nuevas (refs76.py, P697–P700, verificadas en PubMed el 2-dic-2026):
+
+- p. 108, «Conversión, cribado, suicidio y cognición»: déficit cognitivo en el primer episodio, en 22 estudios (Bora y Pantelis 2015, P698). Frente a los sanos, d 0,26–0,80; la esquizofrenia de primer episodio rinde peor que el trastorno bipolar.
+- p. 109, «Curso semanal a veinte años»: cohorte canadiense de 138 pacientes con gráfico vital durante tres años (Joffe 2004, P699). Discrepancia señalada con el NIMH: aquí los dos subtipos no difieren en el tiempo con síntomas depresivos.
+- p. 111, «Episodios a diez años»: tentativas de suicidio en el bipolar I frente al II (Novick 2010, P700): 36,3 % frente a 32,4 %, OR 1,21, sin diferencia significativa. Concuerda con que el tipo II no es la forma leve.
+- p. 121, «Riesgo de un nuevo episodio»: recurrencias a dos años en el STEP-BD (Perlis 2006, P697): 48,5 % en total, 34,7 % depresivas, y los síntomas residuales como predictor.
+
+Resultado: 716 pp. (catálogo 493–495, anexo 496–716).

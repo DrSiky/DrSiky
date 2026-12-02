@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P696).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P700).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -107,4 +107,15 @@ REFS76 = [
     ('P696', 'Characteristics and heterogeneity of schizoaffective disorder compared with unipolar depression and schizophrenia: '
      'a systematic literature review and meta-analysis.', 'L Rink, T Pagel, J Franklin, C Baethge',
      'J Affect Disord. 2016;191:8-14.', '10.1016/j.jad.2015.10.045', '26599364'),
+    ('P697', 'Predictors of recurrence in bipolar disorder: primary outcomes from the Systematic Treatment Enhancement Program '
+     'for Bipolar Disorder (STEP-BD).', 'R H Perlis, M J Ostacher, J K Patel et al.', 'Am J Psychiatry. 2006;163(2):217-24.',
+     '10.1176/appi.ajp.163.2.217', '16449474'),
+    ('P698', 'Meta-analysis of cognitive impairment in first-episode bipolar disorder: comparison with first-episode '
+     'schizophrenia and healthy controls.', 'E Bora, C Pantelis', 'Schizophr Bull. 2015;41(5):1095-104.',
+     '10.1093/schbul/sbu198', '25616505'),
+    ('P699', 'A prospective, longitudinal study of percentage of time spent ill in patients with bipolar I or bipolar II '
+     'disorders.', 'R T Joffe, G M MacQueen, M Marriott, L T Young', 'Bipolar Disord. 2004;6(1):62-6.',
+     '10.1046/j.1399-5618.2003.00091.x', '14996142'),
+    ('P700', 'Suicide attempts in bipolar I and bipolar II disorder: a review and meta-analysis of the evidence.',
+     'D M Novick, H A Swartz, E Frank', 'Bipolar Disord. 2010;12(1):1-9.', '10.1111/j.1399-5618.2009.00786.x', '20148862'),
 ]

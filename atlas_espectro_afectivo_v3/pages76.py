@@ -1213,3 +1213,127 @@ def add_schaf(items, n):
 
 
 ADD_OLD[T_SCHAF] = add_schaf
+
+
+# ================================================================== lote 40 · huecos medios del cap. 6 (curso)
+# ------------------------------------------------------------------ p. 108 · cognición en el primer episodio
+T_META4 = 'Conversión, cribado, suicidio y cognición: cuatro metaanálisis'
+
+
+def add_meta4(items, n):
+    t0, t1 = 585.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P568 (2017), P569', '| relación con', '| E · P698 (2015) | relación con')
+    panel(items, 50, t0, 1141, t1, 'Un quinto metaanálisis: la cognición ya está afectada en el primer episodio (Bora y Pantelis, 2015; P698)',
+          accent=TEAL)
+    rows = [
+        ['Primer episodio bipolar frente a sanos', '533 frente a 1417', 'Déficit en todos los dominios: d 0,26–0,80'],
+        ['Primer episodio de esquizofrenia frente a bipolar', '822 frente a 605', 'Peor en la mayoría de los dominios: d 0,05–0,63'],
+    ]
+    _tab(items, 68, t0 + 50, [200, 110, 190], ['Comparación', 'Pacientes', 'Resultado (d de Cohen)'], rows, size=8.8,
+         lead=10.8, pad=4.0, hsize=9.0, where='meta4', ymax=t1 - 4)
+    para(items, 68, t0 + 118, '22 estudios de adultos. En las tareas individuales, d 0,22–0,66 frente a sanos y 0,13–0,77 entre '
+         'esquizofrenia y trastorno bipolar.', 490, size=8.6, lead=11.0, color=GRAY)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué añade a la revisión de 2009', 'La revisión de Bora de 2009 (arriba) estudió pacientes eutímicos con años de '
+         'evolución. Aquí el déficit es ya comparable al del trastorno crónico en el primer episodio, y queda, como en la '
+         'fase crónica, entre los sanos y la esquizofrenia.'),
+        ('Interpretación de los autores', 'Los factores del neurodesarrollo pesarían no solo en la esquizofrenia, sino también '
+         'en el trastorno bipolar. Es una inferencia a partir de datos transversales.'),
+    ), 'add_meta4')
+
+
+ADD_NEW[T_META4] = add_meta4
+
+# ------------------------------------------------------------------ p. 109 · tiempo enfermo, cohorte canadiense
+T_SEMANAL = 'Curso semanal a veinte años: bipolar I frente a bipolar II'
+
+
+def add_semanal(items, n):
+    t0, t1 = 597.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P01 (tablas 3–6), P13', '| I · cronicidad y gravedad', '| E · P699 (2004) | I · cronicidad y gravedad')
+    panel(items, 50, t0, 1141, t1, 'Una cohorte independiente: 138 pacientes con gráfico vital durante tres años, Canadá (Joffe y colaboradores, 2004; P699)',
+          accent=NAVY)
+    _cols(items, t0, t1, 68, 500, (
+        ('Diseño', 'Joffe y colaboradores reconstruyeron con gráfico vital detallado el curso de 138 pacientes con trastorno '
+         'bipolar I o II seguidos de forma prospectiva una media de tres años. Clasificaron cada periodo como eutímico, '
+         'subsindrómico, episodio menor o episodio mayor con criterios definidos de antemano.'),
+        ('Resultado', 'En la muestra total y en cada subtipo, los pacientes pasaron en torno a la mitad del tiempo eutímicos. '
+         'La mayor parte del tiempo enfermo transcurrió con síntomas menores o subsindrómicos, maníacos y depresivos.'),
+    ), 'add_semanal')
+    _cols(items, t0, t1, 600, 522, (
+        ('Coincidencias y diferencias con el NIMH', 'Como en la serie de Judd, dominan los síntomas por debajo del umbral. '
+         'En cambio, aquí el bipolar I pasó más tiempo con síntomas subsindrómicos, menores y maníacos, y los dos subtipos '
+         'no difirieron en el tiempo con síntomas depresivos, mientras que en el NIMH el bipolar II estuvo deprimido el '
+         '51,9 % de las semanas frente al 30,6 % del bipolar I.'),
+        ('Por qué pueden diferir', 'La cohorte canadiense es más pequeña y su seguimiento mucho más corto (tres años frente '
+         'a trece de media). La p. 110 reúne otros registros de tiempo en cada polo.'),
+    ), 'add_semanal')
+
+
+ADD_OLD[T_SEMANAL] = add_semanal
+
+# ------------------------------------------------------------------ p. 111 · tentativas, I frente a II
+T_DIEZ = 'Episodios a diez años: fenotipo, comorbilidad y tratamiento'
+
+
+def add_diez(items, n):
+    t0, t1 = 590.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P178 (tablas 2–5)', '| I · ¿espectro o trastornos', '| E · P700 (2010) | I · ¿espectro o trastornos')
+    panel(items, 50, t0, 1141, t1, '¿Es el bipolar II la forma leve? Tentativas de suicidio en 24 informes (Novick y colaboradores, 2010; P700)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Tentativa de suicidio a lo largo de la vida, 15 estudios retrospectivos (%)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 260, 500, 50.0, (
+        ('Bipolar I', 36.3, '36,3'),
+        ('Bipolar II', 32.4, '32,4'),
+    ), RED)
+    y = para(items, xl, y + 10, 'OR 1,21 (IC 95 % 0,98–1,48; p = 0,07): sin diferencia significativa. En los 24 informes con datos '
+             'del tipo II, el 19,8 % refirió una tentativa en el seguimiento prospectivo y el 20,5 % de las tentativas índice '
+             'tenía un trastorno bipolar II.', 470, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_diez: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia con la serie de arriba', 'La serie a diez años concluye que el bipolar II no es la forma leve, sino '
+         'más crónica y menos tratada. El metaanálisis apunta en la misma dirección para el suicidio: el tipo II no tiene '
+         'menos tentativas, y los autores recuerdan que otras series describen en él métodos más violentos y letales. El '
+         'registro sueco BipoläR (p. 110) halla incluso más tentativas en el tipo II.'),
+        ('Lectura', '«Leve» describe la intensidad de la elevación del ánimo, no el riesgo suicida.'),
+    ), 'add_diez')
+
+
+ADD_OLD[T_DIEZ] = add_diez
+
+# ------------------------------------------------------------------ p. 121 · recurrencia en el STEP-BD
+T_RECUR = 'Riesgo de un nuevo episodio tras el episodio índice'
+
+
+def add_recur(items, n):
+    t0, t1 = 590.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P180 (metaanálisis', '| I · relación con', '| E · P697 (2006) | I · relación con')
+    panel(items, 50, t0, 1141, t1, 'La misma pregunta con tratamiento según guías: recurrencias a dos años en el STEP-BD (Perlis y colaboradores, 2006; P697)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, '858 pacientes recuperados de 1469 sintomáticos: recurrencia en 24 meses (%)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 280, 500, 60.0, (
+        ('Cualquier recurrencia (416)', 48.5, '48,5'),
+        ('Depresiva (298)', 34.7, '34,7'),
+        ('Maníaca, hipomaníaca o mixta (118)', 13.8, '13,8'),
+    ), RED)
+    y = para(items, xl, y + 10, 'El 25 % había recaído en depresión a las 21,4 semanas y en manía, hipomanía o estado mixto a las '
+             '85,0 semanas.', 470, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_recur: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Predictores', 'Los síntomas residuales depresivos o maníacos al recuperarse y la proporción de días deprimido o '
+         'ansioso del año previo acortaron el tiempo hasta la recurrencia depresiva. Los síntomas maníacos residuales y los '
+         'días con ánimo elevado del año previo acortaron el tiempo hasta la recurrencia maníaca, hipomaníaca o mixta.'),
+        ('Concordancia con el metaanálisis', 'Coincide con la razón de riesgo de 2,17 por síntomas subsindrómicos de la '
+         'figura de arriba y con que la polaridad del episodio siguiente tiende a repetir la del anterior.'),
+    ), 'add_recur')
+
+
+ADD_OLD[T_RECUR] = add_recur
