@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P688).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P692).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -85,4 +85,15 @@ REFS76 = [
     ('P688', 'Bipolar disorder prevalence: a systematic review and meta-analysis of the literature.',
      'A S Clemente, B S Diniz, R Nicolato et al.', 'Braz J Psychiatry. 2015;37(2):155-61.', '10.1590/1516-4446-2012-1693',
      '25946396'),
+    ('P689', 'Manic symptoms during depressive episodes in 1,380 patients with bipolar disorder: findings from the STEP-BD.',
+     'J F Goldberg, R H Perlis, C L Bowden et al.', 'Am J Psychiatry. 2009;166(2):173-81.', '10.1176/appi.ajp.2008.08050746',
+     '19122008'),
+    ('P690', 'The close link between suicide attempts and mixed (bipolar) depression: implications for suicide prevention.',
+     'J Balázs, F Benazzi, Z Rihmer et al.', 'J Affect Disord. 2006;91(2-3):133-8.', '10.1016/j.jad.2005.12.049', '16458364'),
+    ('P691', "Frequency of manic symptoms during a depressive episode and unipolar 'depressive mixed state' as bipolar spectrum.",
+     'T Sato, R Bottlender, A Schröter, H J Möller', 'Acta Psychiatr Scand. 2003;107(4):268-74.',
+     '10.1034/j.1600-0447.2003.00051.x', '12662249'),
+    ('P692', 'Lurasidone for the treatment of major depressive disorder with mixed features: a randomized, double-blind, '
+     'placebo-controlled study.', 'T Suppes, R Silva, J Cucchiaro et al.', 'Am J Psychiatry. 2016;173(4):400-7.',
+     '10.1176/appi.ajp.2015.15060770', '26552942'),
 ]

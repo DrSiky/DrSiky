@@ -665,3 +665,14 @@ Tres referencias nuevas (refs76.py, P686–P688, verificadas en PubMed el 2-dic-
 - p. 54, «Tres maneras de definir lo mixto»: frecuencia de cada síntoma maníaco en los 2811 episodios depresivos de BRIDGE-II-MIX (P35). Tres de los cuatro más frecuentes son los que el DSM-5 excluye por solapamiento.
 
 Resultado: 714 pp. (catálogo 491–493, anexo 494–714).
+
+## Lote 38 (2-dic-2026): huecos medios del cap. 4 (estados mixtos)
+
+Cuatro referencias nuevas (refs76.py, P689–P692, verificadas en PubMed el 2-dic-2026):
+
+- p. 59, «Estados mixtos: correlatos clínicos»: depresión mixta en 100 tentativas no violentas (Balázs 2006, P690). La sufrían el 63 % del total, el 90 % de las tentativas bipolares y el 62 % de las no bipolares. La irritabilidad y la agitación fueron los predictores más fuertes.
+- p. 61, «Síntomas maníacos subumbrales en la depresión bipolar»: STEP-BD, 1380 pacientes (Goldberg 2009, P689). Dos tercios tenían síntomas maníacos concomitantes. Discrepancia con la serie pequeña sobre el síntoma más frecuente: distraibilidad frente a irritabilidad.
+- p. 62, «Depresión mixta: el umbral cambia el diagnóstico»: 958 ingresados en Múnich con un umbral de dos síntomas (Sato 2003, P691).
+- p. 65, «Estados mixtos: tratamiento»: ensayo de lurasidona en depresión unipolar con rasgos mixtos (Suppes 2016, P692): MADRS −20,5 frente a −13,0, con un tamaño del efecto de 0,80. Se señala que la mayoría de los autores trabajaban para el fabricante.
+
+Resultado: 715 pp. (catálogo 492–494, anexo 495–715).

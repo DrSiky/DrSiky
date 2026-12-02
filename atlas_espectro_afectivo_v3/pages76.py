@@ -958,3 +958,131 @@ def add_mixdef(items, n):
 
 
 ADD_OLD[T_MIXDEF] = add_mixdef
+
+
+# ================================================================== lote 38 · huecos medios del cap. 4 (mixtos)
+# ------------------------------------------------------------------ p. 59 · correlatos, suicidio
+T_MIXCOR = 'Estados mixtos: correlatos clínicos'
+
+
+def add_mixcor(items, n):
+    t0, t1 = 584.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P119, P120, P137', '| I · asociaciones de grupo', '| E · P690 (2006) | I · asociaciones de grupo')
+    panel(items, 50, t0, 1141, t1, 'Depresión mixta en 100 tentativas no violentas, entrevistadas en las primeras 24 horas (Balázs 2006, P690)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Depresión mixta (episodio depresivo con tres o más síntomas hipomaníacos), %', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 330, 500, 100.0, (
+        ('Total de tentativas (100)', 63.0, '63,0'),
+        ('Tentativas con depresión (89)', 70.8, '70,8'),
+        ('Con depresión bipolar', 90.0, '90'),
+        ('Con depresión no bipolar', 62.0, '62'),
+    ), RED)
+    items.append(text(xl, y + 12, 'OR de la depresión mixta frente a la no mixta', 'Roboto-Medium', 8.8, NAVY))
+    y = para(items, xl + 10, y + 26, 'Mujer 2,4 · bipolar II 9,3 · ansiedad generalizada 41,3 · irritabilidad 101,6 · agitación '
+             'psicomotora 61,1. Intervalos amplios por el tamaño de la muestra.', 460, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_mixcor: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué se midió', 'Balázs y colaboradores entrevistaron con una MINI modificada a 100 personas consecutivas que habían '
+         'hecho una tentativa no violenta, dentro de las 24 horas siguientes. Usaron la definición de depresión mixta de '
+         'Akiskal y Benazzi. La irritabilidad, la distraibilidad y la agitación psicomotora aparecían en más del 90 % de los '
+         'casos mixtos.'),
+        ('Lectura', 'La proporción de depresión mixta entre quienes intentan suicidarse fue mucho mayor que la descrita en '
+         'pacientes ambulatorios sin tentativa, y la irritabilidad y la agitación fueron los predictores más fuertes. El '
+         'estudio no incluyó las tentativas de alta letalidad, y su diseño transversal no permite estimar el riesgo de un '
+         'paciente concreto.'),
+    ), 'add_mixcor')
+
+
+ADD_OLD[T_MIXCOR] = add_mixcor
+
+# ------------------------------------------------------------------ p. 61 · subumbral, STEP-BD
+T_SUBUM = 'Síntomas maníacos subumbrales en la depresión bipolar'
+
+
+def add_subum(items, n):
+    t0, t1 = 610.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P179 (tablas 2–5)', '| H · subgrupos pequeños', '| E · P689 (2009) | H · subgrupos pequeños')
+    panel(items, 50, t0, 1141, t1, 'La misma pregunta en 1380 pacientes del STEP-BD (Goldberg y colaboradores, 2009; P689)',
+          accent=RED)
+    _cols(items, t0, t1, 68, 500, (
+        ('Frecuencia', 'De 4107 participantes del programa STEP-BD del NIMH, 1380 estaban en un episodio depresivo bipolar I o '
+         'II al entrar. Dos tercios presentaban a la vez síntomas maníacos, sobre todo distraibilidad, fuga de ideas o '
+         'pensamiento acelerado y agitación psicomotora.'),
+        ('Concordancia con la serie de arriba', 'Ambas series hallan síntomas maníacos en la mayoría de las depresiones '
+         'bipolares (76,1 % en 142 episodios; dos tercios en el STEP-BD) y coinciden en la agitación. Difieren en el síntoma '
+         'más frecuente: la irritabilidad en la serie pequeña y la distraibilidad en el STEP-BD.'),
+    ), 'add_subum')
+    _cols(items, t0, t1, 600, 522, (
+        ('Correlatos de la depresión con rasgos mixtos', 'Frente a la depresión bipolar pura, se asoció con un inicio más '
+         'temprano, ciclación rápida en el último año, subtipo bipolar I, antecedente de tentativa de suicidio y más días '
+         'con irritabilidad o ánimo elevado en el año previo.'),
+        ('Conclusión de los autores', 'Los síntomas maníacos subsindrómicos se pasan por alto con facilidad cuando dominan los '
+         'depresivos, y delimitan un estado más frecuente, grave y complejo que la depresión bipolar pura.'),
+    ), 'add_subum')
+
+
+ADD_OLD[T_SUBUM] = add_subum
+
+# ------------------------------------------------------------------ p. 62 · umbral, serie de Múnich
+T_UMBRAL = 'Depresión mixta: el umbral cambia el diagnóstico'
+
+
+def add_umbral(items, n):
+    t0, t1 = 596.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P213 (161 pacientes)', '| I · el recuento', '| E · P691 (958 ingresados) | I · el recuento')
+    panel(items, 50, t0, 1141, t1, 'Una tercera muestra, hospitalaria: 958 ingresados por depresión en Múnich (Sato y colaboradores, 2003; P691)',
+          accent=PURPLE)
+    _cols(items, t0, t1, 68, 500, (
+        ('La muestra', 'Ingresaron 958 pacientes con un episodio depresivo: 863 unipolares, 25 con trastorno bipolar II y 70 '
+         'con bipolar I. Los síntomas maníacos se evaluaron al ingreso con métodos estandarizados.'),
+        ('Síntomas más frecuentes en la depresión bipolar', 'Fuga de ideas, logorrea, agresividad, contacto social excesivo, '
+         'aumento del impulso, irritabilidad, pensamiento acelerado y distraibilidad fueron más frecuentes en los deprimidos '
+         'bipolares que en los unipolares.'),
+    ), 'add_umbral')
+    _cols(items, t0, t1, 600, 522, (
+        ('El umbral de dos síntomas', 'Los autores definieron el estado mixto depresivo con dos o más síntomas maníacos, el '
+         'mismo umbral bajo de la serie de Rávena y San Diego. Los unipolares que lo cumplían se parecían más a los bipolares '
+         'que al resto de los unipolares en la edad de inicio, los antecedentes familiares de trastorno bipolar y, quizá, la '
+         'suicidalidad, y los autores proponen clasificarlos en el espectro bipolar.'),
+        ('Lectura', 'Con muestras y definiciones distintas, las tres series de la lámina llegan a la misma '
+         'idea: el recuento de síntomas decide quién entra en el conjunto mixto.'),
+    ), 'add_umbral')
+
+
+ADD_NEW[T_UMBRAL] = add_umbral
+
+# ------------------------------------------------------------------ p. 65 · tratamiento, lurasidona
+T_MIXTX = 'Estados mixtos: tratamiento'
+
+
+def add_mixtx(items, n):
+    t0, t1 = 640.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'F · CANMAT/ISBD 2021 (P142)', '| H · evidencia escasa', '| E · P692 (2016) | H · evidencia escasa')
+    panel(items, 50, t0, 1141, t1, 'Un ensayo dedicado a la depresión unipolar con rasgos mixtos: lurasidona frente a placebo (2016, P692)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 48, 'Cambio en la MADRS a las 6 semanas (media de mínimos cuadrados)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 56, 300, 500, 25.0, (
+        ('Lurasidona 20–60 mg (n = 109)', 20.5, '−20,5'),
+        ('Placebo (n = 100)', 13.0, '−13,0'),
+    ), TEAL)
+    y = para(items, xl, y + 10, 'Tamaño del efecto 0,80 en la MADRS y 0,60 en la CGI-S; también mejoró la YMRS. Náuseas, 6,4 % '
+             'frente a 2,0 %; somnolencia, 5,5 % frente a 1,0 %.', 470, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_mixtx: barras hasta %.0f' % y)
+    _cols(items, t0 - 2, t1, 600, 522, (
+        ('Alcance', 'Suppes y colaboradores incluyeron pacientes con depresión mayor DSM-IV-TR y dos o tres síntomas maníacos '
+         'definidos por el protocolo; no es una muestra bipolar. La mayoría de los autores trabajaban para el fabricante '
+         '(Sunovion).'),
+        ('Relación con la tabla', 'Es el tipo de ensayo dedicado que falta en la manía mixta (tarjeta inferior derecha); en la '
+         'depresión bipolar con rasgos mixtos la lurasidona figura en segunda línea (P142).'),
+    ), 'add_mixtx')
+
+
+ADD_OLD[T_MIXTX] = add_mixtx
