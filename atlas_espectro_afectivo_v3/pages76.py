@@ -2629,3 +2629,53 @@ def phelpsrx(n, part):
 for _f in (wpadep, phelpsbi, phelpsrx):
     _f.nofix = True
 PLACE += [('2', 'wpa1', wpadep), ('5', 'scales', phelpsbi), ('11', 'moodstab', phelpsrx)]
+
+
+def lithprax(n, part):
+    """Lote 52: P732 (IGSLi, 2019) y P733 (Kessing, 2024), leídos en el texto completo de PMC."""
+    from layout31 import new_page
+    from pages41 import subtitle
+    it = new_page('El litio en la práctica: IGSLi (2019) y Kessing (2024)', 'PARTE %s  ·  MONOGRAFÍA · LITIO' % part,
+                  'E6 · P732 (2019), consenso de expertos | E6 · P733 (2024), revisión narrativa | '
+                  'I · contraste con las láminas del litio', n)
+    subtitle(it, 'Dos textos de autores partidarios del litio: cómo dosificarlo, vigilarlo y retirarlo, y por qué se receta poco.')
+    t0, t1, t2, t3 = 132, 352, 366, 566
+    _bkpanel(it, 48, t0, 590, t1, 'Cómo se dosifica (IGSLi, 2019)', TEAL, [
+        'Se dosifica por litemia, no por miligramos: valle a las 10–14 h de la última toma (óptimo, 12 h) y 5–7 días '
+        'después de cada cambio. En mantenimiento, entre 0,50–0,60 y 0,80–1,00 mEq/L; la tabla para pacientes da '
+        '0,50–0,80, y 0,4–0,6 por encima de los 60 años. Índice terapéutico de unos 3; los picos del día son 2–3 veces el valle.',
+        'Dosis única tras la cena en jóvenes sanos; no doblar la olvidada. Con fiebre de más de 38 °C, deshidratación '
+        'o diarrea, reducir a la mitad o parar unos días; suspender 48–72 h antes de una anestesia general.'],
+        'lithprax', size=11.6, lead=15.6)
+    _bkpanel(it, 604, t0, 1143, t1, 'Qué se vigila (IGSLi, 2019)', PURPLE, [
+        'Antes de empezar y una o dos veces al año: creatinina y urea, sodio, potasio y calcio, hormonas tiroideas y '
+        'paratiroideas, y ECG. Litemia a la semana, mensual el primer trimestre y después cada 3–6 meses.',
+        'Riñón: al menos una creatinina elevada en el 30 % de quienes llevaban 15 años o más con litio y tenían 55 o más '
+        '(Tondo, 2017, citado en P732), un efecto que se solapa con el declive por la edad. Contraindicado tras un infarto '
+        'agudo, en el fracaso renal agudo y en el síndrome de Brugada.'],
+        'lithprax', size=11.6, lead=15.6)
+    _bkpanel(it, 48, t2, 590, t3, 'Retirarlo despacio (IGSLi, 2019)', RED, [
+        'La retirada rápida (menos de 15 días) o brusca adelanta y agrava las recaídas; el riesgo es máximo en los 6–12 '
+        'meses siguientes. Pauta: bajar un 20–25 % cada dos semanas o más.',
+        'Datos citados en P732: en 360 pacientes, los actos suicidas fueron 6,4 veces menos frecuentes con litio y se '
+        'multiplicaron por 20 en los meses tras dejarlo (Tondo, 1998). En el único ensayo con la conducta suicida como '
+        'objetivo hubo 0 frente a 3 suicidios con placebo (p = 0,049) y 7 frente a 10 tentativas (Lauterbach, 2008).'],
+        'lithprax', size=11.6, lead=15.6)
+    _bkpanel(it, 604, t2, 1143, t3, 'Por qué se receta poco (Kessing, 2024)', OCHRE, [
+        'El uso ha caído a un 35 % o menos de los pacientes; en el TB I de EE. UU., de más del 30 % a menos del 15 % '
+        'entre 1997 y 2016. Con atención especializada sube: 59,9 % frente a 32,4 % en un ensayo pragmático de Copenhague '
+        '(2013), 70,6 % en una encuesta neerlandesa hecha sobre todo en centros especializados y del 35 % al 70 % en los '
+        'equipos FACT-Bipolar (datos preliminares).',
+        'Creatinina cada 3–6 meses y litemia de 0,6–0,8 mmol/L; parte del daño renal y del hipotiroidismo atribuidos '
+        'al litio sería sesgo de vigilancia. Lo propone como única primera línea en mantenimiento.'],
+        'lithprax', size=11.6, lead=15.6)
+    _bkpanel(it, 48, 580, 1143, 690, 'Lectura del atlas', NAVY, [
+        'Son opinión de expertos (E6) y no añaden ensayos. Discrepan en la diana: 0,5–1,0 mEq/L para el IGSLi y 0,6–0,8 '
+        'para Kessing. Kessing señala que los ensayos de mantenimiento de la quetiapina están enriquecidos, como recoge '
+        'la síntesis del cap. 14. El efecto antisuicida tiene su nivel propio en P100 y P101 (cap. 16).'],
+        'lithprax', size=11.6, lead=15.6)
+    return it
+
+
+lithprax.nofix = True
+PLACE += [('14', 'lithfile', lithprax)]

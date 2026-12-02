@@ -202,6 +202,13 @@ REFS76 = [
     ('P731', 'Psychotropic medication non-adherence and its associated factors among patients with major psychiatric disorders: '
      'a systematic review and meta-analysis.', 'A Semahegn, K Torpey, A Manu, N Assefa, G Tesfaye', 'Syst Rev. 2020;9(1):17.',
      '10.1186/s13643-020-1274-3', '31948489'),
+    ('P732', 'Clinical use of lithium salts: guide for users and prescribers.',
+     'L Tondo, M Alda, M Bauer, V Bergink, P Grof, T Hajek, et al.; International Group for Studies of Lithium (IGSLi)',
+     'Int J Bipolar Disord. 2019;7(1):16. Consenso de expertos con revisión no sistemática.',
+     '10.1186/s40345-019-0151-2', '31328245'),
+    ('P733', 'Why is lithium [not] the drug of choice for bipolar disorder? A controversy between science and clinical practice.',
+     'LV Kessing', 'Int J Bipolar Disord. 2024;12(1):3. Revisión narrativa de un solo autor.',
+     '10.1186/s40345-023-00322-7', '38228882'),
     ('L16', 'Depressive Disorders. Second edition. WPA Series: Evidence and Experience in Psychiatry, volume 1.',
      'M Maj, N Sartorius (eds.).',
      'Chichester: Wiley; 2002 (cap. 1: Stefanis y Stefanis, con comentarios 1.2 Angst, 1.6 Coryell, 1.7 Akiskal y 1.9 Zisook). Libro.',

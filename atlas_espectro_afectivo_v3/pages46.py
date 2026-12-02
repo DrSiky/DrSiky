@@ -1121,7 +1121,7 @@ MAP14 = [
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
+                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos y la práctica', 'E · F · G · I'),
                      ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
      ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; ficha y exantema', 'E · F · G · I')]),
      ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; receptorama', 'E · F · G · I')]),
@@ -1192,7 +1192,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cuarenta y nueve láminas: asenapina (dos), litio (seis), cariprazina (una), trece monografías de tres láminas y una de orígenes.',
+                  'Cincuenta láminas: asenapina (dos), litio (siete), cariprazina (una), trece monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

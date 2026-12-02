@@ -797,3 +797,9 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - **Punto 23:** portada y síntesis del cap. 14 reorientadas a sus monografías (asenapina; la quetiapina como único fármaco con ensayos positivos en las tres fases; «usar no es haber probado»: oxcarbazepina, clozapina, tamoxifeno, pramipexol, tiroides).
 - **Punto 24:** los rótulos de columna de la síntesis del apéndice pasan a «Cotejado / Contexto y criterios / Retirado o corregido»; la del cap. 3 advierte que su «Establecido» incluye hechos documentales.
 - L01 (Ghaemi, *Mood Disorders*) fechado en 2008 en la tabla de estabilizadores.
+
+## Lote 52 (728 pp.)
+
+- **Dos artículos sobre el litio** que el usuario añadió el 2-dic-2026, leídos en el texto completo de PMC: P732, Tondo et al. (IGSLi), «Clinical use of lithium salts», Int J Bipolar Disord 2019;7:16 (consenso de expertos, E6); P733, Kessing, «Why is lithium [not] the drug of choice…», Int J Bipolar Disord 2024;12:3 (revisión narrativa, E6). El tercero (Sampogna 2025, Delphi) ya era P303.
+- **Lámina nueva p. 265** (cap. 14, monografía del litio): «El litio en la práctica: IGSLi (2019) y Kessing (2024)». Dosificación por litemia, analíticas, retirada lenta, caída del uso y su recuperación con atención especializada, y lectura del atlas (dianas discrepantes: 0,5–1,0 frente a 0,6–0,8; ensayos de quetiapina enriquecidos). Los datos de Tondo 1998, Tondo 2017 y Lauterbach 2008 se citan a través de P732. Precisión: de los «dos modelos» de Kessing, uno es neerlandés (encuesta, 70,6 %) y otro danés (ensayo de Copenhague, 59,9 % frente a 32,4 %; FACT-Bipolar, 35 % → 70 %, datos preliminares).
+- Portada del cap. 14: cincuenta láminas, litio siete; el mapa agrupa 262–265.
