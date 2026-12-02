@@ -668,3 +668,166 @@ def add_hoja(items, n):
 
 
 ADD_OLD[T_HOJA] = add_hoja
+
+
+# ================================================================== lote 36 · huecos medios del cap. 1
+def _cols(items, t0, t1, x, w, blocks, tag):
+    y = t0 + 50
+    for head, body in blocks:
+        y = para(items, x, y, head, w, size=9.6, lead=12.2, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=8.9, lead=11.4, color=INK) + 7
+    if y > t1 - 2:
+        L.WARN.append('%s: texto hasta %.0f' % (tag, y))
+    return y
+
+
+def _bars(items, xl, y, xb0, xb1, vmax, rows, color, size=8.4):
+    for lab, v, txt in rows:
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', size, GRAY))
+        items.append(rect_top(xb0, y + 2, xb0 + (xb1 - xb0) * v / vmax, y + 12, 2, fill=color))
+        items.append(text(xb0 + (xb1 - xb0) * v / vmax + 5, y + 10, txt, 'Roboto-Regular', size, INK))
+        y += 15
+    return y
+
+
+# ------------------------------------------------------------------ p. 16 · catatonia
+T_FENOM = 'Fenomenología más allá de los criterios'
+
+
+def add_fenom(items, n):
+    t0, t1 = 610.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P193 (revisión), P200', '| F · especificador', '| E · P680 (2018) | F · especificador')
+    panel(items, 50, t0, 1141, t1, 'Cuánta catatonia se ve según dónde y cómo se mire: metaanálisis de 74 estudios (P680)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Prevalencia media de catatonia por subgrupo (%), datos de 1935–2017', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 500, 25.0, (
+        ('Todas las muestras (k = 80; 110 764)', 9.0, '9,0'),
+        ('Pacientes en TEC o con CPK elevada', 23.9, '23,9'),
+        ('Muestras de menos de 100 pacientes', 20.7, '20,7'),
+        ('Muestras psiquiátricas mixtas', 5.7, '5,7'),
+        ('Consultas externas de psiquiatría', 3.2, '3,2'),
+        ('Muestras de más de 1000 pacientes', 2.3, '2,3'),
+    ), RED)
+    if y > t1 - 6:
+        L.WARN.append('add_fenom: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 580, 542, (
+        ('Lo que mide el metaanálisis', 'Solmi y colaboradores reunieron 74 estudios publicados hasta febrero de 2017. La '
+         'prevalencia media fue del 9,0 % y bajó al 7,8 % en el subgrupo con poca heterogeneidad. La metarregresión asoció '
+         'más catatonia a las muestras pequeñas y a una menor proporción de depresión mayor; el año de recogida de datos y la '
+         'escala empleada no la modificaron (Solmi 2018, P680).'),
+        ('Cómo leer el 31 % de la manía', 'La cifra de la barra superior izquierda procede de 61 ingresados, es decir, de una '
+         'muestra pequeña y hospitalaria, justo las condiciones en las que el metaanálisis encuentra las prevalencias más '
+         'altas. La heterogeneidad fue extrema (I² = 98 %), de modo que ninguna cifra única describe la catatonia afectiva.'),
+    ), 'add_fenom')
+
+
+ADD_OLD[T_FENOM] = add_fenom
+
+# ------------------------------------------------------------------ p. 17 · síntomas de manía
+T_MANSX = 'Manía: síntomas afectivos y cognitivos'
+
+
+def add_mansx(items, n):
+    t0, t1 = 614.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007), tablas 2–1 y 2–3', '| I · medias ponderadas', '| E · P681–P682 (1998) | I · medias ponderadas')
+    panel(items, 50, t0, 1141, t1, 'La serie de Cassidy (Duke, 1998): manía pura frente a mixta y cinco factores independientes',
+          accent=PURPLE)
+    _cols(items, t0, t1, 68, 500, (
+        ('316 ingresados con criterios DSM-III-R (P681)', 'Los signos más frecuentes fueron la activación motora, el '
+         'pensamiento acelerado, la presión del habla y la reducción del sueño. El ánimo disfórico, la labilidad, la ansiedad, '
+         'la culpa, la suicidalidad y la irritabilidad fueron más comunes en el episodio mixto; la grandiosidad, la euforia y '
+         'la presión del habla, en la manía pura. La paranoia no difirió entre ambos grupos, y la suicidalidad apareció en el '
+         '7 % del total, incluidos pacientes que no cumplían criterios de episodio mixto.'),
+        ('Lectura', 'Los autores concluyen que la manía no es un estado puramente eufórico y que la definición DSM-III-R del '
+         'episodio mixto es probablemente demasiado rígida (Cassidy 1998).'),
+    ), 'add_mansx')
+    x = 600
+    items.append(text(x, t0 + 50, 'Análisis factorial de 237 pacientes (204 maníacos y 33 mixtos; P682)', 'Roboto-Bold', 9.6, NAVY))
+    y = t0 + 66
+    for k, (f, d) in enumerate((
+        ('1 · Disforia', 'ánimo depresivo, labilidad, culpa, ansiedad y suicidalidad; carga negativa de la euforia'),
+        ('2 · Aceleración psicomotora', ''), ('3 · Psicosis', ''), ('4 · Aumento de la función hedónica', ''),
+        ('5 · Agresividad irritable', ''))):
+        items.append(text(x + 6, y, f, 'Roboto-Medium', 8.9, PURPLE if k == 0 else INK))
+        if d:
+            y = para(items, x + 150, y, d, 372, size=8.6, lead=11.0, color=GRAY) - 11.0
+        y += 12
+    y = para(items, x, y + 4, 'La puntuación del factor de disforia tuvo una distribución bimodal, compatible con que el estado '
+             'mixto sea un estado distinto; los otros cuatro fueron unimodales. No apareció un factor general de gravedad '
+             '(Cassidy 1998, P682).', 522,
+             size=8.9, lead=11.4, color=INK)
+    if y > t1 - 2:
+        L.WARN.append('add_mansx: factores hasta %.0f' % y)
+
+
+ADD_NEW[T_MANSX] = add_mansx
+
+# ------------------------------------------------------------------ p. 20 · depresión bipolar frente a unipolar
+T_DEPSX = 'Depresión bipolar: síntomas somáticos y psicosis'
+
+
+def add_depsx(items, n):
+    t0, t1 = 626.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007), tabla 2–12', '| I · tres series pequeñas', '| E · P683–P684 (2008, 2011) | I · tres series pequeñas')
+    panel(items, 50, t0, 1141, t1, 'Dos comparaciones con la depresión unipolar (2008 y 2011): qué rasgos inclinan hacia un curso bipolar',
+          accent=TEAL)
+    rows = [
+        ['Psicosis en la depresión', 'Sí', 'Sí'],
+        ['Variación diurna o empeoramiento matutino', 'Sí', 'Sí'],
+        ['Hipersomnia', 'Sí', '—'],
+        ['Despertar precoz', '—', 'Sí'],
+        ['Enlentecimiento psicomotor, dificultad para pensar', '—', 'Sí'],
+        ['Más episodios depresivos y más breves', 'Sí', '—'],
+    ]
+    _tab(items, 68, t0 + 48, [250, 110, 120], ['Rasgo asociado a la depresión bipolar', 'Forty 2008', 'Mitchell 2011'], rows,
+         size=8.6, lead=10.6, pad=1.6, hsize=8.8, where='depsx', ymax=t1 - 4)
+    items.append(text(68, t1 - 7, 'El guion indica que el rasgo no figura entre los hallazgos publicados en el resumen del estudio.',
+                      'Roboto-Regular', 8.0, GRAY))
+    _cols(items, t0, t1, 600, 522, (
+        ('Las muestras', 'Forty y colaboradores compararon 443 pacientes bipolares con 593 unipolares (P683). Mitchell y '
+         'colaboradores, 246 pacientes con trastorno bipolar I o II con 120 familiares con depresión mayor dentro de '
+         'familias bipolares; el enfoque probabilístico dio un valor predictivo positivo del 74 al 82 % según el '
+         'umbral (P684).'),
+        ('Discrepancia', 'Ambos coinciden en la psicosis y la variación diurna, pero discrepan en el sueño: hipersomnia en la '
+         'muestra galesa y despertar precoz en la australiana; la tabla 2–12 recoge ambos.'),
+    ), 'add_depsx')
+
+
+ADD_NEW[T_DEPSX] = add_depsx
+
+# ------------------------------------------------------------------ p. 21 · tiempo vivido
+T_TIEMPO = 'Vivencia y tiempo vivido en la depresión'
+
+
+def add_tiempo(items, n):
+    t0, t1 = 600.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'I · fenomenología (P64, P66)', '| H · desincronización', '| E · P685 (2015) | H · desincronización')
+    panel(items, 50, t0, 1141, t1, 'El tiempo vivido frente al tiempo medido: metaanálisis de 16 estudios (Thönes y Oberfeld, 2015; P685)',
+          accent=NAVY)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Tamaño del efecto (g de Hedges), 433 pacientes deprimidos frente a 485 controles',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 330, 500, 1.0, (
+        ('Flujo subjetivo del tiempo, más lento', 0.66, '0,66 (p = 0,033)'),
+        ('Discriminación de duraciones, peor', 0.38, '0,38 (p = 0,079; tendencia)'),
+    ), NAVY)
+    y = para(items, xl, y + 16, 'La estimación verbal, la producción y la reproducción de intervalos no difirieron de forma '
+             'significativa, y la duración del intervalo no modificó el resultado. En la producción hubo una tendencia a '
+             'alargar los intervalos cortos y acortar los largos.', 470, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_tiempo: gráfico hasta %.0f' % y)
+    _cols(items, t0, t1, 580, 542, (
+        ('Qué añade a las tarjetas de arriba', 'Los pacientes deprimidos sienten que el tiempo pasa más despacio, con un efecto '
+         'mediano, pero juzgan las duraciones casi igual que los controles. La lentitud vivida que describen Fuchs (P64) y el '
+         'estudio cualitativo (P65) pertenece, por tanto, a la experiencia del tiempo y no a un reloj interno averiado.'),
+        ('Límites', 'Los 16 estudios tratan la depresión en general y no separan la bipolar. Los autores señalan que la '
+         'medicación y el sistema dopaminérgico no se han estudiado lo bastante para analizarlos.'),
+    ), 'add_tiempo')
+
+
+ADD_OLD[T_TIEMPO] = add_tiempo

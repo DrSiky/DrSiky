@@ -641,3 +641,16 @@ Siete referencias nuevas (refs76.py, P673–P679, verificadas en PubMed el 2-dic
 - p. 251: hoja de seguimiento. Fiabilidad y validez del método prospectivo del gráfico vital (NIMH-LCM-p): 30 pacientes en 1997 (Denicoff) y 270 pacientes de cinco centros de la Stanley Foundation Bipolar Network en 2000.
 
 Con este lote quedan rellenas las catorce láminas con hueco grande. Resultado: 712 pp. (catálogo 489–491, anexo 492–712).
+
+## Lote 36 (2-dic-2026): primeros huecos medios, cap. 1
+
+Seis referencias nuevas (refs76.py, P680–P685, verificadas en PubMed el 2-dic-2026):
+
+- p. 16, «Fenomenología más allá de los criterios»: prevalencia de la catatonia en 74 estudios de 1935–2017 (Solmi 2018: 9,0 %; 23,9 % en TEC o con CPK alta; 20,7 % en muestras de menos de 100 pacientes frente a 2,3 % en las de más de 1000), para leer con cautela el 31 % de la manía, que procede de 61 ingresados.
+- p. 17, «Manía: síntomas afectivos y cognitivos»: la serie de Duke de 316 ingresados, con manía pura frente a mixta (Cassidy 1998, P681), y el análisis factorial de 237 pacientes, con cinco factores independientes, un factor de disforia bimodal y ningún factor general de gravedad (P682).
+- p. 20, «Depresión bipolar: síntomas somáticos y psicosis»: rasgos que inclinan hacia un curso bipolar según Forty 2008 (443 frente a 593) y Mitchell 2011 (246 frente a 120 familiares). Discrepancia señalada: hipersomnia en una muestra y despertar precoz en la otra.
+- p. 21, «Vivencia y tiempo vivido en la depresión»: metaanálisis de 16 estudios (Thönes y Oberfeld 2015). El flujo subjetivo del tiempo es más lento (g = 0,66), pero los juicios de duración no difieren.
+
+Cambio técnico: build_v40 aplica los añadidos solo cuando el título coincide en la cabecera de la página (y < 90), porque el índice de la p. 4 repetía el título de la p. 16.
+
+Resultado: 713 pp. (catálogo 490–492, anexo 493–713).

@@ -449,7 +449,7 @@ def build(src, out):
                 fix_stale(items, n)
                 fix_cddr(items, n)
             for _t, _add in ADD_ALL.items():   # lote 21: añadidos a láminas replayadas, por título
-                if any(x['k'] == 'text' and x['text'] == _t for x in items):
+                if any(x['k'] == 'text' and x['text'] == _t and 842 - x['y'] < 90 for x in items):   # solo el título (lote 36)
                     _add(items, n)
                     ADDED.append((_t, n))
             pages[n] = items
@@ -459,7 +459,7 @@ def build(src, out):
             if not getattr(fn, 'nofix', False):
                 fix_page(items, n)
             for _t, _add in P76.ADD_NEW.items():   # lote 30: láminas de función nueva
-                if any(x['k'] == 'text' and x['text'] == _t for x in items):
+                if any(x['k'] == 'text' and x['text'] == _t and 842 - x['y'] < 90 for x in items):   # solo el título (lote 36)
                     _add(items, n)
                     ADDED.append((_t, n))
             pages[n] = items

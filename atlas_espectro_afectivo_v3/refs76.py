@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P679).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P685).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -62,4 +62,18 @@ REFS76 = [
      '10.1016/s0022-3956(96)00027-1', '9368200'),
     ('P679', 'Validation of the prospective NIMH-Life-Chart Method (NIMH-LCM-p) for longitudinal assessment of bipolar illness.',
      'K D Denicoff, G S Leverich, W A Nolen et al.', 'Psychol Med. 2000;30(6):1391-7.', '10.1017/s0033291799002810', '11097079'),
+    ('P680', 'Prevalence of catatonia and its moderators in clinical samples: results from a meta-analysis and meta-regression '
+     'analysis.', 'M Solmi, G G Pigato, B Roiter et al.', 'Schizophr Bull. 2018;44(5):1133-1150.', '10.1093/schbul/sbx157',
+     '29140521'),
+    ('P681', 'Signs and symptoms of mania in pure and mixed episodes.', 'F Cassidy, E Murry, K Forest, B J Carroll',
+     'J Affect Disord. 1998;50(2-3):187-201.', '10.1016/s0165-0327(98)00016-0', '9858078'),
+    ('P682', 'A factor analysis of the signs and symptoms of mania.', 'F Cassidy, K Forest, E Murry, B J Carroll',
+     'Arch Gen Psychiatry. 1998;55(1):27-32.', '10.1001/archpsyc.55.1.27', '9435757'),
+    ('P683', 'Clinical differences between bipolar and unipolar depression.', 'L Forty, D Smith, L Jones et al.',
+     'Br J Psychiatry. 2008;192(5):388-9.', '10.1192/bjp.bp.107.045294', '18450667'),
+    ('P684', 'Comparison of depressive episodes in bipolar disorder and in major depressive disorder within bipolar disorder '
+     'pedigrees.', 'P B Mitchell, A Frankland, D Hadzi-Pavlovic et al.', 'Br J Psychiatry. 2011;199(4):303-9.',
+     '10.1192/bjp.bp.110.088823', '21508436'),
+    ('P685', 'Time perception in depression: a meta-analysis.', 'S Thönes, D Oberfeld', 'J Affect Disord. 2015;175:359-72.',
+     '10.1016/j.jad.2014.12.057', '25665496'),
 ]
