@@ -727,3 +727,12 @@ Huecos medios de las pp. 160, 164, 168 y 173, con cuatro referencias nuevas (P70
 - p. 164 · «Estrés de minorías»: cohorte ABCD de Nagata y colaboradores (2025; P709). La discriminación percibida por orientación sexual precede a más síntomas maníacos (IRR 1,36). Son síntomas, no diagnósticos.
 - p. 168 · «Infancia y adolescencia»: metaanálisis actualizado de Van Meter y colaboradores (2019; P710). Espectro bipolar 3,9 % frente al 1,8 % de 2011 (P93), bipolar I 0,6 %, sin aumento temporal; predictores de cifras altas.
 - p. 173 · «Edad avanzada»: revisión del grupo de trabajo de la ISBD (Nunes y colaboradores, 2026; P711). Discrepancia fechada entre la diana de GERI-BD (0,80–0,99, 2017) y el intervalo de 0,82–1,00 mmol/L asociado con más efectos adversos en mayores.
+
+## Lote 44 (719 pp.)
+
+Huecos medios de las pp. 176, 177, 181 y 182, con cuatro referencias nuevas (P712–P715, verificadas en PubMed el 2-dic-2026).
+
+- p. 176 · «Embarazo y lactancia»: cohorte de Medicaid de Patorno y colaboradores (2017; P712). Malformaciones cardiacas con RR 1,65 [1,02–2,68] tras litio en el primer trimestre y gradiente por dosis (más de 900 mg/d: 3,22). Discrepancia con P95, que no halló diferencia cardiaca significativa.
+- p. 177 · «Comorbilidad médica y carga metabólica»: metaanálisis cardiovascular de Correll y colaboradores (2017; P713) en 3,2 millones de pacientes con trastorno mental grave. Se precisa qué parte del resumen corresponde específicamente al trastorno bipolar (muerte cardiovascular).
+- p. 181 · «Heredabilidad y arquitectura genética»: heredabilidad del 60,4 % con gemelos suecos (Johansson y colaboradores, 2019; P714). Concuerda con el 58 % familiar de P104.
+- p. 182 · «Gemelos y adopción»: gemelos finlandeses de Kieseppä y colaboradores (2004; P715). Concordancia por probando de 0,43 frente a 0,06 y heredabilidad de 0,93, comparadas con las medias de la tabla 13–3 de L13.

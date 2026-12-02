@@ -1726,3 +1726,136 @@ def add_mayor(items, n):
 
 
 ADD_OLD[T_MAYOR] = add_mayor
+
+
+# ------------------------------------------------------------------ p. 176 · embarazo (lote 44)
+T_EMBAR = 'Embarazo y lactancia: litio y antipsicóticos'
+
+
+def add_embar(items, n):
+    t0, t1 = 623.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P95, P96, P109', 'P109 |', 'P109, P712 (2017) |')
+    panel(items, 50, t0, 1141, t1, 'Malformaciones cardiacas y dosis: 1,3 millones de embarazos de Medicaid, 2000–2010 (Patorno y colaboradores; P712)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Malformaciones cardiacas tras litio en el primer trimestre (RR ajustado, IC 95 %)', 'Roboto-Medium',
+                      8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 4.0, (
+        ('Litio, cualquier dosis (n = 663)', 1.65, '1,65 [1,02–2,68]'),
+        ('Hasta 600 mg/d', 1.11, '1,11 [0,46–2,64]'),
+        ('601–900 mg/d', 1.60, '1,60 [0,67–3,80]'),
+        ('Más de 900 mg/d', 3.22, '3,22 [1,47–7,02]'),
+    ), RED)
+    y = para(items, xl + 10, y + 6, 'Prevalencia 2,41 % con litio, 1,15 % sin exposición y 1,39 % con lamotrigina.', 450, size=8.4,
+             lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_embar: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Discrepancia con P95', 'En las seis cohortes de P95 la diferencia cardiaca no fue significativa (aOR 1,54 [0,64–3,70]); '
+         'en esta cohorte, más grande y de 2017, sí lo fue, con un gradiente por dosis. Las malformaciones del tracto de '
+         'salida del ventrículo derecho, que incluyen la anomalía de Ebstein, fueron del 0,60 % frente al 0,18 % (RR 2,66 '
+         '[1,00–7,06]).'),
+        ('Magnitud', 'Los autores concluyen que el riesgo existe, pero es menor que el que se había postulado. Los resultados '
+         'fueron similares tomando como referencia a las expuestas a lamotrigina.'),
+    ), 'add_embar')
+
+
+ADD_OLD[T_EMBAR] = add_embar
+
+
+# ------------------------------------------------------------------ p. 177 · comorbilidad médica (lote 44)
+T_COMED = 'Comorbilidad médica y carga metabólica'
+
+
+def add_comed(items, n):
+    t0, t1 = 583.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P97, P31', 'P31 |', 'P31, P713 (2017) |')
+    panel(items, 50, t0, 1141, t1, 'Del síndrome metabólico a la enfermedad cardiovascular: 92 estudios (Correll y colaboradores, 2017; P713)',
+          accent=OCHRE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Trastorno mental grave frente a controles · estudios longitudinales (HR ajustado, IC 95 %)',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 2.5, (
+        ('Enfermedad cardiovascular (31 estudios)', 1.78, '1,78 [1,60–1,98]'),
+        ('Cardiopatía coronaria', 1.54, '1,54 [1,30–1,82]'),
+        ('Enfermedad cerebrovascular', 1.64, '1,64 [1,26–2,14]'),
+        ('Insuficiencia cardiaca', 2.10, '2,10 [1,64–2,70]'),
+        ('Muerte cardiovascular', 1.85, '1,85 [1,53–2,24]'),
+    ), OCHRE)
+    y = para(items, xl + 10, y + 6, '3.211.768 pacientes (esquizofrenia, trastorno bipolar y depresión mayor) y 113.383.368 controles; '
+             'prevalencia de enfermedad cardiovascular del 9,9 % a una edad media de 50 años.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_comed: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué corresponde al trastorno bipolar', 'Las cifras de la izquierda agrupan los tres diagnósticos. Por separado, el '
+         'resumen solo precisa que el trastorno bipolar, como los otros dos, aumentó el riesgo de muerte cardiovascular; '
+         'los aumentos de cardiopatía, ictus e insuficiencia cardiaca los especifica solo para la esquizofrenia o la depresión mayor.'),
+        ('Moduladores', 'La incidencia cardiovascular creció con el uso de antipsicóticos, el IMC más alto y una prevalencia '
+         'basal mayor. Une la carga metabólica de arriba con la mortalidad de la p. 320.'),
+    ), 'add_comed')
+
+
+ADD_OLD[T_COMED] = add_comed
+
+
+# ------------------------------------------------------------------ p. 181 · heredabilidad (lote 44)
+T_HERED = 'Heredabilidad y arquitectura genética'
+
+
+def add_hered(items, n):
+    t0, t1 = 593.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P104 (familias)', 'P106 (GWAS) |', 'P106 (GWAS), P714 (gemelos, 2019) |')
+    panel(items, 50, t0, 1141, t1, 'Segunda estimación sueca, con gemelos: 60,4 % (Johansson y colaboradores, 2019; P714)', accent=NAVY)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Heredabilidad del trastorno bipolar en registros suecos', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 80.0, (
+        ('Familias, 8,1 millones de hijos (P104)', 58.0, '58 %'),
+        ('Gemelos, 92.408 (P714)', 60.4, '60,4 % [50,3–70,5]'),
+        ('SNP comunes (P105)', 23.0, '17–29 %'),
+    ), NAVY)
+    y = para(items, xl + 10, y + 6, '804 gemelos con trastorno bipolar del registro de gemelos y del registro nacional de pacientes; '
+             'el 62,2 % eran mujeres.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_hered: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia entre diseños', 'Con gemelos y con familias, dos diseños distintos sobre la población sueca, la '
+         'heredabilidad coincide en torno al 60 %. El modelo de gemelos tuvo en cuenta la edad, el sexo, el truncamiento y '
+         'la censura del seguimiento.'),
+        ('Sin efecto del sexo', 'Aunque había más mujeres afectadas, la heredabilidad no difirió por sexo ni aparecieron '
+         'efectos genéticos específicos de sexo. Los estudios clásicos de gemelos, con cifras más altas, están en la p. 182.'),
+    ), 'add_hered')
+
+
+ADD_OLD[T_HERED] = add_hered
+
+
+# ------------------------------------------------------------------ p. 182 · gemelos (lote 44)
+T_GEMEL = 'Gemelos y adopción: de dónde sale la heredabilidad'
+
+
+def add_gemel(items, n):
+    t0, t1 = 629.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007)', '| I · la heredabilidad', '| E · P715 (2004) | I · la heredabilidad')
+    panel(items, 50, t0, 1141, t1, 'Un estudio poblacional con entrevista estructurada: gemelos finlandeses (Kieseppä y colaboradores, 2004; P715)',
+          accent=TEAL)
+    xl = 68
+    y = _tab(items, xl, t0 + 52, (200, 130, 120), ('Bipolar I', 'P715 (2004)', 'L13, tabla 13–3'), (
+        ('Concordancia MZ', '0,43 [0,10–0,82]', '59 %'),
+        ('Concordancia DZ', '0,06 [0,00–0,27]', '10 %'),
+        ('Correlación en la propensión MZ / DZ', '0,85 / 0,41', '—'),
+        ('Heredabilidad', '0,93 [0,69–1,00]', '0,80'),
+    ), size=8.6, lead=11.0, pad=4, hsize=8.8, where='add_gemel', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('El diseño', '19.124 gemelos del mismo sexo nacidos en 1940–1957, cribados con el registro hospitalario y encuestas; '
+         '38 pares identificados, con una participación del 68 % y diagnóstico por SCID para el DSM-IV. La concordancia es por probando; las medias de L13 combinan estudios.'),
+        ('Lectura frente a la tabla', 'La concordancia es menor que la media de L13, pero la heredabilidad modelizada es mayor. '
+         'Los intervalos son muy amplios por el escaso número de pares, y la cifra depende del método, como advierte la nota '
+         'de la derecha.'),
+    ), 'add_gemel')
+
+
+ADD_NEW[T_GEMEL] = add_gemel

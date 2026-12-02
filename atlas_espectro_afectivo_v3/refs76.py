@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P711).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P715).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -148,4 +148,15 @@ REFS76 = [
     ('P711', 'Towards a Safe and Effective Lithium Therapeutic Range for Older Adults With Bipolar Disorder: An ISBD Task Force '
      'Systematic Review.', 'P V Nunes, A T Olagunju, D Zittema et al.', 'Bipolar Disord. 2026;28(5):e70151.', '10.1111/bdi.70151',
      '42460615'),
+    ('P712', 'Lithium Use in Pregnancy and the Risk of Cardiac Malformations.', 'E Patorno, K F Huybrechts, B T Bateman et al.',
+     'N Engl J Med. 2017;376(23):2245-2254.', '10.1056/NEJMoa1612222', '28591541'),
+    ('P713', 'Prevalence, incidence and mortality from cardiovascular disease in patients with pooled and specific severe mental '
+     'illness: a large-scale meta-analysis of 3,211,768 patients and 113,383,368 controls.', 'C U Correll, M Solmi, N Veronese et al.',
+     'World Psychiatry. 2017;16(2):163-180.', '10.1002/wps.20420', '28498599'),
+    ('P714', 'A population-based heritability estimate of bipolar disorder - In a Swedish twin sample.',
+     'V Johansson, R Kuja-Halkola, T D Cannon, C M Hultman, A M Hedman', 'Psychiatry Res. 2019;278:180-187.',
+     '10.1016/j.psychres.2019.06.010', '31207455'),
+    ('P715', 'High concordance of bipolar I disorder in a nationwide sample of twins.',
+     'T Kieseppä, T Partonen, J Haukka, J Kaprio, J Lönnqvist', 'Am J Psychiatry. 2004;161(10):1814-21.', '10.1176/ajp.161.10.1814',
+     '15465978'),
 ]
