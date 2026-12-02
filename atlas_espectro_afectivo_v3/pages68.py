@@ -236,8 +236,8 @@ def bipdep(n, part):
 # ================================================================== EDAD · inicio, edad avanzada y sexo
 def agesex(n, part):
     it = new_page('Edad de inicio, edad avanzada y sexo: cómo cambia la presentación', 'PARTE %s  ·  POBLACIONES · EDAD' % part,
-                  tag_ok(f'E · P533 (2006), P534 (2006), P529 (2001), P482 (2004), P503 (2008) | E · capítulo de Blazer (2002) [∆ '
-                         f'edición] | relación con pp. {pg_old(99)}, {pg_old(101)} y {pg_new("mixgen")}'), n)
+                  tag_ok(f'E · P533 (2006), P534 (2006), P529 (2001), P482 (2004), P503 (2008) | E · Blazer, cap. 68 (2002) | '
+                         f'relación con pp. {pg_old(99)}, {pg_old(101)} y {pg_new("mixgen")}'), n)
     subtitle(it, 'Quien ingresa por primera vez después de los 50 años tiene menos manía psicótica y más depresión grave con psicosis; '
                  'el inicio antes de los 18 años trae más episodios mixtos.')
     t0, t1 = 128.0, 600.0
@@ -255,7 +255,8 @@ def agesex(n, part):
     yy = y + 88
     it.append(line_top(68, yy, 572, yy, stroke=LINE, lw=0.6))
     para(it, 68, yy + 20, 'Manía tardía: en el anciano tiende a la forma irritable o colérica y suele cumplir aún los criterios CIE-10 '
-         'y DSM-IV (Blazer, capítulo de nosología en un tratado de psiquiatría geriátrica, 2002 [∆ edición]). Consumo: el abuso '
+         'y DSM-IV (Blazer, «Nosology and Classification of Mood Disorders», cap. 68 de Copeland, Abou-Saleh y Blazer, Principles '
+         'and Practice of Geriatric Psychiatry, Wiley, 2002). Consumo: el abuso '
          'activo disminuye en las cohortes de más edad, pero persiste en proporciones relevantes (P529, 2001).', 504, size=9.2,
          lead=12.2, color=INK)
     panel(it, 601, t0, 1141, t1, 'Inicio precoz y sexo', accent=MAN)
