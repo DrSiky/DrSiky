@@ -216,7 +216,7 @@ def _ideas(it, x0, x1, ideas, where):
 def _map2(it, X0, X1, cols, synth_old, where, num=None):
     """Mapa en dos columnas: cols = [[(grupo, color, filas), ...], [...]].
     Si el mapa no cabe con el espaciado normal, se compacta (lote 22)."""
-    for _gap, _ggap in ((8, 16), (4, 8), (2, 4)):
+    for _gap, _ggap in ((8, 16), (4, 8), (2, 4), (0, 2)):
         _tmp = []
         _y = _map2_draw(_tmp, X0, X1, cols, synth_old, num, _gap, _ggap)
         if _y <= 786:
@@ -1107,18 +1107,19 @@ def chap13synth(n, part):
 # ───────────────────────── Capítulo 14 · Monografías farmacológicas ─────────────────────────
 
 MAP14 = [
-    [('Asenapina', BLUE, [(126, 'Evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
+    [('Asenapina', BLUE, [(126, 'Evidencia, autorizaciones y discurso', 'E · F · G · I'),
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos; guías; ficha y litemia', 'E · F · G · I'),
+                     (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
                      ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
-     ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; guías; ficha y exantema', 'E · F · G · I')]),
-     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; guías; ficha y receptorama', 'E · F · G · I')]),
-     ('Bupropión', RED, [(('buptime', 'bupfile'), 'De las series al metaanálisis; fichas y viraje',
+     ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; ficha y exantema', 'E · F · G · I')]),
+     ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; receptorama', 'E · F · G · I')]),
+     ('Bupropión', RED, [(('buptime', 'bupfile'), 'Series, metaanálisis y viraje',
                           'E · F · G · I')]),
-     ('Tamoxifeno', PURPLE, [(('tamtime', 'tamfile'), 'Del NIMH al endoxifeno; fichas, guías y respuesta', 'E · F · G · I')]),
-     ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
+     ('Tamoxifeno', PURPLE, [(('tamtime', 'tamfile'), 'Del NIMH al endoxifeno; fichas y guías', 'E · F · G · I')]),
+     ('Hormona tiroidea', TEAL, [(('thytime', 'thyfile'), 'De Stancer a Walshaw; fichas y guías', 'E · F · G · I')]),
+     ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')])],
     [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis; guías; ficha y seguridad', 'E · F · G · I')]),
      ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil; guías; ficha y receptorama', 'E · F · G · I')]),
      ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'De la esquizofrenia resistente a los registros; guías; receptorama', 'E · F · G · I')]),
@@ -1176,7 +1177,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cuarenta y tres láminas: asenapina (dos), litio (seis), cariprazina (una), once monografías de tres láminas y una de orígenes.',
+                  'Cuarenta y seis láminas: asenapina (dos), litio (seis), cariprazina (una), doce monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

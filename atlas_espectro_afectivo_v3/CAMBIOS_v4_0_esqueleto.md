@@ -571,3 +571,13 @@ Tres láminas nuevas en el cap. 14 tras el tamoxifeno (pages73.py) y 19 referenc
 - `pramfile` (p. 295): las dos fichas frente a frente, respuesta por brazo en tres ensayos y tres lecturas. Discrepancias señaladas: Goodwin y Jamison resumen el ensayo de Goldberg como añadido al litio (p. 760), pero se añadió a varios eutimizantes; el resumen de Van Meter dice que la MCCB «no mejoró más» con pramipexol y da p = 0,049 a favor del placebo [∆]. La ficha europea pide evitar los antipsicóticos concomitantes, mientras que en PAX-BD la hipomanía parecía menor con antipsicótico.
 
 Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y tres láminas). Resultado: 693 pp.
+
+## Lote 28 (2-dic-2026): monografía de la hormona tiroidea
+
+Tres láminas nuevas en el cap. 14 tras el pramipexol (pages74.py) y 19 referencias (refs74.py, P624–P638, N52–N55), verificadas el 2-dic-2026 en PubMed, PMC, DailyMed y CIMA:
+
+- `thytime` (p. 296): de Stancer 1982 y Bauer y Whybrow 1990 (dosis suprafisiológicas en ciclación rápida) a Frye 1999, Bauer 2002, las PET de 2005 y 2016, la serie de T3 de Kelly 2009, el ECA de Stamm 2014, Parmentier 2018, Walshaw 2018 (T3 frente a placebo, negativo), Pilhatsch 2019 y las revisiones de 2022 (George, Seshadri, Roosen).
+- `thyguides` (p. 297): fichas (Synthroid 02/2024, Cytomel 05/2026, Eutirox 07/2024; Triyodotironina Leo, no comercializada) y discurso (Goodwin y Jamison; guías).
+- `thyfile` (p. 298): las fichas frente a frente, lo que mide cada estudio (Stamm 2014 en total y en mujeres; Kelly 2009) y tres lecturas. Discrepancias señaladas: Seshadri atribuye a Walshaw un beneficio solo en mujeres, pero el artículo declara que no pudo analizar por sexo; Goodwin y Jamison apoyan la T3 en la depresión aguda con ensayos de unipolares (L13, p. 786), mientras que el único ECA de T3 en el TB fue negativo.
+
+Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y seis láminas; descripciones acortadas y un nivel más de compactación en `_map2`). Resultado: 700 pp.
