@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P672).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P679).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -45,4 +45,21 @@ REFS76 = [
     ('P672', 'Prevalence and predictors of type 2 diabetes mellitus in people with bipolar disorder: a systematic review and '
      'meta-analysis.', 'D Vancampfort, A J Mitchell, M De Hert et al.', 'J Clin Psychiatry. 2015;76(11):1490-9.',
      '10.4088/JCP.14r09635', '26214054'),
+    ('P673', 'Clinical and research implications of the diagnosis of dysphoric or mixed mania or hypomania.',
+     'S L McElroy, P E Keck, H G Pope et al.', 'Am J Psychiatry. 1992;149(12):1633-44.', '10.1176/ajp.149.12.1633', '1359799'),
+    ('P674', 'Prevalence of DSM-5 mixed features: a meta-analysis and systematic review.', 'K S Na, J M Kang, S E Cho',
+     'J Affect Disord. 2021;282:203-210.', '10.1016/j.jad.2020.12.149', '33418368'),
+    ('P675', 'Rapid and non-rapid cycling bipolar disorder: a meta-analysis of clinical studies.',
+     'R W Kupka, D A Luckenbaugh, R M Post, G S Leverich, W A Nolen', 'J Clin Psychiatry. 2003;64(12):1483-94.',
+     '10.4088/jcp.v64n1213', '14728111'),
+    ('P676', 'Rapid cycling in bipolar disorder: a systematic review.', 'A F Carvalho, D Dimellis, X Gonda et al.',
+     'J Clin Psychiatry. 2014;75(6):e578-86.', '10.4088/JCP.13r08905', '25004199'),
+    ('P677', 'Antipsychotic-induced extrapyramidal side effects in bipolar disorder and schizophrenia: a systematic review.',
+     'K Gao, D E Kemp, S J Ganocy et al.', 'J Clin Psychopharmacol. 2008;28(2):203-9.', '10.1097/JCP.0b013e318166c4d5',
+     '18344731'),
+    ('P678', 'Preliminary evidence of the reliability and validity of the prospective life-chart methodology (LCM-p).',
+     'K D Denicoff, E E Smith-Jackson, E R Disney et al.', 'J Psychiatr Res. 1997;31(5):593-603.',
+     '10.1016/s0022-3956(96)00027-1', '9368200'),
+    ('P679', 'Validation of the prospective NIMH-Life-Chart Method (NIMH-LCM-p) for longitudinal assessment of bipolar illness.',
+     'K D Denicoff, G S Leverich, W A Nolen et al.', 'Psychol Med. 2000;30(6):1391-7.', '10.1017/s0033291799002810', '11097079'),
 ]

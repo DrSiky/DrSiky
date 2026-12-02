@@ -630,3 +630,14 @@ Cuatro referencias nuevas (refs76.py, P669–P672, verificadas en PubMed el 2-di
 - p. 244, «Carga metabólica y endocrina comparada»: síndrome metabólico en 6983 pacientes bipolares (Vancampfort 2013; 37,3 %; 45,3 % con antipsicótico frente a 32,4 % sin él) y diabetes tipo 2 (Vancampfort 2015; 9,4 %, RR 1,98), con la advertencia de que el diseño transversal no permite atribuirlo solo al fármaco.
 
 Resultado: 711 pp. (catálogo 488–490, anexo 491–711).
+
+## Lote 35 (2-dic-2026): últimos huecos grandes
+
+Siete referencias nuevas (refs76.py, P673–P679, verificadas en PubMed el 2-dic-2026):
+
+- p. 31, «Lectura WPA 2018»: comorbilidad y curso en la cohorte de la Stanley Foundation Bipolar Network (Kupka 2003) y revisión de los moderadores de curso (Carvalho 2014).
+- p. 55, estados mixtos: definición operativa y prevalencia de la manía disfórica en la revisión de McElroy 1992, contrastada con el metaanálisis de los estados mixtos de Na 2021.
+- p. 241, actividad motora y curso: Gao 2008 (cicladores rápidos y comorbilidad por sustancias).
+- p. 251, hoja de seguimiento: el método de registro prospectivo NIMH-LCM (Denicoff 1997) y su validación frente a escalas puntuales (Denicoff 2000).
+
+Con este lote quedan rellenas las catorce láminas con hueco grande. Resultado: 712 pp. (catálogo 489–491, anexo 492–712).

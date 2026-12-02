@@ -495,3 +495,176 @@ def add_metab(items, n):
 
 
 ADD_OLD[T_METAB] = add_metab
+
+# ------------------------------------------------------------------ cap. 4 · mixticidad (lote 35)
+T_MIX = 'Estados mixtos: genealogía y definiciones'
+
+
+def add_mix(items, n):
+    t0, t1 = 572.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · P137–P140, P143–P146', '| G · cronología', '| E · P673–P674 (1992, 2021) | G · cronología')
+    panel(items, 50, t0, 1141, t1, 'Dos momentos de la misma pregunta: la manía disfórica (1992) y el especificador del DSM-5 (2013–2020)',
+          accent=PURPLE)
+    xl, xb0, xb1 = 68, 300, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 45.0
+    items.append(text(xl, t0 + 50, 'Rasgos mixtos DSM-5, 17 estudios y 20 muestras, 2013–2020 (%) (P674)', 'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 62
+    for lab, v, lo, hi, col in (('Episodio depresivo mayor', 11.6, 7.9, 16.7, PURPLE),
+                                ('Episodio maníaco o hipomaníaco', 26.8, 17.0, 39.5, RED)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+        items.append(line_top(X(lo), y + 7, X(hi), y + 7, stroke=INK, lw=0.7))
+        items.append(text(X(hi) + 5, y + 10, ('%.1f %% [%.1f–%.1f]' % (v, lo, hi)).replace('.', ','), 'Roboto-Regular', 8.4, INK))
+        y += 17
+    y = para(items, xl, y + 8, 'En el trastorno depresivo mayor de los países de Asia oriental, la prevalencia fue de 0 a 2,2 %. La '
+             'heterogeneidad no se explicó por subgrupos, y la mayoría de los estudios tenía un riesgo de sesgo moderado o alto '
+             '(Na 2021).', 470, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_mix: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('1992: la manía disfórica como estado propio', 'McElroy y colaboradores revisaron los estudios de manía disfórica o '
+         'mixta. Algunos la hallaban más grave, más frecuente en mujeres, con más suicidalidad, inicio más precoz, más depresión '
+         'personal y familiar, más abuso de alcohol o sedantes, peor evolución y peor respuesta al litio; otros no la '
+         'distinguían de la manía típica. Atribuyeron la inconsistencia a las definiciones y propusieron criterios operativos '
+         'preliminares (P673).'),
+        ('Lectura con el gráfico de arriba', 'El 11,6 % metaanalítico casi triplica el 4,6 % de la muestra coreana (P160), y '
+         'el 26,8 % de las manías queda por debajo del «al menos 30 %» de P145. Treinta años después de McElroy, la frecuencia '
+         'de lo mixto sigue dependiendo sobre todo de la definición, la muestra y la región.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_mix: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_MIX] = add_mix
+
+# ------------------------------------------------------------------ cap. 2 · WPA 2002 (lote 35)
+T_WPA = 'WPA 2002: límites del espectro y pronóstico'
+
+
+def add_wpa(items, n):
+    t0, t1 = 566.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · L15 (2002), cap. 1', '| relación con', '| E · P675–P676 (2003, 2014) | relación con')
+    panel(items, 50, t0, 1141, t1, 'Una afirmación de 2002 puesta a prueba: la ciclación rápida en dos revisiones posteriores',
+          accent=TEAL)
+    xl, xb0, xb1 = 68, 330, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 80.0
+    items.append(text(xl, t0 + 50, 'Metaanálisis de 20 estudios clínicos, 1974–2002 (%) (P675)', 'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 60
+    for lab, v, col in (('Prevalencia en ingresos consecutivos (2054)', 16.3, TEAL),
+                        ('Sin recurrencias con litio · cicladores rápidos', 34, TEAL),
+                        ('Sin recurrencias con litio · no rápidos', 47, GRAY),
+                        ('Respuesta parcial al litio · cicladores rápidos', 59, TEAL),
+                        ('Respuesta parcial al litio · no rápidos', 65, GRAY),
+                        ('Ciclación precedida de antidepresivos', 46, OCHRE)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+        items.append(text(X(v) + 5, y + 10, ('%g %%' % v).replace('.', ','), 'Roboto-Regular', 8.4, INK))
+        y += 14
+    y = para(items, xl, y + 8, 'Mujeres y bipolar II, con un efecto pequeño pero significativo. El hipotiroidismo solo se asoció '
+             'con la ciclación rápida actual, no con la de toda la vida. Del papel causal de los antidepresivos faltan datos '
+             'sistemáticos.', 470, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_wpa: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('2014: una revisión de 119 artículos', 'La prevalencia anual de ciclación rápida entre todos los pacientes bipolares '
+         'oscila entre el 5 y el 33,3 %, y la de toda la vida entre el 25,8 y el 43 %. Se asocia con un curso más largo, un '
+         'inicio más precoz, más consumo de alcohol y drogas y más suicidalidad. Parece un fenómeno transitorio, que empeora '
+         'el trastorno, y no un subtipo estable (Carvalho y colaboradores, con Fountoulakis, P676).'),
+        ('Lectura frente al texto de 2002', 'Las dos revisiones confirman lo que Akiskal daba por consistente, que es una fase '
+         'transitoria y más frecuente en el bipolar II. La cifra de «hasta el 20 %» encaja con la prevalencia anual y con el '
+         '16,3 % de Kupka, pero no con la de toda la vida, que llega al 43 %. Kupka corrige además la idea de que el litio no '
+         'sirve en la ciclación rápida: más de la mitad respondía al menos en parte.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_wpa: texto hasta %.0f' % y)
+
+
+ADD_NEW[T_WPA] = add_wpa
+
+# ------------------------------------------------------------------ cap. 13 · carga motora (lote 35)
+T_MOTOR = 'Seguridad: alertas por fármaco y carga motora'
+
+
+def add_motor(items, n):
+    t0, t1 = 572.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · tablas de acontecimientos adversos y fichas', '| I · porcentajes', '| E · P677 (2008) | I · porcentajes')
+    panel(items, 50, t0, 1141, t1, 'El mismo fármaco mueve más en el bipolar: número necesario para dañar frente al placebo (P677)',
+          accent=RED)
+    rows = [
+        ['Haloperidol', 'Acatisia', '4', '7'],
+        ['Haloperidol', 'SEP global', '3', '5'],
+        ['Haloperidol', 'Anticolinérgicos', '2', '4'],
+        ['Ziprasidona', 'SEP global', '11', '19'],
+        ['Ziprasidona', 'Anticolinérgicos', '5', '9'],
+        ['Risperidona', 'SEP global · anticolinérgicos', '5 · 5', '—'],
+        ['Aripiprazol', 'Acatisia', '9 (manía) · 5 (depresión)', '—'],
+        ['Quetiapina', 'SEP global', '19 (depresión)', '—'],
+    ]
+    _tab(items, 68, t0 + 46, [110, 170, 150, 90], ['Fármaco', 'Efecto', 'NND · trastorno bipolar', 'NND · esquizofrenia'], rows,
+         size=8.6, lead=10.4, pad=2.6, where='motor', ymax=t1 - 6)
+    x, w = 620, 502
+    y = t0 + 46
+    for head, body in (
+        ('De dónde salen', 'Revisión de ensayos doble ciego, controlados con placebo y en monoterapia con dosis comparables: 11 '
+         'en manía, 4 en depresión bipolar y 8 en esquizofrenia (Gao y colaboradores, 2008). «—»: sin cifra significativa en '
+         'el resumen para esquizofrenia. Cuanto menor es el NND, más frecuente es el daño.'),
+        ('Lectura', 'Los autores concluyen que los pacientes bipolares, sobre todo en depresión, son más vulnerables a los '
+         'trastornos del movimiento agudos por antipsicóticos que los pacientes con esquizofrenia. Es coherente con las cifras '
+         'de acatisia de arriba: la dosis que se tolera en la esquizofrenia no sirve como referencia en el bipolar.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_motor: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_MOTOR] = add_motor
+
+
+# ------------------------------------------------------------------ cap. 13 · hoja longitudinal (lote 35)
+T_HOJA = 'Hoja longitudinal farmacológica del caso'
+
+
+def add_hoja(items, n):
+    t0, t1 = 548.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'I · plantilla sin puntuación validada', '| integra', '| E · P678–P679 (1997, 2000) | integra')
+    panel(items, 50, t0, 1141, t1, 'Un registro que sí está validado: el método del gráfico vital prospectivo del NIMH (LCM-p)',
+          accent=TEAL)
+    rows = [
+        ['1997 · P678', '30 pacientes, TB I y II, ensayo doble ciego de litio y carbamazepina (2 años)', 'HAM-D 0,86 · BDI 0,73 · '
+         'YMRS 0,61 · GAS −0,81; kappa interobservador satisfactorio hasta 14 días antes de la entrevista'],
+        ['2000 · P679', '270 pacientes de cinco centros de la Stanley Foundation Bipolar Network', 'IDS-C −0,785 · YMRS 0,656 · '
+         'GAF −0,732 (todas p < 0,001)'],
+    ]
+    _tab(items, 68, t0 + 46, [90, 330, 330], ['Validación', 'Muestra', 'Correlación con escalas estándar (r)'], rows, size=8.8,
+         lead=11.0, pad=3.2, where='lcm', ymax=t1 - 6)
+    x, w = 868, 256
+    y = t0 + 46
+    y = para(items, x, y, 'Qué es', w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+    y = para(items, x, y + 1, 'Una puntuación diaria de la gravedad del ánimo según el grado de deterioro funcional que causa, '
+             'continua con el gráfico retrospectivo del curso previo.', w, size=9.0, lead=11.6, color=INK) + 8
+    y2 = para(items, 68, t0 + 150, 'Lectura: la hoja de esta lámina es una plantilla editorial sin puntuación validada. Para '
+              'cuantificar el curso día a día, el método del NIMH tiene datos de fiabilidad y validez publicados, y su lógica es la '
+              'misma que la de las láminas longitudinales del atlas: fechar cada episodio y cada cambio para poder relacionarlos.',
+              760, size=9.0, lead=11.6, color=GRAY)
+    if max(y, y2) > t1 - 4:
+        L.WARN.append('add_hoja: texto hasta %.0f' % max(y, y2))
+
+
+ADD_OLD[T_HOJA] = add_hoja
