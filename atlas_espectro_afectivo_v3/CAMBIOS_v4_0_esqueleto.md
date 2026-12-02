@@ -819,3 +819,14 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - No consta con fuente primaria el año exacto de la aprobación de Depakote en la manía; se usa la revisión de la FDA de 2003 (N64).
 - Portada del cap. 14: cincuenta y tres láminas, catorce monografías. El mapa de doble columna admite un último grado de compactación (pages46).
 - `lane` (pages57) acepta un desplazamiento fijado a mano por evento, para evitar guías que crucen otras cajas.
+
+## Lote 55 · monografía de la carbamazepina (2-dic-2026)
+
+- Tres láminas nuevas en el capítulo 14, tras el valproato (pp. 271–273): CARBAMAZEPINA I (evidencia 1973–2026, dos carriles),
+  II (autorizaciones y guías 2004–2026, columnas fijas; discurso de G&J y Fountoulakis) y III (ficha FDA de Equetro,
+  autoinducción y niveles, fichas FDA/AEMPS frente a frente, tres discrepancias).
+- refs78: P745–P759 (verificadas en PubMed) y N65 (Equetro, NDA 21-710, ficha S-018) y N66 (Tegretol, CIMA).
+- Post 1987 y Denicoff 1997 figuran «citados en L13/L14»; posiciones de NICE, VA/DoD e IPS, «según D03».
+- Portada del cap. 14: entrada nueva en el mapa, recuento a cincuenta y seis láminas y quince monografías; títulos de la
+  segunda columna acortados a una línea.
+- 742 pp.; contenido 3–349.

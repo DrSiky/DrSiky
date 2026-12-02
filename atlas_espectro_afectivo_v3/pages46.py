@@ -1132,15 +1132,16 @@ MAP14 = [
      ('Tamoxifeno', PURPLE, [(('tamtime', 'tamfile'), 'Del NIMH al endoxifeno; fichas y guías', 'E · F · G · I')]),
      ('Hormona tiroidea', TEAL, [(('thytime', 'thyfile'), 'De Stancer a Walshaw; fichas y guías', 'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')])],
-    [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis; guías; ficha y seguridad', 'E · F · G · I')]),
-     ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil; guías; ficha y receptorama', 'E · F · G · I')]),
-     ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'De la esquizofrenia resistente a los registros; guías; receptorama', 'E · F · G · I')]),
-     ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'De la depresión mayor a la manía negativa; discurso; receptorama', 'E · F · I')]),
-     ('Cariprazina', RED, [('cari', 'De la manía aguda al mantenimiento, 2015–2024', 'E · I')]),
-     ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado; discurso; fichas y viraje por brazo', 'E · F · G · I')]),
-     ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina; fichas y dosis', 'E · F · G · I')]),
-     ('Pramipexol', NAVY, [(('pramtime', 'pramfile'), 'De las series a PAX-BD; fichas, guías y respuesta', 'E · F · G · I')]),
-     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; fichas y práctica real', 'E · F · G · I')])],
+    [('Carbamazepina', OCHRE, [(('cbztime', 'cbzfile'), 'De Okuma a Equetro; MAP; niveles', 'E · F · G · I')]),
+     ('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis', 'E · F · G · I')]),
+     ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil', 'E · F · G · I')]),
+     ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'Resistencia y registros', 'E · F · G · I')]),
+     ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'Depresión mayor y manía negativa', 'E · F · I')]),
+     ('Cariprazina', RED, [('cari', 'Manía y mantenimiento, 2015–2024', 'E · I')]),
+     ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos y viraje por brazo', 'E · F · G · I')]),
+     ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina', 'E · F · G · I')]),
+     ('Pramipexol', NAVY, [(('pramtime', 'pramfile'), 'De las series a PAX-BD', 'E · F · G · I')]),
+     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1194,7 +1195,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cincuenta y tres láminas: asenapina (dos), litio (siete), cariprazina (una), catorce monografías de tres láminas y una de orígenes.',
+                  'Cincuenta y seis láminas: asenapina (dos), litio (siete), cariprazina (una), quince monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
