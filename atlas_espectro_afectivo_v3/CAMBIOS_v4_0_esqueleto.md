@@ -601,3 +601,7 @@ Se vuelven a medir los huecos sobre el PDF de 708 pp. (criterio del inventario: 
 - p. 200, «Cuando los ensayos discrepan: cómo razona una guía»: tablas 1 y 2 de CANMAT/ISBD 2018 (P91) traducidas, con lo que la edición de 2018 añade (tamaños muestrales, datos administrativos, valoración separada de seguridad, tolerabilidad y viraje).
 
 Errata corregida: el índice de la p. 2 ya no dice que el resto de monografías del cap. 14 esté en preparación; enumera las hechas. Resultado: 708 pp.
+
+## Lote 31 (2-dic-2026): comorbilidad con fecha actualizada
+
+p. 157, «Comorbilidad bipolar: alcohol y ansiedad, con su fecha»: panel nuevo con tres metaanálisis de 2015–2016 (refs76.py, P657–P659, verificados en PubMed el 2-dic-2026): trastornos por sustancias en encuestas de población (Hunt 2016, 9 encuestas) y en pacientes (Hunt 2016, 78 estudios) y ansiedad a lo largo de la vida (Pavlova 2015, 40 estudios), con las razones frente a la población general y lo que cambia respecto a las cifras de 2007 (L13). Discrepancia señalada: Mantere 2006 halla más ansiedad en el TB II, y el metaanálisis no encuentra diferencia entre subtipos. Resultado: 708 pp.

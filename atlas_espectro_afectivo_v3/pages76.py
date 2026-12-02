@@ -164,3 +164,58 @@ def add_guide(items, n):
 
 ADD_OLD = {T_SPEC: add_spec}                          # lámina replayada de la v3.11
 ADD_NEW = {T_FUNC: add_func, T_GUIDE: add_guide}     # láminas de función nueva (pages44, pages41)
+
+# ------------------------------------------------------------------ cap. 8 · comorbilidad (lote 31)
+T_COMOR = 'Comorbilidad bipolar: alcohol y ansiedad, con su fecha'
+
+
+def add_comor(items, n):
+    t0, t1 = 548.0, 780.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; ECA 1990', '| E · opinión de expertos, 2007', '| E · P657–P659 (2015–2016) | E · opinión de expertos, 2007')
+    panel(items, 50, t0, 1141, t1, 'Las mismas preguntas, nueve años después: tres metaanálisis de 2015 y 2016', accent=OCHRE)
+    xl, xb0, xb1 = 68, 300, 540
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 60.0
+    y = t0 + 44
+    for head, rows in (
+        ('Encuestas nacionales de población, 9 encuestas, 218 397 personas (P658)',
+         [('cualquier trastorno por sustancias', 33, RED), ('trastorno por alcohol', 24, RED), ('drogas ilegales', 17, RED)]),
+        ('Pacientes en tratamiento, 78 estudios, 1990–2015 (P657)',
+         [('alcohol', 42, RED), ('cannabis', 20, RED), ('otras drogas ilegales', 17, RED)]),
+        ('Ansiedad a lo largo de la vida, 40 estudios, 14 914 personas (P659)',
+         [('cualquier trastorno de ansiedad', 45, PURPLE)]),
+    ):
+        items.append(text(xl, y + 10, head, 'Roboto-Medium', 8.8, NAVY))
+        y += 15
+        for lab, v, col in rows:
+            items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+            items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+            items.append(text(X(v) + 5, y + 10, '%d %%' % v, 'Roboto-Regular', 8.4, INK))
+            y += 13
+        y += 5
+    y = para(items, xl, y + 9, 'Prevalencias (%) en personas con trastorno bipolar, sin distinguir subtipos. Estudios transversales.', 480, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_comor: gráfico hasta %.0f' % y)
+    x, w = 600, 522
+    y = t0 + 44
+    for head, body in (
+        ('Cuánto más que en la población general', 'En las encuestas de población, tener un trastorno bipolar multiplicaba '
+         'por 4,1 la probabilidad de un trastorno por alcohol (OR 4,09; IC 95 % 3,37–4,96) y por 5,0 la de un trastorno por '
+         'drogas ilegales (OR 4,96; 3,98–6,17). En cinco muestras con controles, la ansiedad era tres veces más frecuente (RR '
+         '3,22; 2,41–4,29).'),
+        ('Qué cambia respecto a 2007', 'El 46 % de alcohol del ECA (Regier 1990) se refería solo al TB I; las encuestas '
+         'posteriores, que agrupan los subtipos, dan un 24 %, y las muestras clínicas, un 42 %. La cifra de ansiedad apenas se '
+         'mueve: 42 % en McElroy 2001 y 45 % (IC 95 % 40–51) en el metaanálisis.'),
+        ('Discrepancia por subtipo', 'Mantere 2006 halló más ansiedad en el TB II (56,5 %) que en el TB I (35,6 %), pero el '
+         'metaanálisis de 13 estudios con ambos subtipos no encontró diferencia (RR 1,07; 0,96–1,20); tampoco la hubo para las '
+         'sustancias en las muestras clínicas. La heterogeneidad entre estudios fue alta y quedó sin explicar.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_comor: texto hasta %.0f' % y)
+
+
+ADD_NEW[T_COMOR] = add_comor
