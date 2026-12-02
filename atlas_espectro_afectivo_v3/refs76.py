@@ -202,4 +202,11 @@ REFS76 = [
     ('P731', 'Psychotropic medication non-adherence and its associated factors among patients with major psychiatric disorders: '
      'a systematic review and meta-analysis.', 'A Semahegn, K Torpey, A Manu, N Assefa, G Tesfaye', 'Syst Rev. 2020;9(1):17.',
      '10.1186/s13643-020-1274-3', '31948489'),
+    ('L16', 'Depressive Disorders. Second edition. WPA Series: Evidence and Experience in Psychiatry, volume 1.',
+     'M Maj, N Sartorius (eds.).',
+     'Chichester: Wiley; 2002 (cap. 1: Stefanis y Stefanis, con comentarios 1.2 Angst, 1.6 Coryell, 1.7 Akiskal y 1.9 Zisook). Libro.',
+     'ISBN 0-470-84965-7', ''),
+    ('L17', 'A Spectrum Approach to Mood Disorders: Not Fully Bipolar but Not Unipolar. Practical Management.',
+     'J Phelps.', 'New York: W. W. Norton; 2016. Libro electrónico (se cita por capítulo), sin registro en PubMed.',
+     'ISBN 978-0-393-71146-2', ''),
 ]

@@ -29,7 +29,7 @@ def _retag(items, prefix, old, new):
 
 
 # Páginas citadas con número literal (escritas sobre la paginación del lote 49): se desplazan con cada lámina insertada después.
-SHIFT_AT = [145]   # lote 50: lámina de apertura de antidepresivos (cap. 8)
+SHIFT_AT = [32, 76, 145, 202]   # lote 50: lámina de apertura de antidepresivos (cap. 8)
 
 
 def _sh(p):
@@ -2476,15 +2476,156 @@ T_POLV = 'Polaridad predominante: cohortes, definiciones y contradicciones'
 
 
 def add_bruj(items, n):
-    old = '| I · relación con pp. 113 y %d–%d' % (_sh(225), _sh(226))
+    old = '| I · relación con pp. %d y %d–%d' % (_sh(113), _sh(225), _sh(226))
     _retag(items, 'E · HR/RR por polo', old,
-           '| I · relación con pp. 113–117 (polaridad predominante) y %d–%d; Fountoulakis 2014, p. %d' % (_sh(225), _sh(226), _pg('fk_maint')))
+           '| I · relación con pp. %d–%d (polaridad predominante) y %d–%d; Fountoulakis 2014, p. %d' % (_sh(113), _sh(117), _sh(225), _sh(226), _pg('fk_maint')))
 
 
 def add_polv(items, n):
-    _retag(items, 'E · P287 (2008)', '| relación con p. 113',
-           '| relación con p. 113 y, para la prevención por polo, pp. %d–%d' % (_sh(225), _pg('fk_maint')))
+    _retag(items, 'E · P287 (2008)', '| relación con p. %d' % _sh(113),
+           '| relación con p. %d y, para la prevención por polo, pp. %d–%d' % (_sh(113), _sh(225), _pg('fk_maint')))
 
 
 ADD_OLD[T_BRUJ] = add_bruj
 ADD_NEW[T_POLV] = add_polv
+
+
+# ================================================================== lote 51 · Maj y Sartorius (L16, 2002) y Phelps (L17, 2016)
+def _bkpanel(it, x0, t, x1, b, ttl, col, paras, where, size=9.6, lead=12.8):
+    panel(it, x0, t, x1, b, ttl, accent=col)
+    y = t + 52
+    for k, s in enumerate(paras):
+        y = para(it, x0 + 18, y, s, x1 - x0 - 36, size=size, lead=lead, color=INK if k == 0 else GRAY) + 8
+    if y > b - 4:
+        L.WARN.append('%s: «%s» hasta %.0f (límite %.0f)' % (where, ttl[:30], y, b))
+    return y
+
+
+def wpadep(n, part):
+    """L16 (Maj y Sartorius, 2002), comentarios al cap. 1, págs. 54–75, leídos en el original (pág. impresa = pág. del PDF − 15)."""
+    from layout31 import new_page
+    from pages41 import subtitle
+    it = new_page('WPA 2002: depresión, dimensiones y bipolaridad blanda', 'PARTE %s  ·  ESPECTRO · OPINIÓN FECHADA' % part,
+                  'E (experto) · L16 (2002), comentarios 1.2, 1.6, 1.7 y 1.9, págs. 54–75 | I · opiniones de 2002 contrastadas con '
+                  'datos posteriores del atlas', n)
+    subtitle(it, 'Cuatro comentarios al capítulo de diagnóstico del volumen de depresión de la WPA (2002): cómo medir, qué hay '
+                 'debajo de una depresión y dónde empieza la bipolaridad.')
+    t0, t1, t2, t3 = 132, 404, 418, 690
+    _bkpanel(it, 48, t0, 590, t1, 'Angst · un espacio de dimensiones (1.2, págs. 54–56)', TEAL, [
+        'Propone describir la depresión por gravedad (de leve a psicótica), duración (de días a años) y frecuencia (de un '
+        'episodio a la ciclación rápida), sin suponer que cada subgrupo sea una enfermedad distinta. Distimia y depresión breve '
+        'recurrente serían categorías artificiales: no hay prueba de que existan como entidades separadas.',
+        'Su horizonte es un espacio multidimensional (depresión, manía, ansiedad y demás síndromes) en el que cada persona es un '
+        'punto y su evolución vital, una trayectoria. Lo declara lejano y lo llama cambio de paradigma. Es la idea que el método '
+        'geométrico del atlas lleva a la lámina.'], 'wpadep')
+    _bkpanel(it, 604, t0, 1143, t1, 'Akiskal · la frontera bipolar de la depresión (1.7, págs. 68–70)', PURPLE, [
+        'Hasta un 50 % de las depresiones unipolares tendría que reclasificarse como «pseudounipolar». El temperamento '
+        'ciclotímico sería el mejor marcador longitudinal del bipolar II: en el estudio prospectivo del NIMH predijo el paso de '
+        'unipolar a bipolar II, y en el francés EPIDEP fue el mejor correlato diagnóstico.',
+        'La depresión atípica y el bipolar II con rasgos límite se solaparían hasta en un 70 %. Depresión atípica, pánico, fobia '
+        'social, bipolar II, ciclotimia y trastorno límite compartirían diátesis. Propone examinar toda depresión ansiosa en '
+        'busca de bipolaridad blanda.'], 'wpadep')
+    _bkpanel(it, 48, t2, 590, t3, 'Coryell · la depresión secundaria (1.6, págs. 65–68)', OCHRE, [
+        'Las crisis de pánico, las obsesiones y los delirios confinados a los episodios depresivos no anuncian un trastorno '
+        'añadido. La depresión secundaria, en cambio, da con más frecuencia conducta suicida, síntomas residuales y recaídas.',
+        'Advierte que el trastorno límite se trata a menudo como bipolar de ciclación rápida por su labilidad. Señales de un '
+        'trastorno subyacente: no hay un inicio claro (pregunta: ¿cuándo pasó dos meses sin síntomas?), el paciente vive los '
+        'síntomas como su forma de ser y estos aparecen y desaparecen sin concordancia con los demás.'], 'wpadep')
+    _bkpanel(it, 604, t2, 1143, t3, 'Zisook · la edad y el duelo (1.9, págs. 73–75)', NAVY, [
+        'En la adolescencia, la depresión se presenta más con irritabilidad, cambios de conducta, retraimiento, consumo y quejas '
+        'somáticas que con tristeza. La que empieza en la adolescencia anuncia un curso crónico o recurrente y sería más proclive '
+        'al viraje bipolar que la de inicio tardío.',
+        'Pide eliminar la exclusión por duelo, que el DSM-5 retiró en 2013. Lectura del atlas: son opiniones de 2002. La cifra '
+        'del 50 % de Akiskal contrasta con las tasas de conversión medidas después, del 2,82 al 22,5 % según el ámbito (P217–P220).'],
+        'wpadep')
+    return it
+
+
+def phelpsbi(n, part):
+    """L17 (Phelps, 2016), caps. 1 y 2, leídos en el original (libro electrónico: se cita por capítulo)."""
+    from layout31 import new_page
+    from pages41 import subtitle
+    it = new_page('Phelps (2016): la cuña de la hipomanía y el índice de bipolaridad',
+                  'PARTE %s  ·  EVALUACIÓN · ESPECTRO MEDIO' % part,
+                  'E (experto) · L17 (2016), caps. 1 y 2 | E · P147 (2004) | I · el índice se cita según L17; su validación, '
+                  'también', n)
+    subtitle(it, 'Para Phelps la pregunta no es si el paciente es bipolar, sino cuánto: entre la depresión mayor y el bipolar I '
+                 'hay un continuo, y la decisión depende de marcadores que no son la manía.')
+    t0, t1 = 132, 470
+    panel(it, 48, t0, 520, t1, 'La «cuña» de la hipomanía (cap. 1)', accent=TEAL)
+    y = para(it, 66, t0 + 52, 'El proyecto Spectrum halló que los síntomas hipomaníacos y maníacos forman un continuo suave, de '
+             'ausentes a plenos (Cassano y colaboradores, P147). Phelps lo divide en cinco puntos: A es depresión mayor; E, bipolar I. '
+             'Ejemplo del libro con el sueño:', 436, size=9.6, lead=12.8, color=INK) + 8
+    rows = [('A', 'Sin alteración del sueño'), ('B', '6 horas o menos, a veces entrecortado'), ('C', '4 horas o menos, con frecuencia'),
+            ('D', '2 horas o menos, despertar precoz'), ('E', 'Noches enteras sin dormir')]
+    y = _tab(it, 66, y, (60, 376), ('Punto', 'Insomnio (tabla 1.1)'), rows, size=9.2, lead=11.6, hsize=9.2, pad=5.0,
+             where='phelpsbi', ymax=t1 - 60)
+    y = para(it, 66, y + 10, 'En el punto B, el diagnóstico depende sobre todo de quién vea al paciente: el clínico «de espectro» '
+             'invoca bipolaridad; el que sigue el DSM diagnostica depresión mayor.', 436, size=9.2, lead=12.2, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('phelpsbi: cuña hasta %.0f' % y)
+    panel(it, 534, t0, 1143, t1, 'Índice de bipolaridad de Sachs (2004), según Phelps (cap. 2)', accent=PURPLE)
+    rows = [('Episodio (criterios DSM)', 'Euforia o grandiosidad prominentes', 'Recurrente unipolar o psicosis alguna vez'),
+            ('Historia familiar', 'Familiar de primer grado con TB claro', 'Familiar de primer grado con posible depresión recurrente o ansiedad'),
+            ('Edad de inicio (primera depresión)', '15–19 años', 'Después de los 45 años (5 puntos)'),
+            ('Curso y rasgos asociados', 'Manías recurrentes con recuperación plena de al menos dos meses', '—'),
+            ('Respuesta al tratamiento', '—', '—')]
+    y = _tab(it, 552, t0 + 50, (170, 205, 198), ('Dimensión (20 puntos cada una)', '20 puntos', 'Puntuación mínima (2)'),
+             rows, size=8.8, lead=11.2, hsize=9.0, pad=5.0, where='phelpsbi', ymax=t1 - 60)
+    y = para(it, 552, y + 10, 'Cuatro de las cinco dimensiones, el 80 % del peso, son marcadores no maníacos. Con un punto de corte de '
+             '50, la sensibilidad fue de 0,91 y la especificidad de 0,90 frente a la MINI 6.0 (Aiken y colaboradores, 2015, según L17). '
+             'Las celdas con guion no se transcriben aquí.', 573, size=9.2, lead=12.2, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('phelpsbi: índice hasta %.0f' % y)
+    t2, t3 = 484, 690
+    _bkpanel(it, 48, t2, 590, t3, 'Lo que Phelps propone hacer', OCHRE, [
+        'Informar el índice completo en la historia clínica, en lugar de «sin síntomas maníacos», para que el siguiente clínico '
+        'sepa qué se buscó. Ante la ansiedad, y antes de un tercer antidepresivo, hacer la evaluación completa.',
+        'Usarlo para explicar al paciente dónde está en el continuo, sin etiquetar de bipolar al que solo tiene rasgos del punto B.'],
+        'phelpsbi')
+    _bkpanel(it, 604, t2, 1143, t3, 'Lectura del atlas', NAVY, [
+        'Es opinión de experto (E6), como la de Ghaemi. La validación de 2015 se cita a través del libro y no se ha cotejado con el '
+        'artículo original. Los puntos A a E son un esquema didáctico, no una escala validada.',
+        'Concuerda con el continuo de Angst (L16) y con los marcadores de bipolaridad del episodio depresivo de este capítulo.'],
+        'phelpsbi')
+    return it
+
+
+def phelpsrx(n, part):
+    """L17 (Phelps, 2016), caps. 7, 8, 10 y 12, leídos en el original."""
+    from layout31 import new_page
+    from pages41 import subtitle
+    it = new_page('Tratar el espectro medio según Phelps (2016)', 'PARTE %s  ·  TRATAMIENTO · OPINIÓN DE EXPERTO' % part,
+                  'E (experto) · L17 (2016), caps. 7, 8, 10 y 12 | E · P417 (2013) | I · extrapolación desde el bipolar I y II y '
+                  'desde la depresión unipolar', n)
+    subtitle(it, 'Phelps ordena las opciones para quien no tiene manías: primero lo que no expone al viraje ni al aumento de peso.')
+    t0, t1, t2, t3 = 132, 372, 386, 566
+    _bkpanel(it, 48, t0, 590, t1, 'Lamotrigina, primera opción (cap. 7)', TEAL, [
+        'Tiene efecto antidepresivo, que es lo prioritario en este tramo; no protege de la manía, que estos pacientes por '
+        'definición no necesitan. A su favor: neutra en peso, pocos efectos adversos y riesgo de exantema concentrado en las '
+        'seis a ocho primeras semanas.',
+        'Reconoce el debate: varios análisis no hallaron eficacia en la depresión bipolar y otro metaanálisis concluyó lo '
+        'contrario. Declara honorarios de los fabricantes de lamotrigina y quetiapina durante unos cinco años, hasta 2009.'], 'phelpsrx', size=12, lead=16.5)
+    _bkpanel(it, 604, t0, 1143, t1, 'Litio a dosis bajas (cap. 8)', PURPLE, [
+        'Sin manías no hace falta el efecto antimaníaco: litemias de 0,7 mEq/L o menos, con 150–300 mg frente a los 900–1.200 '
+        'mg de la dosis plena. Lo llama «otro fármaco», con pocos efectos adversos; uno de cada diez no lo tolera ni así.',
+        'Apoyo citado: en la depresión unipolar resistente, el litio añadido mejoró al 45 % frente al 18 % con placebo (metaanálisis '
+        'de Bschor, 2003, según L17). Es una extrapolación desde otra población.'], 'phelpsrx', size=12, lead=16.5)
+    _bkpanel(it, 48, t2, 590, t3, 'Tiroides (cap. 10)', OCHRE, [
+        'En el bipolar, la experiencia acumulada favorece la T4; en el unipolar, la T3. En una mujer con TSH de 3,0 o más, '
+        'propone probar la T4 antes del litio, porque es probable que acabe necesitándola. Diana: una TSH «mediana», en torno a '
+        '1,5 en adultos jóvenes y a 2,0 en mayores.'], 'phelpsrx', size=12, lead=16.5)
+    _bkpanel(it, 604, t2, 1143, t3, 'Antidepresivos: cuatro controversias (cap. 12)', RED, [
+        'Si funcionan, cuánto viran, si desestabilizan (ciclación, mixtos, suicidalidad) y si retirarlos tras la mejoría. La ISBD '
+        'desaconseja casi siempre su uso en el bipolar I y exime al II (P417, 2013). Para Phelps, al menos cinco de nueve '
+        'alternativas son mejor punto de partida en el espectro medio.'], 'phelpsrx', size=12, lead=16.5)
+    _bkpanel(it, 48, 580, 1143, 690, 'Contraste con el atlas', NAVY, [
+        'Casi no hay ensayos en el espectro medio. '
+        'En depresión bipolar, ninguno de los cinco ensayos de lamotrigina superó al placebo en el objetivo primario (D04), y en '
+        '2019 Ghaemi retiró su preferencia por ella (L03).'], 'phelpsrx', size=12, lead=16.5)
+    return it
+
+
+for _f in (wpadep, phelpsbi, phelpsrx):
+    _f.nofix = True
+PLACE += [('2', 'wpa1', wpadep), ('5', 'scales', phelpsbi), ('11', 'moodstab', phelpsrx)]

@@ -410,11 +410,11 @@ def _cover(n, part, num, title, sub, q, qnote, ideas, mapcols, synth_old):
     return it
 
 
-def _synthpage(n, part, num, title, sub, est, prop, opn, note_lines):
+def _synthpage(n, part, num, title, sub, est, prop, opn, note_lines, labels=('Establecido', 'Propuesta', 'Abierto')):
     it = new_page('%s · Síntesis: %s' % (_head(num), title), 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
                   'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (E1–E7, véase la p. METODO) y su clave', n)
     subtitle(it, sub)
-    _synth(it, [('Establecido', GREEN, est), ('Propuesta', PURPLE, prop), ('Abierto', OCHRE, opn)], note_lines,
+    _synth(it, [(labels[0], GREEN, est), (labels[1], PURPLE, prop), (labels[2], OCHRE, opn)], note_lines,
            'síntesis cap. %s' % num)
     return it
 
@@ -424,7 +424,8 @@ MAP5 = [
     [('Caracterizar y cribar', BLUE, [(42, 'Caracterización clínica en dieciséis dominios', 'E · I · G'),
                                       (43, 'Cribado de bipolaridad: qué detecta cada instrumento', 'E · I'),
                                       (44, 'Escalas de gravedad y de temperamento', 'E · I'),
-                                      ('scales', 'Escalas por dominio según Fountoulakis', 'E')]),
+                                      ('scales', 'Escalas por dominio según Fountoulakis', 'E'),
+                                      ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
@@ -497,7 +498,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veintidós láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veintitrés láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -855,7 +856,8 @@ MAP11 = [
                                   ('chrono', 'Cronoterapia: sueño, fase y luz', 'E · F'),
                                   (115, 'Cómo leer la evidencia farmacológica', 'I · E · G'),
                                   (116, 'Cuando los ensayos discrepan', 'F · I'),
-                                  (117, 'Qué es un estabilizador: Ghaemi, 2001–2022', 'E · I')])],
+                                  (117, 'Qué es un estabilizador: Ghaemi, 2001–2022', 'E · I'),
+                                  ('phelpsrx', 'Phelps: tratar el espectro medio', 'E · I')])],
     [('Fichas y guías', OCHRE, [(118, 'Mapa de autorizaciones', 'F · I'),
                                 ('guidehist', 'Guías de 1994 a 2014', 'E · I'),
                                 ('guidecomp', 'NICE, CANMAT y WFSBP en 2014', 'F · I'),
@@ -916,7 +918,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Diecinueve láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veinte láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1143,45 +1145,48 @@ IDEAS14 = [
     ('1 · Lo probado: antimaníaco y preventivo',
      'Tras 549 pacientes en fase abierta y 253 aleatorizados, la asenapina redujo la recurrencia de cualquier episodio, HR 0,22 '
      '(0,11–0,43) (P321, 2018). En la red de antimaníacos, su DME fue −0,30, por debajo de haloperidol y risperidona (P83, 2011).', 126),
-    ('2 · Lo autorizado llega después y difiere por agencia',
-     'La FDA la aprobó en 2009 para la esquizofrenia y el episodio maníaco o mixto del TB-I; la EMA (2010) solo para episodios '
-     'maníacos y rechazó la esquizofrenia por falta de eficacia (N7; N9). La ficha FDA vigente no tiene indicación en depresión.', 126),
-    ('3 · El receptorama no prueba un efecto antidepresivo',
-     'La ficha FDA da su mayor afinidad en 5-HT2C (pKi 10,52) y antagonismo in vitro en todos los receptores, también en 5-HT1A '
-     '(N7, 2025). En la revisión de 2012, ninguna diana fue necesaria ni suficiente en la depresión bipolar (P322).', 127),
+    ('2 · Solo la quetiapina tiene ensayos positivos en las tres fases',
+     'Manía, depresión bipolar y mantenimiento; el mantenimiento en monoterapia descansa en un solo ensayo enriquecido '
+     '(P353–P363). La lamotrigina previene la depresión, pero en la depresión aguda la monoterapia no separó del placebo '
+     '(P341–P352).', 'quettime'),
+    ('3 · Usar no es haber probado',
+     'La oxcarbazepina lleva cuarenta años sin un ensayo con placebo positivo en el TB (P365–P377); la clozapina no tiene ninguno '
+     '(P390–P400). Tamoxifeno, pramipexol y hormona tiroidea se apoyan en ensayos pequeños o series, sin autorización en el TB.', 'oxctime'),
 ]
 
 EST14 = [
-    (3, 'Dos ensayos de manía de 3 semanas superaron al placebo en la YMRS: −10,8 frente a −5,5 (P312, 2009) y −11,5 frente a '
-        '−7,8, aunque en el segundo la respuesta no superó al placebo (P313, 2010).'),
-    (3, 'Con dosis fijas, 5 y 10 mg cada 12 horas superaron al placebo, sin más ganancia con 10 mg (P320, 2016).'),
-    (3, 'En la manía pediátrica (10–17 años, n = 403) fue superior en la YMRS, con más aumento de peso y de insulina (P319, 2015).'),
-    (3, 'Añadida a litio o valproato (n = 324) mejoró la manía, sin diferencia con placebo en la MADRS (P317, 2012).'),
-    (1, 'CANMAT/ISBD la sitúa en primera línea en la manía y en el mantenimiento; en la depresión del TB-I, en tercera línea y solo '
-        'añadida (P91, 2018).'),
-    (2, 'Litio en mantenimiento: 5 ECA, RR de recaída 0,65; de manía 0,62; de depresión 0,72 (0,49–1,07), no significativo (P334, 2004).'),
-    (5, 'Schou ensayó el litio en la manía en 1954; Baastrup describió en 1964 su efecto preventivo, discutido hasta los ensayos de los setenta (L14).'),
+    (3, 'Asenapina: antimaníaca en dos ensayos de 3 semanas (P312, 2009; P313, 2010) y preventiva en una retirada aleatorizada, '
+        'HR 0,22 (P321, 2018).'),
+    (2, 'Litio: en 5 ECA de mantenimiento, RR de recaída 0,65 y de manía 0,62 (P334, 2004); prevenir la depresión exigió '
+        'litemias más altas que prevenir la manía (P561).'),
+    (3, 'Quetiapina: ensayos positivos en manía, depresión bipolar y mantenimiento; el mantenimiento en monoterapia descansa en '
+        'un ensayo enriquecido (P353–P363).'),
+    (3, 'Lamotrigina: previene la depresión en el TB I; en la depresión aguda, la monoterapia no separó del placebo (P341–P352; D04).'),
+    (3, 'Ziprasidona y cariprazina: antimaníacas en monoterapia (P378–P389; P580, P581, 2015); la ziprasidona fue negativa en la '
+        'depresión bipolar.'),
+    (3, 'Combinaciones: un antipsicótico añadido al litio o al valproato acelera la respuesta en la manía; un antidepresivo '
+        'añadido no aporta (P639–P649; P256).'),
 ]
 PROP14 = [
-    (6, 'Los manuales la emparentan con la mirtazapina y deducen de ese parentesco un potencial antidepresivo por 5-HT2C, 5-HT7 '
-        'y α2 (L07, 2008; L11, 2010). No nombran la mianserina, de cuya estructura procede (P311).'),
-    (6, 'Ghaemi la presenta como agonista parcial serotoninérgico, igual que la lurasidona, y de ahí deduce beneficio sobre los '
-        'síntomas depresivos (L03, 2019).'),
-    (4, 'Dos análisis post hoc de los ensayos de manía mostraron menor MADRS en los episodios mixtos (P316, 2011; P318, 2015). Son '
-        'exploratorios y financiados por el fabricante.'),
-    (6, 'Goodwin y Jamison llaman al litio «strong choice» en la depresión bipolar y «powerful antisuicide agent» (L13, 2007); '
-        'los consensos italianos lo repiten (P302, 2023; P303, 2025).'),
+    (6, 'Asenapina antidepresiva: los manuales la emparentan con la mirtazapina y lo deducen de su receptorama (L07, 2008; L11, '
+        '2010; L03, 2019). Dos análisis post hoc de mixtos son exploratorios (P316, P318).'),
+    (6, 'Goodwin y Jamison llaman al litio «powerful antisuicide agent» (L13, 2007); los consensos italianos lo repiten (P302, '
+        '2023; P303, 2025).'),
+    (5, 'Clozapina: sin ensayos con placebo; estudios abiertos en la manía resistente y cohortes que la sitúan junto al litio '
+        '(P390–P400; P99).'),
+    (5, 'Hormona tiroidea: series abiertas de levotiroxina a dosis suprafisiológicas muy favorables, frente a un ECA fallido en '
+        'depresión y otro en ciclación rápida (P624–P638).'),
 ]
 OPEN14 = [
-    (7, 'Agonismo 5-HT1A. Parcial en electrofisiología de rata (P324, 2009; P325, 2015), antagonismo in vivo sin efecto en la '
-        'natación forzada (P326, 2017) y despreciable en membranas de cerebro humano (P327, 2023).'),
-    (3, 'Depresión bipolar en monoterapia. El único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes previstos y se '
+    (3, 'Asenapina en la depresión bipolar: el único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes y se '
         'interrumpió en 2017 sin resultados.'),
-    (4, 'Prevención de la depresión. En la retirada aleatorizada, la recurrencia depresiva da HR 0,35 (0,12–1,02) en análisis '
-        'post hoc (D11).'),
-    (3, 'Litio en la depresión bipolar aguda: no separó del placebo en EMBOLDEN I (P336, 2010), y CANMAT lo mantiene en primera línea (P91, 2018).'),
     (2, 'Litio y suicidio. En 48 ECA del ánimo, unipolares y bipolares, OR 0,13 (0,03–0,66), con pocos eventos (P100, 2013); el '
-        'único ECA diseñado para ello se detuvo por futilidad, HR 1,10 (P101, 2022).'),
+        'único ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
+    (3, 'Oxcarbazepina: cuarenta años de uso; el único ensayo con placebo, en la manía juvenil, fue negativo (P365–P377).'),
+    (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol, sin artículo (P401–P409); el '
+        'mantenimiento con cariprazina no separó del placebo (P583, 2024).'),
+    (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
+        'P607–P623).'),
 ]
 
 
@@ -1195,12 +1200,11 @@ def chap14cover(n, part):
 
 def chap14synth(n, part):
     return _synthpage(n, part, '14', 'monografías farmacológicas',
-                      'Lo establecido son los ensayos de manía y de mantenimiento; lo propuesto, el discurso antidepresivo y antisuicida; lo abierto, la depresión aguda y el 5-HT1A.',
+                      'Lo establecido son los ensayos de manía, mantenimiento y combinación; lo propuesto, lo que solo tiene series o discurso; lo abierto, los fármacos con pocos ensayos.',
                       EST14, PROP14, OPEN14,
-                      ['Prevalecen los ensayos (E3) y las fichas vigentes sobre el discurso de los manuales: el efecto antidepresivo de la '
-                       'asenapina es opinión fechada (L03, L07, L11). Que el litio sea un «powerful antisuicide agent» es opinión (L13); la '
-                       'señal antisuicida procede de metaanálisis de ECA y registros y se trata en el capítulo 16 (P100, P102), con el límite '
-                       'de Li+plus (P101).'])
+                      ['Prevalecen los ensayos (E2–E3) sobre las series y el discurso de los manuales. De las monografías, solo la quetiapina '
+                       'tiene ensayos positivos en las tres fases. El efecto antidepresivo de la asenapina es opinión (L03, L07, L11); la señal '
+                       'antisuicida del litio se trata en el capítulo 16 (P100, P102). ISRS, bupropión y clonidina: véanse sus láminas.'])
 
 
 for _f in (chap12cover, chap12synth, chap13cover, chap13synth, chap14cover, chap14synth):
@@ -1419,11 +1423,12 @@ def chapApcover(n, part):
 
 def chapApsynth(n, part):
     return _synthpage(n, part, 'Ap.', 'lecturas, glosario y método',
-                      'Lo establecido son las cifras cotejadas; lo propuesto, el contexto histórico y los criterios de cita; lo abierto, lo que se retiró por falta de respaldo.',
+                      'Aquí las columnas no gradúan hallazgos clínicos: recogen lo cotejado, el contexto y los criterios, y lo retirado. Los niveles E indican el diseño de la fuente cotejada.',
                       ESTAP, PROPAP, OPENAP,
                       ['El criterio de inclusión prevalece sobre el documento de origen: solo entra la cifra que respalda el resumen de '
                        'PubMed o la fuente primaria, y lo no respaldado se corrige o se retira (P112–P177). Las lecturas recomendadas '
-                       'no aportan cifras salvo donde una lámina las cita.'])
+                       'no aportan cifras salvo donde una lámina las cita.'],
+                      labels=('Cotejado', 'Contexto y criterios', 'Retirado o corregido'))
 
 
 for _f in (chap15cover, chap15synth, chap16cover, chap16synth, chapApcover, chapApsynth):
@@ -1525,6 +1530,7 @@ MAP2 = [
                                       (10, 'Espectro: epidemiología y carga depresiva', 'E · I'),
                                       ('spectfam', 'Espectro subumbral e historia familiar', 'E · I'),
                                       ('wpa1', 'WPA 2002: límites y pronóstico', 'E · I'),
+                                      ('wpadep', 'WPA 2002: depresión y bipolaridad blanda', 'E · I'),
                                       ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
@@ -1582,7 +1588,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Doce láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Trece láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
@@ -1669,7 +1675,7 @@ def chap3cover(n, part):
 
 def chap3synth(n, part):
     return _synthpage(n, part, '3', 'modelos de la enfermedad',
-                      'Lo establecido es poco y está fechado; lo propuesto, los marcos de cada modelo; lo abierto, qué une la manía y la depresión.',
+                      'Lo establecido es poco y está fechado, y en parte son hechos documentales, no hallazgos empíricos; lo propuesto, los marcos de cada modelo; lo abierto, qué une manía y depresión.',
                       EST3, PROP3, OPEN3,
                       ['Ningún modelo prevalece: los criterios formales (N1, N3) siguen siendo el lenguaje común. Entre las propuestas, '
                        'solo el factor p (P80) y, parcialmente, el kindling (registros y cohortes recogidos en L13) descansan en datos longitudinales; HiTOP, RDoC, la estadificación y ACE son marcos, y '
