@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P685).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P688).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -76,4 +76,13 @@ REFS76 = [
      '10.1192/bjp.bp.110.088823', '21508436'),
     ('P685', 'Time perception in depression: a meta-analysis.', 'S Thönes, D Oberfeld', 'J Affect Disord. 2015;175:359-72.',
      '10.1016/j.jad.2014.12.057', '25665496'),
+    ('P686', 'Antidepressant-associated mood-switching and transition from unipolar major depression to bipolar disorder: a '
+     'review.', 'R J Baldessarini, G L Faedda, E Offidani et al.', 'J Affect Disord. 2013;148(1):129-35.',
+     '10.1016/j.jad.2012.10.033', '23219059'),
+    ('P687', 'A comparative meta-analysis of TEMPS scores across mood disorder patients, their first-degree relatives, healthy '
+     'controls, and other psychiatric disorders.', 'M Solmi, L Zaninotto, T Toffanin et al.', 'J Affect Disord. 2016;196:32-46.',
+     '10.1016/j.jad.2016.02.013', '26897455'),
+    ('P688', 'Bipolar disorder prevalence: a systematic review and meta-analysis of the literature.',
+     'A S Clemente, B S Diniz, R Nicolato et al.', 'Braz J Psychiatry. 2015;37(2):155-61.', '10.1590/1516-4446-2012-1693',
+     '25946396'),
 ]

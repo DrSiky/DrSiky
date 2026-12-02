@@ -654,3 +654,14 @@ Seis referencias nuevas (refs76.py, P680–P685, verificadas en PubMed el 2-dic-
 Cambio técnico: build_v40 aplica los añadidos solo cuando el título coincide en la cabecera de la página (y < 90), porque el índice de la p. 4 repetía el título de la p. 16.
 
 Resultado: 713 pp. (catálogo 490–492, anexo 493–713).
+
+## Lote 37 (2-dic-2026): huecos medios de los caps. 1, 2 y 4
+
+Tres referencias nuevas (refs76.py, P686–P688, verificadas en PubMed el 2-dic-2026), más dos que ya estaban (P35, P196):
+
+- p. 24, «Temperamentos afectivos»: metaanálisis de 26 estudios con el TEMPS (Solmi 2016, P687). Los temperamentos ciclotímico e irritable siguen el orden sanos < unipolar < bipolar, el hipertímico es mayor en los sanos, y el TDAH no difiere del trastorno bipolar.
+- p. 32, «Bipolar I en la población»: metaanálisis de 25 estudios con 276 221 participantes (Clemente 2015, P688; bipolar I 1,06 %, bipolar II 1,57 %) frente a la encuesta de la OMS (P196; 0,6 % y 0,4 %). Discrepancia señalada en el tipo II.
+- p. 33, «El espectro bipolar según Ghaemi»: el criterio C2 a la luz de la revisión de Baldessarini 2013 (P686). El viraje con antidepresivo afecta al 8,18 % en unos 2,4 años (3,42 % al año; 5,62 % en jóvenes frente a 1,26 % en adultos), con un riesgo 2,6 veces mayor que sin antidepresivo.
+- p. 54, «Tres maneras de definir lo mixto»: frecuencia de cada síntoma maníaco en los 2811 episodios depresivos de BRIDGE-II-MIX (P35). Tres de los cuatro más frecuentes son los que el DSM-5 excluye por solapamiento.
+
+Resultado: 714 pp. (catálogo 491–493, anexo 494–714).

@@ -831,3 +831,130 @@ def add_tiempo(items, n):
 
 
 ADD_OLD[T_TIEMPO] = add_tiempo
+
+
+# ================================================================== lote 37 · huecos medios de los caps. 1, 2 y 4
+# ------------------------------------------------------------------ p. 24 · temperamentos
+T_TEMP = 'Temperamentos afectivos'
+
+
+def add_temp(items, n):
+    t0, t1 = 598.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P28 (TEMPS-A)', '| I · rasgos de base', '| E · P687 (2016) | I · rasgos de base')
+    panel(items, 50, t0, 1141, t1, 'Un continuo, no un corte: metaanálisis de 26 estudios con el TEMPS (Solmi y colaboradores, 2016; P687)',
+          accent=NAVY)
+    rows = [
+        ['Ciclotímico', 'Sanos < unipolar < bipolar; familiares de bipolares, intermedios'],
+        ['Irritable', 'Sanos < unipolar < bipolar; familiares, intermedios'],
+        ['Hipertímico', 'Unipolar < bipolar < sanos'],
+        ['Depresivo', 'Más bajo en sanos; bipolar y unipolar no difieren'],
+        ['Ansioso', 'Más bajo en sanos; bipolar y unipolar no difieren; bipolar > familiares > sanos'],
+    ]
+    _tab(items, 68, t0 + 48, [110, 380], ['Temperamento', 'Orden de las puntuaciones medias'], rows, size=8.8, lead=10.8,
+         pad=3.0, hsize=9.0, where='temp', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('Las muestras', 'El metaanálisis reunió 2025 pacientes bipolares, 1283 con depresión mayor, 436 familiares de primer '
+         'grado de bipolares y 1757 controles sanos, además de pequeños grupos con TDAH (56) y trastorno límite (43). En tres '
+         'estudios, el TDAH y el trastorno bipolar no difirieron en ningún temperamento.'),
+        ('Lectura para la lámina', 'Los temperamentos ciclotímico e irritable separan mejor el polo bipolar; el hipertímico no '
+         'marca el trastorno, porque los controles puntúan más alto. Los autores señalan que se mezclaron distintas versiones '
+         'del TEMPS y que hubo pocas comparaciones con el TDAH y el trastorno límite.'),
+    ), 'add_temp')
+
+
+ADD_OLD[T_TEMP] = add_temp
+
+# ------------------------------------------------------------------ p. 32 · prevalencia
+T_PREV7 = 'Bipolar I en la población: siete países, 1980–2005'
+
+
+def add_prev7(items, n):
+    t0, t1 = 628.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007), tablas 5–3', '| I · métodos no idénticos', '| E · P688, P196 | I · métodos no idénticos')
+    panel(items, 50, t0, 1141, t1, 'Dos síntesis posteriores: un metaanálisis de 25 estudios (2015) y la encuesta de la OMS (2011)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Prevalencia vital (%)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 500, 2.0, (
+        ('Bipolar I, metaanálisis 2015 (P688)', 1.06, '1,06 [0,81–1,31]'),
+        ('Bipolar I, OMS 2011 (P196)', 0.6, '0,6'),
+        ('Bipolar II, metaanálisis 2015', 1.57, '1,57 [1,15–1,99]'),
+        ('Bipolar II, OMS 2011', 0.4, '0,4'),
+    ), TEAL)
+    if y > t1 - 4:
+        L.WARN.append('add_prev7: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Las fuentes', 'Clemente y colaboradores combinaron 25 estudios poblacionales con 276 221 participantes; la prevalencia '
+         'a un año fue del 0,71 % para el tipo I y del 0,50 % para el tipo II, y la del tipo I fue mayor con criterios DSM-IV '
+         'que con DSM-III o DSM-III-R (P688). La encuesta de la OMS entrevistó a 61 392 adultos de 11 países con la CIDI 3.0 '
+         '(P196; véase la p. 133).'),
+        ('Discrepancia', 'Las dos síntesis difieren sobre todo en el tipo II, que es cuatro veces más frecuente en el '
+         'metaanálisis. Los autores del metaanálisis atribuyen el aumento con el DSM-IV a cambios de operacionalización, de '
+         'instrumento o a un aumento real, sin poder separarlos.'),
+    ), 'add_prev7')
+
+
+ADD_NEW[T_PREV7] = add_prev7
+
+# ------------------------------------------------------------------ p. 33 · Ghaemi, viraje con antidepresivos
+T_GHAEMI = 'El espectro bipolar según Ghaemi: criterios, cribado y conceptos'
+
+
+def add_ghaemi(items, n):
+    t0, t1 = 628.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'H · P197, L01', '| E · P21 (validación de la BSDS)', '| E · P21 (validación de la BSDS), P686 (2013)')
+    panel(items, 50, t0, 1141, t1, 'El criterio C2 a la luz de los datos: viraje con antidepresivos en la depresión unipolar (revisión de 2013, P686)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Viraje a manía, hipomanía o estado mixto con antidepresivo (% por año)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 500, 6.0, (
+        ('Todos (51 estudios; 95 786 pacientes)', 3.42, '3,42'),
+        ('Niños y adolescentes', 5.62, '5,62'),
+        ('Adultos', 1.26, '1,26'),
+    ), PURPLE)
+    if y > t1 - 4:
+        L.WARN.append('add_ghaemi: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué cuantifica la revisión', 'Baldessarini y colaboradores hallaron un viraje en el 8,18 % de los pacientes con '
+         'depresión unipolar tratados con antidepresivos, en unos 2,4 años. En 10 ensayos controlados el riesgo fue 2,6 veces '
+         'mayor con antidepresivo que sin él, y en 12 estudios el 3,29 % recibió después un diagnóstico de trastorno bipolar.'),
+        ('Lo que queda abierto', 'Los autores no pueden separar un trastorno bipolar no reconocido de un efecto farmacológico '
+         'elevador del ánimo, y las definiciones de viraje variaron mucho entre estudios. Por eso el criterio C2 orienta, '
+         'pero no prueba por sí solo la bipolaridad.'),
+    ), 'add_ghaemi')
+
+
+ADD_OLD[T_GHAEMI] = add_ghaemi
+
+# ------------------------------------------------------------------ p. 54 · definiciones de lo mixto
+T_MIXDEF = 'Tres maneras de definir lo mixto y la cronología ACE'
+
+
+def add_mixdef(items, n):
+    t0, t1 = 511.0, 781.0
+    low = [x for x in items if x['k'] == 'text' and t0 - 4 < (842 - x['y']) < 790 and x['x'] > 600]
+    assert not low, ('p. %d: la columna derecha no está libre' % n, [x['text'] for x in low][:3])
+    _retag(items, 'F · DSM-5-TR | H · P136', '| G · esquema', '| E · P35 (2015) | G · esquema')
+    x0 = 612
+    panel(items, x0, t0, 1141, t1, 'Síntomas maníacos en la depresión (BRIDGE-II-MIX, P35)', accent=PURPLE)
+    xl = x0 + 18
+    items.append(text(xl, t0 + 50, '2811 episodios depresivos mayores (%); * excluidos por el DSM-5 por solaparse', 'Roboto-Medium',
+                      8.6, NAVY))
+    y = _bars(items, xl - 10, t0 + 58, xl + 170, xl + 400, 35.0, (
+        ('Ánimo irritable *', 32.6, '32,6'), ('Labilidad emocional', 29.8, '29,8'), ('Distraibilidad *', 24.4, '24,4'),
+        ('Agitación psicomotora *', 16.1, '16,1'), ('Impulsividad', 14.5, '14,5'), ('Agresividad', 14.2, '14,2'),
+        ('Pensamiento acelerado', 11.8, '11,8'), ('Presión del habla', 11.4, '11,4'), ('Euforia', 4.6, '4,6'),
+        ('Grandiosidad', 3.7, '3,7'),
+    ), PURPLE, size=8.2)
+    y = para(items, xl, y + 10, 'Tres de los cuatro síntomas más frecuentes son los que el DSM-5 excluye por solaparse con la '
+             'depresión, mientras que la euforia y la grandiosidad, que sí cuenta, son raras. Por eso el especificador DSM-5 capta '
+             'el 7,5 % de los episodios y los criterios de investigación el 29,1 % (p. 29). La irritabilidad y la agitación figuran '
+             'también en la lista de Stahl y colaboradores.', 493, size=8.8, lead=11.2, color=INK)
+    if y > t1 - 4:
+        L.WARN.append('add_mixdef: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_MIXDEF] = add_mixdef
