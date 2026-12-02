@@ -612,3 +612,12 @@ p. 157, «Comorbilidad bipolar: alcohol y ansiedad, con su fecha»: panel nuevo 
 - p. 222, «Metaanálisis en red: manía (2022) y depresión bipolar (2024)»: tabla de cinco redes por orden de publicación (P83, P86, P559, P84, P560; claves existentes) con lo que concluía la de 2011 y las discrepancias entre ellas (divalproato, lurasidona, antidepresivos como clase).
 
 La bibliografía crece una página: 709 pp. (catálogo 486–488, anexo 489–709).
+
+## Lote 33 (2-dic-2026): respuesta al litio y suicidio
+
+Seis referencias nuevas (refs76.py, P663–P668, verificadas en PubMed el 2-dic-2026):
+
+- p. 191, «Respuesta al litio y biomarcadores digitales»: agrupación familiar de la respuesta (Grof 2002: 67 % en familiares de respondedores frente a 35 %), perfil clínico del respondedor (Grof 2010) y carga poligénica de esquizofrenia en 2586 pacientes de ConLiGen (Amare 2018).
+- p. 322, «Suicidio bipolar: mortalidad estandarizada y riesgo vital»: riesgo absoluto en el registro danés (Nordentoft 2011), razones de mortalidad por causa en 31 estudios (Hayes 2015) y tentativa a lo largo de la vida en 79 estudios (Dong 2019). Discrepancia señalada: el riesgo vital del 19 % de las series antiguas baja al 4,8–7,8 % en el registro, y la razón metaanalítica (14,4) queda por debajo del intervalo clásico de 15–22.
+
+La bibliografía crece otra página: 710 pp. (catálogo 487–489, anexo 490–710).

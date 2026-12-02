@@ -304,3 +304,98 @@ def add_nma(items, n):
 
 
 ADD_NEW[T_NMA] = add_nma
+
+# ------------------------------------------------------------------ cap. 10 · respuesta al litio (lote 33)
+T_LIRESP = 'Respuesta al litio y biomarcadores digitales'
+
+
+def add_liresp(items, n):
+    t0, t1 = 572.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · ConLiGen (P107)', '| G · ideograma', '| E · P663–P665 (2002–2018) | G · ideograma')
+    panel(items, 50, t0, 1141, t1, 'Antes y después del locus: familia, clínica y carga poligénica (2002–2018)', accent=PURPLE)
+    xl, xb0, xb1 = 68, 300, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 80.0
+    items.append(text(xl, t0 + 50, 'Respuesta inequívoca al litio profiláctico (Grof 2002, P663)', 'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 60
+    for lab, v, col in (('Familiares bipolares de respondedores (24)', 67, PURPLE), ('Serie consecutiva de una clínica (40)', 35, GRAY)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, X(v), y + 12, 2, fill=col))
+        items.append(text(X(v) + 5, y + 10, '%d %%' % v, 'Roboto-Regular', 8.4, INK))
+        y += 15
+    y = para(items, xl, y + 8, 'Familiares identificados en las familias de 106 respondedores; p = 0,014. La agrupación familiar es el '
+             'argumento clínico más antiguo para buscar una base genética de la respuesta.', 470, size=8.4, lead=10.8, color=GRAY)
+    y = para(items, xl, y + 8, 'Lo que mejor predecía la respuesta en 2010 seguía siendo el perfil clínico: remisiones completas, '
+             'curso episódico, historia familiar bipolar, poca comorbilidad y una presentación próxima a la descripción de '
+             'Kraepelin (Grof 2010, P664).', 470, size=8.8, lead=11.4, color=INK)
+    if y > t1 - 6:
+        L.WARN.append('add_liresp: izquierda hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('Carga poligénica de esquizofrenia', 'En 2586 pacientes de ConLiGen evaluados entre 2008 y 2013, una carga poligénica '
+         'baja para esquizofrenia se asoció con mejor respuesta a largo plazo: frente al decil más alto, la OR de respuesta fue '
+         '3,46 (IC 95 % 1,42–8,41) en el primer decil y 2,03 (0,86–4,81) en el noveno. El análisis combinado señaló 15 loci, '
+         'relacionados con el complejo HLA y con citocinas inflamatorias (Amare 2018, P665).'),
+        ('Lectura', 'Las tres líneas apuntan en la misma dirección que la lámina: la respuesta al litio es en parte un rasgo '
+         'heredable y se parece más al cuadro clásico. Ninguna ofrece todavía una prueba para decidir en un paciente concreto; '
+         'la falta de respuesta llega a cerca del 30 % según el mismo trabajo.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_liresp: texto hasta %.0f' % y)
+
+
+ADD_OLD[T_LIRESP] = add_liresp
+
+# ------------------------------------------------------------------ cap. 16 · suicidio (lote 33)
+T_SUIC = 'Suicidio bipolar: mortalidad estandarizada y riesgo vital'
+
+
+def add_suic(items, n):
+    t0, t1 = 566.0, 782.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; estudios de 1937 a 2005)', '| E · opinión de expertos, 2007',
+           '| E · P666–P668 (2011–2019) | E · opinión de expertos, 2007')
+    panel(items, 50, t0, 1141, t1, 'Después de 2007: un metaanálisis de mortalidad, un registro nacional y la tentativa', accent=RED)
+    xl, xb0, xb1 = 68, 300, 520
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 20.0
+    items.append(text(xl, t0 + 50, 'Riesgo absoluto de suicidio hasta 36 años tras el primer contacto, Dinamarca (%) (P667)',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = t0 + 60
+    for lab, v, col in (('Varones con TB y autolesión', 17.08, RED), ('Varones con TB', 7.77, RED),
+                        ('Mujeres con TB', 4.78, RED), ('Varones sin trastorno', 0.72, GRAY), ('Mujeres sin trastorno', 0.26, GRAY)):
+        items.append(text(xl + 10, y + 10, lab, 'Roboto-Regular', 8.4, GRAY))
+        items.append(rect_top(xb0, y + 2, max(X(v), xb0 + 1.5), y + 12, 2, fill=col))
+        items.append(text(max(X(v), xb0 + 1.5) + 5, y + 10, ('%.2f' % v).replace('.', ',') + ' %', 'Roboto-Regular', 8.4, INK))
+        y += 14
+    y = para(items, xl, y + 8, '176 347 personas nacidas entre 1955 y 1991, seguidas desde su primer contacto con los servicios '
+             'especializados (mediana de 18 años), con cinco controles por persona. El abuso de sustancias y la depresión '
+             'comórbida también elevaban el riesgo.', 470, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_suic: gráfico hasta %.0f' % y)
+    x, w = 580, 542
+    y = t0 + 50
+    for head, body in (
+        ('Mortalidad estandarizada', 'En 31 estudios, la razón de mortalidad por suicidio fue 14,44 (IC 95 % 12,43–16,78), la '
+         'de muerte violenta de otro tipo, 3,68, y la de cualquier causa, 2,05; la heterogeneidad fue muy alta (I² 96 %). '
+         'Las causas naturales también estaban elevadas, sobre todo las respiratorias (2,92) y las circulatorias (1,73) '
+         '(Hayes 2015, P666).'),
+        ('Tentativa', 'En 79 estudios con 33 719 pacientes, un 33,9 % (IC 95 % 31,3–36,6) había hecho al menos una tentativa; la '
+         'cifra era mayor en mujeres, en el bipolar I, en el no especificado y en la ciclación rápida (Dong 2019, P668).'),
+        ('Discrepancia con las cifras clásicas', 'El riesgo vital del 19 % de las series antiguas (arriba) baja al 4,8–7,8 % '
+         'en el registro danés, cuyos autores advierten que sus estimaciones son menores que las más citadas; la razón de '
+         'mortalidad metaanalítica queda algo por debajo del intervalo de 15–22.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 7
+    if y > t1 - 4:
+        L.WARN.append('add_suic: texto hasta %.0f' % y)
+
+
+ADD_NEW[T_SUIC] = add_suic
