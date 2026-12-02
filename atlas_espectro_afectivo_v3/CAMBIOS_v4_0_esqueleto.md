@@ -517,3 +517,16 @@ Todos los pendientes de la propuesta §3.4–3.12 del 1-dic y los artículos que
 - Mapas y portadas: caps. 2, 4, 5, 6, 8, 9, 10, 12 y 16 actualizados (once, diecisiete, veintidós, treinta y cinco, veintiuna, diez, once, dieciocho y diez láminas). En el cap. 8, el grupo «Sustancias» pasa a la columna izquierda del mapa. `_map2` compacta el espaciado cuando el mapa no cabe.
 - Comprobación: sin solapamientos de texto ni desbordes en las 14 láminas nuevas (extracción de palabras con pdfplumber y revisión de las imágenes).
 - Resultado: **658 páginas**; contenido pp. 3–312, método p. 313, catálogo pp. 435–437, anexo pp. 438–658.
+
+## Lote 24 (2-dic-2026): guías, metaanálisis y task forces de la carpeta iCloud …/PDFs/Bipolar/
+
+Seis láminas nuevas (pages69.py) y 26 referencias (refs69.py, P547–P572), verificadas en PubMed el 2-dic-2026:
+
+- cap. 6 · `convmark`: conversión (Kessing 2017), cribado (Carvalho 2015), suicidio BP-II frente a BP-I (Dev 2024) y cognición en eutimia (Bora 2009).
+- cap. 7 · `isbdtf`: consensos ISBD de nomenclatura del curso (Tohen 2009), estados mixtos (Swann 2013) y precursores (Faedda 2019).
+- cap. 11 · `guide69`: serie WFSBP 2002–2018 y CINP-BD-2017 (cuatro partes) y CINP 2020; revisión psicosocial de guías (Ventriglio 2025).
+- cap. 12 · `nma69`: metaanálisis en red de la manía (Kishi 2022) y de la depresión bipolar con antipsicóticos (Li 2024).
+- cap. 14 · `lidose`: dosis-respuesta de la litemia por polaridad (Hsu 2022).
+- cap. 16 · `trbd69`: definición CINP de la resistencia (2020), psicoestimulantes (Tsapakis 2021), fármacos reutilizados (Bartoli 2021) y pramipexol (Tundo 2023).
+
+Mapas y portadas de los capítulos 6, 7, 11, 12, 14 y 16 actualizados. Resultado: 669 pp.

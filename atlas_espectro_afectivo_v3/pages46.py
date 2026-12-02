@@ -285,6 +285,7 @@ MAP6 = [
                                  (65, 'Transiciones y revisión diagnóstica', 'I · G')]),
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 ('convyouth', 'Conversión en registros y en jóvenes', 'E · I'),
+                                ('convmark', 'Conversión, cribado, suicidio y cognición', 'E · I'),
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
@@ -328,7 +329,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Treinta y cinco láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Treinta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -516,7 +517,8 @@ MAP7 = [
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
-                            ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H')])],
+                            ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
+                            ('isbdtf', 'Consensos ISBD: curso, mixtos y precursores', 'E · I')])],
 ]
 
 IDEAS7 = [
@@ -566,7 +568,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Cinco láminas sobre quién está en riesgo, qué anuncia el inicio y si la enfermedad avanza por estadios, con cinco modelos comparados.',
+                  'Seis láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -849,6 +851,7 @@ MAP11 = [
     [('Fichas y guías', OCHRE, [(118, 'Mapa de autorizaciones', 'F · I'),
                                 ('guidehist', 'Guías de 1994 a 2014', 'E · I'),
                                 ('guidecomp', 'NICE, CANMAT y WFSBP en 2014', 'F · I'),
+                                ('guide69', 'Guías WFSBP y CINP, 2002–2020', 'F · E'),
                                 (119, 'Posición en las guías por fase', 'F · I · G'),
                                 (120, 'Jerarquía CANMAT/ISBD 2018', 'F · I'),
                                 (121, 'Primera línea según la población', 'F · I'),
@@ -904,7 +907,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Diecisiete láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Dieciocho láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -932,7 +935,8 @@ MAP12 = [
                            ('fk_mania', 'Manía aguda: grados según Fountoulakis, 2014', 'E · I'),
                            (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I'),
                            ('depresstrials', 'Depresión bipolar: ensayos frente a placebo y litio', 'E · G'),
-                           ('fk_dep', 'Depresión bipolar: grados según Fountoulakis, 2014', 'E · I')]),
+                           ('fk_dep', 'Depresión bipolar: grados según Fountoulakis, 2014', 'E · I'),
+                           ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I')]),
      ('Cursos ilustrativos', OCHRE, [(134, 'Curso 17 · Mantenimiento con litio: antes y después', 'G · E · I'),
                                      (135, 'Curso 18 · Lamotrigina: titulación y prevención depresiva', 'G · E · I'),
                                      ('ltgstab', 'Lamotrigina y anticonvulsivos: qué es un eutimizante', 'E · I')])],
@@ -996,7 +1000,7 @@ OPEN12 = [
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Dieciocho láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
+                  'Diecinueve láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)
@@ -1102,6 +1106,7 @@ MAP14 = [
     [('Asenapina', BLUE, [(126, 'Evidencia, autorizaciones y discurso (1990–2026)', 'E · F · G · I'),
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
+                     ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
                      (('lithtime', 'lithfile'), 'De Cade a los ensayos pragmáticos; guías; ficha y litemia', 'E · F · G · I')]),
      ('Lamotrigina', TEAL, [(('lamotime', 'lamofile'), 'De 1999 a CEQUEL; guías; ficha y exantema', 'E · F · G · I')]),
      ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; guías; ficha y receptorama', 'E · F · G · I')]),
@@ -1163,7 +1168,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Treinta y cuatro láminas: asenapina (dos), litio (cuatro), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS, bupropión y clonidina (tres) y orígenes.',
+                  'Treinta y cinco láminas: asenapina (dos), litio (cinco), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS, bupropión y clonidina (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1258,6 +1263,7 @@ def chap15synth(n, part):
 MAP16 = [
     [('Resistencia', OCHRE, [(158, 'Resistencia al tratamiento: definiciones y niveles', 'F · H · E · G'),
                              (159, 'Estrategias en resistencia: combinación y clozapina', 'E · H'),
+                             ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H')]),
      ('Riesgo suicida', NAVY, [(161, 'Riesgo suicida: evaluación independiente en toda fase', 'E · I'),
                                (162, 'Suicidio en el trastorno bipolar: fase, momento y letalidad', 'E · G · I')])],
@@ -1313,7 +1319,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Diez láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Once láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
