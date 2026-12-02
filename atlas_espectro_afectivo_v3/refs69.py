@@ -26,4 +26,8 @@ REFS69 = [
     ('P570', 'Comparing suicide completion rates in bipolar I versus bipolar II disorder: A systematic review and meta-analysis.', 'D A Dev, G H Le, A T H Kwan et al.', 'J Affect Disord. 2024;361:480-488.', '10.1016/j.jad.2024.06.045', '38901691'),
     ('P571', 'Cognitive endophenotypes of bipolar disorder: a meta-analysis of neuropsychological deficits in euthymic patients and their first-degree relatives.', 'E Bora, M Yucel, C Pantelis', 'J Affect Disord. 2009;113(1-2):1-20.', '10.1016/j.jad.2008.06.009', '18684514'),
     ('P572', 'Psychosocial interventions in bipolar disorders: A guidelines’ review.', 'A Ventriglio, F Ricci, D Giallanella et al.', 'Int J Soc Psychiatry. 2025;71(7):1204-1218.', '10.1177/00207640251333296', '40411321'),
+    ('L15', 'Bipolar Disorder. WPA Series: Evidence and Experience in Psychiatry, volume 5.',
+     'M Maj, H S Akiskal, J J López-Ibor, N Sartorius (eds.).',
+     'Chichester: Wiley; 2002 (caps. 1–6: Akiskal, Marneros, Bowden, Bauer, Shulman, Goldberg). Libro.',
+     'ISBN 0-471-56037-5', ''),
 ]

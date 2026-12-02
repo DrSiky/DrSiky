@@ -50,6 +50,7 @@ import pages66 as P66   # lote 21: límite, identidad y TOC (caps. 1 y 5)
 import pages67 as P67   # lote 22: artículos del 2-dic
 import pages68 as P68   # lote 23: pendientes del lote 21 y catálogo
 import pages69 as P69   # lote 24: guías, redes y task forces (iCloud)
+import pages70 as P70   # lote 24b: libro WPA 2002
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -148,7 +149,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -225,6 +226,8 @@ P68.PG = P46.PG
 P68.POS = POS48
 P69.PG = P46.PG
 P69.POS = POS48
+P70.PG = P46.PG
+P70.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}

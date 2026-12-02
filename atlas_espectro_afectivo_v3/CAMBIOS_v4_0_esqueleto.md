@@ -530,3 +530,12 @@ Seis láminas nuevas (pages69.py) y 26 referencias (refs69.py, P547–P572), ver
 - cap. 16 · `trbd69`: definición CINP de la resistencia (2020), psicoestimulantes (Tsapakis 2021), fármacos reutilizados (Bartoli 2021) y pramipexol (Tundo 2023).
 
 Mapas y portadas de los capítulos 6, 7, 11, 12, 14 y 16 actualizados. Resultado: 669 pp.
+
+## Lote 24b (2-dic-2026): libro WPA de 2002
+
+Referencia L15: Maj, Akiskal, López-Ibor y Sartorius (eds.), *Bipolar Disorder*, WPA Series vol. 5, Wiley, 2002. Dos láminas (pages70.py), con capítulo y página impresa en cada afirmación:
+
+- cap. 2 · `wpa1`: límites del espectro (Akiskal, cap. 1, págs. 37–39, opinión de experto) y pronóstico (Marneros y Brieger, cap. 2, págs. 135–136).
+- cap. 11 · `wpa2`: fármacos (Bowden, cap. 3, págs. 212–213), psicoterapias (Bauer, cap. 4, págs. 303–304), sexo y edad (Shulman y cols., cap. 5, págs. 386–387) y costes (Goldberg y Ernst, cap. 6, pág. 443).
+
+`Bipolar spectrum atlas.pdf` (32 láminas en imagen) y `Espectro_M-D_WKL_v2_completisimo.html` son modelos propios del autor (23 subtipos, escala 0,25–7, ocho dimensiones sin datos); su integración queda pendiente de decisión. Resultado: 671 pp.

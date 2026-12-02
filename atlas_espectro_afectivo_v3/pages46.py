@@ -852,6 +852,7 @@ MAP11 = [
                                 ('guidehist', 'Guías de 1994 a 2014', 'E · I'),
                                 ('guidecomp', 'NICE, CANMAT y WFSBP en 2014', 'F · I'),
                                 ('guide69', 'Guías WFSBP y CINP, 2002–2020', 'F · E'),
+                                ('wpa2', 'WPA 2002: tratamiento, edad y costes', 'E · I'),
                                 (119, 'Posición en las guías por fase', 'F · I · G'),
                                 (120, 'Jerarquía CANMAT/ISBD 2018', 'F · I'),
                                 (121, 'Primera línea según la población', 'F · I'),
@@ -907,7 +908,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Dieciocho láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Diecinueve láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1501,6 +1502,7 @@ MAP2 = [
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       (10, 'Espectro: epidemiología y carga depresiva', 'E · I'),
                                       ('spectfam', 'Espectro subumbral e historia familiar', 'E · I'),
+                                      ('wpa1', 'WPA 2002: límites y pronóstico', 'E · I'),
                                       ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
@@ -1557,7 +1559,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Once láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Doce láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
