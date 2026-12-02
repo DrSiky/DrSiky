@@ -635,9 +635,9 @@ Resultado: 711 pp. (catálogo 488–490, anexo 491–711).
 
 Siete referencias nuevas (refs76.py, P673–P679, verificadas en PubMed el 2-dic-2026):
 
-- p. 31, «Lectura WPA 2018»: comorbilidad y curso en la cohorte de la Stanley Foundation Bipolar Network (Kupka 2003) y revisión de los moderadores de curso (Carvalho 2014).
-- p. 55, estados mixtos: definición operativa y prevalencia de la manía disfórica en la revisión de McElroy 1992, contrastada con el metaanálisis de los estados mixtos de Na 2021.
-- p. 241, actividad motora y curso: Gao 2008 (cicladores rápidos y comorbilidad por sustancias).
-- p. 251, hoja de seguimiento: el método de registro prospectivo NIMH-LCM (Denicoff 1997) y su validación frente a escalas puntuales (Denicoff 2000).
+- p. 31: ciclación rápida. Metaanálisis de 20 estudios clínicos de 1974–2002 (Kupka 2003) y revisión sistemática (Carvalho y colaboradores, con Fountoulakis, 2014), que la presentan como una fase del curso del trastorno y no como un subtipo estable.
+- p. 55: estados mixtos. Implicaciones de la manía o hipomanía disfórica o mixta (McElroy 1992) y prevalencia de los rasgos mixtos DSM-5 en 17 estudios y 20 muestras de 2013–2020 (Na 2021).
+- p. 241: efectos extrapiramidales de los antipsicóticos en el trastorno bipolar frente a la esquizofrenia, con números necesarios para dañar frente al placebo (Gao 2008).
+- p. 251: hoja de seguimiento. Fiabilidad y validez del método prospectivo del gráfico vital (NIMH-LCM-p): 30 pacientes en 1997 (Denicoff) y 270 pacientes de cinco centros de la Stanley Foundation Bipolar Network en 2000.
 
 Con este lote quedan rellenas las catorce láminas con hueco grande. Resultado: 712 pp. (catálogo 489–491, anexo 492–712).
