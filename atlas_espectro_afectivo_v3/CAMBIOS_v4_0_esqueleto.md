@@ -803,3 +803,9 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - **Dos artículos sobre el litio** que el usuario añadió el 2-dic-2026, leídos en el texto completo de PMC: P732, Tondo et al. (IGSLi), «Clinical use of lithium salts», Int J Bipolar Disord 2019;7:16 (consenso de expertos, E6); P733, Kessing, «Why is lithium [not] the drug of choice…», Int J Bipolar Disord 2024;12:3 (revisión narrativa, E6). El tercero (Sampogna 2025, Delphi) ya era P303.
 - **Lámina nueva p. 265** (cap. 14, monografía del litio): «El litio en la práctica: IGSLi (2019) y Kessing (2024)». Dosificación por litemia, analíticas, retirada lenta, caída del uso y su recuperación con atención especializada, y lectura del atlas (dianas discrepantes: 0,5–1,0 frente a 0,6–0,8; ensayos de quetiapina enriquecidos). Los datos de Tondo 1998, Tondo 2017 y Lauterbach 2008 se citan a través de P732. Precisión: de los «dos modelos» de Kessing, uno es neerlandés (encuesta, 70,6 %) y otro danés (ensayo de Copenhague, 59,9 % frente a 32,4 %; FACT-Bipolar, 35 % → 70 %, datos preliminares).
 - Portada del cap. 14: cincuenta láminas, litio siete; el mapa agrupa 262–265.
+
+## Lote 53 (729 pp.)
+
+- **Los dos trabajos de Ghaemi que aportó el usuario ya tenían clave:** P202 (Ghaemi, Sachs y Goodwin, World J Biol Psychiatry 2000) y P264 (Ghaemi et al., guía diagnóstica de la ISBD, Bipolar Disord 2008). P202 ya se usaba en las pp. 84 y en el cap. 8; P264 solo figuraba en la p. 46 y en las lecturas.
+- **Lámina nueva p. 82** (cap. 5): «La guía diagnóstica de la ISBD (2008)». Tabla 1 completa (validadores por subtipo, consenso y disenso), propuestas de definición (hipomanía de 2 días e hipomanía mixta, polaridad predominante, ciclación rápida, supresión del esquizoafectivo, bipolar no especificado con signos), rasgos de bipolaridad en la depresión y DIGFAST (P202), con el contraste con el DSM-5.
+- SHIFT_AT = [32, 76, 80, 145, 202]. Portada del cap. 5: veinticuatro láminas.

@@ -29,7 +29,7 @@ def _retag(items, prefix, old, new):
 
 
 # Páginas citadas con número literal (escritas sobre la paginación del lote 49): se desplazan con cada lámina insertada después.
-SHIFT_AT = [32, 76, 145, 202]   # lote 50: lámina de apertura de antidepresivos (cap. 8)
+SHIFT_AT = [32, 76, 80, 145, 202]   # lote 50: lámina de apertura de antidepresivos (cap. 8)
 
 
 def _sh(p):
@@ -2679,3 +2679,60 @@ def lithprax(n, part):
 
 lithprax.nofix = True
 PLACE += [('14', 'lithfile', lithprax)]
+
+
+# ================================================================== lote 53 · Ghaemi: guía diagnóstica ISBD (P264, 2008) y DIGFAST (P202, 2000)
+def isbddx(n, part):
+    """P264 (ISBD, 2008), tabla 1 y parte II, y P202 (2000), «Mania: DIGFAST», leídos en el original."""
+    from layout31 import new_page
+    from pages41 import subtitle
+    it = new_page('La guía diagnóstica de la ISBD (2008)', 'PARTE %s  ·  EVALUACIÓN · CONSENSO FECHADO' % part,
+                  'E6 · P264 (2008), grupo de trabajo de la ISBD, tabla 1 y parte II | E6 · P202 (2000) | I · contraste con el DSM-5 '
+                  '(2013)', n)
+    subtitle(it, 'Ocho subgrupos de expertos puntuaron cuánto informa cada validador clásico sobre cada subtipo y propusieron '
+                 'definiciones para el DSM-V y la CIE-11.')
+    t0, t1 = 132, 404
+    panel(it, 48, t0, 1143, t1, 'Cuánto informa cada validador (P264, tabla 1)', accent=TEAL)
+    rows = [('Fenomenología', '++++', '++', '+', '++++', '++', '+++', '++++'),
+            ('Curso', '+/−', '+++', '++++', '++', '++', '++', '+++'),
+            ('Genética', '+', '+++', '+/−', '++', '+', '++', '+++'),
+            ('Respuesta al tratamiento', '++', '++', '++', '+', '++', '+', '+/−'),
+            ('Neurobiología', '++', '+/−', '+/−', '+', '+/−', '+/−', '++'),
+            ('Consenso', 'Incluir lo irritable y disfórico', 'Rasgos más frecuentes que en la unipolar',
+             'Importa para el pronóstico', 'Morbilidad depresiva grave', 'Merece investigarse', 'El fenotipo eufórico se parece al adulto',
+             'No es una entidad aparte'),
+            ('Disenso', 'Ninguno', 'Valor para el tratamiento', 'Papel de los antidepresivos', 'Valor para el tratamiento',
+             'Validez del modelo ampliado', 'Validez del fenotipo irritable', 'Continuo psicótico o comorbilidad')]
+    y = _tab(it, 66, t0 + 48, (150, 129, 129, 129, 129, 129, 129, 129),
+             ('Validador', 'Manía', 'Depresión bipolar', 'Ciclación rápida', 'Tipo II', 'Espectro bipolar', 'Pediátrico',
+              'Esquizoafectivo'), rows, size=10.2, lead=12.8, hsize=10.2, pad=5.0, where='isbddx', ymax=t1 - 30)
+    y = para(it, 66, y + 6, '++++, muy informativo; +++, moderadamente; ++, ligeramente; +, apenas; +/−, dudoso o sin datos. El '
+             'subgrupo de estados mixtos no publicó informe.', 1050, size=8.8, lead=11.4, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('isbddx: tabla hasta %.0f' % y)
+    t2, t3 = 418, 690
+    _bkpanel(it, 48, t2, 410, t3, 'Qué propusieron cambiar', OCHRE, [
+        'Hipomanía de al menos 2 días, con ánimo elevado, irritable o deprimido y síntomas depresivos leves admitidos '
+        '(«hipomanía mixta»); manía con su vertiente irritable o disfórica. Especificador de polaridad predominante, '
+        'hipomaníaca o depresiva, en el tipo II.',
+        'Ciclación rápida: 4 episodios en 12 meses, en torno al 20 % de los bipolares. Esquizoafectivo: suprimir la categoría y '
+        'sustituirla por especificadores. Bipolar no especificado: incluir el espectro, con la lista de signos presentes.'],
+        'isbddx', size=10.6, lead=14.2)
+    _bkpanel(it, 424, t2, 786, t3, 'Rasgos que orientan a bipolar', PURPLE, [
+        'En la depresión, sin ser patognomónicos: hipersomnia o hiperfagia, enlentecimiento marcado, psicosis, labilidad, '
+        'inicio antes de los 20 años, más de 5 episodios, episodios de menos de 3 meses, ciclación rápida e historia familiar.',
+        'El espectro bipolar suma a esos rasgos la hipomanía inducida por antidepresivos y el inicio posparto. Es el enfoque '
+        'probabilístico del subgrupo de Mitchell (P63).'],
+        'isbddx', size=10.6, lead=14.2)
+    _bkpanel(it, 800, t2, 1143, t3, 'DIGFAST y lectura del atlas', NAVY, [
+        'Ghaemi (2000) propuso la regla mnemotécnica DIGFAST para preguntar por la manía: distraibilidad, insomnio sin cansancio, '
+        'grandiosidad, fuga de ideas, actividad, habla acelerada e imprudencia. En su serie ambulatoria de 1998, citada en '
+        'P202, los pacientes pasaban deprimidos el 50 % de su vida y con síntomas maníacos el 11 %.',
+        'El DSM-5 mantuvo la hipomanía de 4 días y el trastorno esquizoafectivo, y llevó la hipomanía de 2–3 días a «otro '
+        'especificado»; adoptó el especificador mixto, no el de polaridad. Es un consenso (E6).'],
+        'isbddx', size=10.6, lead=14.2)
+    return it
+
+
+isbddx.nofix = True
+PLACE += [('5', 'bp1bp2', isbddx)]
