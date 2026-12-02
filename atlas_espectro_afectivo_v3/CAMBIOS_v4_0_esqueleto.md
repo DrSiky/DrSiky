@@ -561,3 +561,13 @@ Tres láminas nuevas en el cap. 14 tras la clonidina (pages72.py) y 21 referenci
 - `tamfile` (p. 292): las dos fichas frente a frente, respuesta por brazo en tres ensayos y tres lecturas. Discrepancias señaladas: Fountoulakis (L14, p. 501) da como cambio total lo que el artículo de Yildiz da por semana; la ficha de la FDA da 0,17 frente a 0,4 en el sarcoma uterino, quizá errata de 0,04 [∆]. La ficha española pide evitar inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, bupropión); la de la FDA no los nombra.
 
 Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta láminas). Resultado: 687 pp. (tres láminas y cinco páginas de bibliografía).
+
+## Lote 27 (2-dic-2026): monografía del pramipexol
+
+Tres láminas nuevas en el cap. 14 tras el tamoxifeno (pages73.py) y 19 referencias (refs73.py, P607–P623, N50–N51), verificadas el 2-dic-2026 en PubMed, PMC (CANMAT 2018), DailyMed y CIMA:
+
+- `pramtime` (p. 293): series (Goldberg 1999, Sporn 2000, Lattanzi 2002, El-Mallakh 2010), los dos ensayos de 2004 (Goldberg; Zarate, TB II), la PET de Mah 2011, los dos ensayos negativos en cognición (Burdick 2012; Van Meter 2021), los metaanálisis (Szmulewicz 2017; Tundo 2019 y 2023), PAX-BD 2025 con su evaluación económica y el registro sueco de 2026.
+- `pramguides` (p. 294): fichas (EMA 1998 y 2008; FDA 07/2021 y 10/2025) y discurso (Goodwin y Jamison, pp. 752, 760 y 784; Dell'Osso y Ketter 2013; Fountoulakis; CANMAT 2018, tercera línea, nivel 3, en la depresión del TB I y del TB II; Bartoli 2021; PAX-BD).
+- `pramfile` (p. 295): las dos fichas frente a frente, respuesta por brazo en tres ensayos y tres lecturas. Discrepancias señaladas: Goodwin y Jamison resumen el ensayo de Goldberg como añadido al litio (p. 760), pero se añadió a varios eutimizantes; el resumen de Van Meter dice que la MCCB «no mejoró más» con pramipexol y da p = 0,049 a favor del placebo [∆]. La ficha europea pide evitar los antipsicóticos concomitantes, mientras que en PAX-BD la hipomanía parecía menor con antipsicótico.
+
+Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y tres láminas). Resultado: 693 pp.
