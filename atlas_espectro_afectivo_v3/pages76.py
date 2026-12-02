@@ -1337,3 +1337,127 @@ def add_recur(items, n):
 
 
 ADD_OLD[T_RECUR] = add_recur
+
+
+# ================================================================== lote 41 · huecos medios de los caps. 6 y 7
+# ------------------------------------------------------------------ p. 124 · privación de sueño
+T_VIRAJE = 'Viraje entre estados: disparadores y modelos'
+
+
+def add_viraje(items, n):
+    t0, t1 = 643.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E/H · revisión narrativa', '| H · sistemas dinámicos', '| E · P701 (1999) | H · sistemas dinámicos')
+    panel(items, 50, t0, 1141, t1, 'La privación de sueño medida en una serie: 206 depresiones bipolares, Milán (Colombo y colaboradores, 1999; P701)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 48, 'Viraje tras tres ciclos de privación de sueño terapéutica (%)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 56, 230, 470, 35.0, (
+        ('A manía', 4.85, '4,85'),
+        ('A hipomanía', 5.83, '5,83'),
+        ('Techo citado en la tabla de arriba', 30.0, 'hasta 30'),
+    ), RED)
+    if y > t1 - 4:
+        L.WARN.append('add_viraje: barras hasta %.0f' % y)
+    _cols(items, t0 - 2, t1, 600, 522, (
+        ('Discrepancia', 'En la serie de Milán, con privación de sueño sola o combinada con fármacos diversos, viró en total en '
+         'torno a uno de cada diez pacientes, muy por debajo del «hasta 30 %» de la revisión. Los autores comparan su tasa '
+         'con la de los antidepresivos.'),
+        ('Por qué pueden diferir', 'La privación terapéutica se hace en un entorno controlado y con medicación concomitante; '
+         'la cifra alta de la revisión no distingue el contexto.'),
+    ), 'add_viraje')
+
+
+ADD_OLD[T_VIRAJE] = add_viraje
+
+# ------------------------------------------------------------------ p. 132 · mortalidad en Zúrich
+T_LARGO = 'Resultado a largo plazo: pocas remisiones completas'
+
+
+def add_largo(items, n):
+    t0, t1 = 643.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; cohortes de 1979', '| I · cohortes no comparables', '| E · P702 (2002) | I · cohortes no comparables')
+    panel(items, 50, t0, 1141, t1, 'La cohorte de Zúrich hasta el final: mortalidad de 406 ingresados a los 34–38 años (Angst y colaboradores, 2002; P702)',
+          accent=NAVY)
+    _cols(items, t0 - 2, t1, 68, 500, (
+        ('Seguimiento', 'Los 406 pacientes hospitalizados por un trastorno afectivo (la misma cohorte de Zúrich de la tabla) se '
+         'siguieron de forma prospectiva 22 años o más; al evaluar la mortalidad se conocía el estado del 99 %, y el 76 % '
+         'había muerto. Las razones de mortalidad estaban elevadas sobre todo por suicidio y por enfermedad circulatoria.'),
+    ), 'add_largo')
+    _cols(items, t0 - 2, t1, 600, 522, (
+        ('Dos hallazgos menos esperados', 'Los unipolares tuvieron tasas de suicidio significativamente mayores que los '
+         'bipolares I o II. El tratamiento prolongado (antidepresivos solos o con neuroléptico, o litio combinado) se '
+         'asoció con menos suicidios pese a que los tratados estaban más graves; los tratamientos no fueron controlados.'),
+    ), 'add_largo')
+
+
+ADD_NEW[T_LARGO] = add_largo
+
+# ------------------------------------------------------------------ p. 133 · cotejo de las cifras de suicidio
+T_CARGA = 'Carga social, funcionamiento y factores protectores'
+
+
+def add_carga(items, n):
+    t0, t1 = 604.0, 781.0
+    _free(items, t0, n)
+    old = 'no se han cotejado aquí con sus fuentes primarias.'
+    hit = [x for x in items if x['k'] == 'text' and x['text'] == old]
+    assert len(hit) == 1, len(hit)
+    hit[0]['text'] = 'se cotejan abajo con dos fuentes primarias.'
+    _retag(items, 'E · P196 (prevalencia mundial)', '| E/I · P193', '| E · P666, P667 | E/I · P193')
+    panel(items, 50, t0, 1141, t1, 'Cotejo del riesgo de suicidio con dos fuentes primarias (véase la p. 322)', accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Riesgo relativo de suicidio según cada fuente', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 520, 60.0, (
+        ('Metaanálisis de 31 estudios (P666)', 14.44, '14,4 [12,4–16,8]'),
+        ('Revisión P194', 20.0, 'hasta 20'),
+        ('Revisión P193', 30.0, '10–30'),
+        ('P136, sin cita', 60.0, '30–60'),
+    ), RED)
+    y = para(items, xl, y + 10, 'La barra de cada revisión marca el extremo superior del intervalo que da.', 470, size=8.4,
+             lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_carga: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Resultado del cotejo', 'La razón de mortalidad por suicidio de Hayes y colaboradores (2015, P666) es 14,4; cae dentro '
+         'del intervalo de P193, por debajo del «hasta 20» de P194 y muy lejos del 30–60 de P136, que no se sostiene.'),
+        ('En riesgo absoluto', 'En el registro danés, hasta 36 años después del primer contacto se suicidó el 7,77 % de los '
+         'varones y el 4,78 % de las mujeres con trastorno bipolar, frente al 0,72 % y el 0,26 % de la población sin '
+         'trastorno (Nordentoft 2011, P667).'),
+    ), 'add_carga')
+
+
+ADD_OLD[T_CARGA] = add_carga
+
+# ------------------------------------------------------------------ p. 137 · hijos de alto riesgo, metaanálisis
+T_HIJOS = 'Descendencia de alto riesgo y estadios'
+
+
+def add_hijos(items, n):
+    t0, t1 = 610.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P121, P122, P154', '| H · el estadiaje', '| E · P703 (2014) | H · el estadiaje')
+    panel(items, 50, t0, 1141, t1, 'Lo que suman 33 estudios de familias de alto riesgo (Rasic y colaboradores, 2014; P703)', accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Hijos de padres con un trastorno mental grave frente a controles (razón de riesgo)', 'Roboto-Medium',
+                      8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 320, 500, 7.0, (
+        ('Esquizofrenia en hijos de bipolares', 6.42, '6,42 [2,20–18,78]'),
+        ('El mismo trastorno que el progenitor', 3.59, '3,59 [2,57–5,02]'),
+        ('Cualquier trastorno grave', 2.52, '2,52 [2,08–3,06]'),
+        ('Otro trastorno grave distinto', 1.92, '1,92 [1,48–2,49]'),
+    ), PURPLE)
+    if y > t1 - 4:
+        L.WARN.append('add_hijos: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('La muestra', '3863 hijos de padres con esquizofrenia, trastorno bipolar o depresión mayor y 3158 hijos de controles, en '
+         'estudios publicados hasta diciembre de 2012. Un 32 % (IC 95 % 24–42 %) de los hijos de alto riesgo había desarrollado '
+         'un trastorno mental grave al pasar de los 20 años.'),
+        ('Lectura para la lámina', 'El riesgo no se limita al trastorno del progenitor: los hijos de bipolares tienen también '
+         'más esquizofrenia, con un intervalo muy amplio. Concuerda con los antecedentes inespecíficos de la cohorte canadiense '
+         'de arriba.'),
+    ), 'add_hijos')
+
+
+ADD_OLD[T_HIJOS] = add_hijos

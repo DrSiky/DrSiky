@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P700).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P703).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -118,4 +118,12 @@ REFS76 = [
      '10.1046/j.1399-5618.2003.00091.x', '14996142'),
     ('P700', 'Suicide attempts in bipolar I and bipolar II disorder: a review and meta-analysis of the evidence.',
      'D M Novick, H A Swartz, E Frank', 'Bipolar Disord. 2010;12(1):1-9.', '10.1111/j.1399-5618.2009.00786.x', '20148862'),
+    ('P701', 'Rate of switch from depression into mania after therapeutic sleep deprivation in bipolar depression.',
+     'C Colombo, F Benedetti, B Barbini, E Campori, E Smeraldi', 'Psychiatry Res. 1999;86(3):267-70.',
+     '10.1016/s0165-1781(99)00036-0', '10482346'),
+    ('P702', 'Mortality of patients with mood disorders: follow-up over 34-38 years.', 'F Angst, H H Stassen, P J Clayton, J Angst',
+     'J Affect Disord. 2002;68(2-3):167-81.', '10.1016/s0165-0327(01)00377-9', '12063145'),
+    ('P703', 'Risk of mental illness in offspring of parents with schizophrenia, bipolar disorder, and major depressive '
+     'disorder: a meta-analysis of family high-risk studies.', 'D Rasic, T Hajek, M Alda, R Uher',
+     'Schizophr Bull. 2014;40(1):28-38.', '10.1093/schbul/sbt114', '23960245'),
 ]

@@ -698,3 +698,14 @@ Cuatro referencias nuevas (refs76.py, P697–P700, verificadas en PubMed el 2-di
 - p. 121, «Riesgo de un nuevo episodio»: recurrencias a dos años en el STEP-BD (Perlis 2006, P697): 48,5 % en total, 34,7 % depresivas, y los síntomas residuales como predictor.
 
 Resultado: 716 pp. (catálogo 493–495, anexo 496–716).
+
+## Lote 41 (2-dic-2026): huecos medios de los caps. 6 y 7
+
+Tres referencias nuevas (refs76.py, P701–P703, verificadas en PubMed el 2-dic-2026), más dos ya existentes (P666, P667):
+
+- p. 124, «Viraje entre estados»: viraje tras la privación de sueño terapéutica en 206 depresiones bipolares (Colombo 1999, P701): 4,85 % a manía y 5,83 % a hipomanía. Discrepancia señalada con el «hasta 30 %» de la revisión.
+- p. 132, «Resultado a largo plazo»: mortalidad de la cohorte de Zúrich a los 34–38 años (Angst 2002, P702). Los unipolares tuvieron más suicidios que los bipolares, y el tratamiento prolongado se asoció con menos suicidios.
+- p. 133, «Carga social»: cotejo de las cifras discordantes de riesgo de suicidio con Hayes 2015 (14,4) y Nordentoft 2011 (7,77 % y 4,78 %). Se reescribe la frase de la tarjeta que decía que no se habían cotejado. El 30–60 de P136 no se sostiene.
+- p. 137, «Descendencia de alto riesgo»: metaanálisis de 33 estudios de familias de alto riesgo (Rasic 2014, P703). El 32 % de los hijos desarrolla un trastorno grave al pasar de los 20 años, y los hijos de padres bipolares tienen más esquizofrenia (RR 6,42).
+
+Resultado: 717 pp. (catálogo 494–496, anexo 497–717).
