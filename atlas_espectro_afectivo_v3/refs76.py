@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P719).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P723).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -170,4 +170,14 @@ REFS76 = [
     ('P719', 'Factors modifying drug and placebo responses in randomized trials for bipolar mania.',
      'A Yildiz, E Vieta, M Tohen, R J Baldessarini', 'Int J Neuropsychopharmacol. 2011;14(7):863-75.',
      '10.1017/S1461145710001641', '21299919'),
+    ('P720', 'Rigour of development of clinical practice guidelines for the pharmacological treatment of bipolar disorder: '
+     'systematic review.', 'A Castellani, F Girlanda, C Barbui', 'J Affect Disord. 2015;174:45-50.', '10.1016/j.jad.2014.11.032',
+     '25484176'),
+    ('P721', 'The economic burden of bipolar I disorder in the United States in 2015.', 'M Cloutier, M Greene, A Guerin, M Touya, E Wu',
+     'J Affect Disord. 2018;226:45-51.', '10.1016/j.jad.2017.09.011', '28961441'),
+    ('P722', 'A systematic review of placebo response in studies of bipolar mania.', 'R Sysko, B T Walsh',
+     'J Clin Psychiatry. 2007;68(8):1213-7.', '10.4088/jcp.v68n0807', '17854245'),
+    ('P723', 'Comparative efficacy and acceptability of drug treatments for bipolar depression: a multiple-treatments '
+     'meta-analysis.', 'D M Taylor, V Cornelius, L Smith, A H Young', 'Acta Psychiatr Scand. 2014;130(6):452-69.',
+     '10.1111/acps.12343', '25283309'),
 ]

@@ -1978,3 +1978,128 @@ def add_metodo(items, n):
 
 
 ADD_OLD[T_METODO] = add_metodo
+
+
+# ------------------------------------------------------------------ p. 205 · calidad de guías (lote 46)
+T_WFSBP = 'Guías WFSBP y CINP, 2002–2020: método y evolución'
+
+
+def add_wfsbp(items, n):
+    t0, t1 = 636.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'F · P547–P551', '| E · revisión P572 (2025)', '| E · revisión P572 (2025), P720 (2015)')
+    panel(items, 50, t0, 1141, t1, 'Rigor de elaboración con AGREE II: 14 guías de 2003–2014 (Castellani y colaboradores, 2015; P720)',
+          accent=NAVY)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Valoración global de las 14 guías', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 8.0, (
+        ('Recomendadas', 6, '6'),
+        ('Recomendadas con modificaciones', 2, '2'),
+        ('No recomendadas', 6, '6'),
+    ), NAVY)
+    if y > t1 - 4:
+        L.WARN.append('add_wfsbp: barras hasta %.0f' % y)
+    _cols(items, t0 - 4, t1, 600, 522, (
+        ('Rigor medio del 46,8 %', 'Ninguna guía alcanzó la puntuación máxima en rigor de elaboración. Las guías con menor '
+         'independencia editorial puntuaron también menos en rigor. El resumen no da la puntuación de cada guía.'),
+        ('Lectura para la lámina', 'El cambio de método de la WFSBP y la CINP se entiende en este contexto: el grado de una '
+         'recomendación depende también de cómo se elaboró la guía.'),
+    ), 'add_wfsbp')
+
+
+ADD_NEW[T_WFSBP] = add_wfsbp
+
+
+# ------------------------------------------------------------------ p. 206 · costes (lote 46)
+T_WPA = 'WPA 2002: tratamiento, sexo y edad, psicoterapia y costes'
+
+
+def add_wpa(items, n):
+    t0, t1 = 580.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L15 (2002)', '| relación con pp. 203 y 205', '| E · P721 (2018) | relación con pp. 203 y 205')
+    panel(items, 50, t0, 1141, t1, 'El coste revisado: trastorno bipolar I en EE. UU., 2015 (Cloutier y colaboradores, 2018; P721)',
+          accent=OCHRE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Mayores componentes del coste en exceso (119.800 millones de dólares)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 40.0, (
+        ('Cuidado por familiares y otros', 36, '36 %'),
+        ('Asistencia sanitaria directa', 21, '21 %'),
+        ('Desempleo', 20, '20 %'),
+    ), OCHRE)
+    y = para(items, xl + 10, y + 6, 'Coste total 202.100 millones (81.559 dólares por persona); en exceso, 48.333 dólares por persona. '
+             'Análisis de sensibilidad: 101.200 a 124.300 millones. Prevalencia supuesta del 1 %.', 450, size=8.4, lead=10.8,
+             color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_wpa: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('De 2002 a 2018', 'La estimación citada por la WPA atribuía a los costes directos el 17 % del total. En 2015 la '
+         'asistencia sanitaria directa supone el 21 % del coste en exceso, y el cuidado y el desempleo pesan más. Las dos '
+         'cifras no son equivalentes: aquí se mide el exceso frente a personas sin trastorno bipolar.'),
+        ('Límites', 'Los costes sanitarios se calcularon con el diagnóstico registrado, de modo que excluyen a quienes no '
+         'están diagnosticados; los no sanitarios y los indirectos combinan estimaciones de la bibliografía. Solo tipo I.'),
+    ), 'add_wpa')
+
+
+ADD_NEW[T_WPA] = add_wpa
+
+
+# ------------------------------------------------------------------ p. 217 · placebo en manía (lote 46)
+T_MANPLA = 'Manía aguda: ensayos frente a placebo y respuesta'
+
+
+def add_manpla(items, n):
+    t0, t1 = 591.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; tabla 18–1', '| G · respuestas', '| E · P722 (2007) | G · respuestas')
+    panel(items, 50, t0, 1141, t1, 'La respuesta al placebo, medida en 21 ensayos de 1991–2005 (Sysko y Walsh, 2007; P722)', accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Tasa de respuesta al placebo', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 40.0, (
+        ('Manía aguda, 21 ensayos (P722)', 31.2, '31,2 %'),
+        ('Depresión mayor, revisión previa de los autores', 29.7, '29,7 %'),
+        ('Placebo en la figura 18–4 (L13)', 25.0, '≈ 25 %'),
+    ), RED)
+    y = para(items, xl + 10, y + 6, 'Respuesta: reducción de al menos el 50 % en YMRS o MRS, o CGI-I de 1 o 2 (20 de los 21 '
+             'estudios).', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_manpla: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Discrepancia moderada', 'La tasa agregada de placebo (31,2 %) es algo mayor que el 25 % de la figura de Bowden que '
+         'reproduce L13. Ambas se refieren a ensayos de los mismos años, pero con conjuntos y criterios de respuesta distintos.'),
+        ('¿Sube con los años?', 'Con la YMRS (14 estudios), la respuesta al placebo aumentó con el año de publicación (r = 0,545; '
+         'p = 0,04); al añadir los estudios con CGI y MRS, la asociación dejó de ser significativa (r = 0,374; p = 0,10).'),
+    ), 'add_manpla')
+
+
+ADD_NEW[T_MANPLA] = add_manpla
+
+
+# ------------------------------------------------------------------ p. 220 · depresión bipolar (lote 46)
+T_DEPPLA = 'Depresión bipolar: ensayos frente a placebo y litio'
+
+
+def add_deppla(items, n):
+    t0, t1 = 606.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · L13 (2007; tablas 19–1', '| G · % calculados', '| E · P723 (2014) | G · % calculados')
+    panel(items, 50, t0, 1141, t1, 'Nueve años después: metaanálisis de tratamientos múltiples, 29 ECA (Taylor y colaboradores, 2014; P723)',
+          accent=PURPLE)
+    xl = 68
+    y = _tab(items, xl, t0 + 52, (110, 175, 175), ('Fármaco', 'Tabla 19–1 (L13, 2005)', 'P723 (2014)'), (
+        ('Lamotrigina', 'efecto moderado a grande', 'eficacia menos sólida; viraje alto'),
+        ('Litio', 'efecto moderado', 'digno de consideración'),
+        ('Tricíclicos', 'similares al litio', 'dignos de consideración'),
+        ('Olanzapina', 'efecto pequeño', 'entre los mejores; recomendada'),
+        ('ISRS', 'quizá como tricíclicos', 'recomendados'),
+    ), size=8.4, lead=10.8, pad=4, hsize=8.6, where='add_deppla', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('La muestra', '29 ensayos doble ciego de 4 a 16 semanas con 8331 adultos. Olanzapina con fluoxetina y olanzapina '
+         'encabezaron el tamaño del efecto; ziprasidona y quetiapina tuvieron el menor viraje a manía.'),
+        ('Discrepancia fechada', 'La lamotrigina, la única con evidencia consistente en 2002 (p. 206) y con efecto «moderado a '
+         'grande» en 2005, queda en 2014 entre los fármacos que no recomiendan, por eficacia menos sólida y riesgo de viraje. '
+         'Son conclusiones de los autores, no de una guía.'),
+    ), 'add_deppla')
+
+
+ADD_NEW[T_DEPPLA] = add_deppla

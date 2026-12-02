@@ -745,3 +745,12 @@ Huecos medios de las pp. 185, 187, 189 y 199, con cuatro referencias nuevas (P71
 - p. 187 · «Marcadores en investigación»: datos de móvil de Faurholt-Jepsen y colaboradores (2025; P717). La inestabilidad del ánimo no separó el trastorno bipolar de la depresión unipolar; el nivel de actividad, sí. Contraste con Mood Zoom (P297).
 - p. 189 · «Marco transdiagnóstico»: metaanálisis de citocinas de Goldsmith y colaboradores (2016; P718). IL-6, TNF-α, sIL-2R e IL-1RA elevadas en fase aguda en los tres diagnósticos.
 - p. 199 · «Cómo leer la evidencia farmacológica»: factores que modifican la respuesta al placebo en 38 ECA de manía (Yildiz y colaboradores, 2011; P719).
+
+## Lote 46 (721 pp.)
+
+Huecos medios de las pp. 205, 206, 217 y 220, con cuatro referencias nuevas (P720–P723, verificadas en PubMed el 2-dic-2026).
+
+- p. 205 · «Guías WFSBP y CINP»: valoración AGREE II de 14 guías de 2003–2014 (Castellani y colaboradores, 2015; P720). Seis recomendadas, dos con modificaciones y seis no recomendadas; rigor medio del 46,8 %.
+- p. 206 · «WPA 2002»: coste del trastorno bipolar I en EE. UU. en 2015 (Cloutier y colaboradores, 2018; P721). Total de 202.100 millones de dólares y exceso de 119.800 millones (cuidado 36 %, asistencia directa 21 %, desempleo 20 %). Se compara con el 17/83 % citado en 2002.
+- p. 217 · «Manía aguda: ensayos frente a placebo»: respuesta al placebo del 31,2 % en 21 ensayos de 1991–2005 (Sysko y Walsh, 2007; P722), frente al ≈ 25 % de la figura de L13.
+- p. 220 · «Depresión bipolar: ensayos frente a placebo y litio»: metaanálisis de tratamientos múltiples de Taylor y colaboradores (2014; P723), con 29 ECA. Discrepancia fechada sobre la lamotrigina respecto a la tabla 19–1 de L13.
