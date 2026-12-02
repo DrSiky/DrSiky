@@ -1127,7 +1127,8 @@ MAP14 = [
      ('Cariprazina', RED, [('cari', 'De la manía aguda al mantenimiento, 2015–2024', 'E · I')]),
      ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos por separado; discurso; fichas y viraje por brazo', 'E · F · G · I')]),
      ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina; fichas y dosis', 'E · F · G · I')]),
-     ('Pramipexol', NAVY, [(('pramtime', 'pramfile'), 'De las series a PAX-BD; fichas, guías y respuesta', 'E · F · G · I')])],
+     ('Pramipexol', NAVY, [(('pramtime', 'pramfile'), 'De las series a PAX-BD; fichas, guías y respuesta', 'E · F · G · I')]),
+     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; fichas y práctica real', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1177,7 +1178,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cuarenta y seis láminas: asenapina (dos), litio (seis), cariprazina (una), doce monografías de tres láminas y una de orígenes.',
+                  'Cuarenta y nueve láminas: asenapina (dos), litio (seis), cariprazina (una), trece monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

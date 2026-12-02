@@ -581,3 +581,13 @@ Tres láminas nuevas en el cap. 14 tras el pramipexol (pages74.py) y 19 referenc
 - `thyfile` (p. 298): las fichas frente a frente, lo que mide cada estudio (Stamm 2014 en total y en mujeres; Kelly 2009) y tres lecturas. Discrepancias señaladas: Seshadri atribuye a Walshaw un beneficio solo en mujeres, pero el artículo declara que no pudo analizar por sexo; Goodwin y Jamison apoyan la T3 en la depresión aguda con ensayos de unipolares (L13, p. 786), mientras que el único ECA de T3 en el TB fue negativo.
 
 Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y seis láminas; descripciones acortadas y un nivel más de compactación en `_map2`). Resultado: 700 pp.
+
+## Lote 29 (2-dic-2026): monografía de las combinaciones frecuentes
+
+Tres láminas nuevas en el cap. 14 tras la hormona tiroidea (pages75.py) y 22 referencias (refs75.py, P639–P656, N56–N59), verificadas el 2-dic-2026 en PubMed, PMC (CANMAT 2018) y DailyMed; se reutilizan P91, P255, P256, P335, P352, P358, P359, P382, N7, N21, N26, N40, L13 y L14:
+
+- `combtime` (p. 299): ensayos añadidos en la manía (Müller-Oerlinghausen 2000; Tohen 2002; Sachs 2002; Yatham 2003), olanzapina con fluoxetina (2003), mantenimiento (Tohen 2004; ensayos 126 y 127; Bowden 2010; Marcus 2011), BALANCE, STEP-BD, lurasidona añadida, CEQUEL y los metaanálisis de Smith 2007 y Ogawa 2014.
+- `combguides` (p. 300): fichas de la FDA que nombran la combinación (olanzapina con fluoxetina, quetiapina 2004 y 2008, ziprasidona 2009, aripiprazol, asenapina, lurasidona, olanzapina y risperidona), práctica real (Weinstock 2014, Golden 2017, Lähteenvuo 2018, Wingård 2019, Fung 2019) y discurso (Lin 2006; Goodwin y Jamison, pp. 723, 839 y 844; Geoffroy 2012; Buoli 2014; Fountoulakis, p. 573; CANMAT 2018; consenso de la ASCP de 2026).
+- `combfile` (p. 301): seis combinaciones frente a frente (ensayos, ficha FDA y CANMAT, lectura), episodios en mantenimiento por brazo en cinco ensayos y tres lecturas. Discrepancias señaladas: la ficha de la olanzapina dice que su uso añadido prolongado no se ha evaluado en ensayos controlados, pero hay un ECA de 18 meses positivo solo en la recaída sintomática; CANMAT pone litio con divalproato en segunda línea (nivel 3) y Goodwin y Jamison, con Freeman y Stoll, le atribuyen quizá el mejor perfil.
+
+Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y nueve láminas; trece monografías de tres láminas). Resultado: 708 pp. Con este lote quedan hechas las cuatro monografías pendientes del cap. 14.
