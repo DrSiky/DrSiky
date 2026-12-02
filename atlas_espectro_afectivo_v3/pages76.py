@@ -1,0 +1,166 @@
+"""Atlas v4.0 · lote 30 · densificación (fase 4): añadidos a tres láminas replayadas con hueco grande.
+
+Medición del 2-dic-2026 sobre el PDF de 708 pp. (criterio de inventario_v40.py: fin del cuerpo < 67 % de la página): 14 láminas
+con hueco grande y 52 con hueco medio. Este lote rellena tres de las grandes, en prosa completa y con fuentes verificadas:
+
+· «Espectro: epidemiología y carga depresiva» (cap. 2): cuánto mide el espectro según cómo se defina, con las cifras de Goodwin y
+  Jamison (L13, pp. 174–175) frente a las de Merikangas (P155), y la discrepancia entre las dos lecturas de la NCS-R.
+· «Funcionamiento, cognición y síntomas residuales en la eutimia» (cap. 6): lo que cuantifica la revisión de Gitlin y Miklowitz
+  (P294, texto completo en PMC7213058), con la diferencia frente a la tabla 4-5 de Goodwin y Jamison (L13, p. 142).
+· «Cuando los ensayos discrepan: cómo razona una guía» (cap. 11): las tablas 1 y 2 de CANMAT/ISBD 2018 (P91, texto completo en
+  PMC5947163), nivel de evidencia y línea de tratamiento.
+
+No se añaden claves nuevas. No prescriptivo.
+"""
+from pages41 import panel, para
+from layout31 import text, rect_top, line_top, sw
+from layout31 import OCHRE, NAVY, INK, GRAY, TEAL, RED, PURPLE, LINE
+from pages54 import _tab
+import layout31 as L
+
+
+def _retag(items, prefix, old, new):
+    tags = [x for x in items if x['k'] == 'text' and x['text'].startswith(prefix)]
+    assert len(tags) == 1, (prefix, len(tags))
+    assert old in tags[0]['text'], (old, tags[0]['text'])
+    tags[0]['text'] = tags[0]['text'].replace(old, new, 1)
+    assert sw(tags[0]['text'], tags[0]['font'], tags[0]['size']) < 1095, tags[0]['text']
+
+
+def _free(items, t0, n):
+    low = [x for x in items if x['k'] == 'text' and t0 - 4 < (842 - x['y']) < 790]
+    assert not low, ('p. %d: la franja inferior no está libre' % n, [x['text'] for x in low][:3])
+
+
+# ------------------------------------------------------------------ cap. 2 · espectro
+T_SPEC = 'Espectro: epidemiología y carga depresiva'
+
+
+def add_spec(items, n):
+    t0, t1 = 562.0, 778.0
+    _free(items, t0, n)
+    _retag(items, 'E · P118, P144, P147, P155–P157', '| I · definiciones de subumbral', '| L13, pp. 174–175 | I · definiciones de subumbral')
+    panel(items, 50, t0, 1141, t1, 'Cuánto mide el espectro según cómo se defina (1998–2007)', accent=PURPLE)
+    rows = [
+        ['Zúrich (Angst 1998)', 'Hipomanía o manía DSM-IV; cuatro entrevistas en 12 años', '5,5 %'],
+        ['Zúrich, ampliado', 'Lo anterior más la hipomanía breve, recurrente o esporádica (2,8 %)', '8,3 %'],
+        ['EE. UU., MDQ (Hirschfeld)', 'Cuestionario de cribado en más de 85 000 adultos; fiabilidad incierta', '3,7 %'],
+        ['NCS-R (Kessler 2006)', 'I 1,4 + II 1,6 + subumbral 1,4: euforia o irritabilidad con dos síntomas ≥ 4 días e historia '
+         'de depresión mayor', '4,4 %'],
+        ['NCS-R (Merikangas 2007)', 'I 1,0 + II 1,1 + subumbral 2,4: hipomanía recurrente sin depresión mayor o con menos '
+         'síntomas de los exigidos (P155)', '4,5 %'],
+    ]
+    _tab(items, 68, t0 + 48, [170, 470, 60], ['Estudio', 'Qué se cuenta', 'Vital'], rows, size=8.8, lead=10.8, pad=3.2,
+         where='spec-def', ymax=t1 - 6)
+    x, w = 806, 318
+    y = para(items, x, t0 + 48, 'Goodwin y Jamison recogen prevalencias vitales de 3,0 a 8,3 % para distintos tramos del '
+             'espectro y advierten que, cuanto más se extiende, menor es la fiabilidad diagnóstica (L13, p. 175).', w,
+             size=9.0, lead=11.6, color=INK)
+    y = para(items, x, y + 8, 'Discrepancia de fuente: la misma muestra de la NCS-R da 1,4 % de bipolar I y 1,4 % de '
+             'subumbral en la lectura de Kessler (citada por Goodwin y Jamison) y 1,0 % y 2,4 % en la de Merikangas, porque '
+             'el subumbral se define de otra manera. En la primera, el subumbral era más frecuente en varones (1,7 frente a '
+             '1,0 %).', w, size=9.0, lead=11.6, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_spec: hasta %.0f' % y)
+
+
+# ------------------------------------------------------------------ cap. 6 · funcionamiento
+T_FUNC = 'Funcionamiento, cognición y síntomas residuales en la eutimia'
+
+
+def add_func(items, n):
+    t0, t1 = 542.0, 778.0
+    _free(items, t0, n)
+    _retag(items, 'E · RN P294 (93 artículos, 2017)', '| relación con', '| L13, p. 142 | relación con')
+    panel(items, 50, t0, 1141, t1, 'La función va por detrás: lo que cuantifica la revisión de 2017 (P294, texto completo)',
+          accent=TEAL)
+    xl, xb0, xb1 = 68, 250, 560
+
+    def X(v):
+        return xb0 + (xb1 - xb0) * v / 100.0
+    items.append(text(xl, t0 + 52, 'McLean-Harvard, primer episodio maníaco (Tohen 2000)', 'Roboto-Medium', 9.2, INK))
+    y = t0 + 64
+    for when, arms in (('A los 6 meses', [('sindrómica', 84, TEAL), ('funcional', 30, RED)]),
+                       ('A los 2 años', [('sindrómica', 98, TEAL), ('funcional', 38, RED)])):
+        items.append(text(xl, y + 12, when, 'Roboto-Medium', 8.8, NAVY))
+        for arm, v, col in arms:
+            items.append(text(xl + 92, y + 12, arm, 'Roboto-Regular', 8.4, GRAY))
+            items.append(rect_top(xb0, y + 3, X(v), y + 14, 2, fill=col))
+            items.append(text(X(v) + 5, y + 12, '%d %%' % v, 'Roboto-Regular', 8.4, INK))
+            y += 16
+        y += 10
+    base = y - 6
+    items.append(line_top(xb0, t0 + 62, xb0, base, stroke=INK, lw=0.7))
+    items.append(line_top(xb0, base, xb1, base, stroke=INK, lw=0.7))
+    for v in (0, 50, 100):
+        items.append(line_top(X(v), base - 3, X(v), base + 3, stroke=INK, lw=0.7))
+        s = '%d' % v
+        items.append(text(X(v) - sw(s, 'Roboto-Regular', 8.2) / 2, base + 13, s, 'Roboto-Regular', 8.2, GRAY))
+    y = para(items, xl, base + 30, 'Recuperación sindrómica frente a vuelta al funcionamiento premórbido, según la revisión. '
+             'Goodwin y Jamison dan para la misma cohorte, con seguimiento de hasta 4 años, 98 % sindrómica, 72 % sintomática y '
+             '43 % funcional (L13, p. 142): el periodo y la definición no coinciden.', 500, size=8.6, lead=11.0, color=GRAY)
+    if y > t1 - 6:
+        L.WARN.append('add_func: gráfico hasta %.0f' % y)
+    x, w = 600, 522
+    y = t0 + 52
+    for head, body in (
+        ('Qué explica la discapacidad', 'En STEP-BD, la gravedad de la depresión explicó el 61 % de la varianza del '
+         'funcionamiento global, aunque todos empezaron deprimidos. En un estudio de 4 años, la depresión y una sola medida '
+         'cognitiva (el recuerdo diferido libre) explicaron el 36 %; el neuroticismo explicó el 24 % del funcionamiento '
+         'social en otro.'),
+        ('Cognición en la eutimia', 'Los metaanálisis sitúan el deterioro cognitivo de los pacientes eutímicos entre un 30 y '
+         'un 57,7 %, en todos los dominios estudiados, con tamaños de efecto de 0,26 a 0,63.'),
+        ('Coste y tratamiento', 'Se estima que el 79 % del coste social del trastorno es indirecto, sobre todo laboral. Las '
+         'psicoterapias, casi todas psicoeducativas, redujeron las recaídas (OR 0,57; IC 95 % 0,39–0,82) en una revisión de '
+         '2006. Cifras tal como las resume P294, con sus fuentes primarias.'),
+    ):
+        y = para(items, x, y, head, w, size=9.8, lead=12.4, color=NAVY, font='Roboto-Bold')
+        y = para(items, x, y + 1, body, w, size=9.0, lead=11.6, color=INK) + 8
+    if y > t1 - 4:
+        L.WARN.append('add_func: texto hasta %.0f' % y)
+
+
+# ------------------------------------------------------------------ cap. 11 · cómo razona una guía
+T_GUIDE = 'Cuando los ensayos discrepan: cómo razona una guía'
+
+
+def add_guide(items, n):
+    t0, t1 = 506.0, 778.0
+    _free(items, t0, n)
+    _retag(items, 'F · P91 (figs. 2, 4, 5, 7 y 8', '«Reconciling conflicting data»)', '«Reconciling conflicting data»; tablas 1 y 2)')
+    panel(items, 50, t0, 1141, t1, 'Dos escalas que se cruzan: nivel de evidencia y línea de tratamiento (CANMAT/ISBD 2018)',
+          accent=NAVY)
+    lev = [
+        ['1', 'Metaanálisis con intervalo de confianza estrecho, o ECA doble ciego replicado con placebo o comparador activo '
+         '(n ≥ 30 por brazo activo).'],
+        ['2', 'Metaanálisis con intervalo amplio, o un solo ECA doble ciego con placebo o comparador activo (n ≥ 30 por brazo).'],
+        ['3', 'Al menos un ECA doble ciego con n de 10 a 29 por brazo, o datos administrativos del sistema sanitario.'],
+        ['4', 'Ensayo no controlado, casos anecdóticos u opinión de expertos.'],
+    ]
+    _tab(items, 68, t0 + 48, [44, 470], ['Nivel', 'Tabla 1 · qué evidencia de eficacia'], lev, size=8.8, lead=10.8, pad=3.2,
+         where='guide-lev', ymax=t1 - 6)
+    lin = [
+        ['Primera', 'Nivel 1 o 2 de eficacia, apoyo clínico de seguridad y tolerabilidad y sin riesgo de viraje.'],
+        ['Segunda', 'Nivel 3 o superior, con apoyo clínico de seguridad y tolerabilidad y riesgo de viraje bajo.'],
+        ['Tercera', 'Nivel 4 o superior, con apoyo clínico de seguridad y tolerabilidad.'],
+        ['No recomendado', 'Nivel 1 de falta de eficacia, o nivel 2 de falta de eficacia más opinión de expertos.'],
+    ]
+    _tab(items, 612, t0 + 48, [96, 416], ['Línea', 'Tabla 2 · qué hace falta'], lin, size=8.8, lead=10.8, pad=3.2,
+         where='guide-lin', ymax=t1 - 6)
+    yy = t0 + 172
+    items.append(line_top(68, yy, 1123, yy, stroke=LINE, lw=0.6))
+    y = para(items, 68, yy + 18, 'En la edición de 2018 los tamaños muestrales mínimos por nivel son nuevos, y los datos '
+             'administrativos cuentan como nivel 3, igual que un ensayo pequeño. Los conflictos mayores entre datos se '
+             'explican en recuadros (las figuras que resume esta lámina). Además, la guía puntúa por separado la seguridad, '
+             'la tolerabilidad y el riesgo de viraje de cada fármaco, en fase aguda y de mantenimiento, y con todo ello ordena '
+             'jerárquicamente las opciones de primera y segunda línea en manía, depresión y mantenimiento del bipolar I (P91).',
+             1050, size=9.0, lead=11.8, color=INK)
+    y = para(items, 68, y + 6, 'Lectura del atlas: por eso la línea no es un recuento. Un fármaco con nivel 1 puede bajar de '
+             'línea por seguridad (la olanzapina en la manía, segunda línea pese a su nivel 1 de eficacia, P91), y uno con nivel 3 puede ser segunda línea si se tolera '
+             'bien.', 1050, size=9.0, lead=11.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_guide: hasta %.0f' % y)
+
+
+ADD_OLD = {T_SPEC: add_spec}                          # lámina replayada de la v3.11
+ADD_NEW = {T_FUNC: add_func, T_GUIDE: add_guide}     # láminas de función nueva (pages44, pages41)

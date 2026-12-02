@@ -591,3 +591,13 @@ Tres láminas nuevas en el cap. 14 tras la hormona tiroidea (pages75.py) y 22 re
 - `combfile` (p. 301): seis combinaciones frente a frente (ensayos, ficha FDA y CANMAT, lectura), episodios en mantenimiento por brazo en cinco ensayos y tres lecturas. Discrepancias señaladas: la ficha de la olanzapina dice que su uso añadido prolongado no se ha evaluado en ensayos controlados, pero hay un ECA de 18 meses positivo solo en la recaída sintomática; CANMAT pone litio con divalproato en segunda línea (nivel 3) y Goodwin y Jamison, con Freeman y Stoll, le atribuyen quizá el mejor perfil.
 
 Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta y nueve láminas; trece monografías de tres láminas). Resultado: 708 pp. Con este lote quedan hechas las cuatro monografías pendientes del cap. 14.
+
+## Lote 30 (2-dic-2026): errata del índice y primeras láminas de hueco grande
+
+Se vuelven a medir los huecos sobre el PDF de 708 pp. (criterio del inventario: elemento más bajo del cuerpo, texto o gráfico): 14 láminas con hueco grande y 52 con hueco medio. Este lote rellena tres de las grandes con paneles en prosa completa (pages76.py, sin referencias nuevas; las añadidas se aplican por título, tanto a láminas replayadas como a láminas de función nueva):
+
+- p. 29, «Espectro: epidemiología y carga depresiva»: cuánto mide el espectro según cómo se defina (Zúrich 1998, ampliado; MDQ; NCS-R en las lecturas de Kessler 2006 y Merikangas 2007), con el intervalo de 3,0–8,3 % y la advertencia sobre la fiabilidad de Goodwin y Jamison (L13, pp. 174–175). Discrepancia señalada: la misma muestra de la NCS-R da 1,4 % de subumbral en una lectura y 2,4 % en la otra.
+- p. 126, «Funcionamiento, cognición y síntomas residuales en la eutimia»: lo que cuantifica la revisión de Gitlin y Miklowitz (P294, texto completo): recuperación sindrómica frente a funcional en la cohorte de Tohen 2000, varianza explicada por la depresión y la cognición, deterioro cognitivo en la eutimia, coste indirecto y efecto de las psicoterapias. Discrepancia señalada con las cifras que Goodwin y Jamison dan para la misma cohorte (L13, p. 142).
+- p. 200, «Cuando los ensayos discrepan: cómo razona una guía»: tablas 1 y 2 de CANMAT/ISBD 2018 (P91) traducidas, con lo que la edición de 2018 añade (tamaños muestrales, datos administrativos, valoración separada de seguridad, tolerabilidad y viraje).
+
+Errata corregida: el índice de la p. 2 ya no dice que el resto de monografías del cap. 14 esté en preparación; enumera las hechas. Resultado: 708 pp.

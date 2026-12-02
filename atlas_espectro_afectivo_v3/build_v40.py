@@ -56,6 +56,7 @@ import pages72 as P72   # lote 26: tamoxifeno y endoxifeno
 import pages73 as P73   # lote 27: pramipexol
 import pages74 as P74   # lote 28: hormona tiroidea
 import pages75 as P75   # lote 29: combinaciones frecuentes
+import pages76 as P76   # lote 30: densificación de láminas replayadas
 from refs41 import REFS41
 from refs42 import REFS42
 from refs43 import REFS43
@@ -432,6 +433,8 @@ def build(src, out):
 
     pages, links = {}, {}
     ADDED = []
+    ADD_ALL = {**P66.ADD_OLD, **P76.ADD_OLD}
+    assert len(ADD_ALL) == len(P66.ADD_OLD) + len(P76.ADD_OLD)
     for i, s in enumerate(SEQ):
         n = i + 1
         if s[0] == 'old':
@@ -444,7 +447,7 @@ def build(src, out):
                 R.fix_pills(items)
                 fix_stale(items, n)
                 fix_cddr(items, n)
-            for _t, _add in P66.ADD_OLD.items():   # lote 21: añadidos a láminas replayadas, por título
+            for _t, _add in ADD_ALL.items():   # lote 21: añadidos a láminas replayadas, por título
                 if any(x['k'] == 'text' and x['text'] == _t for x in items):
                     _add(items, n)
                     ADDED.append((_t, n))
@@ -454,8 +457,12 @@ def build(src, out):
             items = fn(n, part_of_old[after])
             if not getattr(fn, 'nofix', False):
                 fix_page(items, n)
+            for _t, _add in P76.ADD_NEW.items():   # lote 30: láminas de función nueva
+                if any(x['k'] == 'text' and x['text'] == _t for x in items):
+                    _add(items, n)
+                    ADDED.append((_t, n))
             pages[n] = items
-    assert len(ADDED) == len(P66.ADD_OLD), ADDED
+    assert len(ADDED) == len(ADD_ALL) + len(P76.ADD_NEW), ADDED
     for o in range(132, 177):
         if o <= 136:
             pages[F[o]] = old[o]
@@ -542,7 +549,7 @@ def build(src, out):
         '11': 'psicoterapias, cómo leer la evidencia, guías y jerarquías',
         '12': 'manía, NNT, depresión, mantenimiento, índice de polaridad',
         '13': 'mecanismos, PK/PD, interacciones, monitorización, viraje, fichas',
-        '14': 'asenapina (prototipo); el resto, en preparación',
+        '14': 'litio, asenapina, antipsicóticos, eutimizantes, antidepresivos, coadyuvantes y combinaciones',
         '15': 'índice de miniaturas y láminas 19–26',
         '16': 'resistencia, clozapina, riesgo suicida, litio',
         'Ap.': 'adherencia, auditoría, glosario, lecturas',
