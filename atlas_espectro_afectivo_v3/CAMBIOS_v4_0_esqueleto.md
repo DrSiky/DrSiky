@@ -718,3 +718,12 @@ Huecos medios de las pp. 138, 145, 146 y 147, con cuatro referencias nuevas (P70
 - p. 145 · «Antidepresivos, activación y reclasificación»: registro del sur de Londres de Patel y colaboradores (2015; P706). Incidencia de manía o trastorno bipolar de 10,9 por 1000 personas-año en 21.012 adultos con depresión unipolar; ISRS HR 1,34 y venlafaxina HR 1,35. Límites del diseño.
 - p. 146 · «Antidepresivos y ciclación rápida»: ensayo de retirada de STEP-BD (Ghaemi y colaboradores, 2010; P705). Con continuación, 1,29 frente a 0,42 episodios depresivos al año con y sin ciclación rápida. Se señala que el intervalo publicado de la diferencia no contiene la estimación puntual.
 - p. 147 · «Duración del ensayo y depresión bipolar»: predictores de respuesta al placebo de Nierenberg y colaboradores (2015; P707). Respuesta del 55,1 % frente al 39,2 %, RR 1,29. La duración se asocia con la respuesta al placebo y con la separación fármaco-placebo; el resumen no da el sentido.
+
+## Lote 43 (719 pp.)
+
+Huecos medios de las pp. 160, 164, 168 y 173, con cuatro referencias nuevas (P708–P711, verificadas en PubMed el 2-dic-2026).
+
+- p. 160 · «Rasgos límite elevados y trayectorias de consumo»: metaanálisis de Fornaro y colaboradores (2016; P708). Trastorno límite en el 21,6 % de los bipolares (37,7 % en el tipo II) y bipolaridad en el 18,5 % de los límites. Contraste entre diagnóstico y punto de corte de cuestionario (P188).
+- p. 164 · «Estrés de minorías»: cohorte ABCD de Nagata y colaboradores (2025; P709). La discriminación percibida por orientación sexual precede a más síntomas maníacos (IRR 1,36). Son síntomas, no diagnósticos.
+- p. 168 · «Infancia y adolescencia»: metaanálisis actualizado de Van Meter y colaboradores (2019; P710). Espectro bipolar 3,9 % frente al 1,8 % de 2011 (P93), bipolar I 0,6 %, sin aumento temporal; predictores de cifras altas.
+- p. 173 · «Edad avanzada»: revisión del grupo de trabajo de la ISBD (Nunes y colaboradores, 2026; P711). Discrepancia fechada entre la diana de GERI-BD (0,80–0,99, 2017) y el intervalo de 0,82–1,00 mmol/L asociado con más efectos adversos en mayores.

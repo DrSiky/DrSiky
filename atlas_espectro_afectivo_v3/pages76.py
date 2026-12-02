@@ -1595,3 +1595,134 @@ def add_durens(items, n):
 
 
 ADD_NEW[T_DURENS] = add_durens
+
+
+# ------------------------------------------------------------------ p. 160 · rasgos límite (lote 43)
+T_LIMITE = 'Rasgos límite elevados y trayectorias de consumo'
+
+
+def add_limite(items, n):
+    t0, t1 = 635.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P188 (520', '| I · asociación', '| E · P708 (2016) | I · asociación')
+    panel(items, 50, t0, 1141, t1, 'Comorbilidad diagnosticada: metaanálisis de 42 estudios (Fornaro y colaboradores, 2016; P708)',
+          accent=OCHRE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Prevalencia ajustada por trim and fill (IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 40.0, (
+        ('Límite en bipolares (28 estudios; n = 5273)', 21.6, '21,6 % [17,0–27,1]'),
+        ('Límite en bipolares II (6 estudios)', 37.7, '37,7 % [21,9–56,6]'),
+        ('Bipolar en límites (14 estudios; n = 1814)', 18.5, '18,5 % [12,7–26,1]'),
+    ), OCHRE)
+    if y > t1 - 4:
+        L.WARN.append('add_limite: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia con P188', 'El exceso de comorbilidad límite en el tipo II coincide con la muestra coreana de arriba. En '
+         'la metarregresión, más varones y más edad predijeron menos trastorno límite entre los bipolares.'),
+        ('Diagnóstico frente a cuestionario', 'Aquí se reúnen diagnósticos de trastorno límite; P188 usa un punto de corte '
+         'de cuestionario, que da cifras más del doble de altas (45,5 %). Los autores subrayan las diferencias entre ambos '
+         'trastornos más que sus semejanzas.'),
+    ), 'add_limite')
+
+
+ADD_OLD[T_LIMITE] = add_limite
+
+
+# ------------------------------------------------------------------ p. 164 · estrés de minorías (lote 43)
+T_MINOR = 'Estrés de minorías: personas LGTB y salud mental'
+
+
+def add_minor(items, n):
+    t0, t1 = 599.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P67–P69', 'P67–P69 |', 'P67–P69, P709 (2025) |')
+    panel(items, 50, t0, 1141, t1, 'Discriminación percibida y síntomas maníacos: cohorte ABCD, 2017–2020 (Nagata y colaboradores, 2025; P709)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Síntomas maníacos al año siguiente según el motivo de discriminación (IRR, IC 95 %)',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 2.0, (
+        ('País de origen', 1.46, '1,46 [1,15–1,86]'),
+        ('Orientación sexual', 1.36, '1,36 [1,21–1,53]'),
+        ('Raza y etnia', 1.28, '1,28 [1,13–1,46]'),
+        ('Peso', 1.21, '1,21 [1,09–1,34]'),
+    ), PURPLE)
+    y = para(items, xl + 10, y + 6, '7466 adolescentes estadounidenses de 9 a 14 años; síntomas medidos con la escala 7 Up Mania.',
+             450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_minor: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Qué añade al modelo de Meyer', 'Es un dato prospectivo sobre el polo maníaco, que faltaba en la lámina: la '
+         'discriminación por orientación sexual precedió a más síntomas maníacos, ajustando por síntomas maníacos, '
+         'ansiosos y depresivos previos, consumo, ingresos y otras covariables.'),
+        ('Límites', 'Mide síntomas en una escala, no diagnósticos de trastorno bipolar, por lo que la nota de la derecha sigue '
+         'vigente. La discriminación es percibida y autoinformada, y la orientación sexual de los participantes no se '
+         'analiza por separado en el resumen.'),
+    ), 'add_minor')
+
+
+ADD_OLD[T_MINOR] = add_minor
+
+
+# ------------------------------------------------------------------ p. 168 · infancia (lote 43)
+T_INFAN = 'Infancia y adolescencia'
+
+
+def add_infan(items, n):
+    t0, t1 = 614.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P92, P93', 'P93 |', 'P93, P710 (2019) |')
+    panel(items, 50, t0, 1141, t1, 'La prevalencia actualizada: 19 estudios en 2019 frente a 12 en 2011 (Van Meter y colaboradores; P710)',
+          accent=TEAL)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Prevalencia ponderada en muestras comunitarias de jóvenes (IC 95 %)', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 6.0, (
+        ('Espectro bipolar · 2011 (P93; n = 16.222)', 1.8, '1,8 % [1,1–3,0]'),
+        ('Espectro bipolar · 2019 (P710; n = 56.103)', 3.9, '3,9 % [2,6–5,8]'),
+        ('Bipolar I · 2019 (P710)', 0.6, '0,6 % [0,3–1,2]'),
+    ), TEAL)
+    y = para(items, xl + 10, y + 6, 'En 2019, 7 estudios de EE. UU. y 12 de Sudamérica, Centroamérica o Europa; 1383 jóvenes con '
+             'trastorno bipolar. Heterogeneidad significativa en ambas estimaciones.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_infan: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Una cifra mayor sin aumento en el tiempo', 'La estimación del espectro pasa del 1,8 % al 3,9 %, pero los '
+         'estudios más recientes dieron tasas más bajas y no hubo aumento en el tiempo ni diferencia entre EE. UU. y otros '
+         'países occidentales, como en 2011.'),
+        ('Qué la mueve', 'Predijeron cifras más altas los criterios bipolares amplios, una edad mínima mayor y la prevalencia '
+         'vital. La forma estricta, el bipolar I, queda en el 0,6 %. Faltan estudios de países no occidentales.'),
+    ), 'add_infan')
+
+
+ADD_OLD[T_INFAN] = add_infan
+
+
+# ------------------------------------------------------------------ p. 173 · mayores (lote 43)
+T_MAYOR = 'Edad avanzada: manía en mayores de 60 años'
+
+
+def add_mayor(items, n):
+    t0, t1 = 597.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P94 |', 'E · P94 |', 'E · P94, P711 (2026) |')
+    panel(items, 50, t0, 1141, t1, 'Litemia en mayores: revisión del grupo de trabajo de la ISBD (Nunes y colaboradores, 2026; P711)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Concentraciones séricas de litio en mayores de 60 años (mmol/L)', 'Roboto-Medium', 8.8, NAVY))
+    y = _tab(items, xl, t0 + 60, (260, 210), ('Situación', 'Litemia'), (
+        ('Media o mediana en los estudios', '0,47–0,67'),
+        ('Diana en GERI-BD (manía aguda; P94)', '0,80–0,99 mEq/L'),
+        ('Más efectos adversos o toxicidad incipiente', '0,82–1,00'),
+        ('Toxicidad franca', '1,20–1,25'),
+    ), size=8.6, lead=11.0, pad=4, hsize=8.8, where='add_mayor', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('Discrepancia fechada', 'La diana de GERI-BD (2017) se solapa con el intervalo que la revisión de 2026 asocia con '
+         'más efectos adversos o toxicidad incipiente. Los contextos difieren: un ensayo de 9 semanas en manía aguda frente a '
+         '14 estudios observacionales (8808 mayores) de uso de litio, sobre todo de mantenimiento.'),
+        ('Lo que concluye la ISBD', 'Los datos apoyan dianas de litemia ajustadas por edad y que los laboratorios informen '
+         'intervalos propios para mayores. La función renal reducida y los diuréticos, IECA y AINE exigen vigilancia más '
+         'estrecha, en la línea del recuadro de exposición de arriba.'),
+    ), 'add_mayor')
+
+
+ADD_OLD[T_MAYOR] = add_mayor

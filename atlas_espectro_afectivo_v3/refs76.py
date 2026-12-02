@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P707).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P711).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -138,4 +138,14 @@ REFS76 = [
     ('P707', 'Predictors of placebo response in bipolar depression.',
      'A A Nierenberg, S D Østergaard, N Iovieno, R S Walker, M Fava, G I Papakostas', 'Int Clin Psychopharmacol. 2015;30(2):59-66.',
      '10.1097/YIC.0000000000000058', '25438027'),
+    ('P708', 'The prevalence and predictors of bipolar and borderline personality disorders comorbidity: Systematic review and '
+     'meta-analysis.', 'M Fornaro, L Orsolini, S Marini et al.', 'J Affect Disord. 2016;195:105-18.', '10.1016/j.jad.2016.01.040',
+     '26881339'),
+    ('P709', 'Discrimination and manic symptoms in early adolescence: A prospective cohort study.',
+     'J M Nagata, J Wong, G Zamora et al.', 'J Affect Disord. 2025;369:1233-1237.', '10.1016/j.jad.2024.10.078', '39447970'),
+    ('P710', 'Updated Meta-Analysis of Epidemiologic Studies of Pediatric Bipolar Disorder.', 'A Van Meter, A L R Moreira, E Youngstrom',
+     'J Clin Psychiatry. 2019;80(3):18r12180.', '10.4088/JCP.18r12180', '30946542'),
+    ('P711', 'Towards a Safe and Effective Lithium Therapeutic Range for Older Adults With Bipolar Disorder: An ISBD Task Force '
+     'Systematic Review.', 'P V Nunes, A T Olagunju, D Zittema et al.', 'Bipolar Disord. 2026;28(5):e70151.', '10.1111/bdi.70151',
+     '42460615'),
 ]
