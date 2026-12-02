@@ -1117,6 +1117,7 @@ MAP14 = [
      ('Quetiapina', NAVY, [(('quettime', 'quetfile'), 'De la manía al ensayo 144; guías; ficha y receptorama', 'E · F · G · I')]),
      ('Bupropión', RED, [(('buptime', 'bupfile'), 'De las series al metaanálisis; fichas y viraje',
                           'E · F · G · I')]),
+     ('Tamoxifeno', PURPLE, [(('tamtime', 'tamfile'), 'Del NIMH al endoxifeno; fichas, guías y respuesta', 'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Antiepilépticos, antipsicóticos y antidepresivos', 'E · I')])],
     [('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis; guías; ficha y seguridad', 'E · F · G · I')]),
      ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil; guías; ficha y receptorama', 'E · F · G · I')]),
@@ -1174,7 +1175,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Treinta y siete láminas: asenapina (dos), litio (seis), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, cariprazina, ISRS, bupropión y clonidina (tres) y orígenes.',
+                  'Cuarenta láminas: asenapina (dos), litio (seis), cariprazina (una), lamotrigina, quetiapina, oxcarbazepina, ziprasidona, clozapina, brexpiprazol, ISRS, bupropión, clonidina y tamoxifeno (tres) y orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

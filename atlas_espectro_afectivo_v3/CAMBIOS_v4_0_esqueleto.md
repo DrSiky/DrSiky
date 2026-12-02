@@ -551,3 +551,13 @@ Cinco láminas nuevas (pages71.py) y 15 referencias (refs70.py, P573–P587), ve
 - cap. 14 · `cari`: cariprazina, ensayos de manía (Durgam 2015; Sachs 2015), metaanálisis (Pinto 2020) y mantenimiento negativo (McIntyre 2024).
 
 Mapas y portadas de los capítulos 6, 9, 13 y 14 actualizados. Resultado: 679 pp.
+
+## Lote 26 (2-dic-2026): monografía del tamoxifeno y del endoxifeno
+
+Tres láminas nuevas en el cap. 14 tras la clonidina (pages72.py) y 21 referencias (refs72.py, P588–P606, N48–N49), verificadas el 2-dic-2026 en PubMed, PMC (tabla 13 de CANMAT 2018), DailyMed y CIMA:
+
+- `tamtime` (p. 290): carril de la evidencia, del estudio preliminar del NIMH (Bebchuk 2000) a los cinco ensayos frente a placebo (Zarate 2007, Yildiz 2008, Amrollahi 2011, Kulkarni 2014, Fallah 2016), la espectroscopia de 2016, los metaanálisis (Talaei 2016, Palacios 2019), el endoxifeno frente a divalproato (Ahmad 2016 y 2021), la revisión de Carmassi 2021 y dos casos clínicos.
+- `tamguides` (p. 291): fichas (AEMPS 2001 y 2026, FDA 11/2026, autorización india del endoxifeno según Gupta y Singh 2023) y discurso (Goodwin y Jamison, WFSBP 2009, CANMAT 2009, 2013 y 2018, Fountoulakis, Bartoli 2021, Joseph 2024).
+- `tamfile` (p. 292): las dos fichas frente a frente, respuesta por brazo en tres ensayos y tres lecturas. Discrepancias señaladas: Fountoulakis (L14, p. 501) da como cambio total lo que el artículo de Yildiz da por semana; la ficha de la FDA da 0,17 frente a 0,4 en el sarcoma uterino, quizá errata de 0,04 [∆]. La ficha española pide evitar inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, bupropión); la de la FDA no los nombra.
+
+Mapa y subtítulo de la portada del cap. 14 actualizados (cuarenta láminas). Resultado: 687 pp. (tres láminas y cinco páginas de bibliografía).
