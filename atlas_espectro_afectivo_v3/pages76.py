@@ -2357,3 +2357,23 @@ def add_adher(items, n):
 
 
 ADD_OLD[T_ADHER] = add_adher
+
+
+# ------------------------------------------------------------------ método · escala de niveles de evidencia (lote 49)
+T_METODO_N = 'Método de verificación y fuentes normativas'
+
+
+def add_metodo_niveles(items, n):
+    from pages46 import LEVELS
+    from pages41 import chip
+    x = 50
+    items.append(text(x, 645, 'Niveles de evidencia de las síntesis de capítulo:', 'Roboto-Medium', 8.6, NAVY))
+    x += sw('Niveles de evidencia de las síntesis de capítulo:', 'Roboto-Medium', 8.6) + 8
+    for k in range(1, 8):
+        lab, col = LEVELS[k]
+        x = chip(items, x, 645, lab, col, size=8.0, pad=5)
+    if x > 1145:
+        L.WARN.append('add_metodo_niveles: chips hasta %.0f' % x)
+    items.append(text(50, 661, 'N7, añadido el 2-dic-2026: datos preclínicos (en animales, in vitro o en tejido humano fuera del paciente). '
+                      'Estas claves de nivel no son las claves N## de fuente normativa de esta página.', 'Roboto-Regular', 8.0, GRAY))
+

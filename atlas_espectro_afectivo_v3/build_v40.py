@@ -585,6 +585,7 @@ def build(src, out):
     m[i]['text'] = ('Cifras P##: resúmenes de PubMed; las páginas basadas en textos completos (21, 27, 28 y 29 nov 2026) se enumeran en la p. %d. '
                     'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (DOSS0 - 1, AX0, GRAND))
     assert sw(m[i]['text'], 'Roboto-Regular', 12) < 1060
+    P76.add_metodo_niveles(m, METHOD)   # lote 49: escala N1–N7
 
     for o in range(133, 137):
         for x in pages[F[o]]:

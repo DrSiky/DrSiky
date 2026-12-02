@@ -13,7 +13,8 @@ from layout31 import PURPLE, OCHRE, WHITE, NAVY, INK, GRAY, LINE, TEAL, BLUE, RE
 PG = None
 
 LEVELS = {1: ('N1 · guía', NAVY), 2: ('N2 · metaanálisis o RS', TEAL), 3: ('N3 · ensayo', BLUE),
-          4: ('N4 · cohorte, transversal o post hoc', GREEN), 5: ('N5 · serie o abierto', OCHRE), 6: ('N6 · experto o consenso', PURPLE)}
+          4: ('N4 · cohorte, transversal o post hoc', GREEN), 5: ('N5 · serie o abierto', OCHRE), 6: ('N6 · experto o consenso', PURPLE),
+          7: ('N7 · preclínico', GRAY)}
 
 
 def pp(*olds):
@@ -164,7 +165,7 @@ def _items(it, x0, x1, t, rows, where):
 
 def chap4synth(n, part):
     it = new_page('Capítulo 4 · Síntesis: qué se sabe de lo mixto', 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
-                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (plan, sección 6) y su clave', n)
+                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (N1–N7, véase la p. 338) y su clave', n)
     subtitle(it, 'Lo establecido se refiere a cómo se mide lo mixto y a lo que dicen las guías; lo propuesto, a qué es lo mixto.')
     cols = [(48, 404, 'Establecido', GREEN, EST4), (418, 774, 'Propuesta', PURPLE, PROP4), (788, 1143, 'Abierto', OCHRE, OPEN4)]
     bottoms = []
@@ -382,7 +383,7 @@ OPEN6 = [
 
 def chap6synth(n, part):
     it = new_page('Capítulo 6 · Síntesis: qué se sabe del curso', 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
-                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (plan, sección 6) y su clave', n)
+                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (N1–N7, véase la p. 338) y su clave', n)
     subtitle(it, 'Lo establecido se refiere a la recaída, al residuo y a la discapacidad; lo abierto, sobre todo a la polaridad predominante.')
     _synth(it, [('Establecido', GREEN, EST6), ('Propuesta', PURPLE, PROP6), ('Abierto', OCHRE, OPEN6)],
            ['Recaída y residuo: los metaanálisis (N2: P180, P57) prevalecen sobre las series y concuerdan con la cohorte de quince años '
@@ -411,7 +412,7 @@ def _cover(n, part, num, title, sub, q, qnote, ideas, mapcols, synth_old):
 
 def _synthpage(n, part, num, title, sub, est, prop, opn, note_lines):
     it = new_page('%s · Síntesis: %s' % (_head(num), title), 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
-                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (plan, sección 6) y su clave', n)
+                  'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (N1–N7, véase la p. 338) y su clave', n)
     subtitle(it, sub)
     _synth(it, [('Establecido', GREEN, est), ('Propuesta', PURPLE, prop), ('Abierto', OCHRE, opn)], note_lines,
            'síntesis cap. %s' % num)
@@ -1165,7 +1166,7 @@ PROP14 = [
         'los consensos italianos lo repiten (P302, 2023; P303, 2025).'),
 ]
 OPEN14 = [
-    (5, 'Agonismo 5-HT1A. Parcial en electrofisiología de rata (P324, 2009; P325, 2015), antagonismo in vivo sin efecto en la '
+    (7, 'Agonismo 5-HT1A. Parcial en electrofisiología de rata (P324, 2009; P325, 2015), antagonismo in vivo sin efecto en la '
         'natación forzada (P326, 2017) y despreciable en membranas de cerebro humano (P327, 2023).'),
     (3, 'Depresión bipolar en monoterapia. El único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes previstos y se '
         'interrumpió en 2017 sin resultados.'),

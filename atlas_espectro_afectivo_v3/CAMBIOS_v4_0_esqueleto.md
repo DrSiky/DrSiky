@@ -772,3 +772,12 @@ Huecos medios de las pp. 228, 229, 243 y 250, con cuatro referencias nuevas (P72
 - p. 326 · «Litio: mortalidad, suicidio, prevención y riñón»: registro danés de 1995–1999 (Kessing y colaboradores, 2005; P729). Razón de tasas de suicidio de 0,44 con dos o más compras frente a una sola. Se compara con la cohorte taiwanesa (0,39) y se remite al ECA de 2022 (P101, p. 324).
 - p. 327 · «Litio: siete afirmaciones contra los mitos y un Delphi»: tendencias de prescripción en visitas por trastorno bipolar en EE. UU., 1997–2016 (Rhee y colaboradores, 2020; P730). Estabilizadores del 62,3 al 26,4 %, antipsicóticos del 12,4 al 51,4 %.
 - p. 331 · «Adherencia, ciclación rápida histórica e instrumentos»: metaanálisis de 35 estudios observacionales sobre la no adherencia (Semahegn y colaboradores, 2020; P731). Trastorno bipolar 44 %, depresión mayor 50 %, esquizofrenia 56 %.
+
+## Lote 49 (723 pp.)
+
+Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
+
+- Escala de niveles de las síntesis de capítulo: N1 guía · N2 metaanálisis o RS · N3 ensayo · N4 cohorte, transversal o post hoc · N5 serie o abierto · N6 experto o consenso · N7 preclínico (en animales, in vitro o en tejido humano fuera del paciente).
+- p. 303 (síntesis del cap. 14): el agonismo 5-HT1A de la asenapina (P324–P327: electrofisiología de rata, natación forzada y membranas de cerebro humano) pasa de N5 a N7. No había otros datos preclínicos etiquetados con nivel; el modelo animal del viraje (p. 70) es una hipótesis de autor y sigue en N6.
+- Cabecera de las 18 síntesis de capítulo: «nivel de evidencia (plan, sección 6)» pasa a «nivel de evidencia (N1–N7, véase la p. 338)».
+- p. 338 (método): leyenda de la escala N1–N7, con la aclaración de que las claves de nivel no son las claves N## de fuente normativa.
