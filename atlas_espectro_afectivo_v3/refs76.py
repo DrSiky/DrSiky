@@ -1,4 +1,4 @@
-"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P727).
+"""Atlas v4.0 · lote 31 · densificación: referencias nuevas (P657–P731).
 
 Metadatos verificados en PubMed el 2-dic-2026; se usan por su resumen. Formato: (clave, título, autores, cita, DOI, PMID).
 """
@@ -191,4 +191,15 @@ REFS76 = [
      '10.1080/15622975.2017.1285050', '28264635'),
     ('P727', 'Aripiprazole alone or in combination for acute mania.', 'R Brown, M J Taylor, J Geddes',
      'Cochrane Database Syst Rev. 2013;(12):CD005000.', '10.1002/14651858.CD005000.pub2', '24346956'),
+    ('P728', 'What is the optimal serum level for lithium in the maintenance treatment of bipolar disorder? A systematic review '
+     'and recommendations from the ISBD/IGSLI Task Force on treatment with lithium.', 'W A Nolen, R W Licht, A H Young et al.',
+     'Bipolar Disord. 2019;21(5):394-409.', '10.1111/bdi.12805', '31112628'),
+    ('P729', 'Suicide risk in patients treated with lithium.', 'L V Kessing, L Søndergård, K Kvist, P K Andersen',
+     'Arch Gen Psychiatry. 2005;62(8):860-6.', '10.1001/archpsyc.62.8.860', '16061763'),
+    ('P730', '20-Year Trends in the Pharmacologic Treatment of Bipolar Disorder by Psychiatrists in Outpatient Care Settings.',
+     'T G Rhee, M Olfson, A A Nierenberg, S T Wilkinson', 'Am J Psychiatry. 2020;177(8):706-715.',
+     '10.1176/appi.ajp.2020.19091000', '32312111'),
+    ('P731', 'Psychotropic medication non-adherence and its associated factors among patients with major psychiatric disorders: '
+     'a systematic review and meta-analysis.', 'A Semahegn, K Torpey, A Manu, N Assefa, G Tesfaye', 'Syst Rev. 2020;9(1):17.',
+     '10.1186/s13643-020-1274-3', '31948489'),
 ]

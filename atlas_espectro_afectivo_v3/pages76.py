@@ -2227,3 +2227,133 @@ def add_fich2(items, n):
 
 
 ADD_OLD[T_FICH2] = add_fich2
+
+
+# ------------------------------------------------------------------ p. 257 · litemia (lote 48)
+T_LITEM = 'Litemia y prevención: depresión frente a manía (2022)'
+
+
+def add_litem(items, n):
+    t0, t1 = 594.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P561 (2022)', 'F · P557 (2013) |', 'F · P557 (2013), P728 (2019) |')
+    panel(items, 50, t0, 1141, t1, 'La recomendación de consenso: grupo de trabajo ISBD/IGSLI sobre el litio (Nolen y colaboradores, 2019; P728)',
+          accent=TEAL)
+    xl = 68
+    y = _tab(items, xl, t0 + 52, (230, 230), ('Situación (adultos)', 'Litemia de mantenimiento (mmol/L)'), (
+        ('Estándar', '0,60–0,80'),
+        ('Buena respuesta y mala tolerancia', 'bajar a 0,40–0,60'),
+        ('Respuesta insuficiente y buena tolerancia', 'subir a 0,80–1,00'),
+        ('Mayores, 65–79 años (sin consenso)*', 'habitualmente 0,40–0,60; máximo 0,70–0,80'),
+        ('Mayores de 80 años (sin consenso)*', 'máximo 0,70'),
+    ), size=8.4, lead=10.8, pad=4, hsize=8.6, where='add_litem', ymax=t1 - 4)
+    _cols(items, t0, t1, 600, 522, (
+        ('Base del consenso', 'Con criterios estrictos no se pudo seleccionar ningún estudio; al relajarlos entraron siete, y '
+         'cuatro sugerían mejor eficacia por encima de un umbral de 0,45–0,60 y hasta 0,80–1,00 mmol/L. El acuerdo se fijó '
+         'con al menos el 80 % del grupo en una encuesta Delphi. *Recomendación de la mayoría, sin consenso.'),
+        ('Concordancia con Hsu (2022)', 'El tramo alto que el consenso reserva para la respuesta insuficiente coincide con la '
+         'litemia que el metaanálisis de arriba asocia con la prevención de la depresión (1,13 mmol/L para el mismo efecto).'),
+    ), 'add_litem')
+
+
+ADD_NEW[T_LITEM] = add_litem
+
+
+# ------------------------------------------------------------------ p. 326 · litio y suicidio (lote 48)
+T_LITMORT = 'Litio: mortalidad, suicidio, prevención y riñón'
+
+
+def add_litmort(items, n):
+    t0, t1 = 612.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P490 (2023)', '| E · revisiones', '| E · P729 (2005) | E · revisiones')
+    panel(items, 50, t0, 1141, t1, 'Dinamarca, 1995–1999: todos los pacientes tratados con litio (Kessing y colaboradores, 2005; P729)',
+          accent=RED)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Suicidio con tratamiento continuado frente a una sola compra (razón de tasas, IC 95 %)',
+                      'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 1.2, (
+        ('Dinamarca · dos o más compras (P729)', 0.44, '0,44 [0,28–0,70]'),
+        ('Taiwán · litio, suicidio (P490)', 0.39, '0,39'),
+    ), RED)
+    y = para(items, xl + 10, y + 6, '13.186 pacientes con al menos una compra de litio y 1,2 millones de personas de la población '
+             'general; suicidios según el certificado de defunción.', 450, size=8.4, lead=10.8, color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_litmort: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia entre registros', 'Dos registros nacionales distantes en el tiempo dan una reducción de magnitud '
+         'parecida. La tasa de suicidio bajó a medida que aumentaba el número de recetas, sin interacción con el sexo ni con '
+         'la edad. Quienes compraban litio tenían más suicidio que la población general.'),
+        ('Mismo límite', 'Compararse con quienes compraron una sola vez no elimina la confusión por adherencia y gravedad. El '
+         'único ensayo aleatorizado diseñado para ello (P101, 2022) se detuvo por futilidad; está en la p. 324.'),
+    ), 'add_litmort')
+
+
+ADD_NEW[T_LITMORT] = add_litmort
+
+
+# ------------------------------------------------------------------ p. 327 · Delphi del litio (lote 48)
+T_LITDEL = 'Litio: siete afirmaciones contra los mitos y un Delphi, 2023–2025'
+
+
+def add_litdel(items, n):
+    t0, t1 = 598.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E (experto) · P302', '| ambos con beca', '| E · P730 (2020) | ambos con beca')
+    panel(items, 50, t0, 1141, t1, 'Lo que se prescribe: visitas psiquiátricas por trastorno bipolar en EE. UU., 1997–2016 (Rhee y colaboradores, 2020; P730)',
+          accent=PURPLE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Porcentaje de visitas con cada grupo de fármacos', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 70.0, (
+        ('Estabilizadores · 1997–2000', 62.3, '62,3 %'),
+        ('Estabilizadores · 2013–2016', 26.4, '26,4 %'),
+        ('Antipsicóticos · 1997–2000', 12.4, '12,4 %'),
+        ('Antipsicóticos · 2013–2016', 51.4, '51,4 %'),
+        ('Antidepresivo sin estabilizador · 2013–2016', 40.9, '40,9 % (17,9 % en 1997–2000)'),
+    ), PURPLE)
+    if y > t1 - 4:
+        L.WARN.append('add_litdel: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('El contexto del consenso', 'Los documentos italianos defienden el litio en un momento en que, al menos en EE. UU., los '
+         'antipsicóticos de segunda generación han desplazado en gran parte a los estabilizadores (OR ajustada 0,18 para '
+         'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen.'),
+        ('Antidepresivos', 'Su prescripción persistió (57,5 % de las visitas en 2013–2016) pese a la falta de pruebas de '
+         'eficacia en el trastorno bipolar, según los autores (pp. 145 y 220).'),
+    ), 'add_litdel')
+
+
+ADD_NEW[T_LITDEL] = add_litdel
+
+
+# ------------------------------------------------------------------ p. 331 · adherencia (lote 48)
+T_ADHER = 'Adherencia, ciclación rápida histórica e instrumentos'
+
+
+def add_adher(items, n):
+    t0, t1 = 579.0, 781.0
+    _free(items, t0, n)
+    _retag(items, 'E · P141, P149, P151, P153', 'P153 |', 'P153, P731 (2020) |')
+    panel(items, 50, t0, 1141, t1, 'Cuánta no adherencia: metaanálisis de 35 estudios observacionales (Semahegn y colaboradores, 2020; P731)',
+          accent=OCHRE)
+    xl = 68
+    items.append(text(xl, t0 + 50, 'Prevalencia agrupada de no adherencia a psicofármacos', 'Roboto-Medium', 8.8, NAVY))
+    y = _bars(items, xl, t0 + 58, 300, 470, 70.0, (
+        ('Esquizofrenia (9 estudios)', 56, '56 %'),
+        ('Depresión mayor (16 estudios)', 50, '50 %'),
+        ('Trastorno bipolar (10 estudios)', 44, '44 %'),
+        ('Global', 49, '49 %'),
+    ), OCHRE)
+    y = para(items, xl + 10, y + 6, 'Adultos; estudios publicados hasta el 31 de diciembre de 2017.', 450, size=8.4, lead=10.8,
+             color=GRAY)
+    if y > t1 - 4:
+        L.WARN.append('add_adher: barras hasta %.0f' % y)
+    _cols(items, t0, t1, 600, 522, (
+        ('Concordancia con P141', 'La cifra agregada para el trastorno bipolar (44 %) coincide con la «cerca de la mitad» de '
+         'la base de datos estadounidense que cita la revisión de arriba.'),
+        ('Factores asociados', 'Conducta individual, falta de apoyo social, factores clínicos, del tratamiento y de la '
+         'enfermedad, y del sistema sanitario. Los autores piden intervenciones a varios niveles. El resumen no da intervalos '
+         'para las prevalencias por diagnóstico.'),
+    ), 'add_adher')
+
+
+ADD_OLD[T_ADHER] = add_adher

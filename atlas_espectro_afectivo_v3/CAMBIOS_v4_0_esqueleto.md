@@ -763,3 +763,12 @@ Huecos medios de las pp. 228, 229, 243 y 250, con cuatro referencias nuevas (P72
 - p. 229 · «Profilaxis: ensayos frente a placebo»: cohorte británica de Hayes y colaboradores (2016; P725). El litio fue la monoterapia más duradera (75 % de fracasos a los 2,05 años, frente a 0,76–1,13 con los demás). Concordancia con la tabla de 2007.
 - p. 243 · «Antipsicóticos en depresión bipolar»: red bayesiana de la lurasidona (Ostacher y colaboradores, 2018; P726). Se indican las afiliaciones de los autores según PubMed.
 - p. 250 · «Fichas sintéticas · 2»: revisión Cochrane del aripiprazol en la manía (Brown y colaboradores, 2013; P727). Diferencia modesta a 3 semanas, que no se mantiene a 6; más anticolinérgicos y más acatisia.
+
+## Lote 48 (723 pp.)
+
+Últimos huecos medios, en las pp. 257, 326, 327 y 331, con cuatro referencias nuevas (P728–P731, verificadas en PubMed el 2-dic-2026). Con este lote se completan los huecos medios.
+
+- p. 257 · «Litemia y prevención: depresión frente a manía (2022)»: tabla de litemias de mantenimiento del grupo de trabajo ISBD/IGSLI (Nolen y colaboradores, 2019; P728). Estándar de 0,60–0,80 mmol/L, con ajustes por respuesta, tolerancia y edad. Los tramos para mayores de 80 años no alcanzaron consenso. Concordancia con el metaanálisis de Hsu (P561).
+- p. 326 · «Litio: mortalidad, suicidio, prevención y riñón»: registro danés de 1995–1999 (Kessing y colaboradores, 2005; P729). Razón de tasas de suicidio de 0,44 con dos o más compras frente a una sola. Se compara con la cohorte taiwanesa (0,39) y se remite al ECA de 2022 (P101, p. 324).
+- p. 327 · «Litio: siete afirmaciones contra los mitos y un Delphi»: tendencias de prescripción en visitas por trastorno bipolar en EE. UU., 1997–2016 (Rhee y colaboradores, 2020; P730). Estabilizadores del 62,3 al 26,4 %, antipsicóticos del 12,4 al 51,4 %.
+- p. 331 · «Adherencia, ciclación rápida histórica e instrumentos»: metaanálisis de 35 estudios observacionales sobre la no adherencia (Semahegn y colaboradores, 2020; P731). Trastorno bipolar 44 %, depresión mayor 50 %, esquizofrenia 56 %.
