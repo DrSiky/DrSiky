@@ -144,7 +144,7 @@ class Doc(BaseDocTemplate):
         c.drawString(ML, 72, 'Fernando José Segovia Vera')
         c.setFillColor(GRAY)
         c.setFont('Roboto-Regular', 7.8)
-        c.drawString(ML, 58, 'Breviario v1.1, edición %s · %s · remite a las páginas de la edición v4.1 del atlas' % ('de texto' if TEXTO else 'ilustrada', DATE))
+        c.drawString(ML, 58, ('Breviario v1.1, edición de texto · %s · precede al atlas v4.1 en este volumen' % DATE) if FUSION else 'Breviario v1.1, edición %s · %s · remite a las páginas de la edición v4.1 del atlas' % ('de texto' if TEXTO else 'ilustrada', DATE))
         c.restoreState()
 
     def chrome(self, c, doc):
@@ -240,6 +240,10 @@ FIGTEXT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'breviario_fi
 TEXTO = '--texto' in sys.argv
 if TEXTO:
     sys.argv.remove('--texto')
+FUSION = '--fusion' in sys.argv
+if FUSION:
+    sys.argv.remove('--fusion')
+    TEXTO = True
 
 
 def figures(atlas_pdf, workdir):
@@ -294,10 +298,15 @@ def build(data, atlas_pdf, out):
          'transcritos en prosa o en tabla, con sus fuentes, y la página del atlas donde está la lámina completa.') if TEXTO else
         ('Cada capítulo incluye además sus láminas más representativas, recortadas del atlas, con la página donde está la lámina '
          'completa.'),
-        'Cada afirmación conserva su fuente y su fecha, y las de la síntesis llevan delante su nivel de evidencia. «p. 248» remite a '
+        ('Cada afirmación conserva su fuente y su fecha, y las de la síntesis llevan delante su nivel de evidencia. «p. 248» remite a '
         'la página del atlas donde se desarrolla el dato, con sus tablas, sus límites y la discusión de las fuentes. Las claves '
         '(P###, N##, L##) se resuelven al final, en «Fuentes citadas»; la ficha completa, con DOI y enlace a PubMed, está en la '
-        'bibliografía del atlas (pp. %d–%d).' % (d['bib'][0], d['bib'][1]),
+        'bibliografía del atlas (pp. %d–%d).' % (d['bib'][0], d['bib'][1])) if not FUSION else
+        'Cada afirmación conserva su fuente y su fecha, y las de la síntesis llevan delante su nivel de evidencia. El atlas sigue a '
+        'este breviario en el mismo volumen: «p. 248» remite a su página 248, donde se desarrolla el dato con sus tablas, sus límites '
+        'y la discusión de las fuentes. Las claves P###, N## y L## se resuelven en la bibliografía del atlas (pp. %d–%d), con DOI y '
+        'enlace a PubMed; D## remite al anexo de fichas técnicas (pp. %d–%d), y N1–N6, a la página de método (p. %d). En la versión '
+        'digital, cada clave y cada número de página es un enlace.' % (d['bib'][0], d['bib'][1], d['annex'][0], d['annex'][1], d['method']),
         'Las frases marcadas (I) son interpretación del atlas, no de la fuente. Las formas geométricas del atlas son conceptuales: '
         'no son frecuencias poblacionales, pronósticos ni dosis, y no están calibradas para el caso individual. Este breviario no '
         'sustituye a las fichas técnicas ni al juicio clínico.',
@@ -408,11 +417,15 @@ def build(data, atlas_pdf, out):
         st_.append(Paragraph('Lámina a lámina', S['h2']))
         for e in ch['entries']:
             lv = (' <font name="Roboto-Medium" color="%s">{%s}</font>' % (hexc(GRAY), ' '.join('E' + x for x in e['levels']))) if e['levels'] else ''
-            ks = (' <font color="%s">[%s]</font>' % (hexc(GRAY), ', '.join(e['keys']))) if e['keys'] else ''
+            ks = (' <font color="%s"%s>[%s]</font>' % (hexc(GRAY), ' size="6.6"' if FUSION else '', ', '.join(e['keys']))) if e['keys'] else ''
             lead = (' ' + esc(e['lead'])) if e['lead'] else ''
             st_.append(P('<font name="Roboto-Bold" color="%s">%d</font>&nbsp;&nbsp;<font name="Roboto-Medium">%s.</font>%s%s%s'
                          % (hexc(TEAL), e['p'], esc(e['title']).rstrip('.'), lead, ks, lv), 'ent'))
     # --------------------------------------------------------------- fuentes
+    if FUSION:
+        doc = Doc(out)
+        doc.multiBuild(st_)
+        return [], len(used)
     st_.append(PageBreak())
     st_.append(Paragraph('Fuentes citadas', S['h1']))
     st_.append(Paragraph('Las claves que aparecen en este breviario. La ficha completa, con DOI y enlace a PubMed, está en la bibliografía '

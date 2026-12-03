@@ -1065,3 +1065,8 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - De 16 a 42 figuras (de una a cuatro por capítulo), repartidas a lo largo del capítulo: tras la pregunta clínica, tras las tres ideas clave y tras la síntesis.
 - Edición de texto (`--texto`): cada figura se sustituye por un recuadro «Lo que muestra la lámina», con sus hallazgos en prosa o en tabla, con fuentes y fechas (`breviario_figtexto.json`).
 - Salidas: `BREVIARIO_ESPECTRO_AFECTIVO_v1_1.pdf` (ilustrada, 122 pp.) y `BREVIARIO_ESPECTRO_AFECTIVO_v1_1_texto.pdf` (124 pp.). El atlas no cambia.
+
+## Volumen fusionado: breviario de texto + atlas (3-dic-2026)
+
+- `breviario.py --fusion`: edición de texto sin la sección «Fuentes citadas» (41 pp. menos; 81 pp.), claves de «Lámina a lámina» en cuerpo menor y nota en «Cómo se usa» que remite a la bibliografía, al anexo y a la página de método del atlas.
+- `fusion.py`: une breviario y atlas en `BREVIARIO_Y_ATLAS_ESPECTRO_AFECTIVO_v4_1.pdf` (916 pp.). Enlaza en el breviario 1.734 claves con su ficha (bibliografía o anexo) y 459 números de página con la lámina del atlas; conserva los enlaces internos del atlas. Marcadores en dos ramas; numeración B1–B81 y, a continuación, la del atlas (1–834 y contraportada).
