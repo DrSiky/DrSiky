@@ -112,7 +112,8 @@ def chap4cover(n, part):
     it.append(text(X0 + 64, y + 26, 'Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 12, INK))
     y += 26 + 24
     para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
-         'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial.', X1 - X0 - 36, size=10, lead=14)
+         'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial. No confundir la pastilla E con los niveles de '
+             'evidencia E1–E7, que llevan siempre número (glosario, p. 4).', X1 - X0 - 36, size=10, lead=14)
     return it
 
 
@@ -128,6 +129,7 @@ EST4 = [
         'una presentación mixta DSM-5 en tercera línea, por opinión de expertos (P142).'),
     (2, 'Las revisiones de 2012 a 2020 coinciden en no usar antidepresivos en monoterapia ante rasgos mixtos y en preferir '
         'antipsicóticos o valproato (P227, P230, P231).'),
+    (4, 'En 160 episodios depresivos mayores, la definición de Benazzi halló estado mixto en el 48,8 % y el especificador DSM-5 en el 1,9 % (P859, 2025). La diferencia la explican los síntomas solapados que el DSM-5 excluye.'),
 ]
 PROP4 = [
     (6, 'Depresión mixta de Koukopoulos: depresión con agitación psíquica o motora, pensamiento acelerado y tensión interna. '
@@ -155,13 +157,33 @@ OPEN4 = [
 ]
 
 
-def _items(it, x0, x1, t, rows, where):
+FIT = {}   # lote 73: altura final de cada columna de síntesis (diagnóstico)
+_SIZES = ((10.6, 14.4), (10.2, 13.8), (9.8, 13.2), (9.6, 12.9), (9.4, 12.6), (9.2, 12.3), (9.0, 12.1))
+
+
+def _items(it, x0, x1, t, rows, where, size=None, lead=None):
+    """Lote 73: si no se da tamaño, prueba de mayor a menor hasta que la columna cabe en 696."""
+    if size is None:
+        for size, lead in _SIZES:
+            tmp = []
+            y = _items_draw(tmp, x0, x1, t, rows, size, lead)
+            if y <= 696:
+                break
+        it.extend(tmp)
+    else:
+        y = _items_draw(it, x0, x1, t, rows, size, lead)
+    FIT[where] = (y, size)
+    _bottom(where, y)
+    return y
+
+
+def _items_draw(it, x0, x1, t, rows, size, lead):
     y = t
+    gap = 31 if size >= 10.2 else 29
     for lvl, body in rows:
         lab, col = LEVELS[lvl]
         chip(it, x0, y + 12, lab, col, size=9.2)
-        y = para(it, x0, y + 31, body, x1 - x0, size=10.6, lead=14.4) + 6
-    _bottom(where, y)
+        y = para(it, x0, y + gap, body, x1 - x0, size=size, lead=lead) + 6
     return y
 
 
@@ -269,18 +291,48 @@ def _map2_draw(it, X0, X1, cols, synth_old, num, gap, ggap, tail=54):
         it.append(text(cx0 + 30, y + 24 + k * 14, ln, 'Roboto-Regular', 11, INK))
     y = max(max(e[2] for e in ends) + tail, y + 24 + 14 * (len(_sl) - 1) + tail - 24)
     y = para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
-             'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial.', X1 - X0 - 36, size=10, lead=14)
+             'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial. No confundir la pastilla E con los niveles de '
+             'evidencia E1–E7, que llevan siempre número (glosario, p. 4).', X1 - X0 - 36, size=10, lead=14)
     return y
+
+
+def _synth_geom(cols, lim=696):
+    """Lote 73: anchos de columna según el texto de cada una (mínimo 300 pt) y un solo tamaño de letra para las tres."""
+    W = 1143 - 48 - 28
+    best = None
+    for share in (None, 'prop'):
+        if share is None:
+            widths = [356, 356, 355]
+        else:
+            ln = [max(1, sum(len(b) + 60 for _, b in rows)) for _, _, rows in cols]
+            widths = [max(300, W * l / sum(ln)) for l in ln]
+            k = (W - sum(w for w in widths if w == 300)) / sum(w for w in widths if w != 300) if any(w != 300 for w in widths) else 1
+            widths = [w if w == 300 else w * k for w in widths]
+        xs, x = [], 48
+        for w in widths:
+            xs.append((x, x + w)); x += w + 14
+        for size, lead in _SIZES:
+            ok = all(_items_draw([], x0 + 18, x1 - 16, 184, rows, size, lead) <= lim for (x0, x1), (_, _, rows) in zip(xs, cols))
+            if ok:
+                break
+        if best is None or size > best[1]:
+            best = (xs, size, lead)
+        if size >= 10.2:
+            break
+    return best
 
 
 def _synth(it, cols, note_lines, where):
     bottoms = []
-    for (x0, x1), (ttl, col, rows) in zip([(48, 404), (418, 774), (788, 1143)], cols):
-        panel(it, x0, 140, x1, 690, ttl, col)
-        bottoms.append(_items(it, x0 + 18, x1 - 16, 184, rows, where + ' · ' + ttl))
-    if max(bottoms) > 696:
+    need = note([], 48, 700, 1143, 'Qué prevalece', note_lines) - 700      # lote 73: la nota crece si hace falta
+    sh = max(0, need - 86)
+    xs, size, lead = _synth_geom(cols, 696 - sh)
+    for (x0, x1), (ttl, col, rows) in zip(xs, cols):
+        panel(it, x0, 140, x1, 690 - sh, ttl, col)
+        bottoms.append(_items(it, x0 + 18, x1 - 16, 184, rows, where + ' · ' + ttl, size=size, lead=lead))
+    if max(bottoms) > 696 - sh:
         L.WARN.append('%s: columnas hasta %.0f' % (where, max(bottoms)))
-    note(it, 48, 700, 1143, 'Qué prevalece', note_lines, t1=786, where=where)
+    note(it, 48, 700 - sh, 1143, 'Qué prevalece', note_lines, t1=786, where=where)
 
 
 # ================================================================== capítulo 6 · curso, polaridad y residuo
@@ -355,6 +407,7 @@ EST6 = [
         'la manía equivalente (P58, 2005).'),
     (4, 'La ciclación rápida promedia el 18,1 % en el estudio (8.230 pacientes) y el 31,5 % en la vida (934); siete de cada diez '
         'son mujeres (L14, 2015).'),
+    (3, 'Ciclación rápida: mantener el antidepresivo dio 3,14 frente a 1,17 episodios al año (STEP-BD, P858, 2015; 68 pacientes).'),
 ]
 PROP6 = [
     (6, 'Continuo de cinco fenotipos, de la depresión unipolar a la manía unipolar, según la proporción de episodios de cada polo. '
@@ -379,6 +432,7 @@ OPEN6 = [
         '1 punto, que no equivale a síntoma clínicamente relevante (P295, 2021).'),
     (4, 'Tiempo sintomático por subtipo. En el NIMH, el bipolar II pasó más semanas con síntomas, casi todas depresivas (P01, '
         '2003); en una cohorte canadiense, el bipolar I pasó más tiempo con síntomas (P699, 2004).'),
+    (2, 'Tratamiento de la ciclación rápida. El metaanálisis de 2022 no halla una estrategia óptima: la mayoría de las señales procede de un ensayo por fármaco y la lamotrigina, con más de cinco estudios, no supera al placebo en ningún polo (P857). El litio rinde igual en cicladores rápidos y no rápidos según la revisión de 2022 (P854).'),
 ]
 
 
@@ -389,7 +443,8 @@ def chap6synth(n, part):
     _synth(it, [('Establecido', GREEN, EST6), ('Propuesta', PURPLE, PROP6), ('Abierto', OCHRE, OPEN6)],
            ['Recaída y residuo: los metaanálisis (E2: P180, P57) prevalecen sobre las series y concuerdan con la cohorte de quince años '
             '(E4: P58). Polaridad predominante: las tres cohortes que discrepan son del mismo nivel (E4) y ninguna prevalece; el atlas '
-            'da cada cifra con su regla y no usa la polaridad para estimar el riesgo suicida individual.'], 'síntesis cap. 6')
+            'da cada cifra con su regla y no usa la polaridad para estimar el riesgo suicida individual. Ciclación rápida: el ensayo STEP-BD '
+            '(E3: P858) prevalece sobre las series al desaconsejar el antidepresivo de mantenimiento.'], 'síntesis cap. 6')
     return it
 
 
@@ -478,6 +533,7 @@ EST5 = [
         'P127; 2015–2016).'),
     (4, 'En los estudios comparativos de 1959 a 2006, la depresión bipolar I mostró más psicosis, enlentecimiento y estados mixtos, '
         'y la unipolar más ansiedad, agitación y quejas somáticas; son diferencias de grupo (L13, 2007, tabla 1–3).'),
+    (4, 'Rapid Mood Screener: seis ítems; con cuatro o más, sensibilidad 0,88 y especificidad 0,80 para el TB I frente a la depresión mayor, en una sola muestra con un TB I cercano al 50 % y solo para el TB I (P850, 2021).'),
 ]
 PROP5 = [
     (6, 'Describir a cada paciente adulto en dieciséis dominios para personalizar el manejo. Es una revisión narrativa sin grados '
@@ -497,6 +553,7 @@ OPEN5 = [
     (4, 'Especificidad de los cribados. El HCL-32 es sensible pero poco específico y no distingue el bipolar I del II (P20, 2005).'),
     (4, 'Si la demora ha disminuido. Las cifras de 2002 y de 2022 miden intervalos distintos y no permiten afirmarlo (P223, 2002; '
         'P222, 2022).'),
+    (4, 'Marcadores de conducta. La «regla de tres» y el «signo rojo» de Akiskal discriminan en grupo (OR > 4 en varios ítems), pero cada conducta aparece solo en el 5–30 % de los pacientes; alertan, no diagnostican (P851, 2015; 71.247 personas, autoinforme).'),
 ]
 
 
@@ -562,6 +619,7 @@ PROP7 = [
         'con posibilidad de retroceso (P182, 2026).'),
     (4, 'En 123 personas en estadios 0 a 4, la densidad de conexiones cerebrales bajó del estadio 0 al 3 y subió en el 4 (P164). '
         'Es un hallazgo de grupo, sin prueba individual.'),
+    (6, 'Tratamiento por estadio: prevención en el riesgo, intervención temprana en el pródromo y el primer episodio, combinación en la recurrencia y enfoque paliativo en el estadio tardío; depende de una neuroprogresión que no se ha demostrado (P865, 2017).'),
 ]
 OPEN7 = [
     (6, 'Validez del estadiaje MNF. Es una notación, no una escala validada: carece de puntos de corte para F y no pondera la '
@@ -572,6 +630,7 @@ OPEN7 = [
         '(P122, 2020).'),
     (6, 'Base del estadiaje. Cinco modelos (2007–2014) coinciden en el riesgo y en la fase tardía, pero se apoyan sobre todo en datos transversales y '
         'muestras pequeñas (L14, 2015).'),
+    (4, 'Criterios BAR. Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % del resto, en una auditoría retrospectiva (P866, 2010); a 30 años, el TB inequívoco apareció en el 2,5 % y lo predijo la persistencia de ansiedad y depresión (P867, 2025). Falta validación prospectiva.'),
 ]
 
 
@@ -671,6 +730,7 @@ OPEN8 = [
         'viraje que los antipsicóticos (P84, 2023).'),
     (6, 'Promedios de comorbilidad. Las tasas agrupadas de L14 (2015) no son un metaanálisis, y el pánico (15,4 %) supera a «cualquier '
         'ansiedad» (13,9 %). Su síndrome metabólico (29,5 %) queda bajo el 37,3 % del metaanálisis bipolar (P671, 2013).'),
+    (3, 'El único dato aleatorizado (STEP-BD, P858, 2015) confirma, en la ciclación rápida, lo que sugerían esas series (cap. 6).'),
 ]
 
 
@@ -737,6 +797,7 @@ EST9 = [
     (2, 'Un tercio de las personas con trastorno mental grave (32,6 %) cumple criterios de síndrome metabólico, sin diferencias '
         'entre esquizofrenia y trastorno bipolar (P97, 2015; 198 estudios).'),
     (4, 'En siete muestras clínicas de manía pediátrica (1997–2003), el TDAH comórbido fue del 21 al 93 % y el trastorno negativista desafiante, del 38 al 100 % (L13, 2007).'),
+    (2, 'En 57 estudios con 678.353 personas con TB, la mortalidad total fue el doble de la general (RR 2,02), la suicida 11,69 veces y la natural 1,90 veces; la de cáncer no difirió (RR 0,99) (P860, 2023).'),
 ]
 PROP9 = [
     (4, 'Sopesar el riesgo de malformaciones del litio frente a su eficacia para prevenir la recaída, que es alta en el posparto '
@@ -770,7 +831,7 @@ def chap9synth(n, part):
                       EST9, PROP9, OPEN9,
                       ['Los ensayos específicos de cada población (E3: P92, P94) prevalecen sobre la extrapolación desde adultos. En el embarazo, '
                        'las cohortes grandes con ajuste por la enfermedad (E4: P95, P96) prevalecen sobre los datos brutos; las decisiones '
-                       'perinatales siguen siendo individuales (P40).'])
+                       'perinatales siguen siendo individuales (P40). Mortalidad: el metaanálisis de 2023 (E2: P860) es la cifra vigente.'])
 
 
 # ================================================================== capítulo 10 · biología y marcadores
@@ -816,6 +877,7 @@ EST10 = [
     (4, 'En los estudios de gemelos con trastorno bipolar, la concordancia media fue del 79 % en monocigóticos y del 17 % en '
         'dicigóticos, con una heredabilidad de 0,74 (L13, 2007, tabla 13–3).'),
     (2, 'En el metaanálisis de Elkis (1995), los trastornos del ánimo tuvieron más dilatación ventricular (efecto 0,437) y más prominencia de surcos (0,421) que los controles, menos que en la esquizofrenia (L13, 2007).'),
+    (4, 'TB y esquizofrenia comparten 114 loci y se separan en pocos (DARS2, CSE1L); la carga poligénica de la esquizofrenia fue mayor en el TB con psicosis que sin ella, también dentro del TB I (P852, 2018; 53.555 casos).'),
 ]
 PROP10 = [
     (4, 'Un locus del cromosoma 21 asociado a la respuesta al litio en 2.563 pacientes; en la validación prospectiva con 73 pacientes, '
@@ -906,6 +968,7 @@ EST11 = [
     (1, 'La RANZCP sitúa el litio en primera posición y deja la olanzapina fuera de las elecciones por su riesgo metabólico, pese '
         'a su eficacia (P136, 2020).'),
     (3, 'En los ensayos controlados reunidos hasta 2006, la psicoeducación de grupo (Colom 2003), la TCC individual (Lam 2003) y la terapia focalizada en la familia (Miklowitz 2003) redujeron las recaídas; el ensayo más grande de TCC (Scott 2006, 253 pacientes) fue negativo (L13, 2007).'),
+    (2, 'Cronoterapia (ISBD): la luz brillante y la IPSRT reúnen más ensayos; la privación de sueño responde rápido; la terapia de oscuridad y la TCC del insomnio dependen de un ensayo cada una; todas se usan como complemento (P853, 2019).'),
 ]
 PROP11 = [
     (6, 'Estabilizador es lo que previene episodios (definición simple, la que prefiere): litio, valproato, carbamazepina y '
@@ -1094,6 +1157,7 @@ PROP13 = [
         'ciego y sobrestimar su efecto (L03, 2019). El resumen indexado da 3,1 puntos de diferencia para la olanzapina (P255, 2003).'),
     (6, 'En la depresión bipolar aguda, por el riesgo metabólico de quetiapina y olanzapina-fluoxetina, Ghaemi recomienda '
         'lurasidona, aripiprazol o ziprasidona (L03, 2019, cap. 19); los ensayos de aripiprazol y ziprasidona no separaron del placebo (D09; D12).'),
+    (6, 'Modelo de Kato: el litio actuaría sobre el calcio intracelular, los antiepilépticos sobre la excitabilidad y los antipsicóticos antidepresivos sobre 5-HT2 y 5-HT7 en circuitos emocionales. Es una hipótesis integradora sin prueba clínica directa (P856, 2022).'),
 ]
 OPEN13 = [
     (3, 'Pramipexol. En PAX-BD (39 pacientes resistentes), d −0,72 sin significación a las 12 semanas (p = 0,087), ventaja a las 36 '
@@ -1184,6 +1248,8 @@ EST14 = [
         'depresión bipolar.'),
     (3, 'Combinaciones: un antipsicótico añadido al litio o al valproato acelera la respuesta en la manía; un antidepresivo '
         'añadido no aporta (P639–P649; P256).'),
+    (2, 'Litio (revisión de 2022): eficaz en la manía aguda y en prevenir la manía; en la depresión aguda, solo combinado (P854).'),
+    (4, 'Empezar el litio pronto se asoció a menos no respuesta (HR 0,87 tras el primer contacto; 0,75 tras una manía única; P863, 2014).'),
 ]
 PROP14 = [
     (6, 'Asenapina antidepresiva: los manuales la emparentan con la mirtazapina y lo deducen de su receptorama (L07, 2008; L11, '
@@ -1205,6 +1271,8 @@ OPEN14 = [
         'mantenimiento con cariprazina no separó del placebo (P583, 2024).'),
     (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
         'P607–P623).'),
+    (2, 'Prevención depresiva del litio. La revisión de 2022 la considera no aclarada en monoterapia (P854, E2), y la opinión de expertos la da por supuesta (P855, 2022, E6). Prevalece la revisión.'),
+    (4, 'Riñón. Con litio a largo plazo, el 15,3 % desarrolló enfermedad renal crónica de grado 3 o más; sin enfermedad renal, el filtrado se recuperó al suspenderlo, y con ella no (P864, 2025). La comorbilidad pesa tanto como el litio.'),
 ]
 
 
@@ -1222,7 +1290,8 @@ def chap14synth(n, part):
                       EST14, PROP14, OPEN14,
                       ['Prevalecen los ensayos (E2–E3) sobre las series y el discurso de los manuales. De las monografías, solo la quetiapina '
                        'tiene ensayos positivos en las tres fases. El efecto antidepresivo de la asenapina es opinión (L03, L07, L11); la señal '
-                       'antisuicida del litio se trata en el capítulo 16 (P100, P102). ISRS, bupropión y clonidina: véanse sus láminas.'])
+                       'antisuicida del litio se trata en el capítulo 16 (P100, P102, P862). En la prevención depresiva del litio prevalece '
+                       'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).'])
 
 
 for _f in (chap12cover, chap12synth, chap13cover, chap13synth, chap14cover, chap14synth):
@@ -1338,12 +1407,13 @@ EST16 = [
         'abuso de sustancias (2,17), el sexo masculino (1,76), la ansiedad (1,59) y el antecedente familiar (1,41) (P29, 2013).'),
     (2, 'Las escalas de riesgo tienen un valor predictivo positivo agrupado del 5,5 % para el suicidio y del 26,3 % para la '
         'autolesión (P32, 2017).'),
-    (2, 'En 31 estudios, la mortalidad por suicidio en el TB fue 14,4 veces la de la población general (P666, 2015).'),
+    (2, 'Suicidio en el TB: 11,69 veces la tasa general en 25 estudios (P860, 2023); 14,4 en 2015 (P666), con otra medida.'),
     (4, 'En el registro danés, el riesgo absoluto de suicidio con TB fue del 4,8 % en mujeres y del 7,8 % en varones (P667, 2011).'),
     (2, 'En los ECA, el litio redujo frente a placebo la muerte por cualquier causa, OR 0,38 (0,15–0,95) (P100, 2013).'),
     (3, 'En BALANCE, el litio frente al valproato dio un HR de intervención por episodio de 0,71 (0,51–1,00) (D02).'),
     (4, 'El plan de seguridad con seguimiento telefónico tras urgencias se asoció a menos conducta suicida a 6 meses (3,03 % frente '
         'a 5,29 %), en una cohorte comparada (P103, 2018).'),
+    (2, 'La metarrevisión de 1980–2017 halla la evidencia «abrumadoramente» favorable al litio como antisuicida (P862, 2017).'),
 ]
 PROP16 = [
     (6, 'El litio debería ser la primera elección en el TB. En el Delphi, el acuerdo fue del 81–92 % en la prevención y del 84 % '
@@ -1362,6 +1432,7 @@ OPEN16 = [
         'transversal, sin inferencia causal (P111, 2026).'),
     (5, 'Cifras antiguas. El 18,9 % de suicidio y los 3,2 frente a 0,37 eventos por 100 pacientes-año proceden de series no '
         'aleatorizadas y no estiman el mismo parámetro que los ECA (P260, 2000) [δ].'),
+    (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023).'),
 ]
 
 
@@ -1378,10 +1449,9 @@ def chap16synth(n, part):
     return _synthpage(n, part, '16', 'resistencia y suicidio',
                       'Lo establecido son los factores asociados y la señal del litio; lo propuesto, el litio como primera elección; lo abierto, la crisis y la clozapina.',
                       EST16, PROP16, OPEN16,
-                      ['En la definición de resistencia prevalece el consenso de 2019 (P98). En el litio y el suicidio prevalecen los '
-                       'metaanálisis de ECA y el registro intraindividual (P100, P102) sobre las series antiguas (P260 [δ]); Li+plus '
-                       '(P101) limita su uso como intervención aislada de crisis, no su efecto preventivo. Ninguna escala predice el '
-                       'caso individual (P32).'])
+                      ['Resistencia: prevalece el consenso de 2019 (P98, E6). Litio y suicidio: prevalecen los metaanálisis de ECA, la '
+                       'metarrevisión y el registro (P100, P862, E2; P102, E4) sobre las series (P260 [δ]); Li+plus (P101, E3) lo descarta '
+                       'como intervención de crisis, no como prevención. Magnitud: P860 (E2, 2023) sobre P666. Ninguna escala predice el caso (P32).'])
 
 
 # ───────────────────────── Apéndice · Lecturas, glosario y método ─────────────────────────
@@ -1598,6 +1668,7 @@ PROP2 = [
         'lo que previene episodios. La de dos de las tres fases, una de ellas la profilaxis, es la conservadora que propuso en 2001 (L01, 2008; P486).'),
     (6, 'Temperamento y forma clínica: el hipertímico con la manía clásica; el ciclotímico con el TB II, la ansiedad y la suicidalidad; el '
         'depresivo con el TB III. Es un resumen narrativo, sin magnitudes (L14, 2015).'),
+    (6, 'CRDC-BP: criterios solo de investigación, con hipomanía de dos días, tres tipos de depresión mixta y temperamentos afectivos; los autores dan por preliminares los cortes de duración (P849, 2022).'),
 ]
 OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
@@ -1606,6 +1677,7 @@ OPEN2 = [
         '(P09, 2005; P10, 2015).'),
     (4, 'Redes. En otra cohorte de 143 pacientes, la red bipolar estuvo guiada por la neurocognición; es asociación, no causalidad '
         '(P163, 2023).'),
+    (4, 'Bipolar II: dos síndromes o un continuo. En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad y mejor funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular (P847, 2022, E6). Prevalece el dato de cohorte sobre la tesis, pero el dato no decide entre ambas lecturas.'),
 ]
 
 
@@ -1624,7 +1696,8 @@ def chap2synth(n, part):
                       ['Prevalecen las cohortes epidemiológicas con entrevista estructurada (P155, P78, P144), cada una con su definición '
                        'de hipomanía, sobre las propuestas de tipos, que son opinión de autor sin datos (P77, P206) o propuestas no '
                        'validadas (P197). Como estimación agrupada, el metaanálisis de 25 estudios da una prevalencia vital del 1,06 % '
-                       'para el bipolar I y del 1,57 % para el II (P688, 2015).'])
+                       'para el bipolar I y del 1,57 % para el II (P688, 2015). TB II: la cohorte de 2022 (P848, E4) prevalece como dato sobre la tesis '
+                       'del continuo (P847, E6), pero no decide si son uno o dos síndromes.'])
 
 
 # ───────────────────────── Capítulo 3 · Modelos de la enfermedad ─────────────────────────

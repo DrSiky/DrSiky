@@ -5,7 +5,7 @@ v3.15: v3.14 + siete láminas de los artículos añadidos a la
 carpeta «Bipolaridad y otras güías» el 28 y el 29-nov-2026: polaridad predominante, mixtos graves, funcionamiento y residuo,
 patología dual, marcadores, guía BAP 2016 y consenso sobre el litio).
 
-Uso:  python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_0_esqueleto.pdf
+Uso:  python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_..._v4_1.pdf
 
 Igual que build_v314, con pages44 (láminas nuevas, numeración de la v3.11) y refs44 (P287–P308).
 """
@@ -74,6 +74,8 @@ import pages91 as P91   # lote 69: RMS y regla de tres
 import pages92 as P92   # lote 70: PGC 2018, cronoterapia ISBD, litio 2022
 import pages93 as P93   # lote 71: mecanismos según Kato 2022
 import pages94 as P94   # lote 72: addendum del inventario (P857–P869)
+import pages95 as P95
+import pages96 as P96   # lote 73: glosario y portada clara   # lote 73: síntesis ampliada lámina a lámina
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
 from refs41 import REFS41
 from refs42 import REFS42
@@ -120,7 +122,7 @@ from refs91 import REFS91
 import annex313 as AX
 AX.VERSION = 'v4.0'
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  30 NOV 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  3 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -219,6 +221,7 @@ def _ckey(p):
 REORDER = {
     '8': ['fkadrule', 'switchrates', ('old', 67), ('old', 68), ('old', 69), ('old', 70), 'adcycling', 'adghaemi', 'trialdur'],
     '12': [('old', 96), ('old', 97), ('old', 98), 'fk_maint', ('old', 99), 'maintain'],
+    '16': [('old', 126), 'lisuic17', 'lithiumsuicide'],   # lote 73: la metarrevisión, tras ensayos y registros
 }
 for _ch, _want in REORDER.items():
     _lst = _byc[_ch][2]
@@ -228,6 +231,33 @@ for _ch, _want in REORDER.items():
     _items = {k: _lst[_keys.index(k)] for k in _want}
     for _s, _k in zip(_slots, _want):
         _lst[_s] = _items[_k]
+# --- lote 73: síntesis ampliada (pages95) tras la síntesis de cada capítulo; desplaza los números literales (pages76)
+def _solveL(P, S):
+    for l in range(1, P + 1):
+        if l + sum(1 for a in S if a <= l) == P:
+            return l
+    raise AssertionError(P)
+
+
+_S0 = list(P76.SHIFT_AT)
+_base = 3
+_adds = []
+for _c in CH:
+    _l = _c[2]
+    _isyn = next(i for i, f in enumerate(_l) if getattr(f, '__name__', '').startswith('chap') and f.__name__.endswith('synth'))
+    _k = P95.pages_for(len(_l) - 2)
+    _adds.append((_c[0], _isyn, _k, _base + _isyn + 2))   # página actual de la lámina que sigue a la síntesis
+    _base += len(_l)
+for _num, _isyn, _k, _next in _adds:
+    _L = _solveL(_next, _S0)
+    P76.SHIFT_AT.extend([_L] * _k)
+    _lst = _byc[_num][2]
+    for _j in range(_k):
+        _lst.insert(_isyn + 1 + _j, P95.make(_num, _j + 1, _k))
+# glosario antes de la portada del capítulo 1 (desplaza todo desde la p. 4)
+P76.SHIFT_AT.append(_solveL(4, _S0))
+_byc['1'][2].insert(0, P96.gloss)
+P76.SHIFT_AT.sort()
 import os as _os
 if _os.environ.get('DUMPCH'):
     for _c in CH:
@@ -353,6 +383,7 @@ for c in CH:
     for k in range(len(c[2])):
         CHAP_OF[_n + k] = c[0]
     _n += len(c[2])
+CHR['1'] = (CHR['1'][0] + 1, CHR['1'][1])   # lote 73: la p. 4 es el glosario, previo al capítulo 1
 # partes v3.15 → capítulos, para las menciones en el texto («parte VII» → «cap. 8»)
 PART2CH = {'I': ['1', '2', '3'], 'II': ['1'], 'III': ['4'], 'IV': ['5'], 'V': ['6'], 'VI': ['7'], 'VII': ['8'], 'VIII': ['9'],
            'IX': ['10'], 'X': ['11'], 'XI': ['12'], 'XII': ['13'], 'XIII': ['15'], 'XIV': ['16'], 'XV': ['Ap.']}
@@ -385,6 +416,8 @@ def fix_partes(items, n):
 
 def fix_head(items, n):
     hs = [x for x in items if x['k'] == 'text' and abs(x['y'] - 810.0) < 0.6 and x['font'] == 'Roboto-Medium' and x['text'].startswith('PARTE ')]
+    if n == 4 and not hs:   # glosario
+        return
     assert len(hs) == 1, n
     c = CHAP_OF[n]
     hs[0]['text'] = re.sub(r'^PARTE [IVX]+', 'CAP. %s' % c if c[0].isdigit() else 'APÉNDICE', hs[0]['text'])
@@ -568,6 +601,14 @@ def build(src, out):
     for n in range(4, LAST + 1):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
+    P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas
+    # lote 73: nota al pie donde la leyenda de pastillas (E = hallazgo empírico) convive con los niveles E1–E7
+    for n, items in pages.items():
+        if any(x['k'] == 'text' and 'E hallazgo empírico' in x['text'] and (H - x['y']) < 120 for x in items):
+            items.append(L.text(51.0, 797.0, '* ' + P96.E_NOTE, 'Roboto-Regular', 8.0, L.GRAY))
+    if _os.environ.get("FITDUMP"):
+        for _k, _v in sorted(P46.FIT.items()):
+            print("FIT %-60s %.0f %.1f" % (_k, _v[0], _v[1]))
     # pies y números de página
     for n, items in pages.items():
         for x in items:
@@ -597,7 +638,7 @@ def build(src, out):
 
     # portada
     b.replace_text(pages[1], 'Modelo del atlas · edición revisada, ampliada y reordenada v3.11 · 27 noviembre 2026',
-                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
+                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026')
 
     # pie de remisión por partes (antigua p. 20)
     hit = [x for n in pages for x in pages[n] if x['k'] == 'text' and x['text'].startswith('Véase también: moduladores (')]
@@ -788,7 +829,7 @@ def build(src, out):
     assert sorted(pages) == list(range(1, GRAND + 1))
 
     # marcadores (esquema del PDF) y destinos
-    marks = {1: [('Portada', 0)], 2: [('Método e índice', 0)], 3: [('Guía de lectura', 0)]}
+    marks = {1: [('Portada', 0)], 2: [('Método e índice', 0)], 3: [('Guía de lectura', 0)], 4: [('Glosario y cómo se lee una lámina', 0)]}
     for num, title, _ in CH:
         marks.setdefault(CHR[num][0], []).append((('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, 0))
     marks.setdefault(METHOD, []).append(('Método, fuentes y bibliografía', 0))
@@ -801,8 +842,13 @@ def build(src, out):
     c = canvas.Canvas(tmp, pagesize=(W, H))
     c.setTitle('Atlas clínico-geométrico del espectro afectivo | Fernando José Segovia Vera')
     c.setAuthor('Fernando José Segovia Vera')
-    c.setSubject('Edición revisada, ampliada y reordenada v4.0 (esqueleto de capítulos) · 30 noviembre 2026')
+    c.setSubject('Edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026')
     covers = {AXR[d][0]: d for d in AXR}
+    # lote 73: portada clara (prueba para tinta electrónica) delante de la original; mismo texto
+    draw_page(c, P96.light_cover(pages[1], '', ''))
+    c.bookmarkPage('LIGHT')
+    c.addOutlineEntry('Portada clara (tinta electrónica)', 'LIGHT', level=0)
+    c.showPage()
     for n in range(1, GRAND + 1):
         draw_page(c, pages[n])
         if n in covers:
@@ -826,7 +872,7 @@ def build(src, out):
     src = pypdf.PdfReader(AX.SRC)
     wr = pypdf.PdfWriter(clone_from=tmp)
     for n, i in plates.items():
-        pg = wr.pages[n - 1]
+        pg = wr.pages[n]
         sp = src.pages[i]
         w0, h0 = float(sp.mediabox.width), float(sp.mediabox.height)
         dx, dy = (W - w0 * AX.S) / 2, (H - h0 * AX.S) / 2
@@ -837,7 +883,7 @@ def build(src, out):
     fixed = 0
     for n, i in plates.items():
         sa = [x.get_object() for x in (src.pages[i].get('/Annots') or [])]
-        na = [x.get_object() for x in (wr.pages[n - 1].get('/Annots') or [])]
+        na = [x.get_object() for x in (wr.pages[n].get('/Annots') or [])]
         assert len(sa) == len(na), (n, len(sa), len(na))
         for x, y in zip(sa, na):
             act = x.get('/A')
@@ -845,13 +891,16 @@ def build(src, out):
             if d is None or not isinstance(d, pypdf.generic.ArrayObject):
                 continue
             tgt = inv[src_ix[d[0].idnum]]
-            nd = pypdf.generic.ArrayObject([wr.pages[tgt - 1].indirect_reference] + list(d[1:]))
+            nd = pypdf.generic.ArrayObject([wr.pages[tgt].indirect_reference] + list(d[1:]))
             if '/A' in y:
                 y['/A'][pypdf.generic.NameObject('/D')] = nd
             if '/Dest' in y:
                 y[pypdf.generic.NameObject('/Dest')] = nd
             fixed += 1
     print('enlaces internos de los dosieres reorientados', fixed)
+    # etiquetas de página: la portada clara no cuenta; el resto conserva la numeración impresa
+    wr.set_page_label(0, 0, prefix='Portada clara')
+    wr.set_page_label(1, len(wr.pages) - 1, style='/D', start=1)
     wr.page_mode = '/UseOutlines'
     wr.compress_identical_objects()
     with open(out, 'wb') as f:

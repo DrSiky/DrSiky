@@ -997,3 +997,25 @@ Referencias P857–P869 (refs91.py), verificadas en PubMed el 3-dic-2026; P861 (
 
 Portadas: caps. 4 (dieciocho), 6 (treinta y ocho), 7 (ocho), 9 (doce), 14 (setenta y tres; litio, nueve) y 16 (dieciséis). SHIFT_AT: 65, 121, 139, 142, 178, 263, 342, 349.
 Corrección general (pages48 `_tabla`): la columna Estado se colorea por prefijo, de modo que «No apoyada», «Sin probar» y «Sin diferencias» reciben ya su color en todas las láminas.
+
+## Lote 73 · v4.1: síntesis ampliadas, síntesis al día, glosario y portada clara (825 pp. + portada clara)
+
+La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos, pie y nombres de archivo).
+
+- **Síntesis ampliada lámina a lámina** (`pages95.py`): tras la síntesis de cada capítulo, una o varias páginas con cada lámina en una
+  entrada (página, título, entradilla y claves de su línea de pastillas). 23 páginas; base para un breviario. No añaden datos.
+- **Síntesis de capítulo al día** (`pages46.py`): entran con su nivel E las fuentes de los lotes 69–72 (P847–P869) en los caps. 2, 4,
+  5, 6, 7, 8, 9, 10, 11, 13, 14 y 16. Columnas de ancho adaptable al texto y un solo cuerpo de letra por página; la nota «Qué
+  prevalece» crece si hace falta.
+- **Contradicciones resueltas por evidencia**: suicidio en el TB, P860 (E2, 2023: RR 11,69) prevalece sobre P666 (2015: 14,4);
+  litio antisuicida, P862 (E2) se suma a P100 y P102, y Li+plus (P101, E3) solo lo descarta como intervención de crisis; prevención
+  depresiva del litio, P854 (E2: no aclarada) prevalece sobre P855 (E6); ciclación rápida, el STEP-BD (P858, E3) prevalece sobre las
+  series al desaconsejar el antidepresivo de mantenimiento (caps. 6 y 8); TB II, P848 (E4) como dato frente a P847 (E6) como tesis,
+  sin que ninguno decida; mortalidad, P860 como cifra vigente (cap. 9).
+- **Escala E1–E7**: se mantiene (decisión del autor). Nota al pie en letra pequeña en las páginas cuya leyenda define la pastilla E
+  (hallazgo empírico), y aviso en la leyenda de cada mapa de capítulo.
+- **Glosario y guía de lectura** (`pages96.py`, p. 4, antes del cap. 1): anatomía de una lámina, cómo se referencia, pastillas de tipo,
+  niveles E1–E7, columna «Estado», claves P/N/L/D, marcas [Ø]/[∆] e (I), y siglas frecuentes. El cap. 1 pasa a las pp. 5–27.
+- **Portada clara** (prueba para tinta electrónica): delante de la original, con el mismo texto, fondo de papel, franja superior como
+  las láminas y elipses con contorno. No cuenta en la numeración (etiqueta de página «Portada clara»).
+- Cap. 16: la metarrevisión del litio (`lisuic17`) pasa tras «qué dicen ensayos y registros».
