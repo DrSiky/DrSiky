@@ -39,6 +39,9 @@ OCHRE = C((0.709804, 0.545098, 0.262745))
 BG = C((0.956863, 0.945098, 0.913725))
 NOTEFILL = C((0.960784, 0.929412, 0.862745))
 WHITE = C((1, 1, 1))
+PLUM = PURPLE
+FIGFILL = C((0.965, 0.955, 0.975))
+ROWFILL = C((0.93, 0.91, 0.95))
 LV = {1: ('E1', NAVY, 'guía'), 2: ('E2', TEAL, 'metaanálisis o revisión sistemática'), 3: ('E3', BLUE, 'ensayo'),
       4: ('E4', GREEN, 'cohorte, transversal o post hoc'), 5: ('E5', OCHRE, 'serie o estudio abierto'),
       6: ('E6', PURPLE, 'experto o consenso'), 7: ('E7', GRAY, 'preclínico')}
@@ -141,7 +144,7 @@ class Doc(BaseDocTemplate):
         c.drawString(ML, 72, 'Fernando José Segovia Vera')
         c.setFillColor(GRAY)
         c.setFont('Roboto-Regular', 7.8)
-        c.drawString(ML, 58, 'Breviario v1.0 · %s · remite a las páginas de la edición v4.1 del atlas' % DATE)
+        c.drawString(ML, 58, 'Breviario v1.1, edición %s · %s · remite a las páginas de la edición v4.1 del atlas' % ('de texto' if TEXTO else 'ilustrada', DATE))
         c.restoreState()
 
     def chrome(self, c, doc):
@@ -159,7 +162,7 @@ class Doc(BaseDocTemplate):
         c.setStrokeColor(LINE)
         c.setLineWidth(0.5)
         c.line(ML, 28, W - MR, 28)
-        c.drawString(ML, 18, 'F. J. SEGOVIA VERA · BREVIARIO v1.0 · %s' % DATE.upper())
+        c.drawString(ML, 18, 'F. J. SEGOVIA VERA · BREVIARIO v1.1 · %s' % DATE.upper())
         c.setFont('Roboto-Bold', 7.5)
         c.setFillColor(NAVY)
         c.drawRightString(W - MR, 18, '%d' % doc.page)
@@ -233,18 +236,26 @@ def short_authors(a):
 
 
 FIGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'breviario_figuras.txt')
+FIGTEXT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'breviario_figtexto.json')
+TEXTO = '--texto' in sys.argv
+if TEXTO:
+    sys.argv.remove('--texto')
 
 
 def figures(atlas_pdf, workdir):
-    out = {}
-    for ln in open(FIGS):
-        p, x0, y0, x1, y1 = map(int, ln.split())
+    out = []
+    for i, ln in enumerate(l for l in open(FIGS) if l.strip()):
+        p, x0, y0, x1, y1 = map(int, ln.split()[:5])
+        key = '%d' % p if not any(o[0] == p for o in out) else '%d.%d' % (p, sum(o[0] == p for o in out) + 1)
+        if TEXTO:
+            out.append((p, None, (x1 - x0) / (y1 - y0), key))
+            continue
         r = 200
-        base = os.path.join(workdir, 'fig%d' % p)
+        base = os.path.join(workdir, 'fig_%s' % key.replace('.', '_'))
         subprocess.run(['pdftoppm', '-r', str(r), '-png', '-singlefile', '-f', str(p), '-l', str(p), '-x', str(x0 * r // 72),
                         '-y', str(y0 * r // 72), '-W', str((x1 - x0) * r // 72), '-H', str((y1 - y0) * r // 72), atlas_pdf, base],
                        check=True)
-        out[p] = (base + '.png', (x1 - x0) / (y1 - y0))
+        out.append((p, base + '.png', (x1 - x0) / (y1 - y0), key))
     return out
 
 
@@ -279,6 +290,10 @@ def build(data, atlas_pdf, out):
         'Este breviario reúne, para la consulta clínica, lo esencial de cada capítulo del <i>Atlas clínico-geométrico del espectro '
         'afectivo</i> (edición v4.1, %s): la pregunta clínica que lo abre, tres ideas clave, lo que está establecido, lo que es '
         'propuesta y lo que sigue abierto, y una entrada por lámina.' % DATE,
+        ('Cada capítulo incluye además, en recuadros malva, lo que muestran sus láminas más representativas: los datos de la figura '
+         'transcritos en prosa o en tabla, con sus fuentes, y la página del atlas donde está la lámina completa.') if TEXTO else
+        ('Cada capítulo incluye además sus láminas más representativas, recortadas del atlas, con la página donde está la lámina '
+         'completa.'),
         'Cada afirmación conserva su fuente y su fecha, y las de la síntesis llevan delante su nivel de evidencia. «p. 248» remite a '
         'la página del atlas donde se desarrolla el dato, con sus tablas, sus límites y la discusión de las fuentes. Las claves '
         '(P###, N##, L##) se resuelven al final, en «Fuentes citadas»; la ficha completa, con DOI y enlace a PubMed, está en la '
@@ -313,6 +328,53 @@ def build(data, atlas_pdf, out):
     toc.levelStyles = [S['toc0']]
     toc.dotsMinLevel = 0
     st_.append(toc)
+    # --------------------------------------------------------------- figuras
+    figtext = json.load(open(FIGTEXT)) if TEXTO else {}
+
+    def ftable(rows, widths=None):
+        avail = W - ML - MR - 22
+        n = len(rows[0])
+        ws = [avail * w / sum(widths) for w in widths] if widths else [avail / n] * n
+        hs = st('fth', 'Roboto-Bold', 7, 8.6, NAVY)
+        cs = st('ftc', 'Roboto-Regular', 7, 8.6, INK)
+        data = [[Paragraph(esc(c), hs) for c in rows[0]]]
+        for r in rows[1:]:
+            used.update(keys_in(' '.join(r)))
+            data.append([Paragraph(esc(c), cs) for c in r])
+        t = Table(data, colWidths=ws, repeatRows=1)
+        t.setStyle(TableStyle([('LINEBELOW', (0, 0), (-1, 0), 0.8, PLUM), ('LINEBELOW', (0, 1), (-1, -1), 0.3, LINE),
+                               ('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 3),
+                               ('RIGHTPADDING', (0, 0), (-1, -1), 3), ('TOPPADDING', (0, 0), (-1, -1), 2),
+                               ('BOTTOMPADDING', (0, 0), (-1, -1), 2), ('BACKGROUND', (0, 0), (-1, 0), ROWFILL)]))
+        return t
+
+    def put_fig(ch, lst):
+        for fp, img, ar, key in lst:
+            e = next((x for x in ch['entries'] if x['p'] == fp), None)
+            ttl = esc(e['title']).rstrip('.') if e else 'Lámina'
+            nfig[0] += 1
+            st_.append(Spacer(1, 8))
+            if TEXTO:
+                ft = figtext[key]
+                body = [Paragraph('LO QUE MUESTRA LA LÁMINA · P. %d DEL ATLAS' % fp, st('labf', 'Roboto-Bold', 6.8, 9, PLUM, spaceAfter=2)),
+                        Paragraph(esc(ft.get('titulo', ttl)), st('ftt', 'Roboto-Bold', 9.6, 12, NAVY, spaceAfter=4))]
+                for par in ft['texto']:
+                    body.append(P(par, 'body'))
+                    body.append(Spacer(1, 3))
+                if ft.get('tabla'):
+                    body.append(ftable(ft['tabla'], ft.get('anchos')))
+                    body.append(Spacer(1, 2))
+                if ft.get('nota'):
+                    body.append(P(ft['nota'], 'small'))
+                st_.append(box(body, fill=FIGFILL, accent=PLUM))
+                continue
+            fw = W - ML - MR
+            fh = fw / ar
+            if fh > 300:
+                fh, fw = 300, 300 * ar
+            cap = 'Figura %d · %s. Lámina completa en la p. %d del atlas.' % (nfig[0], ttl, fp)
+            st_.append(KeepTogether([Image(img, width=fw, height=fh), Spacer(1, 3), Paragraph(cap, S['small'])]))
+
     # --------------------------------------------------------------- capítulos
     for ch in d['chapters']:
         if ch['num'] == 'Ap.':
@@ -322,28 +384,21 @@ def build(data, atlas_pdf, out):
         st_.append(Paragraph('Atlas, pp. %d–%d' % (ch['a'], ch['z']), S['h1sub']))
         st_.append(box([Paragraph('LA PREGUNTA CLÍNICA', st('lab', 'Roboto-Bold', 6.8, 9, TEAL, spaceAfter=3)),
                         P(esc(ch['q']), 'q'), Spacer(1, 4), P(esc(ch['qnote']), 'qn')]))
-        for fp, (img, ar) in sorted(figs.items()):
-            if ch['a'] <= fp <= ch['z']:
-                fw = W - ML - MR
-                fh = fw / ar
-                if fh > 300:
-                    fh, fw = 300, 300 * ar
-                nfig[0] += 1
-                e = next((x for x in ch['entries'] if x['p'] == fp), None)
-                cap = 'Figura %d · %s. Lámina completa en la p. %d del atlas.' % (nfig[0], esc(e['title']).rstrip('.') if e else 'Lámina', fp)
-                st_.append(Spacer(1, 8))
-                st_.append(KeepTogether([Image(img, width=fw, height=fh), Spacer(1, 3), Paragraph(cap, S['small'])]))
+        chfigs = [f for f in figs if ch['a'] <= f[0] <= ch['z']]
+        put_fig(ch, chfigs[:1])
         st_.append(Paragraph('Tres ideas clave', S['h2']))
         for title, body, pg in ch['ideas']:
             title = re.sub(r'^\d\s*·\s*', '', title)
             st_.append(KeepTogether([P('%s <font name="Roboto-Medium" color="%s" size="7.4">· %s</font>' % (esc(title), hexc(TEAL), pg), 'it'),
                                      P(esc(body), 'body'), Spacer(1, 5)]))
+        put_fig(ch, chfigs[1:2])
         for lab, rows in ch['synth']:
             col, head = SEC.get(lab, (TEAL, lab))
             st_.append(CondPageBreak(60))
             st_.append(Paragraph('<font color="%s">■</font> %s' % (hexc(col), head), S['h2']))
             for lvl, body in rows:
                 st_.append(P('%s&nbsp;&nbsp;%s' % (chip(int(lvl)), esc(body)), 'item'))
+        put_fig(ch, chfigs[2:])
         if ch.get('note'):
             ttl, lines = ch['note']
             st_.append(Spacer(1, 6))

@@ -1058,3 +1058,10 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 
 - Atlas: retiradas las dos páginas vacías de síntesis ampliada (la segunda del cap. 5, antigua p. 111, y la segunda del cap. 11, antigua p. 248), cuyas entradas cabían en una sola página. El atlas pasa a 834 páginas más la contraportada; índice, marcadores y remisiones recalculados.
 - Breviario del espectro afectivo v1.0 (PDF aparte, A5 vertical, colores claros para tinta electrónica, 111 pp.): cómo se usa, niveles E1–E7 y claves; por capítulo (1–16), la pregunta clínica, una figura representativa recortada de su lámina, tres ideas clave, lo establecido, lo propuesto y lo abierto con su nivel E, qué prevalece y una entrada por lámina con su página del atlas; al final, las fuentes citadas (claves P, N y L con autores, título, cita y PMID). Generado por breviario.py a partir de breviario_datos.json (BREVDUMP en build_v40.py) y de breviario_figuras.txt (recortes).
+
+## Breviario v1.1 (3-dic-2026)
+
+- Recortes revisados uno a uno: cada figura se ciñe a su recuadro y excluye los recuadros ajenos; en las láminas de curso se conserva debajo la «Lectura clínica», que explica la figura.
+- De 16 a 42 figuras (de una a cuatro por capítulo), repartidas a lo largo del capítulo: tras la pregunta clínica, tras las tres ideas clave y tras la síntesis.
+- Edición de texto (`--texto`): cada figura se sustituye por un recuadro «Lo que muestra la lámina», con sus hallazgos en prosa o en tabla, con fuentes y fechas (`breviario_figtexto.json`).
+- Salidas: `BREVIARIO_ESPECTRO_AFECTIVO_v1_1.pdf` (ilustrada, 122 pp.) y `BREVIARIO_ESPECTRO_AFECTIVO_v1_1_texto.pdf` (124 pp.). El atlas no cambia.
