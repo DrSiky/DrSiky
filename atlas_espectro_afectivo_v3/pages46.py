@@ -1546,6 +1546,8 @@ MAP2 = [
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')]),
+     ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
+                                  ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
                            ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
                            ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
@@ -1599,7 +1601,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Trece láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo y el temperamento asociado.',
+                  'Quince láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo, el temperamento asociado y el debate sobre el bipolar II.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)

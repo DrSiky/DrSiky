@@ -69,6 +69,7 @@ import pages86 as P86   # lote 64: mapa de metro de las guías
 import pages87 as P87   # lote 65: termómetro de discrepancia
 import pages88 as P88   # lote 66: tiras de lectura del cap. 15
 import pages89 as P89   # lote 67: tiras de lectura de los cursos 01–18 y 27
+import pages90 as P90   # lote 68: debate del bipolar II y CRDC-BP
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
 from refs41 import REFS41
 from refs42 import REFS42
@@ -107,6 +108,7 @@ from refs83 import REFS83
 from refs84 import REFS84
 from refs85 import REFS85
 from refs86 import REFS86
+from refs87 import REFS87
 import annex313 as AX
 AX.VERSION = 'v4.0'
 
@@ -184,7 +186,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -321,6 +323,8 @@ P87.POS = POS48
 P88.PG = P46.PG
 P76.ADD_OLD.update(P88.HOOKS)   # lote 66: láminas de curso replayadas
 P89.PG = P46.PG
+P90.PG = P46.PG
+P90.POS = POS48
 P76.ADD_OLD.update(P89.HOOKS)   # lote 67
 P80.PG = P46.PG
 P80.POS = POS48
@@ -377,7 +381,7 @@ for i, s in enumerate(SEQ):
 METHOD = 132 + K
 BIB0 = METHOD + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 DOSS0 = NEWBIB0 + NCH
 TOTAL = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1

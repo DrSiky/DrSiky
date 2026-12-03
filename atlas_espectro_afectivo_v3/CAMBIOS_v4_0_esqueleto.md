@@ -948,3 +948,10 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - Remisiones por función (no literales): ciclación rápida, estados mixtos y monografías del litio, la lamotrigina y la clozapina.
 - Curso 07 (doce meses): la fila de notas se retira y su contenido pasa a la franja. Curso 11 (cronología de atribución): la lectura va
   dentro del recuadro «F / I · Separar síndrome y causa».
+
+## Lote 68 · capítulo 2: debate del bipolar II y CRDC-BP (784 pp.)
+
+- `pages90.py` + `refs87.py` (P846–P849, verificadas en PubMed el 3-dic-2026): `bp2debate` (p. 37), con Tondo 2022 (P848, 1.377
+  pacientes; tabla de diferencias por dominio) frente a Malhi 2019 y Malhi y Bell 2022 (P846, P847; argumento de circularidad y
+  propuesta dimensional), y `crdcbp` (p. 38), los criterios de investigación de Ghaemi y cols. 2022 (P849) frente al DSM-5.
+- MAP2: grupo nuevo «Debate nosológico»; portada «Quince láminas». SHIFT_AT añade dos 36.
