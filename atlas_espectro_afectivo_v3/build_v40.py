@@ -248,6 +248,8 @@ for _c in CH:
     _l = _c[2]
     _isyn = next(i for i, f in enumerate(_l) if getattr(f, '__name__', '').startswith('chap') and f.__name__.endswith('synth'))
     _k = P95.pages_for(len(_l) - 2)
+    if _c[0] in ('5', '11'):   # lote 78: sus entradas caben en una página; la segunda quedaba vacía
+        _k = 1
     _adds.append((_c[0], _isyn, _k, _base + _isyn + 2))   # página actual de la lámina que sigue a la síntesis
     _base += len(_l)
 for _num, _isyn, _k, _next in _adds:
@@ -284,6 +286,37 @@ for _p in ORDER40:   # láminas nuevas de versiones anteriores (pages41–44), t
     if isinstance(_p, int) and _old[_p - 1][0] == 'new':
         POS48.setdefault(_old[_p - 1][1].__name__, _POSF[_p])
 P46.PG = lambda p: POS48[p] if isinstance(p, str) else PG151[p]
+
+# lote 78: captura de portadas y síntesis para el breviario (PDF aparte)
+BREV = {}
+_o_ideas, _o_items, _o_note = P46._ideas, P46._items, P46.note
+
+
+def _pp_src(src):
+    return P46.pp(*src) if isinstance(src, (tuple, list)) else P46.pp(src)
+
+
+def _h_ideas(it, x0, x1, ideas, where):
+    num = re.search(r'cap\. (\S+) ', where).group(1)
+    BREV.setdefault(num, {})['ideas'] = [(t, bd, _pp_src(src)) for t, bd, src in ideas]
+    return _o_ideas(it, x0, x1, ideas, where)
+
+
+def _h_items(it, x0, x1, t, rows, where, size=None, lead=None):
+    m = re.match(r'síntesis cap\. (\S+) · (.+)$', where)
+    if m:
+        BREV.setdefault(m.group(1), {}).setdefault('synth', []).append((m.group(2), [list(r) for r in rows]))
+    return _o_items(it, x0, x1, t, rows, where, size=size, lead=lead)
+
+
+def _h_note(items, x0, t0, x1, title, body, kind='note', t1=None, where=''):
+    m = re.match(r'síntesis cap\. (\S+)$', where or '')
+    if m:
+        BREV.setdefault(m.group(1), {})['note'] = (title, list(body))
+    return _o_note(items, x0, t0, x1, title, body, kind=kind, t1=t1, where=where)
+
+
+P46._ideas, P46._items, P46.note = _h_ideas, _h_items, _h_note
 P48.PG = P46.PG
 P48.POS = POS48
 P49.PG = P46.PG
@@ -912,6 +945,36 @@ def build(src, out):
         for y in drop:
             items.remove(y)
     assert used == {a for a, _ in PUB} | {'SVG'}, set(a for a, _ in PUB) - used
+    # lote 78: datos del breviario (después de la limpieza de texto)
+    if os.environ.get('BREVDUMP'):
+        import json
+        BREV['4']['ideas'] = [(t, bd, _pp_src(src)) for t, bd, src in P46.IDEAS4]
+        def _txt(items, font, size, xmax=1200):
+            return ' '.join(x['text'] for x in items if x['k'] == 'text' and x.get('font') == font
+                            and abs(x.get('size', 0) - size) < 0.3 and x['x'] < xmax).strip()
+        chaps = []
+        for num, title, _ in CH:
+            a_, z_ = CHR[num]
+            cov = pages[a_]
+            d = BREV.get(num, {})
+            ents = []
+            brevp = {r[0] for r in P95.REG}
+            for n0 in range(a_ + 1, z_ + 1):
+                if n0 in brevp:
+                    continue
+                e = P95._entry(pages[n0])
+                if not e:
+                    continue
+                tag = ' '.join(x['text'] for x in P95._get(pages[n0], 'Roboto-Medium', 9, 47.5))
+                lv = sorted(set(re.findall(r'\bE([1-7])\b', tag)))
+                ents.append(dict(p=n0, title=e[0], lead=e[1], keys=e[2], levels=lv))
+            chaps.append(dict(num=num, title=title, a=a_, z=z_,
+                              q=_txt(cov, 'Roboto-Medium', 17, 560), qnote=_txt(cov, 'Roboto-Regular', 11.5, 560),
+                              ideas=d.get('ideas', []), synth=d.get('synth', []), note=d.get('note'), entries=ents))
+        refs = [list(r) for r in B.REFS[:2] + REST]
+        with open(os.environ['BREVDUMP'], 'w') as f:
+            json.dump(dict(chapters=chaps, refs=refs, method=METHOD, annex=(AX0, AXEND), bib=(BIBCOV, GRAND), last=LAST),
+                      f, ensure_ascii=False, indent=1)
     # lote 77: la portada clara es la p. 1; la original oscura, reescrita, cierra el libro como contraportada
     back = P96.back_cover(old[1], LAST, AX0, AXEND, BIBCOV, GRAND)
     pages[1] = P96.light_cover(pages[1], '', '')
