@@ -858,6 +858,7 @@ MAP11 = [
                                   ('chrono', 'Cronoterapia: sueño, fase y luz', 'E · F'),
                                   (115, 'Cómo leer la evidencia farmacológica', 'I · E · G'),
                                   (116, 'Cuando los ensayos discrepan', 'F · I'),
+                                  ('thermoguide', 'El termómetro de discrepancia', 'I · E'),
                                   (117, 'Qué es un estabilizador: Ghaemi, 2001–2022', 'E · I'),
                                   ('phelpsrx', 'Phelps: tratar el espectro medio', 'E · I')])],
     [('Fichas y guías', OCHRE, [(118, 'Mapa de autorizaciones', 'F · I'),
@@ -921,7 +922,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veintiuna láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintidós láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)

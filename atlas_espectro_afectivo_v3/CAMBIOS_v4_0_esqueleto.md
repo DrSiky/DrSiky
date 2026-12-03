@@ -923,3 +923,11 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   donde la fuente lo documenta (P91, P323, P142, P201, N13, P300, P552–P558, P547–P551, P135, P136, L14). La línea discontinua
   indica que no hay edición posterior en las fuentes del atlas; no afirma vigencia. Sin referencias nuevas.
 - Portada del cap. 11: «Veintiuna láminas»; MAP11 con la nueva estación. pages76: SHIFT_AT añade 212.
+
+## Lote 65 (3-dic-2026) · capítulo 11: el termómetro de discrepancia
+
+- 782 pp.; contenido 3–370. Lámina nueva p. 208 (pages87, tras «Cuando los ensayos discrepan»): reglas del plan (sección 6)
+  y tres termómetros de ejemplo con la escala E1–E7 y el «mercurio» hasta la posición que prevalece: litio en la depresión
+  aguda (P91, P300, P86), lamotrigina en la depresión TB I (P91, P348, P349, L13, L14) y asenapina en 5-HT1A (N7, L03,
+  P324–P327). Qué prevalece es lectura del atlas (I). La función `thermo()` queda disponible para los márgenes de otras láminas.
+- Portada del cap. 11: «Veintidós láminas»; MAP11 con la lámina nueva. pages76: SHIFT_AT añade 201. Sin referencias nuevas.
