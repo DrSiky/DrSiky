@@ -1625,6 +1625,8 @@ MAP3 = [
                                                 ('primacy', 'Primacía de la manía (Koukopoulos)', 'H · E · I'),
                                                 ('rhythms', 'Ritmos sociales y circadianos', 'E · H · I'),
                                                 ('reward', 'Activación conductual y recompensa', 'E · H · I'),
+                                                ('neuroprog', 'Neuroprogresión y estadios', 'H · E · I'),
+                                                ('dopamine', 'Hipótesis dopaminérgica', 'H · E · I'),
                                                 ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E')])],
 ]
 
@@ -1670,13 +1672,15 @@ OPEN3 = [
         '(P239, 2025).'),
     (6, 'Qué cuenta como categoría. Categoría frente a continuo es una de seis dimensiones conceptuales para clasificar '
         '(P242, 2007).'),
+    (2, 'Dopamina en la depresión bipolar. La hiperdopaminergia de la manía tiene apoyo convergente; en la depresión los datos son inconsistentes y el modelo homeostático es especulativo (P845, 2017).'),
+    (6, 'Neuroprogresión. Los biomarcadores por estadio proceden de comparaciones transversales por duración de la enfermedad; faltan cohortes longitudinales (P843, 2018).'),
     (6, 'Si el temperamento de aproximación a la recompensa predice la manía. Un estudio de 39 pacientes a seis meses apoyó la tendencia al logro y no la extraversión (Lozano y Johnson 2001, según L13).'),
 ]
 
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Diez láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y cuatro hipótesis con pruebas parciales.',
+                  'Doce láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y seis hipótesis con pruebas parciales.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')

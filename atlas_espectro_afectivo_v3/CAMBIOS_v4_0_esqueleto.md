@@ -905,3 +905,13 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - pages84.py: tres láminas tras la risperidona (pp. 287–289). VENLAFAXINA I, carriles «Depresión del TB II en monoterapia» (Amsterdam 1998 y 2000, ensayo abierto frente a litio de 2008 y sus análisis de 2009 y 2010, continuación de 2015, ensayo doble ciego de 2016 y sus análisis de 2016–2018, Fakhri 2023) y «Viraje: uso añadido y práctica» (Vieta 2002, Post y Leverich 2006, Tak y Stevens 2013, Patel 2015, Bohlken 2021). VENLAFAXINA II, fichas (FDA 1999 y 2023, AEMPS 1999 y 2024) y guías (ISBD 2013, CANMAT/ISBD 2018), lectura de Goodwin y Jamison (pp. 756, 768, 769) y Fountoulakis (pp. 404, 591, 646, 651) y tabla por fase. VENLAFAXINA III, ficha, viraje por brazo, la venlafaxina a uno y otro lado del Atlántico y tres discrepancias (un solo grupo para el TB II; vira añadida, no sola en el TB II; mejor HAM-D, misma calidad de vida).
 - refs85.py: P831–P842 (PubMed, 3-dic-2026), N72 (Effexor XR, Drugs@FDA y DailyMed) y N73 (Vandral retard, CIMA).
 - Portada del cap. 14: «Venlafaxina: TB II y viraje» en Antidepresivos; «Combinaciones» pasa a la columna izquierda del mapa; «Setenta y una láminas … veinte monografías». 777 pp.; contenido 3–366.
+
+## Lote 63 (3-dic-2026) · capítulo 3: neuroprogresión e hipótesis dopaminérgica
+
+- 780 pp.; contenido 3–368. Dos láminas nuevas (pages85, refs86: P843–P845) entre la activación conductual y la matriz:
+  - p. 51 «Neuroprogresión y estadios»: linaje de los modelos de estadios según Salagre 2018 (P843: Fava y Kellner, McGorry, Berk,
+    Kapczinski P82, Duffy) y envejecimiento acelerado (P844, Rizzo 2014); biomarcadores por estadio; límites (diseños transversales).
+  - p. 52 «Hipótesis dopaminérgica»: revisión sistemática de Ashok 2017 (P845): farmacología e imagen en la manía, depresión bipolar
+    inconsistente, paradoja del pramipexol y los antidopaminérgicos, modelo homeostático D2/3–DAT (especulativo), DME de antimaníacos.
+- Matriz (p. 53): once modelos; portada (p. 41) «Doce láminas … seis hipótesis»; MAP3 y síntesis (p. 54: dos puntos abiertos nuevos).
+- pages76: SHIFT_AT con dos 50 para los literales de página posteriores al cap. 3.
