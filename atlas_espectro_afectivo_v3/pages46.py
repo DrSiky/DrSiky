@@ -425,7 +425,8 @@ MAP5 = [
                                       (43, 'Cribado de bipolaridad: qué detecta cada instrumento', 'E · I'),
                                       (44, 'Escalas de gravedad y de temperamento', 'E · I'),
                                       ('scales', 'Escalas por dominio según Fountoulakis', 'E'),
-                                      ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I')]),
+                                      ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I'),
+                                      ('rmslara', 'RMS y marcadores de conducta', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
@@ -500,7 +501,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veinticinco láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veintiséis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '

@@ -955,3 +955,10 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   pacientes; tabla de diferencias por dominio) frente a Malhi 2019 y Malhi y Bell 2022 (P846, P847; argumento de circularidad y
   propuesta dimensional), y `crdcbp` (p. 38), los criterios de investigación de Ghaemi y cols. 2022 (P849) frente al DSM-5.
 - MAP2: grupo nuevo «Debate nosológico»; portada «Quince láminas». SHIFT_AT añade dos 36.
+
+## Lote 69 · capítulo 5: RMS y «regla de tres» (786 pp.)
+
+- `pages91.py` + `refs88.py` (P850 McIntyre 2021, P851 Lara 2015; resúmenes verificados en PubMed el 3-dic-2026): `rmslara` (p. 82),
+  ficha del Rapid Mood Screener (6 ítems; ≥4: sensibilidad 0,88, especificidad 0,80; n = 139) y tabla de marcadores de conducta del
+  estudio BRAINSTEP (71.247 autoinformes; 11 marcadores confirmados en el multivariante), con lectura (I) de sus sesgos culturales.
+- MAP5: entrada nueva en «Caracterizar y cribar»; portada «Veintiséis láminas». SHIFT_AT añade un segundo 76.
