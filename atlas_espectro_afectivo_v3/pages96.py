@@ -89,7 +89,7 @@ def gloss(n, part):
     # ---------------------------------------------------------------- columna 3: claves, marcas, siglas
     x0, x1 = 788, 1143
     panel(it, x0, 140, x1, 786, 'Claves, marcas y siglas', BLUE)
-    rows = [('P###', 'artículo verificado en PubMed (bibliografía, tras el método)'),
+    rows = [('P###', 'artículo verificado en PubMed (bibliografía, al final del libro)'),
             ('N##', 'fuente normativa: DSM, CIE, guías oficiales (p. del método)'),
             ('L##', 'manual o libro (lecturas del apéndice)'),
             ('D##', 'ficha técnica o dosier del anexo (D01–D13)'),

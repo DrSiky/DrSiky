@@ -1040,3 +1040,9 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - Estadiaje de Berk (cap. 7): ficha con la validación 2012–2023 (P893, RS 2024: 71 publicaciones, 20 sobre TB; validez escasa) y dos filas nuevas en la tabla (instrumentos predictivos, P894, RS 2015; validez global, P893).
 - Mortalidad (cap. 9): esperanza de vida y años de vida perdidos (P895, metaanálisis 2022: 66,9 años; 12,9 años perdidos) y enfermedad renal crónica (P896, RS 2026: 15 % en estudios de TB), con remisión a la lámina del litio.
 - Fuentes nuevas: P892–P896, verificadas en PubMed el 3-dic-2026.
+
+## Lote 76 · anexo delante de la bibliografía (3-dic-2026)
+
+- Nuevo orden final: método y fuentes normativas (p. 414), catálogo de dosieres (pp. 415–417), anexo de fichas técnicas D01–D13 (pp. 418–638) y bibliografía verificada al final (pp. 639–835, completa, sin recortes).
+- Índice de la p. 2 con una fila propia para la bibliografía; marcadores del PDF, remisiones del método, del catálogo, de la portada del anexo y de la nota de cierre de la bibliografía recalculados. Los 120 enlaces internos de los dosieres siguen apuntando a sus láminas.
+- Glosario (p. 4): la clave P### remite a la bibliografía «al final del libro».

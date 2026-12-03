@@ -432,18 +432,22 @@ for i, s in enumerate(SEQ):
     if s[0] == 'old':
         F[s[1]] = i + 1
 METHOD = 132 + K
-BIB0 = METHOD + 1                          # cuatro pliegos antiguos (P01–P20)
+# lote 76: el catálogo de dosieres y el anexo van tras el método y antes de la bibliografía, que cierra el libro
+DOSS0 = METHOD + 1
+CATEND = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1
+TOTAL = CATEND
+AX0 = CATEND + 1
+AXSEQ, AXR = AX.layout(AX0, B.DOSSIERS)
+AXEND = AX0 + len(AXSEQ) - 1
+BIB0 = AXEND + 1                           # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
 REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
-DOSS0 = NEWBIB0 + NCH
-TOTAL = DOSS0 + (len(B.DOSSIERS) + 4) // 5 - 1
-AX0 = TOTAL + 1
-AXSEQ, AXR = AX.layout(AX0, B.DOSSIERS)
-GRAND = AX0 + len(AXSEQ) - 1
+GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
-for o in range(132, 174):
-    F[o] = o + K
+F[132] = METHOD
+for o in range(133, 174):
+    F[o] = BIB0 + (o - 133)
 for o in range(174, 177):
     F[o] = DOSS0 + (o - 174)
 
@@ -698,8 +702,9 @@ def build(src, out):
     for num, title, _ in CH:
         a, z = CHR[num]
         rows.append(('%02d–%02d' % (a, z) if a != z else '%02d' % a, ('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, DESC[num]))
-    rows.append(('%d–%d' % (METHOD, TOTAL), 'Método, fuentes normativas, bibliografía verificada y catálogo de dosieres', None))
-    rows.append(('%d–%d' % (AX0, GRAND), 'Anexo · Fichas técnicas', 'trece monoterapias bipolares del Atlas Glífico'))
+    rows.append(('%d–%d' % (METHOD, CATEND), 'Método, fuentes normativas y catálogo de dosieres', None))
+    rows.append(('%d–%d' % (AX0, AXEND), 'Anexo · Fichas técnicas', 'trece monoterapias bipolares del Atlas Glífico'))
+    rows.append(('%d–%d' % (BIB0, GRAND), 'Bibliografía verificada', 'P###, N## y L##, con DOI y enlace a PubMed'))
     hd = [x for x in it2 if x['k'] == 'text' and x['text'] == 'ESTRUCTURA PROGRESIVA EN QUINCE PARTES']
     assert len(hd) == 1
     hd[0]['text'] = 'DIECISÉIS CAPÍTULOS, UN APÉNDICE Y UN ANEXO'
@@ -722,7 +727,7 @@ def build(src, out):
     m[i]['text'] = m[i]['text'].replace('200 artículos', '307 artículos')
     i = b.find_text(m, 'Cifras P##', startswith=True)
     m[i]['text'] = ('Cifras P##: resúmenes de PubMed; las páginas basadas en textos completos (21, 27, 28 y 29 nov 2026) se enumeran en la p. %d. '
-                    'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (DOSS0 - 1, AX0, GRAND))
+                    'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (GRAND, AX0, AXEND))
     assert sw(m[i]['text'], 'Roboto-Regular', 12) < 1060
     P76.add_metodo_niveles(m, METHOD)   # lote 49: escala N1–N7
     for _items in pages.values():   # lote 50: la cabecera de las síntesis remite a la página real del método
@@ -762,12 +767,12 @@ def build(src, out):
                  ['Se leyeron en PubMed los metadatos y resúmenes de P19–P327 (P260 no está indexado [δ]). Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
                   'basadas en textos completos aportados por el autor (pp. %s). L01–L14 son libros o boletines sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. N7–N10 son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
                   'P64, P66, P75–P77, P81 y P82 son trabajos teóricos o propuestas; P85 está financiado por un fabricante; P111 es transversal; P132, P140, P150, P154 y P158 carecen de resumen; P201 es una actualización de autores con conflictos declarados; P214 carece de DOI; P302 y P303 son documentos de consenso financiados por un fabricante. Las cifras D## proceden de los dosieres (anexo, pp. %d–%d); los NNT de las pp. %s son cálculos brutos del atlas. Las afirmaciones DSM-5-TR de la %s siguen sujetas al cotejo con N4.'
-                  % (', '.join(R.compress(textos)), AX0, GRAND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
+                  % (', '.join(R.compress(textos)), AX0, AXEND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
                  kind='info', where='bibcierre')
         itb.append(text(51, 777, bib_foot, 'Roboto-Medium', 10, b.GRAY))
         pages[n] = itb
         links[n] = lk.get(n, [])
-    assert NEWBIB0 + len(chunks) - 1 == DOSS0 - 1
+    assert NEWBIB0 + len(chunks) - 1 == GRAND
     pharm = ', '.join(R.compress([R.NEW[o] for o in range(56, 72)] + [F[o] for o in (93, 94, 95, 96, 97, 98, 99, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112)]))
     dch = [B.DOSSIERS[k:k + 5] for k in range(0, len(B.DOSSIERS), 5)]
     for c, chunk in enumerate(dch):
@@ -790,16 +795,16 @@ def build(src, out):
                   'técnica CIMA/FDA, G guía, T/L ensayo, E síntesis, P farmacología, S seguridad). Las fuentes primarias de los dosieres no se '
                   'han verificado de nuevo en esta edición, salvo las síntesis transversales P83–P91. Varias curvas de los dosieres son '
                   'redibujos aproximados de figuras publicadas, como indican sus propias láminas. Las fichas completas forman el anexo (pp. %d–%d); '
-                  'cada cita D## del atlas enlaza con la portada de su ficha.' % (pharm, AX0, GRAND)], kind='info', where='dosscierre')
+                  'cada cita D## del atlas enlaza con la portada de su ficha.' % (pharm, AX0, AXEND)], kind='info', where='dosscierre')
         itd.append(text(51, 777, 'Dosieres monográficos aportados por el autor del atlas (10–18 nov 2026). No son publicaciones indexadas; '
                         'su contenido se cita con su código interno.', 'Roboto-Medium', 10, b.GRAY))
         pages[n] = itd
 
-    assert sorted(pages) == list(range(1, TOTAL + 1)), (len(pages), TOTAL)
+    assert set(pages) == set(range(1, GRAND + 1)) - set(range(AX0, AXEND + 1)), (len(pages), GRAND)
 
     # citas D## del cuerpo: enlace interno a la portada de su ficha y lista de páginas que citan cada ficha
     CITED = {}
-    for n in range(1, TOTAL + 1):
+    for n in sorted(pages):
         for x in pages[n]:
             if x['k'] != 'text':
                 continue
@@ -813,7 +818,7 @@ def build(src, out):
 
     # anexo
     front_note = ('Las láminas se reproducen tal como las maquetó el autor (A4 apaisado, ampliadas a A3 sin recorte ni retoque); las portadas son del atlas. '
-                  'Son dosieres aportados por el autor, no publicaciones indexadas: el atlas los cita como D## y su catálogo está en las pp. %d–%d.' % (DOSS0, TOTAL))
+                  'Son dosieres aportados por el autor, no publicaciones indexadas: el atlas los cita como D## y su catálogo está en las pp. %d–%d.' % (DOSS0, CATEND))
     cover = old[1]
     dmeta = {d[0]: d for d in B.DOSSIERS}
     plates = {}
@@ -836,11 +841,12 @@ def build(src, out):
     marks = {1: [('Portada', 0)], 2: [('Método e índice', 0)], 3: [('Guía de lectura', 0)], 4: [('Glosario y cómo se lee una lámina', 0)]}
     for num, title, _ in CH:
         marks.setdefault(CHR[num][0], []).append((('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, 0))
-    marks.setdefault(METHOD, []).append(('Método, fuentes y bibliografía', 0))
+    marks.setdefault(METHOD, []).append(('Método y fuentes normativas', 0))
     marks.setdefault(DOSS0, []).append(('Catálogo de dosieres', 0))
     marks.setdefault(AX0, []).append(('Anexo · Fichas técnicas', 0))
     for d in B.DOSSIERS:
         marks.setdefault(AXR[d[0]][0], []).append(('%s · %s' % (d[0], d[1]), 1))
+    marks.setdefault(BIB0, []).append(('Bibliografía verificada', 0))
 
     tmp = out + '.front.pdf'
     c = canvas.Canvas(tmp, pagesize=(W, H))
@@ -912,7 +918,7 @@ def build(src, out):
     os.remove(tmp)
     for w in L.WARN:
         print('AVISO:', w)
-    print('páginas', GRAND, 'contenido 3–%d' % LAST, 'método', METHOD, 'catálogo', DOSS0, '–', TOTAL, 'anexo', AX0, '–', GRAND)
+    print('páginas', GRAND, 'contenido 3–%d' % LAST, 'método', METHOD, 'catálogo', DOSS0, '–', CATEND, 'anexo', AX0, '–', AXEND, 'bibliografía', BIB0, '–', GRAND)
     print('fichas', {d: AXR[d] for d in AXR})
     print('citas D##', sum(len(v) for v in INTERNAL.values()))
     print('capítulos', CHR)
