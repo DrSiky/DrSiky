@@ -1039,6 +1039,7 @@ def chap12synth(n, part):
 
 MAP13 = [
     [('Mecanismo y exposición', PURPLE, [(136, 'Perfil receptorial y mecanismos', 'E · I'),
+                                         ('kato22', 'Mecanismos: el modelo de Kato, 2022', 'E · H'),
                                          (137, 'Ocupación D2 y exposición en el tiempo', 'E · I · G'),
                                          (138, 'Titulación hasta la dosis de referencia', 'F · G'),
                                          (139, 'Interacciones que cambian la exposición', 'E · I · G')]),
@@ -1104,7 +1105,7 @@ OPEN13 = [
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Dieciséis láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
+                  'Diecisiete láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',

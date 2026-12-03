@@ -974,3 +974,10 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - MAP10, MAP11 y MAP14 actualizados (en el cap. 14, `lidose` y `lithrev22` comparten entrada para no desbordar el mapa); portadas
   «Doce», «Veintitrés» y «Setenta y dos láminas … litio (ocho)». SHIFT_AT añade 184, 199 y 258.
 - Kato 2022 (PMID 35397446) no se incorpora: es un comentario de tres páginas sin resumen ni texto completo accesible.
+
+## Lote 71 · capítulo 13: mecanismos según Kato 2022 (791 pp.)
+
+- `pages93.py` + `refs90.py` (P856, Kato 2022, PMID 35397446; texto completo del PDF de la carpeta Bipolar): `kato22` (p. 252), modelo
+  del autor (calcio intracelular → hiperexcitabilidad → circuitos emocionales con el tálamo paraventricular y el 5-HT7) y el mecanismo
+  propuesto por familia (litio-IMPasa, antiepilépticos-canales iónicos, antipsicóticos-D2 y 5-HT2/5-HT7, TCC). E6/H.
+- MAP13 y portada «Diecisiete láminas». SHIFT_AT añade 237.
