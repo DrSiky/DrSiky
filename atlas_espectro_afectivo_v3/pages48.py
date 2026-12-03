@@ -53,7 +53,7 @@ def _tabla(it, x0, x1, y0, cols, rows, fs=10.6, step=14.2, last_color=True):
             w = xs[k + 1] - xs[k] - 10
             last = last_color and k == len(r) - 1
             fnt = 'Roboto-Bold' if last else ('Roboto-Medium' if k == 0 else 'Roboto-Regular')
-            col = ESTADO.get(cell.split(' ')[0], INK) if last else (INK if k == 0 else GRAY)
+            col = next((v for k2, v in ESTADO.items() if cell.startswith(k2)), INK) if last else (INK if k == 0 else GRAY)
             lines = wrap(cell, fnt, fs, w) if cell else ['']
             for j, ln in enumerate(lines):
                 it.append(text(xs[k], y + j * step, ln, fnt, fs, col))
@@ -255,9 +255,9 @@ def reward(n, part):
 # ================================================================== síntesis del capítulo: matriz de modelos
 def modelmatrix(n, part):
     it = new_page('Matriz de modelos: tipo, pruebas y estado', 'PARTE %s  ·  MODELOS · SÍNTESIS' % part,
-                  tag_ok('I · el estado lo asigna el atlas según lo que cada fuente dice | E · P79–P82, P239–P242, L13 | un modelo puede ser útil aunque falle una predicción'), n)
-    subtitle(it, 'Nueve modelos en una tabla: de qué tipo son, qué se ha puesto a prueba y qué tratamiento derivan sus propias fuentes.')
-    t0, t1 = 128.0, 648.0
+                  tag_ok('I · el estado lo asigna el atlas según lo que cada fuente dice | E · P79–P82, P239–P242, P843–P845, L13 | un modelo puede ser útil aunque falle una predicción'), n)
+    subtitle(it, 'Once modelos en una tabla: de qué tipo son, qué se ha puesto a prueba y qué tratamiento derivan sus propias fuentes.')
+    t0, t1 = 128.0, 676.0
     panel(it, 50, t0, 1141, t1, 'Modelos del capítulo 3, por orden de presentación', accent=NAVY)
     cols = [('Modelo', 68), ('Tipo', 262), ('Lo que se ha puesto a prueba', 372), ('Implicación terapéutica en la fuente', 790), ('Estado', 1010)]
     rows = [
@@ -270,8 +270,10 @@ def modelmatrix(n, part):
         ['Primacía de la manía', 'E · hipótesis (Koukopoulos)', 'Sin prueba directa; contrastable según L13.', 'Ninguna en la fuente.', 'Sin probar'],
         ['Ritmos sociales y circadianos', 'H · mecanismo con terapia', 'Un ensayo de 175 pacientes a 2 años y un estudio de 90 (L13).', 'IPSRT para regularizar rutinas.', 'Parcial'],
         ['Activación conductual', 'H · temperamento', 'Un estudio de 39 pacientes a 6 meses (L13).', 'Ninguna en la fuente.', 'Parcial'],
+        ['Neuroprogresión y estadios', 'H · modelo biológico', 'Biomarcadores por estadio en estudios transversales (P843, 2018; P844, 2014).', 'Tratamiento por estadio, según sus autores.', 'Propuesta'],
+        ['Hipótesis dopaminérgica', 'H · mecanismo', 'Farmacología e imagen coherentes en la manía, inconsistentes en la depresión (P845, 2017).', 'Bloqueo del DAT o menor síntesis, si se confirma.', 'Parcial'],
     ]
-    _tabla(it, 68, 1123, t0 + 52, cols, rows, fs=11.6, step=15.6)
+    _tabla(it, 68, 1123, t0 + 52, cols, rows, fs=11.0, step=14.4)
     para(it, 68, t1 - 22, 'El estado lo asigna el atlas: «Parcial» indica apoyo en algunas predicciones y no en otras; «Marco» y «Propuesta», que el modelo no formula todavía una predicción contrastada; '
          '«Sin probar», ausencia de pruebas directas. Un modelo puede seguir siendo útil para pensar aunque falle en una predicción.', 1030, size=10.8, lead=14.5)
     return it

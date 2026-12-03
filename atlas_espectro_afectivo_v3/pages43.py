@@ -512,7 +512,7 @@ def moodstab(n, part):
     rows = [('2001', GRAY, 'Propone invertir la polifarmacia habitual: mucho estabilizador, antipsicótico atípico frecuente y poco antidepresivo.', 'L04, cap. 2'),
             ('2002', BLUE, 'Kahn y Chaplan: dos familias de «estabilizadores», por segundos mensajeros (litio, anticonvulsivos) o por monoaminas '
                          '(antipsicóticos atípicos); ninguna terapia ideal única.', 'P279'),
-            ('2007', TEAL, 'Definición por la profilaxis: «agente con eficacia profiláctica» (pág. 70). Cuatro estabilizadores primarios: litio, valproato, '
+            ('2008', TEAL, 'Definición por la profilaxis: «agente con eficacia profiláctica» (pág. 70). Cuatro estabilizadores primarios: litio, valproato, '
                          'carbamazepina y lamotrigina (pág. 158). Olanzapina y aripiprazol no lo son pese a su indicación (pág. 208). Su algoritmo '
                          'prefiere lamotrigina para prevenir depresión (pág. 241).', 'L01'),
             ('2017', OCHRE, '«Estabilizar desde abajo» es una expresión comercial que confunde.', 'L05, ene. 2017'),
@@ -689,7 +689,7 @@ def _readrow(it, top, ref, yr, who, what):
 
 def reading1(n, part):
     it = new_page('Lecturas recomendadas · artículos, 2002–2025', 'PARTE %s  ·  REFERENCIA · LECTURAS' % part,
-                  tag_ok('Lecturas de la carpeta del autor, verificadas en PubMed el 28-nov-2026 | no aportan cifras nuevas a las láminas salvo donde se citan'), n)
+                  tag_ok('Lecturas recomendadas, verificadas en PubMed el 28-nov-2026 | no aportan cifras nuevas a las láminas salvo donde se citan'), n)
     subtitle(it, 'Revisiones y ensayos útiles para estudiar el espectro bipolar, ordenados por año. Una línea describe qué es cada uno, no lo que concluye.')
     panel(it, 50, 128, 1141, 690, 'Artículos', accent=TEAL)
     top = 176.0
