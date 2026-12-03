@@ -1019,3 +1019,17 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - **Portada clara** (prueba para tinta electrónica): delante de la original, con el mismo texto, fondo de papel, franja superior como
   las láminas y elipses con contorno. No cuenta en la numeración (etiqueta de página «Portada clara»).
 - Cap. 16: la metarrevisión del litio (`lisuic17`) pasa tras «qué dicen ensayos y registros».
+
+## Lote 74 · 3-dic-2026 · TEC, esketamina, cariprazina y lumateperona
+
+- **Cuatro láminas nuevas** (`pages97.py`) con 22 fuentes verificadas en PubMed (P870–P891, `refs92.py`) y tres registros de Drugs@FDA
+  (N74 Vraylar S-006, 24-may-2019; N75 Caplyta S-005/S-006, 17-dic-2021, y ficha de 2023; N76 Spravato, ficha de 2025):
+  - cap. 16 · `tecbd` (p. 390): TEC en la depresión bipolar resistente (ECA noruego P870–P872, E3), metaanálisis TB frente a TDM (P873, E2)
+    y su crítica (P874), manía (P875, P876) y viraje con TEC (P877).
+  - cap. 16 · `eskbd` (p. 391): esketamina sin ECA en el TB; REAL-ESK (P878, P879), serie de Yale (P880), cohorte TriNetX (P881) y la carta
+    que la discute (P882); ideación suicida (P883). Spravato solo tiene indicaciones en el TDM (N76).
+  - cap. 14 · `caribd` (p. 343): cuatro ensayos de cariprazina en la depresión (P884–P887; uno fallido con TB I y II) y post hoc con síntomas
+    maníacos (P888); aprobación FDA (N74).
+  - cap. 14 · `lumabd` (p. 344): monoterapia (P266), adición a litio o valproato (P889), rasgos mixtos (P890, P891); aprobación FDA (N75).
+- Mapas y portadas de los caps. 14 y 16 al día (75 y 18 láminas). Síntesis: cariprazina y lumateperona en el Establecido del cap. 14;
+  TEC en el Establecido y esketamina en el Abierto del cap. 16. Varias entradas se condensaron para que todo quepa a ≥ 9,4 pt.

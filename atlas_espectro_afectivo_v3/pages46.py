@@ -1217,7 +1217,8 @@ MAP14 = [
                                (('ziptime', 'zipfile'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · I'),
                                (('cloztime', 'clozfile'), 'Clozapina: resistencia y registros', 'E · F · G · I'),
                                (('brextime', 'brexfile'), 'Brexpiprazol: depresión mayor', 'E · F · I'),
-                               ('cari', 'Cariprazina: manía y mantenimiento', 'E · I')]),
+                               (('cari', 'caribd'), 'Cariprazina: manía, mantenimiento y depresión', 'E · I'),
+                               ('lumabd', 'Lumateperona: depresión bipolar I y II', 'E · I')]),
      ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
                                (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
                                (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I')])],
@@ -1237,19 +1238,18 @@ IDEAS14 = [
 ]
 
 EST14 = [
-    (3, 'Asenapina: antimaníaca en dos ensayos de 3 semanas (P312, 2009; P313, 2010) y preventiva en una retirada aleatorizada, '
-        'HR 0,22 (P321, 2018).'),
-    (2, 'Litio: en 5 ECA de mantenimiento, RR de recaída 0,65 y de manía 0,62 (P334, 2004); prevenir la depresión exigió '
-        'litemias más altas que prevenir la manía (P561).'),
-    (3, 'Quetiapina: ensayos positivos en manía, depresión bipolar y mantenimiento; el mantenimiento en monoterapia descansa en '
-        'un ensayo enriquecido (P353–P363).'),
+    (3, 'Asenapina: antimaníaca en dos ensayos (P312, P313) y preventiva en una retirada aleatorizada, HR 0,22 (P321, 2018).'),
+    (2, 'Litio: en 5 ECA de mantenimiento, RR de recaída 0,65 y de manía 0,62 (P334, 2004). En la depresión aguda, solo combinado '
+        '(P854, 2022); prevenirla exigió litemias más altas (P561).'),
+    (3, 'Quetiapina: positiva en manía, depresión y mantenimiento; el mantenimiento en monoterapia, con un solo ensayo enriquecido '
+        '(P353–P363).'),
     (3, 'Lamotrigina: previene la depresión en el TB I; en la depresión aguda, la monoterapia no separó del placebo (P341–P352; D04).'),
-    (3, 'Ziprasidona y cariprazina: antimaníacas en monoterapia (P378–P389; P580, P581, 2015); la ziprasidona fue negativa en la '
-        'depresión bipolar.'),
-    (3, 'Combinaciones: un antipsicótico añadido al litio o al valproato acelera la respuesta en la manía; un antidepresivo '
-        'añadido no aporta (P639–P649; P256).'),
-    (2, 'Litio (revisión de 2022): eficaz en la manía aguda y en prevenir la manía; en la depresión aguda, solo combinado (P854).'),
-    (4, 'Empezar el litio pronto se asoció a menos no respuesta (HR 0,87 tras el primer contacto; 0,75 tras una manía única; P863, 2014).'),
+    (3, 'Ziprasidona y cariprazina: antimaníacas (P378–P389; P580, P581). En la depresión bipolar, la ziprasidona fue negativa y la '
+        'cariprazina separó con 1,5 mg en tres de cuatro ensayos del TB I (P884–P887; N74); la lumateperona, con 42 mg en el TB I y II, sola '
+        'o añadida (P266, P889; N75).'),
+    (3, 'Combinaciones: añadir un antipsicótico al litio o al valproato acelera la respuesta en la manía; un antidepresivo no aporta '
+        '(P639–P649; P256).'),
+    (4, 'Empezar el litio pronto se asoció a menos no respuesta (HR 0,87 tras el primer contacto; P863, 2014).'),
 ]
 PROP14 = [
     (6, 'Asenapina antidepresiva: los manuales la emparentan con la mirtazapina y lo deducen de su receptorama (L07, 2008; L11, '
@@ -1278,7 +1278,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y tres láminas: asenapina (dos), litio (nueve), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Setenta y cinco láminas: asenapina (dos), litio (nueve), cariprazina (dos), lumateperona (una), veinte monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1377,6 +1377,8 @@ MAP16 = [
                              ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
                              ('jadtrd', 'Resistencia y diátesis bipolar, 2005', 'E · I'),
                              ('ketabd', 'Ketamina en la depresión bipolar, 2023', 'E · I'),
+                             ('tecbd', 'TEC en la depresión resistente y en la manía', 'E · I'),
+                             ('eskbd', 'Esketamina: solo datos de práctica real', 'E · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H')]),
      ('Riesgo suicida', NAVY, [(161, 'Riesgo suicida: evaluación independiente en toda fase', 'E · I'),
                                (162, 'Suicidio en el trastorno bipolar: fase, momento y letalidad', 'E · G · I')])],
@@ -1403,17 +1405,19 @@ IDEAS16 = [
 ]
 
 EST16 = [
-    (2, 'En la depresión se asociaron al suicidio el intento previo (OR 4,84), la gravedad y la desesperanza (2,20 cada una), el '
-        'abuso de sustancias (2,17), el sexo masculino (1,76), la ansiedad (1,59) y el antecedente familiar (1,41) (P29, 2013).'),
+    (2, 'En la depresión, el suicidio se asoció al intento previo (OR 4,84), la gravedad, la desesperanza, el abuso de sustancias, '
+        'el sexo masculino, la ansiedad y el antecedente familiar (P29, 2013).'),
     (2, 'Las escalas de riesgo tienen un valor predictivo positivo agrupado del 5,5 % para el suicidio y del 26,3 % para la '
         'autolesión (P32, 2017).'),
     (2, 'Suicidio en el TB: 11,69 veces la tasa general en 25 estudios (P860, 2023); 14,4 en 2015 (P666), con otra medida.'),
     (4, 'En el registro danés, el riesgo absoluto de suicidio con TB fue del 4,8 % en mujeres y del 7,8 % en varones (P667, 2011).'),
-    (2, 'En los ECA, el litio redujo frente a placebo la muerte por cualquier causa, OR 0,38 (0,15–0,95) (P100, 2013).'),
+    (2, 'Litio: en los ECA redujo la muerte por cualquier causa, OR 0,38 (P100, 2013); la metarrevisión de 1980–2017 lo halla '
+        '«abrumadoramente» antisuicida (P862, 2017).'),
     (3, 'En BALANCE, el litio frente al valproato dio un HR de intervención por episodio de 0,71 (0,51–1,00) (D02).'),
-    (4, 'El plan de seguridad con seguimiento telefónico tras urgencias se asoció a menos conducta suicida a 6 meses (3,03 % frente '
-        'a 5,29 %), en una cohorte comparada (P103, 2018).'),
-    (2, 'La metarrevisión de 1980–2017 halla la evidencia «abrumadoramente» favorable al litio como antisuicida (P862, 2017).'),
+    (4, 'Plan de seguridad con seguimiento telefónico tras urgencias: menos conducta suicida a 6 meses (3,03 % frente a 5,29 %) en '
+        'una cohorte comparada (P103, 2018).'),
+    (3, 'TEC en la depresión resistente: respuesta del 73,9 % frente al 35,0 % con fármacos, igual remisión y sin peor cognición '
+        'general (P870–P872).'),
 ]
 PROP16 = [
     (6, 'El litio debería ser la primera elección en el TB. En el Delphi, el acuerdo fue del 81–92 % en la prevención y del 84 % '
@@ -1433,12 +1437,14 @@ OPEN16 = [
     (5, 'Cifras antiguas. El 18,9 % de suicidio y los 3,2 frente a 0,37 eventos por 100 pacientes-año proceden de series no '
         'aleatorizadas y no estiman el mismo parámetro que los ECA (P260, 2000) [δ].'),
     (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023).'),
+    (4, 'Esketamina en la depresión bipolar: ningún ECA; cohortes con respuesta parecida a la unipolar y viraje sobre todo en el '
+        'mantenimiento (P878–P881). La mayor cohorte está discutida (P882, 2026).'),
 ]
 
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Dieciséis láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Dieciocho láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
