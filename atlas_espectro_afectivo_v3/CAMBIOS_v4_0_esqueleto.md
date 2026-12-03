@@ -887,3 +887,9 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   antidepresivos) para que quepan esta y las próximas monografías; recuento a sesenta y dos láminas y diecisiete
   monografías.
 - 759 pp.; contenido 3–357.
+
+## Lote 60 (3-dic-2026) · monografía del aripiprazol
+
+- pages82.py: tres láminas tras la lurasidona (pp. 281–283). ARIPIPRAZOL I, carriles «Manía aguda» (Keck 2003, Vieta 2005, Sachs 2006, Vieta 2008, Young 2009, Keck 2009, Findling 2009, El Mallakh 2010, Cochrane 2013, Meduri 2016) y «Prevención y depresión» (Keck 2006 y 2007, Thase 2008, Marcus 2011, Tsai 2011, Carlson 2012, EMA 2014, Calabrese 2017, red de 2021). ARIPIPRAZOL II, autorizaciones (FDA 2002–2017, EMA, AEMPS) y guías (NICE, CANMAT 2023, VA/DoD 2023, IPS 2025), lectura de Goodwin y Jamison (pp. 709, 741, 838) y Fountoulakis (pp. 494–495, 538, 562), y tabla por fase. ARIPIPRAZOL III, ficha FDA/AEMPS, recaídas en los cuatro ensayos de retirada, Abilify a uno y otro lado del Atlántico y tres discrepancias.
+- refs83.py: P804–P818 (PubMed, 3-dic-2026) y N70 (Drugs@FDA, NDA 21-436 y 202971).
+- Portada del cap. 14: «Aripiprazol: manía, no depresión» en Antipsicóticos; «Sesenta y cinco láminas … dieciocho monografías». 766 pp.; contenido 3–360.

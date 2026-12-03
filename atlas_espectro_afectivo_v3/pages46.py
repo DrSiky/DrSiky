@@ -1136,6 +1136,7 @@ MAP14 = [
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')])],
     [('Antipsicóticos', NAVY, [(('oftime', 'offile'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
                                (('luratime', 'lurafile'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
+                               (('aritime', 'arifile'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
                                (('quettime', 'quetfile'), 'Quetiapina: manía, ensayo 144', 'E · F · G · I'),
                                (('ziptime', 'zipfile'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · I'),
                                (('cloztime', 'clozfile'), 'Clozapina: resistencia y registros', 'E · F · G · I'),
@@ -1197,7 +1198,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Sesenta y dos láminas: asenapina (dos), litio (siete), cariprazina (una), diecisiete monografías de tres láminas y una de orígenes.',
+                  'Sesenta y cinco láminas: asenapina (dos), litio (siete), cariprazina (una), dieciocho monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
