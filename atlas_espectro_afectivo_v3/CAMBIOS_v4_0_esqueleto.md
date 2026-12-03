@@ -869,3 +869,21 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - Portadas: entradas nuevas en los mapas de los caps. 5 y 16; recuentos a veinticinco y catorce láminas; título de la
   idea 3 del cap. 16 acortado (se montaba sobre su pastilla). SHIFT_AT suma un segundo 80 por la lámina del cap. 5.
 - 754 pp.; contenido 3–354.
+
+## Lote 59 · monografía de la lurasidona (3-dic-2026)
+
+- refs82: P791–P803 (verificados en PubMed el 3-dic-2026) y N69 (Drugs@FDA, NDA 200603: aprobación de 2010, suplementos
+  S-010/S-011 de 2013 con sus requisitos pediátricos y revisiones del S-029 pediátrico, fecha objetivo 5-mar-2018).
+- luratime (p. 278): depresión aguda (PREVAIL 2, los dos ensayos añadidos, Kato 2020, post hoc de mixtos, mayores,
+  recuperación y ciclación rápida, redes y dosis-respuesta) y largo plazo (mantenimiento de Calabrese 2017, pediatría a 6
+  semanas y a 2 años, mayores, Japón, síndrome metabólico, depresión unipolar mixta). Lectura fechada en tres tarjetas:
+  2013–2014, 2015–2021 y 2023–2026.
+- luraguides (p. 279): FDA, NICE, CANMAT 2018/2021/2023, VA/DoD 2023, IPS 2025, KMAP-BP 2026 y AEMPS; revisión FDA de 2013 y
+  metaanálisis; tabla de cada guía por fase.
+- lurafile (p. 280): ficha FDA de fuente única (N59), ventaja frente a placebo en MADRS por ensayo y subgrupo, Latuda en EE.
+  UU. y en España (sal frente a base; uso fuera de ficha en el TB) y tres discrepancias: los dos ensayos añadidos, más dosis
+  no es más eficacia y un mantenimiento no demostrado.
+- Portada del cap. 14: el mapa se reorganiza por familias (antiepilépticos, otros mecanismos, antipsicóticos,
+  antidepresivos) para que quepan esta y las próximas monografías; recuento a sesenta y dos láminas y diecisiete
+  monografías.
+- 759 pp.; contenido 3–357.
