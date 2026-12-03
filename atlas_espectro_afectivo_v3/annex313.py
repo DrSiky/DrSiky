@@ -115,7 +115,7 @@ def annex_cover(cover, n, rows, rng, front_note, links, dests):
         it.append(text(484.0, y, '%d láminas' % nl, 'Roboto-Regular', 11, SOFT))
         links.append(((80.0, y - 5, 560.0, y + 14), did))
     it.append(text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, WHITE))
-    it.append(text(82.0, 157.0, 'Anexo del Atlas clínico-geométrico del espectro afectivo · %s · 28 noviembre 2026' % VERSION, 'Roboto-Regular', 13.0, PALE))
+    it.append(text(82.0, 157.0, 'Anexo del Atlas clínico-geométrico del espectro afectivo · %s · 3 diciembre 2026' % VERSION, 'Roboto-Regular', 13.0, PALE))
     for k, ln in enumerate(_wrap(front_note, 'Roboto-Regular', 12.0, 1026)):
         it.append(text(82.0, 125.0 - 16 * k, ln, 'Roboto-Regular', 12.0, PALE))
     _folio(it, n)

@@ -338,7 +338,7 @@ def socload(n, part):
             'La desventaja fue menor en quienes no reingresaron después de los 25 años. Prevenir recaídas en el adulto joven '
             'tiene consecuencias laborales que duran décadas.']),
         dict(title='Lectura en el atlas', pill='I', body=[
-            'Las cifras danesas proceden de un registro completo de población y son las más sólidas del lote; las de MIDAS, de '
+            'Las cifras danesas proceden de un registro completo de población y son las más sólidas del conjunto; las de MIDAS, de '
             'una consulta de EE. UU.'])],
         612, X3, where='socload', bsize=10.6, lead=14.8)
     return it

@@ -2417,7 +2417,7 @@ def add_metodo_niveles(items, n):
         x = chip(items, x, 645, lab, col, size=8.0, pad=5)
     if x > 1145:
         L.WARN.append('add_metodo_niveles: chips hasta %.0f' % x)
-    items.append(text(50, 661, 'Niveles E1–E7 desde el 2-dic-2026 (antes N1–N6, que chocaban con las claves N## de esta página). E7: datos en animales, '
+    items.append(text(50, 661, 'Niveles de evidencia E1–E7. E7: datos en animales, '
                       'in vitro o en tejido humano fuera del paciente. Cifra tomada de un manual (L##): nivel del estudio primario que cita; '
                       'juicio del propio manual: E6.', 'Roboto-Regular', 7.6, GRAY))
     if sw(items[-1]['text'], 'Roboto-Regular', 7.6) > 1090:

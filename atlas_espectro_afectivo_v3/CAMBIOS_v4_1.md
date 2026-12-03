@@ -1046,3 +1046,10 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - Nuevo orden final: método y fuentes normativas (p. 414), catálogo de dosieres (pp. 415–417), anexo de fichas técnicas D01–D13 (pp. 418–638) y bibliografía verificada al final (pp. 639–835, completa, sin recortes).
 - Índice de la p. 2 con una fila propia para la bibliografía; marcadores del PDF, remisiones del método, del catálogo, de la portada del anexo y de la nota de cierre de la bibliografía recalculados. Los 120 enlaces internos de los dosieres siguen apuntando a sus láminas.
 - Glosario (p. 4): la clave P### remite a la bibliografía «al final del libro».
+
+## Lote 77 · portadas claras, contraportada y texto publicable (3-dic-2026)
+
+- La portada clara es ahora la p. 1. La portada original oscura pasa al final como contraportada, sin folio, reescrita: contenido del libro, estructura de las láminas, anexo y bibliografía, y el aviso sobre la geometría conceptual.
+- Portadas claras, del mismo estilo, para el anexo (p. 418), cada una de las trece fichas D01–D13 y la bibliografía (p. 639, nueva: claves P/N/L con su número de fichas y sus páginas). Ya no queda ninguna portada oscura dentro del libro.
+- Índice, marcadores (incluida la contraportada) y etiquetas de página al día; la bibliografía ocupa las pp. 639–836.
+- Texto publicable: retiradas las referencias al proceso de trabajo (base de un breviario, carpeta del autor, cambio de N1–N7 a E1–E7, «v3.10», «lote», nombres de archivo y «el hilo» en el apéndice). La p. 407 pasa a «Convenciones gráficas del atlas» y la p. 408 a «Cotejo de las cifras con PubMed», con las «afirmaciones de partida» en lugar del «documento de origen». Las portadas del anexo indican v4.1 y 3 de diciembre de 2026.

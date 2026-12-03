@@ -122,7 +122,7 @@ from refs90 import REFS90
 from refs91 import REFS91
 from refs92 import REFS92
 import annex313 as AX
-AX.VERSION = 'v4.0'
+AX.VERSION = 'v4.1'
 
 FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  3 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
@@ -439,7 +439,8 @@ TOTAL = CATEND
 AX0 = CATEND + 1
 AXSEQ, AXR = AX.layout(AX0, B.DOSSIERS)
 AXEND = AX0 + len(AXSEQ) - 1
-BIB0 = AXEND + 1                           # cuatro pliegos antiguos (P01–P20)
+BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
+BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
 REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
@@ -704,7 +705,7 @@ def build(src, out):
         rows.append(('%02d–%02d' % (a, z) if a != z else '%02d' % a, ('%s · %s' % (num, title)) if num[0].isdigit() else 'Apéndice · ' + title, DESC[num]))
     rows.append(('%d–%d' % (METHOD, CATEND), 'Método, fuentes normativas y catálogo de dosieres', None))
     rows.append(('%d–%d' % (AX0, AXEND), 'Anexo · Fichas técnicas', 'trece monoterapias bipolares del Atlas Glífico'))
-    rows.append(('%d–%d' % (BIB0, GRAND), 'Bibliografía verificada', 'P###, N## y L##, con DOI y enlace a PubMed'))
+    rows.append(('%d–%d' % (BIBCOV, GRAND), 'Bibliografía verificada', 'P###, N## y L##, con DOI y enlace a PubMed'))
     hd = [x for x in it2 if x['k'] == 'text' and x['text'] == 'ESTRUCTURA PROGRESIVA EN QUINCE PARTES']
     assert len(hd) == 1
     hd[0]['text'] = 'DIECISÉIS CAPÍTULOS, UN APÉNDICE Y UN ANEXO'
@@ -773,6 +774,31 @@ def build(src, out):
         pages[n] = itb
         links[n] = lk.get(n, [])
     assert NEWBIB0 + len(chunks) - 1 == GRAND
+    # lote 77: portada clara de la bibliografía
+    nP = 20 + sum(1 for r in REST if r[0].startswith('P'))
+    nN = sum(1 for r in REST if r[0].startswith('N'))
+    nL = sum(1 for r in REST if r[0].startswith('L'))
+    bc = AX._base(old[1])
+    bc.append(AX.text(82.0, 740.0, 'ANEXO BIBLIOGRÁFICO', 'Roboto-Light', 35.0, AX.CREAM))
+    bc.append(AX.text(82.0, 674.0, 'BIBLIOGRAFÍA VERIFICADA', 'Roboto-Bold', 45.0, AX.WHITE))
+    bc.append(AX.text(82.0, 632.0, 'Título, autores y cita de cada fuente; DOI y PMID cuando existen, con enlace a PubMed', 'Roboto-Regular', 19.0, AX.PALE))
+    brow = [('P###', 'Publicaciones verificadas en PubMed', '%d fichas' % nP),
+            ('N##', 'Fuentes normativas: manuales, guías y documentos reguladores', '%d fichas' % nN),
+            ('L##', 'Libros, citados como opinión de experto fechada', '%d fichas' % nL),
+            ('pp.', '%d pliegos, en el orden de entrada de cada fuente en el atlas' % (4 + len(chunks)), '%d–%d' % (BIB0, GRAND))]
+    for k, (a_, t_, c_) in enumerate(brow):
+        y = 560.0 - 26 * k
+        bc.append(AX.text(82.0, y, a_, 'Roboto-Bold', 14, AX.CREAM))
+        bc.append(AX.text(150.0, y, c_, 'Roboto-Regular', 13, AX.PALE))
+        bc.append(AX.text(250.0, y, t_, 'Roboto-Medium', 14, AX.WHITE))
+    bc.append(AX.text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, AX.WHITE))
+    bc.append(AX.text(82.0, 157.0, 'Bibliografía del Atlas clínico-geométrico del espectro afectivo · v4.1 · 3 diciembre 2026', 'Roboto-Regular', 13.0, AX.PALE))
+    bnote = ('Las claves de las láminas (P###, N##, L##) remiten a estas fichas; las D## remiten al anexo de fichas técnicas (pp. %d–%d). '
+             'La nota de cierre de la p. %d detalla el alcance de la verificación y las fuentes con límites conocidos.' % (AX0, AXEND, GRAND))
+    for k, ln in enumerate(AX._wrap(bnote, 'Roboto-Regular', 12.0, 1026)):
+        bc.append(AX.text(82.0, 125.0 - 16 * k, ln, 'Roboto-Regular', 12.0, AX.PALE))
+    AX._folio(bc, BIBCOV)
+    pages[BIBCOV] = P96.light_cover(bc, '', '')
     pharm = ', '.join(R.compress([R.NEW[o] for o in range(56, 72)] + [F[o] for o in (93, 94, 95, 96, 97, 98, 99, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112)]))
     dch = [B.DOSSIERS[k:k + 5] for k in range(0, len(B.DOSSIERS), 5)]
     for c, chunk in enumerate(dch):
@@ -826,12 +852,12 @@ def build(src, out):
         n = AX0 + i
         lk = INTERNAL.setdefault(n, [])
         if kind == 'acover':
-            pages[n] = AX.annex_cover(cover, n, [(d[0], d[1], d[2]) for d in B.DOSSIERS], AXR, front_note, lk, [])
+            pages[n] = P96.light_cover(AX.annex_cover(cover, n, [(d[0], d[1], d[2]) for d in B.DOSSIERS], AXR, front_note, lk, []), '', '')
         elif kind == 'dcover':
             _, drug, nl, title = dmeta[did]
             pl = [q for q in AX.PLATES if q['drug'] == AX.KEY[did]]
             cited = R.compress(sorted(CITED.get(did, ())))
-            pages[n] = AX.dossier_cover(cover, n, did, drug, title, pl, AXR, cited, METHOD, lk)
+            pages[n] = P96.light_cover(AX.dossier_cover(cover, n, did, drug, title, pl, AXR, cited, METHOD, lk), '', '')
         else:
             pages[n] = AX.plate_overlay(n)
             plates[n] = p['i']
@@ -846,7 +872,7 @@ def build(src, out):
     marks.setdefault(AX0, []).append(('Anexo · Fichas técnicas', 0))
     for d in B.DOSSIERS:
         marks.setdefault(AXR[d[0]][0], []).append(('%s · %s' % (d[0], d[1]), 1))
-    marks.setdefault(BIB0, []).append(('Bibliografía verificada', 0))
+    marks.setdefault(BIBCOV, []).append(('Bibliografía verificada', 0))
 
     tmp = out + '.front.pdf'
     c = canvas.Canvas(tmp, pagesize=(W, H))
@@ -854,11 +880,41 @@ def build(src, out):
     c.setAuthor('Fernando José Segovia Vera')
     c.setSubject('Edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026')
     covers = {AXR[d][0]: d for d in AXR}
-    # lote 73: portada clara (prueba para tinta electrónica) delante de la original; mismo texto
-    draw_page(c, P96.light_cover(pages[1], '', ''))
-    c.bookmarkPage('LIGHT')
-    c.addOutlineEntry('Portada clara (tinta electrónica)', 'LIGHT', level=0)
-    c.showPage()
+    # lote 77: texto publicable, sin referencias al proceso de trabajo
+    PUB = [('Auditoría de los originales disponibles', 'Convenciones gráficas del atlas'),
+           ('Cotejo del corpus aportado con PubMed', 'Cotejo de las cifras con PubMed'),
+           ('Afirmaciones del documento de origen y resultado del cotejo', 'Afirmaciones de partida y resultado del cotejo'),
+           ('Cada cifra del documento de origen se comparó', 'Cada cifra de partida se comparó'),
+           ('Cada cifra del documento de origen se cotejó', 'Cada cifra de partida se cotejó'),
+           ('las afirmaciones del documento de origen sin referencia', 'las afirmaciones de partida sin referencia'),
+           ('prevalece sobre el documento de origen:', 'prevalece sobre las fuentes de partida:'),
+           ('materiales de origen?', 'materiales de partida?'),
+           ('CORRECCIONES EXPLÍCITAS', 'CONVENCIONES GRÁFICAS'),
+           ('incorporado en la v3.10', 'incorporado')]
+    used = set()
+    for n0, items in pages.items():
+        drop = []
+        for x in items:
+            if x['k'] != 'text':
+                continue
+            for a, b_ in PUB:
+                if a in x['text']:
+                    right = x['x'] + sw(x['text'], x['font'], x['size'])
+                    x['text'] = x['text'].replace(a, b_)
+                    if right > 1135:
+                        x['x'] = right - sw(x['text'], x['font'], x['size'])
+                    used.add(a)
+            if x['text'].startswith('Alcance de la auditoría: un SVG'):
+                x['text'] = ('Cada fila nombra una simplificación gráfica frecuente en los esquemas del espectro y, a la derecha, '
+                             'la convención que sigue el atlas en su lugar.')
+                drop = [y for y in items if y['k'] == 'text' and y['text'] == 'edición.']
+                used.add('SVG')
+        for y in drop:
+            items.remove(y)
+    assert used == {a for a, _ in PUB} | {'SVG'}, set(a for a, _ in PUB) - used
+    # lote 77: la portada clara es la p. 1; la original oscura, reescrita, cierra el libro como contraportada
+    back = P96.back_cover(old[1], LAST, AX0, AXEND, BIBCOV, GRAND)
+    pages[1] = P96.light_cover(pages[1], '', '')
     for n in range(1, GRAND + 1):
         draw_page(c, pages[n])
         if n in covers:
@@ -876,13 +932,17 @@ def build(src, out):
         for rect, dest in INTERNAL.get(n, []):
             c.linkRect('', dest, tuple(rect), relative=0, thickness=0)
         c.showPage()
+    draw_page(c, back)
+    c.bookmarkPage('BACK')
+    c.addOutlineEntry('Contraportada', 'BACK', level=0)
+    c.showPage()
     c.save()
 
     # láminas: el dosier original queda debajo del folio del atlas
     src = pypdf.PdfReader(AX.SRC)
     wr = pypdf.PdfWriter(clone_from=tmp)
     for n, i in plates.items():
-        pg = wr.pages[n]
+        pg = wr.pages[n - 1]
         sp = src.pages[i]
         w0, h0 = float(sp.mediabox.width), float(sp.mediabox.height)
         dx, dy = (W - w0 * AX.S) / 2, (H - h0 * AX.S) / 2
@@ -893,7 +953,7 @@ def build(src, out):
     fixed = 0
     for n, i in plates.items():
         sa = [x.get_object() for x in (src.pages[i].get('/Annots') or [])]
-        na = [x.get_object() for x in (wr.pages[n].get('/Annots') or [])]
+        na = [x.get_object() for x in (wr.pages[n - 1].get('/Annots') or [])]
         assert len(sa) == len(na), (n, len(sa), len(na))
         for x, y in zip(sa, na):
             act = x.get('/A')
@@ -901,7 +961,7 @@ def build(src, out):
             if d is None or not isinstance(d, pypdf.generic.ArrayObject):
                 continue
             tgt = inv[src_ix[d[0].idnum]]
-            nd = pypdf.generic.ArrayObject([wr.pages[tgt].indirect_reference] + list(d[1:]))
+            nd = pypdf.generic.ArrayObject([wr.pages[tgt - 1].indirect_reference] + list(d[1:]))
             if '/A' in y:
                 y['/A'][pypdf.generic.NameObject('/D')] = nd
             if '/Dest' in y:
@@ -909,8 +969,8 @@ def build(src, out):
             fixed += 1
     print('enlaces internos de los dosieres reorientados', fixed)
     # etiquetas de página: la portada clara no cuenta; el resto conserva la numeración impresa
-    wr.set_page_label(0, 0, prefix='Portada clara')
-    wr.set_page_label(1, len(wr.pages) - 1, style='/D', start=1)
+    wr.set_page_label(0, len(wr.pages) - 2, style='/D', start=1)
+    wr.set_page_label(len(wr.pages) - 1, len(wr.pages) - 1, prefix='Contraportada')
     wr.page_mode = '/UseOutlines'
     wr.compress_identical_objects()
     with open(out, 'wb') as f:
@@ -918,7 +978,7 @@ def build(src, out):
     os.remove(tmp)
     for w in L.WARN:
         print('AVISO:', w)
-    print('páginas', GRAND, 'contenido 3–%d' % LAST, 'método', METHOD, 'catálogo', DOSS0, '–', CATEND, 'anexo', AX0, '–', AXEND, 'bibliografía', BIB0, '–', GRAND)
+    print('páginas', GRAND, 'contenido 3–%d' % LAST, 'método', METHOD, 'catálogo', DOSS0, '–', CATEND, 'anexo', AX0, '–', AXEND, 'bibliografía', BIBCOV, '–', GRAND, '+ contraportada')
     print('fichas', {d: AXR[d] for d in AXR})
     print('citas D##', sum(len(v) for v in INTERNAL.values()))
     print('capítulos', CHR)

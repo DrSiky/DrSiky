@@ -17,7 +17,7 @@ PER_PAGE = 22            # láminas por página para reservar sitio; fill avisa 
 REG = []                 # (n, num, idx, total, items)
 H = 842.0
 SUB = ('Cada lámina del capítulo en una entrada: su página, su título, su idea principal y sus claves. '
-       'Se lee de corrido y sirve de base para un breviario.')
+       'Se lee de corrido.')
 
 
 def _title(num, idx, total):

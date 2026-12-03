@@ -689,7 +689,7 @@ def _readrow(it, top, ref, yr, who, what):
 
 def reading1(n, part):
     it = new_page('Lecturas recomendadas · artículos, 2002–2025', 'PARTE %s  ·  REFERENCIA · LECTURAS' % part,
-                  tag_ok('Lecturas de la carpeta del autor, verificadas en PubMed el 28-nov-2026 | no aportan cifras nuevas a las láminas salvo donde se citan'), n)
+                  tag_ok('Lecturas recomendadas, verificadas en PubMed el 28-nov-2026 | no aportan cifras nuevas a las láminas salvo donde se citan'), n)
     subtitle(it, 'Revisiones y ensayos útiles para estudiar el espectro bipolar, ordenados por año. Una línea describe qué es cada uno, no lo que concluye.')
     panel(it, 50, 128, 1141, 690, 'Artículos', accent=TEAL)
     top = 176.0

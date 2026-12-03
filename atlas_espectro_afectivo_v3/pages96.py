@@ -76,11 +76,10 @@ def gloss(n, part):
         chip(it, x0 + 18, t + 13, lab, col, size=9.4)
         t += 21
     t = para(it, x0 + 18, t + 12, 'E7: datos en animales, in vitro o en tejido humano fuera del paciente. Una cifra tomada de un manual '
-             'lleva el nivel del estudio que cita; el juicio del propio manual, E6. Los niveles E1–E7 sustituyen desde el 2 de '
-             'diciembre de 2026 a los antiguos N1–N7.', x1 - x0 - 34, size=10.0, lead=13.6) + 6
+             'lleva el nivel del estudio que cita; el juicio del propio manual, E6.', x1 - x0 - 34, size=10.0, lead=13.6) + 6
     chip(it, x0 + 18, t + 13, 'Dos usos de la E', OCHRE, size=9.4)
     t = para(it, x0 + 18, t + 33, 'Sin número, E es un tipo de afirmación (hallazgo empírico). Con número, E1–E7 es un nivel de '
-             'evidencia. Las láminas antiguas usan el tipo; las nuevas y las síntesis, el nivel.', x1 - x0 - 34, size=10.0, lead=13.6) + 6
+             'evidencia. Unas láminas usan el tipo; otras, y las síntesis, el nivel.', x1 - x0 - 34, size=10.0, lead=13.6) + 6
     it.append(text(x0 + 18, t + 18, 'Columna «Estado»', 'Roboto-Bold', 12, NAVY))
     st = [('Apoyada', 'lo sostienen datos concordantes'), ('Parcial', 'datos limitados, indirectos o de un solo estudio'),
           ('Sin probar', 'no se ha contrastado'), ('No apoyada', 'los datos van en contra'),
@@ -142,3 +141,34 @@ def light_cover(items, sub_old, sub_new):
     out.insert(1, rect_top(0, 0, 1191, 10, 0, fill=NAVY))
     out.insert(1, rect_top(0, 10, 1191, 842, 0, fill=BG))
     return out
+
+
+def back_cover(cover, last, ax0, axend, bib0, grand):
+    """Lote 77: la portada original oscura, reescrita como contraportada (sin folio)."""
+    import annex313 as AX
+    it = AX._base(cover)
+    it.append(AX.text(82.0, 742.0, 'ATLAS CLÍNICO-GEOMÉTRICO DEL ESPECTRO AFECTIVO', 'Roboto-Light', 26.0, AX.CREAM))
+    it.append(AX.text(82.0, 706.0, 'Nosología · fenomenología · curso · incertidumbre', 'Roboto-Regular', 17.0, AX.PALE))
+    paras = [
+        'Un libro de láminas sobre el trastorno bipolar y su espectro: criterios formales y fenomenología, modelos de la enfermedad, '
+        'mixticidad, evaluación y diagnóstico diferencial, curso y polaridad, riesgo y estadiaje, poblaciones especiales, biología, '
+        'lectura de la evidencia y de las guías, eficacia y seguridad de los fármacos, resistencia y suicidio.',
+        'Dieciséis capítulos y un apéndice (pp. 3–%d). Cada capítulo abre con una pregunta clínica y un mapa, y cierra con una síntesis '
+        'de lo establecido, lo propuesto y lo abierto. Cada lámina declara el tipo de sus afirmaciones, su nivel de evidencia (E1–E7) '
+        'y sus fuentes, y separa lo que dice la fuente de lo que interpreta el atlas.' % last,
+        'Anexo con las fichas técnicas de trece monoterapias bipolares del Atlas Glífico (pp. %d–%d) y bibliografía verificada en '
+        'PubMed y en las agencias reguladoras (pp. %d–%d).' % (ax0, axend, bib0, grand),
+        'Las formas geométricas son conceptuales: no son frecuencias poblacionales, pronósticos ni dosis, y no están calibradas para '
+        'el caso individual.',
+    ]
+    y = 650.0
+    for ptxt in paras:
+        for ln in AX._wrap(ptxt, 'Roboto-Regular', 15.0, 1000):
+            it.append(AX.text(82.0, y, ln, 'Roboto-Regular', 15.0, AX.WHITE))
+            y -= 21.0
+        y -= 14.0
+    it.append(AX.text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, AX.WHITE))
+    it.append(AX.text(82.0, 157.0, 'Modelo del atlas · edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026',
+                      'Roboto-Regular', 13.0, AX.PALE))
+    it.append(AX.text(82.0, 125.0, 'Edición revisada · evidencia atribuida · geometría conceptual sin calibración individual.', 'Roboto-Regular', 12.0, AX.SOFT))
+    return it
