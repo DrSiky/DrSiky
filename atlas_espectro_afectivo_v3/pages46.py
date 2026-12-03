@@ -1133,7 +1133,8 @@ MAP14 = [
                                    (('tamtime', 'tamfile'), 'Tamoxifeno: del NIMH al endoxifeno', 'E · F · G · I'),
                                    (('pramtime', 'pramfile'), 'Pramipexol: de las series a PAX-BD', 'E · F · G · I'),
                                    (('thytime', 'thyfile'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · I')]),
-     ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')])],
+     ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')]),
+     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
     [('Antipsicóticos', NAVY, [(('oftime', 'offile'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
                                (('luratime', 'lurafile'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
                                (('aritime', 'arifile'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
@@ -1144,8 +1145,8 @@ MAP14 = [
                                (('brextime', 'brexfile'), 'Brexpiprazol: depresión mayor', 'E · F · I'),
                                ('cari', 'Cariprazina: manía y mantenimiento', 'E · I')]),
      ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
-                               (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I')]),
-     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
+                               (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
+                               (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I')])],
 ]
 
 IDEAS14 = [
@@ -1199,7 +1200,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Sesenta y ocho láminas: asenapina (dos), litio (siete), cariprazina (una), diecinueve monografías de tres láminas y una de orígenes.',
+                  'Setenta y una láminas: asenapina (dos), litio (siete), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
