@@ -1133,11 +1133,12 @@ MAP14 = [
      ('Hormona tiroidea', TEAL, [(('thytime', 'thyfile'), 'De Stancer a Walshaw; fichas y guías', 'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')])],
     [('Carbamazepina', OCHRE, [(('cbztime', 'cbzfile'), 'De Okuma a Equetro; MAP; niveles', 'E · F · G · I')]),
+     ('Olanzapina y OFC', PURPLE, [(('oftime', 'offile'), 'Seis ensayos, retirada y OFC', 'E · F · G · I')]),
      ('Oxcarbazepina', RED, [(('oxctime', 'oxcfile'), 'De Múnich a los metaanálisis', 'E · F · G · I')]),
      ('Ziprasidona', PURPLE, [(('ziptime', 'zipfile'), 'De la manía a la réplica juvenil', 'E · F · G · I')]),
      ('Clozapina', NAVY, [(('cloztime', 'clozfile'), 'Resistencia y registros', 'E · F · G · I')]),
-     ('Brexpiprazol', TEAL, [(('brextime', 'brexfile'), 'Depresión mayor y manía negativa', 'E · F · I')]),
-     ('Cariprazina', RED, [('cari', 'Manía y mantenimiento, 2015–2024', 'E · I')]),
+     ('Brexpiprazol y cariprazina', TEAL, [(('brextime', 'brexfile'), 'Depresión mayor y manía negativa', 'E · F · I'),
+                                           ('cari', 'Manía y mantenimiento, 2015–2024', 'E · I')]),
      ('ISRS', OCHRE, [(('ssritime', 'ssrifile'), 'Seis fármacos y viraje por brazo', 'E · F · G · I')]),
      ('Clonidina', TEAL, [(('clontime', 'clonfile'), 'De Jouvent a la dexmedetomidina', 'E · F · G · I')]),
      ('Pramipexol', NAVY, [(('pramtime', 'pramfile'), 'De las series a PAX-BD', 'E · F · G · I')]),
@@ -1195,7 +1196,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cincuenta y seis láminas: asenapina (dos), litio (siete), cariprazina (una), quince monografías de tres láminas y una de orígenes.',
+                  'Cincuenta y nueve láminas: asenapina (dos), litio (siete), cariprazina (una), dieciséis monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

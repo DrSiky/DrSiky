@@ -830,3 +830,17 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - Portada del cap. 14: entrada nueva en el mapa, recuento a cincuenta y seis láminas y quince monografías; títulos de la
   segunda columna acortados a una línea.
 - 742 pp.; contenido 3–349.
+
+## Lote 56 · monografía de la olanzapina y la OFC (3-dic-2026)
+
+- Tres láminas nuevas en el capítulo 14, tras la carbamazepina (pp. 274–276): OLANZAPINA I (evidencia 1999–2026; carriles
+  de manía y de prevención, depresión y OFC, con columnas fijas), II (autorizaciones y guías 1996–2026; discurso de G&J
+  en dos columnas y de Fountoulakis) y III (ficha FDA de Zyprexa, peso en la ficha y en los ensayos, la OFC en EE. UU. y
+  en España, tres discrepancias: retirada frente a prevención, una semana o tres en Tohen 1999, financiador y dosis).
+- refs79: P760–P775 (verificadas en PubMed) y N67 (historial de Zyprexa, NDA 20-592) y N68 (Symbyax, NDA 21-520).
+  Reutiliza P255, P347, P640, P643, P736, P744, P84, P91, N40, N56 y D07.
+- Vieta 2012 (P772): las cifras de la rama de olanzapina proceden de Fountoulakis (L14, pág. 562); el resumen solo da la
+  risperidona inyectable.
+- Portada del cap. 14: entrada nueva en la segunda columna; brexpiprazol y cariprazina comparten grupo para que quepa la
+  síntesis; recuento a cincuenta y nueve láminas y dieciséis monografías.
+- 749 pp.; contenido 3–352.
