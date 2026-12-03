@@ -431,6 +431,7 @@ MAP5 = [
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
+                                          ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
                                           (46, 'Predictores, marcadores y bienestar', 'E · H'),
                                           (47, 'Infradiagnóstico: las cifras de 1994–2000', 'E · I'),
                                           (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G')])],
@@ -499,7 +500,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veinticuatro láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veinticinco láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -1292,6 +1293,7 @@ MAP16 = [
     [('Resistencia', OCHRE, [(158, 'Resistencia al tratamiento: definiciones y niveles', 'F · H · E · G'),
                              (159, 'Estrategias en resistencia: combinación y clozapina', 'E · H'),
                              ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
+                             ('jadtrd', 'Resistencia y diátesis bipolar, 2005', 'E · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H')]),
      ('Riesgo suicida', NAVY, [(161, 'Riesgo suicida: evaluación independiente en toda fase', 'E · I'),
                                (162, 'Suicidio en el trastorno bipolar: fase, momento y letalidad', 'E · G · I')])],
@@ -1310,7 +1312,7 @@ IDEAS16 = [
     ('2 · El riesgo se concentra en fases y momentos',
      'En Finlandia, el 79 % de los suicidios con bipolar I ocurrió en un episodio depresivo (P208, 1994). En Dinamarca, el riesgo '
      'fue máximo justo tras el ingreso y justo tras el alta (P209, 2004).', 162),
-    ('3 · El litio se asocia a menos suicidios, pero no es una intervención de crisis',
+    ('3 · Litio: menos suicidios, pero no es una intervención de crisis',
      'En una revisión de 48 ECA en trastornos del ánimo, unipolares y bipolares, OR de suicidio frente a placebo 0,13 (0,03–0,66), '
      'con pocos eventos (P100, 2013); en el registro sueco, un 14 % menos de eventos en los periodos '
      'con litio (P102, 2017). Añadido tras un evento reciente no redujo los repetidos (P101, 2022).', 163),
@@ -1350,7 +1352,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Once láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Catorce láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',

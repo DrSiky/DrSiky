@@ -853,3 +853,19 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - p. 16 (Fenomenología más allá de los criterios): la tarjeta «Manía delirante y catatónica» añade la pérdida de la
   distancia social como fallo de la «apresentación», con el ejemplo de Binswanger de la paciente y el organista.
 - Etiquetas de cabecera de ambas láminas actualizadas. 749 pp.; contenido 3–352.
+
+## Lote 58 · monográfico J Affect Disord 2005;84(2–3) de Akiskal (3-dic-2026)
+
+- refs81: P777–P790, catorce artículos del monográfico no citados hasta ahora (verificados en PubMed; leídos en la copia
+  del número completo). Akiskal 2005, «The dark side of bipolarity» (107–115), sigue sin clave propia: las menciones
+  «Akiskal 2005» del atlas no remiten a él por PMID.
+- Lámina nueva jaddx (cap. 5, p. 83, tras la guía de la ISBD): cuántos «unipolares» resultan bipolares según el criterio
+  (Rybakowski, Smith, Dilsaver, Sharma), signos que orientan al tipo II (Hantouche, labilidad de Benazzi, migraña de
+  Oedegaard, «regla de tres» y «signo rojo» de Akiskal) y depresión mixta (Sato, Biondi, irritable-hostil, adolescentes de
+  Dilsaver). La lectura del atlas descarta la conducta homosexual como indicio, que el propio Akiskal no da por probada.
+- Lámina nueva jadtrd (cap. 16, p. 335, tras la definición CINP): Sharma (diátesis bipolar en la resistencia), EPIDEP
+  (eutimizante añadido; discrepancia entre el resumen y la tabla 2 sobre el perfil «activado»), lamotrigina en
+  temperamento ciclotímico-distímico y ACID.
+- Portadas: entradas nuevas en los mapas de los caps. 5 y 16; recuentos a veinticinco y catorce láminas; título de la
+  idea 3 del cap. 16 acortado (se montaba sobre su pastilla). SHIFT_AT suma un segundo 80 por la lámina del cap. 5.
+- 754 pp.; contenido 3–354.
