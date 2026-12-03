@@ -1070,3 +1070,13 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 
 - `breviario.py --fusion`: edición de texto sin la sección «Fuentes citadas» (41 pp. menos; 81 pp.), claves de «Lámina a lámina» en cuerpo menor y nota en «Cómo se usa» que remite a la bibliografía, al anexo y a la página de método del atlas.
 - `fusion.py`: une breviario y atlas en `BREVIARIO_Y_ATLAS_ESPECTRO_AFECTIVO_v4_1.pdf` (916 pp.). Enlaza en el breviario 1.734 claves con su ficha (bibliografía o anexo) y 459 números de página con la lámina del atlas; conserva los enlaces internos del atlas. Marcadores en dos ramas; numeración B1–B81 y, a continuación, la del atlas (1–834 y contraportada).
+
+## Lote 79 · novedades bibliográficas: cuatro láminas nuevas (3-dic-2026)
+
+- Revisadas las novedades de la carpeta de bibliografía y cinco PDF añadidos aparte. Incorporadas 12 fuentes (P897–P908) y la ficha de Auvelity de la FDA (N77), con metadatos verificados en PubMed y Drugs@FDA; P900, P904 y P905 no están indexados en PubMed y se citan por DOI; P908 (material docente sin editorial consignada) lleva [∆].
+- Cap. 8, p. 169 · «Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo» (Sardinha y Novais 2026; Kapur et al. 2020).
+- Cap. 11, p. 228 · «Ritmos sociales en la práctica: de Pittsburgh a Tanta (1997–2024)» (Frank 1997; Haynes 2016; Steardo 2020; Darwish 2024).
+- Cap. 11, p. 229 · «Psicoterapias a examen: la polémica NICE (2016) y la red de 2017» (Jauhar 2016; Kendall 2016; Chatterton 2017).
+- Cap. 14, p. 347 · «Dextrometorfano en el TB: memantina (2020) y Auvelity (2022–2026)» (Lee 2020; Bostwick 1996; ficha de la FDA 2026; Malleza 2026).
+- No incorporados: CANMAT/ISBD 2018 (ya citada como P91), un duplicado, una compilación propia, tres trabajos sobre parejas y depresión no bipolar y un estudio retrospectivo de adherencia en la India de relevancia baja (Dhakchinamoorthi 2025).
+- El atlas pasa a 842 páginas más la contraportada (bibliografía, pp. 642–842). Breviario v1.1 (ilustrado y de texto) y volumen fusionado (924 pp.) rehechos con la nueva paginación; recortes y remisiones del breviario recalculados.
