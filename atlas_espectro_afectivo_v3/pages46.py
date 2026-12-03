@@ -869,7 +869,8 @@ MAP11 = [
                                 (120, 'Jerarquía CANMAT/ISBD 2018', 'F · I'),
                                 (121, 'Primera línea según la población', 'F · I'),
                                 (122, 'Guía de la BAP, 2016', 'F · E'),
-                                (123, 'Guía RANZCP, 2020', 'F · H · I')]),
+                                (123, 'Guía RANZCP, 2020', 'F · H · I'),
+                                ('guidemetro', 'Mapa de metro de las guías, 2002–2026', 'F · E · G')]),
      ('Integrar', NAVY, [(124, 'Antes de elegir: un mapa de preguntas', 'I')])],
 ]
 
@@ -920,7 +921,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veinte láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintiuna láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)

@@ -915,3 +915,11 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
     inconsistente, paradoja del pramipexol y los antidopaminérgicos, modelo homeostático D2/3–DAT (especulativo), DME de antimaníacos.
 - Matriz (p. 53): once modelos; portada (p. 41) «Doce láminas … seis hipótesis»; MAP3 y síntesis (p. 54: dos puntos abiertos nuevos).
 - pages76: SHIFT_AT con dos 50 para los literales de página posteriores al cap. 3.
+
+## Lote 64 (3-dic-2026) · capítulo 11: mapa de metro de las guías, 2002–2026
+
+- 781 pp.; contenido 3–369. Lámina nueva p. 220 (pages86, tras la RANZCP 2020): siete líneas (CANMAT/ISBD, NICE, BAP, WFSBP,
+  CINP, RANZCP, APA), una estación por edición y quince estaciones numeradas con lo que sube o baja de línea por fase, solo
+  donde la fuente lo documenta (P91, P323, P142, P201, N13, P300, P552–P558, P547–P551, P135, P136, L14). La línea discontinua
+  indica que no hay edición posterior en las fuentes del atlas; no afirma vigencia. Sin referencias nuevas.
+- Portada del cap. 11: «Veintiuna láminas»; MAP11 con la nueva estación. pages76: SHIFT_AT añade 212.
