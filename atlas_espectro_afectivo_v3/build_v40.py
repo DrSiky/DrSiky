@@ -68,6 +68,7 @@ import pages85 as P85   # lote 63: neuroprogresión e hipótesis dopaminérgica
 import pages86 as P86   # lote 64: mapa de metro de las guías
 import pages87 as P87   # lote 65: termómetro de discrepancia
 import pages88 as P88   # lote 66: tiras de lectura del cap. 15
+import pages89 as P89   # lote 67: tiras de lectura de los cursos 01–18 y 27
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
 from refs41 import REFS41
 from refs42 import REFS42
@@ -319,6 +320,8 @@ P87.PG = P46.PG
 P87.POS = POS48
 P88.PG = P46.PG
 P76.ADD_OLD.update(P88.HOOKS)   # lote 66: láminas de curso replayadas
+P89.PG = P46.PG
+P76.ADD_OLD.update(P89.HOOKS)   # lote 67
 P80.PG = P46.PG
 P80.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}

@@ -938,3 +938,13 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   (pp. 338–345), con los datos ya impresos en cada lámina, la remisión a su monografía y, donde procede, a la discrepancia
   (p. 208) y a P91, P201 y P300. La etiqueta «TIEMPO RELATIVO →» sube a la altura de las marcas de dosis (pages88, hooks
   añadidos a pages76.ADD_OLD por título). Sin referencias nuevas.
+
+## Lote 67 · tiras de lectura en los cursos 01–18 y 27 (782 pp.)
+
+- `pages89.py`: franja «Lectura clínica (I)» de 40–60 palabras en las diecinueve láminas de curso restantes (capítulos 6, 8, 9, 12 y 16),
+  con el mecanismo de `pages88`. Textos redactados con los datos de cada lámina, los criterios DSM-5-TR del atlas (N4, N6) y claves ya
+  citadas: P38 (Viktorin 2014, HR 2,83 / 0,79), P41 (Wesseloo 2016: 35 %; 66 % sin profilaxis frente a 23 %), P53, P55 (Perry 1999:
+  −30 % de recaídas maníacas, sin efecto depresivo), P88, P92, P94, P98, P99. Resúmenes revisados en PubMed el 3-dic-2026.
+- Remisiones por función (no literales): ciclación rápida, estados mixtos y monografías del litio, la lamotrigina y la clozapina.
+- Curso 07 (doce meses): la fila de notas se retira y su contenido pasa a la franja. Curso 11 (cronología de atribución): la lectura va
+  dentro del recuadro «F / I · Separar síndrome y causa».
