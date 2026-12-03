@@ -150,7 +150,7 @@ def berk17(n, part):
     _sync()
     return _lamina(
         n, part, 'Estadiaje: del marco teórico a la utilidad clínica (Berk, 2017)', 'ESTADIAJE · MODELO',
-        'E6 · P865 (revisión de expertos, 2017) | H · enfermedad activa y neuroprogresión | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'E6 · P865 (revisión de expertos, 2017) | E2 · P893 (RS, 2024) · P894 (RS, 2015) | H · neuroprogresión | I · estado del atlas | relación con pp. %d y %d'
         % (pg_old(84), pg_new('neuroprog')),
         'El estadiaje supone que la enfermedad recorre un camino predecible, del riesgo al estadio tardío, y que el tratamiento debe cambiar con el estadio.',
         'Ficha de la revisión (P865, 2017)',
@@ -161,13 +161,17 @@ def berk17(n, part):
          ('Mecanismo', 'Un proceso patológico activo que, sin tratamiento, llevaría a neuroprogresión, a un curso más maligno y a deterioro funcional (H).'),
          ('Objetivos', 'Revisar la evidencia del estadiaje descriptivo y sus primeras validaciones, orientar la investigación y extraer implicaciones '
                        'clínicas en un marco transdiagnóstico.'),
+         ('Validación 2012–2023', 'La RS de P893 (2024) halló 71 publicaciones, 20 sobre el TB; concluye que el interés crece despacio y que la evidencia '
+                                  'de validez del estadiaje sigue siendo escasa.'),
          ('Estado', 'Propuesta: marco con validación preliminar.', ESTADO['Propuesta'])],
         'Tratamiento por estadio, según P865',
         [('Estadio', 524), ('Enfoque propuesto', 676), ('Estado', 1050)],
         [['Riesgo', 'Prevención en personas en riesgo.', 'Propuesta'],
          ['Pródromo y primer episodio', 'Intervención temprana en pródromos y diagnósticos recientes.', 'Propuesta'],
          ['Recurrencia rápida', 'Tratamiento combinado complejo.', 'Propuesta'],
-         ['Estadio tardío y crónico', 'Enfoques de tipo paliativo.', 'Propuesta']],
+         ['Estadio tardío y crónico', 'Enfoques de tipo paliativo.', 'Propuesta'],
+         ['Medir el riesgo (estadio 0–1)', 'P894 (2015): 6 estudios y 5 instrumentos; ninguno replicado en estudios de calidad. Los más válidos, CBCL-PBD y GBI-R.', 'Parcial'],
+         ['Validez global del modelo', 'P893 (2024): 20 publicaciones sobre el TB en 2012–2023; validez aún escasa.', 'Parcial']],
         [dict(title='Elementos biológicos invocados', pill='H · P865', body=[
             'Diátesis genética, trauma físico y psíquico, cambios epigenéticos, neurogénesis y apoptosis alteradas, disfunción mitocondrial, inflamación y '
             'estrés oxidativo. Muchos fármacos, como el litio, actúan sobre estas dianas.']),
@@ -185,7 +189,7 @@ def mort23(n, part):
     _sync()
     return _lamina(
         n, part, 'Mortalidad por todas las causas y por causa específica (2023)', 'COMORBILIDAD · MORTALIDAD',
-        'E2 · P860 (metaanálisis, 2023) | E6 · P861 (revisión clínica, 2020) | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'E2 · P860 (2023) · P895 (2022) · P896 (2026) | E6 · P861 (revisión clínica, 2020) | I · estado del atlas | relación con pp. %d y %d'
         % (pg_old(104), pg_new('limort')),
         'En 57 estudios con 678.353 personas con TB, la mortalidad total duplica la de la población general; el suicidio la multiplica por casi doce, '
         'y las causas naturales también cuentan.',
@@ -194,15 +198,19 @@ def mort23(n, part):
          ('Muestra', '57 estudios; 678.353 personas con TB.'),
          ('Desenlaces', 'Principal: mortalidad por todas las causas. Secundarios: suicidio, causas naturales, no naturales y causas específicas.'),
          ('Robustez', 'Los análisis por subgrupos y la metarregresión no cambiaron los resultados.'),
+         ('Esperanza de vida', 'P895 (2022): 66,9 años de media (IC 95 % 64,5–69,3; 11 estudios, n = 96.601); 70,5 en mujeres y 64,6 en hombres. '
+                               'Unos 12,9 años de vida potencial perdidos: 5,9 por causas naturales y 5,7 por no naturales.'),
          ('Estado', 'Apoyada: exceso de mortalidad total y por causas naturales.', ESTADO['Apoyada'])],
-        'Riesgo relativo frente a la población general (P860)',
+        'Riesgo relativo y otras medidas frente a la población general',
         [('Causa', 524), ('Riesgo relativo (IC 95 %; número de estudios)', 676), ('Estado', 1050)],
         [['Todas las causas', 'RR 2,02 (1,89–2,16; k = 39).', 'Apoyada'],
          ['Suicidio', 'RR 11,69 (9,22–14,81; k = 25).', 'Apoyada'],
          ['No naturales', 'RR 7,29 (6,41–8,28; k = 17).', 'Apoyada'],
          ['Naturales', 'RR 1,90 (1,75–2,06; k = 17). Respiratorias 3,18; cardiovasculares 1,76; cerebrovasculares 1,57.', 'Apoyada'],
          ['Infecciosas', 'RR 4,38 (1,5–12,69), con solo tres estudios.', 'Parcial · k = 3'],
-         ['Cáncer', 'RR 0,99 (0,88–1,11; k = 16): sin diferencia.', 'Sin diferencias']],
+         ['Cáncer', 'RR 0,99 (0,88–1,11; k = 16): sin diferencia.', 'Sin diferencias'],
+         ['Enfermedad renal crónica', 'P896 (2026): prevalencia del 15 %% (6–26 %%) en los estudios solo de TB; OR 2,33 en el trastorno mental grave. Véase el litio, p. %d.' % pg_new('liearly'), 'Parcial'],
+         ['Años de vida perdidos', 'P895 (2022): 12,9 años, repartidos casi a partes iguales entre causas naturales y no naturales.', 'Apoyada']],
         [dict(title='Más allá del suicidio', pill='E2 · P860', body=[
             'El exceso de muertes no se debe solo al suicidio y a las causas no naturales: también intervienen las enfermedades somáticas. Los autores piden '
             'promover la salud física además de prevenir el suicidio. Completa la p. %d.' % pg_old(104)]),

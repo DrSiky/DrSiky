@@ -65,6 +65,19 @@ REFS92 = [
     ('P891', 'Lumateperone for the Treatment of Major Depressive Disorder With Mixed Features or Bipolar Depression With Mixed Features: A '
      'Randomized Placebo-Controlled Trial.', 'S Durgam, S G Kozauer, W R Earley et al.', 'J Clin Psychopharmacol. 2025;45(2):67-75.',
      '10.1097/JCP.0000000000001964', '39946099'),
+    # auditoría de marcas (lote 75): fuente primaria de la razón 39 a 1 del bipolar II
+    ('P892', 'A prospective investigation of the natural history of the long-term weekly symptomatic status of bipolar II disorder.',
+     'L L Judd, H S Akiskal, P J Schettler et al.', 'Arch Gen Psychiatry. 2003;60(3):261-9.', '10.1001/archpsyc.60.3.261', '12622659'),
+    # refuerzo de láminas (lote 75): estadiaje y mortalidad
+    ('P893', 'The progress in the field of clinical staging for mental disorders within the last decade: an updated systematic review.',
+     'S L Clarke, N Soons, A C Videler et al.', 'Front Psychiatry. 2024;15:1473051.', '10.3389/fpsyt.2024.1473051', '39882165'),
+    ('P894', 'Instruments that prospectively predict bipolar disorder - A systematic review.',
+     'A Ratheesh, M Berk, C G Davey, P D McGorry, S M Cotton', 'J Affect Disord. 2015;179:65-73.', '10.1016/j.jad.2015.03.025', '25845751'),
+    ('P895', 'Life expectancy and years of potential life lost in bipolar disorder: systematic review and meta-analysis.',
+     'J K N Chan, C H Y Tong, C S M Wong, E Y H Chen, W C Chang', 'Br J Psychiatry. 2022;221(3):567-576. Corrección: 2022;221(4):647-648.',
+     '10.1192/bjp.2022.19', '35184778'),
+    ('P896', 'Prevalence of chronic kidney disease in people with severe mental illness: systematic review and meta-analysis.',
+     'C Carswell, R E Nisbet, J Khan et al.', 'Br J Psychiatry. 2026 (26-may; en línea):1-15.', '10.1192/bjp.2026.10659', '42187349'),
     # fichas de la FDA
     ('N74', 'Vraylar (NDA 204370): carta de aprobación del suplemento S-006 (24-may-2019, depresión del bipolar I) y revisión '
      'conjunta del suplemento.', 'US Food and Drug Administration (Drugs@FDA).', 'Consultado el 3-dic-2026.',

@@ -1033,3 +1033,10 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
   - cap. 14 · `lumabd` (p. 344): monoterapia (P266), adición a litio o valproato (P889), rasgos mixtos (P890, P891); aprobación FDA (N75).
 - Mapas y portadas de los caps. 14 y 16 al día (75 y 18 láminas). Síntesis: cariprazina y lumateperona en el Establecido del cap. 14;
   TEC en el Establecido y esketamina en el Abierto del cap. 16. Varias entradas se condensaron para que todo quepa a ≥ 9,4 pt.
+
+## Lote 75 · auditoría de marcas y refuerzo de láminas débiles (3-dic-2026)
+
+- Auditoría [Ø]/[∆]: todas las claves citadas están definidas. Resueltas tres marcas: la razón 39 a 1 del bipolar II (portada del cap. 2 y pages67) cita ahora la fuente primaria P892 (Judd, 2003); la lámina del pramipexol reescribe el dato de la MCCB de Van Meter (P618). Se mantienen, justificadas, las de la p. 70 (línea esquemática), P260 (cifras de segunda mano), p. 102 (valores calculados por el atlas) y p. 357 (posible errata de la ficha del tamoxifeno, N48).
+- Estadiaje de Berk (cap. 7): ficha con la validación 2012–2023 (P893, RS 2024: 71 publicaciones, 20 sobre TB; validez escasa) y dos filas nuevas en la tabla (instrumentos predictivos, P894, RS 2015; validez global, P893).
+- Mortalidad (cap. 9): esperanza de vida y años de vida perdidos (P895, metaanálisis 2022: 66,9 años; 12,9 años perdidos) y enfermedad renal crónica (P896, RS 2026: 15 % en estudios de TB), con remisión a la lámina del litio.
+- Fuentes nuevas: P892–P896, verificadas en PubMed el 3-dic-2026.

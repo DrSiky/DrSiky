@@ -158,8 +158,8 @@ def pramfile(n, part):
          'en PAX-BD la hipomanía parecía menor precisamente con antipsicótico (P621). El metaanálisis de agentes '
          'dopaminérgicos no vio más viraje, pero mezcla modafinilo y estimulantes (P616).'),
         ('Discrepancias de fuente', 'Goodwin y Jamison resumen el ensayo de Goldberg como añadido al litio (L13, p. 760); se '
-         'añadió a varios eutimizantes (P610; L13, p. 486). El resumen de Van Meter dice que la MCCB «no mejoró más» con '
-         'pramipexol y da p = 0,049 a favor del placebo [∆] (P618).'),
+         'añadió a varios eutimizantes (P610; L13, p. 486). En Van Meter, la MCCB mejoró más con placebo que con pramipexol '
+         '(4,12 frente a 1,15; d = 0,56; p = 0,049), sin asociación en los modelos mixtos (P618).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')
         y = para(it, 729, y + 2, body, 396, size=9.0, lead=11.6, color=INK) + 12

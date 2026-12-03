@@ -178,7 +178,7 @@ def poltime(n, part):
          'la exclusión de las hipomanías inducidas por antidepresivos.'),
         ('2020', MAN, 'P509', 'BipoläR, 4.806 bipolares I y 3.960 II: el tipo II tiene más depresiones, más intentos y más '
          'comorbilidad; el tipo I, más ingresos, más euforia y más carga metabólica.'),
-        ('2025', PURPLE, 'P118', 'Revisión de Berk: síntomas depresivos frente a hipomaníacos en razón de 39 a 1 [∆ fuente primaria] '
+        ('2025', PURPLE, 'P118', 'Revisión de Berk: síntomas depresivos frente a hipomaníacos en razón de 39 a 1 (fuente primaria: P892, 2003) '
          'y suicidio consumado al menos igual que en el bipolar I.'),
     ]
     b = t0 + 58
