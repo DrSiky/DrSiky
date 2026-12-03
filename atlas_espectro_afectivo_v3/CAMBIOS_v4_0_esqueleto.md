@@ -844,3 +844,12 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
 - Portada del cap. 14: entrada nueva en la segunda columna; brexpiprazol y cariprazina comparten grupo para que quepa la
   síntesis; recuento a cincuenta y nueve láminas y dieciséis monografías.
 - 749 pp.; contenido 3–352.
+
+## Lote 57 · Dörr Zegers 2011, fenomenología de la intersubjetividad (3-dic-2026)
+
+- refs80: P776, Dörr Zegers O. Salud Mental 2011;34(6):507-15 (SciELO México; no indexado en PubMed). Leído en el PDF.
+- p. 21 (Vivencia y tiempo vivido): la tarjeta «Depresión y empatía» añade la lectura husserliana de la depresión
+  psicótica: en el autorreproche el futuro invade el pasado y en la idea delirante lo posible se vive como ya ocurrido.
+- p. 16 (Fenomenología más allá de los criterios): la tarjeta «Manía delirante y catatónica» añade la pérdida de la
+  distancia social como fallo de la «apresentación», con el ejemplo de Binswanger de la paciente y el organista.
+- Etiquetas de cabecera de ambas láminas actualizadas. 749 pp.; contenido 3–352.

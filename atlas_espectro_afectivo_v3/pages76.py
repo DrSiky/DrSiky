@@ -14,6 +14,7 @@ No se añaden claves nuevas. No prescriptivo.
 """
 from pages41 import panel, para, chip
 from layout31 import text, rect_top, line_top, sw
+from build_v3 import wrap
 from layout31 import OCHRE, NAVY, INK, GRAY, TEAL, RED, PURPLE, LINE
 from pages54 import _tab
 import layout31 as L
@@ -711,6 +712,23 @@ def add_fenom(items, n):
     t0, t1 = 610.0, 781.0
     _free(items, t0, n)
     _retag(items, 'E · P193 (revisión), P200', '| F · especificador', '| E · P680 (2018) | F · especificador')
+    tpl = [x for x in items if x['k'] == 'text' and x['text'].startswith('mixtos, más gravedad')]
+    prv = [x for x in items if x['k'] == 'text' and x['text'].startswith('Diferencial urgente con el delirium')]
+    assert len(tpl) == 1 and len(prv) == 1, (len(tpl), len(prv))
+    tpl, lead = tpl[0], prv[0]['y'] - tpl[0]['y']
+    w = sw('Delirante: obnubilación profunda, inicio brusco, desorientación, inquietud, miedo, confabulación.',
+           tpl['font'], tpl['size'])
+    lines = wrap('Intersubjetividad. Dörr Zegers lee la pérdida de la distancia social como un fallo de la «apresentación» '
+                 'husserliana: el maníaco no capta el sentido compartido de la situación, como la paciente de Binswanger '
+                 'que pide clases al organista en plena misa (P776).', tpl['font'], tpl['size'], w + 4)
+    for k, ln in enumerate(lines):
+        c = dict(tpl)
+        c['text'] = ln
+        c['y'] = tpl['y'] - lead * (k + 1.6)
+        items.append(c)
+    if 842 - c['y'] > 420:
+        L.WARN.append('add_fenom: Dörr hasta %.0f' % (842 - c['y']))
+    _retag(items, 'E · P193 (revisión), P200', '| F · especificador', '| I · P776 (2011) | F · especificador')
     panel(items, 50, t0, 1141, t1, 'Cuánta catatonia se ve según dónde y cómo se mire: metaanálisis de 74 estudios (P680)',
           accent=RED)
     xl = 68
@@ -819,7 +837,19 @@ T_TIEMPO = 'Vivencia y tiempo vivido en la depresión'
 def add_tiempo(items, n):
     t0, t1 = 600.0, 781.0
     _free(items, t0, n)
+    tpl = [x for x in items if x['k'] == 'text' and abs(x['x'] - 812) < 1 and abs(842 - x['y'] - 268.0) < 1]
+    assert len(tpl) == 1, len(tpl)
+    tpl = tpl[0]
+    for k, ln in enumerate(wrap('Dörr Zegers, desde Husserl: en el autorreproche, el futuro invade el pasado; en la idea '
+                                'delirante, una posibilidad se vive como ya ocurrida (P776).', tpl['font'], tpl['size'], 300)):
+        c = dict(tpl)
+        c['text'] = ln
+        c['y'] = 842 - (289.6 + 16.6 * k)
+        items.append(c)
+    if k > 2:
+        L.WARN.append('add_tiempo: Dörr ocupa %d líneas' % (k + 1))
     _retag(items, 'I · fenomenología (P64, P66)', '| H · desincronización', '| E · P685 (2015) | H · desincronización')
+    _retag(items, 'I · fenomenología', 'I · fenomenología (P64, P66)', 'I · fenomenología (P64, P66, P776)')
     panel(items, 50, t0, 1141, t1, 'El tiempo vivido frente al tiempo medido: metaanálisis de 16 estudios (Thönes y Oberfeld, 2015; P685)',
           accent=NAVY)
     xl = 68
