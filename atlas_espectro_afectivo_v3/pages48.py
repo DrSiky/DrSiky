@@ -53,7 +53,7 @@ def _tabla(it, x0, x1, y0, cols, rows, fs=10.6, step=14.2, last_color=True):
             w = xs[k + 1] - xs[k] - 10
             last = last_color and k == len(r) - 1
             fnt = 'Roboto-Bold' if last else ('Roboto-Medium' if k == 0 else 'Roboto-Regular')
-            col = ESTADO.get(cell.split(' ')[0], INK) if last else (INK if k == 0 else GRAY)
+            col = next((v for k2, v in ESTADO.items() if cell.startswith(k2)), INK) if last else (INK if k == 0 else GRAY)
             lines = wrap(cell, fnt, fs, w) if cell else ['']
             for j, ln in enumerate(lines):
                 it.append(text(xs[k], y + j * step, ln, fnt, fs, col))

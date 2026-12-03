@@ -40,7 +40,8 @@ MAP4 = [
                       (34, 'Síntomas maníacos subumbrales en la depresión bipolar', 'E · H'),
                       (35, 'El umbral cambia el diagnóstico', 'E · I'),
                       (36, 'Dinámica momentánea de las configuraciones mixtas', 'E · G'),
-                      (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I')]),
+                      (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I'),
+                      ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
                        ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis, 2014', 'E · I'),
@@ -68,7 +69,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Diecisiete láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Dieciocho láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -294,7 +295,7 @@ MAP6 = [
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
                                 ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G'),
-                                ('rcseason', 'Ciclación rápida y estación', 'E · H')]),
+                                (('rcseason', 'rctreat'), 'Ciclación rápida: estación y tratamiento', 'E · H · I')]),
      ('Recaída y viraje', OCHRE, [(74, 'Riesgo de un nuevo episodio tras el índice', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
                                   (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
@@ -333,7 +334,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Treinta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Treinta y ocho láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -520,10 +521,12 @@ def chap5synth(n, part):
 # ================================================================== capítulo 7 · riesgo y estadificación
 MAP7 = [
     [('Riesgo familiar', BLUE, [(82, 'Descendencia de alto riesgo y estadios', 'E · H'),
-                                (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I')])],
+                                (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I'),
+                                ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
+                            ('berk17', 'Estadiaje de Berk: del marco a la clínica, 2017', 'H · I'),
                             ('isbdtf', 'Consensos ISBD: curso, mixtos y precursores', 'E · I')])],
 ]
 
@@ -574,7 +577,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Seis láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Ocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -704,6 +707,7 @@ MAP9 = [
                      (102, 'Curso 16: manía de inicio tardío con litio', 'G · E · I')])],
     [('Embarazo y cuerpo', PURPLE, [(103, 'Embarazo y lactancia: litio y antipsicóticos', 'E'),
                                     (104, 'Comorbilidad médica y carga metabólica', 'E · G · I'),
+                                    ('mort23', 'Mortalidad total y por causa, 2023', 'E · I'),
                                     ('isbd9', 'ISBD: grupo pediátrico y vínculo vascular', 'E · I')])],
 ]
 
@@ -753,7 +757,7 @@ OPEN9 = [
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Once láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Doce láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
@@ -1130,7 +1134,7 @@ MAP14 = [
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
                      (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
-                     ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
+                     (('lithcirc', 'liearly'), 'Cronotipo, inicio precoz y riñón', 'E · H · I')]),
      ('Antiepilépticos', OCHRE, [(('valtime', 'valfile'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · I'),
                                  (('cbztime', 'cbzfile'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · I'),
                                  (('lamotime', 'lamofile'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · I'),
@@ -1206,7 +1210,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y dos láminas: asenapina (dos), litio (ocho), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Setenta y tres láminas: asenapina (dos), litio (nueve), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1303,11 +1307,13 @@ MAP16 = [
                              (159, 'Estrategias en resistencia: combinación y clozapina', 'E · H'),
                              ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
                              ('jadtrd', 'Resistencia y diátesis bipolar, 2005', 'E · I'),
+                             ('ketabd', 'Ketamina en la depresión bipolar, 2023', 'E · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H')]),
      ('Riesgo suicida', NAVY, [(161, 'Riesgo suicida: evaluación independiente en toda fase', 'E · I'),
                                (162, 'Suicidio en el trastorno bipolar: fase, momento y letalidad', 'E · G · I')])],
     [('Litio y suicidio', TEAL, [(163, 'Litio y suicidio: qué dicen ensayos y registros', 'E · I'),
                                  (164, 'Litio y suicidio: cifras fechadas, 1990–2025', 'E'),
+                                 ('lisuic17', 'Metarrevisión de 1980 a 2017', 'E · I'),
                                  ('limort', 'Litio: mortalidad, suicidio, prevención y riñón', 'E · I'),
                                  (165, 'Litio: siete afirmaciones contra los mitos y un Delphi, 2023–2025', 'E · I')]),
      ('Plan de seguridad', GREEN, [(166, 'Cronograma de riesgo y plan de seguridad', 'E · G · I')])],
@@ -1361,7 +1367,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Catorce láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Dieciséis láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',

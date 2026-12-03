@@ -981,3 +981,19 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   del autor (calcio intracelular → hiperexcitabilidad → circuitos emocionales con el tálamo paraventricular y el 5-HT7) y el mecanismo
   propuesto por familia (litio-IMPasa, antiepilépticos-canales iónicos, antipsicóticos-D2 y 5-HT2/5-HT7, TCC). E6/H.
 - MAP13 y portada «Diecisiete láminas». SHIFT_AT añade 237.
+
+## Lote 72 · addendum del inventario bipolar (3-dic-2026): trece fuentes, ocho láminas (801 pp.)
+
+Referencias P857–P869 (refs91.py), verificadas en PubMed el 3-dic-2026; P861 (Carvalho, Firth y Vieta, NEJM 2020) sin resumen, citada solo como lectura de conjunto. Módulo pages94.py:
+
+- Cap. 4, p. 70 · `dmx25`: depresión mixta, Benazzi frente al DSM-5 (Takeshima e Inoue 2025, P859).
+- Cap. 6, p. 131 · `rctreat`: tratamiento de la ciclación rápida (Strawbridge 2022, P857; STEP-BD, El-Mallakh 2015, P858). En el mapa, unida a `rcseason`.
+- Cap. 7, p. 150 · `barrisk`: criterios BAR (Bechdolf 2010, P866) y cohorte de Nottingham a 30 años (Tyrer 2025, P867).
+- Cap. 7, p. 154 · `berk17`: estadiaje de Berk 2017 (P865).
+- Cap. 9, p. 192 · `mort23`: mortalidad total y por causa (Biazus 2023, P860), con P861 como lectura.
+- Cap. 14, p. 285 · `liearly`: inicio precoz del litio (Kessing 2014, P863) y riñón a largo plazo (Parsaik 2025, P864). En el mapa, unida a `lithcirc`.
+- Cap. 16, p. 365 · `ketabd`: ketamina en la depresión bipolar (Fancy 2023, P868; vía oral, Meshkat 2023, P869).
+- Cap. 16, p. 373 · `lisuic17`: litio y suicidio, metarrevisión 1980–2017 (Smith y Cipriani 2017, P862).
+
+Portadas: caps. 4 (dieciocho), 6 (treinta y ocho), 7 (ocho), 9 (doce), 14 (setenta y tres; litio, nueve) y 16 (dieciséis). SHIFT_AT: 65, 121, 139, 142, 178, 263, 342, 349.
+Corrección general (pages48 `_tabla`): la columna Estado se colorea por prefijo, de modo que «No apoyada», «Sin probar» y «Sin diferencias» reciben ya su color en todas las láminas.
