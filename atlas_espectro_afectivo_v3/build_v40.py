@@ -67,6 +67,7 @@ import pages84 as P84   # lote 62: monografía de la venlafaxina
 import pages85 as P85   # lote 63: neuroprogresión e hipótesis dopaminérgica
 import pages86 as P86   # lote 64: mapa de metro de las guías
 import pages87 as P87   # lote 65: termómetro de discrepancia
+import pages88 as P88   # lote 66: tiras de lectura del cap. 15
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
 from refs41 import REFS41
 from refs42 import REFS42
@@ -316,6 +317,8 @@ P86.PG = P46.PG
 P86.POS = POS48
 P87.PG = P46.PG
 P87.POS = POS48
+P88.PG = P46.PG
+P76.ADD_OLD.update(P88.HOOKS)   # lote 66: láminas de curso replayadas
 P80.PG = P46.PG
 P80.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}

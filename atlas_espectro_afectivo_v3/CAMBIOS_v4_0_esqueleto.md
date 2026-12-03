@@ -931,3 +931,10 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   aguda (P91, P300, P86), lamotrigina en la depresión TB I (P91, P348, P349, L13, L14) y asenapina en 5-HT1A (N7, L03,
   P324–P327). Qué prevalece es lectura del atlas (I). La función `thermo()` queda disponible para los márgenes de otras láminas.
 - Portada del cap. 11: «Veintidós láminas»; MAP11 con la lámina nueva. pages76: SHIFT_AT añade 201. Sin referencias nuevas.
+
+## Lote 66 (3-dic-2026) · capítulo 15: tiras de lectura en los cursos 19–26
+
+- 782 pp. (sin páginas nuevas). Franja inferior «Lectura clínica (I)» de 40–60 palabras en las ocho láminas de curso del cap. 15
+  (pp. 338–345), con los datos ya impresos en cada lámina, la remisión a su monografía y, donde procede, a la discrepancia
+  (p. 208) y a P91, P201 y P300. La etiqueta «TIEMPO RELATIVO →» sube a la altura de las marcas de dosis (pages88, hooks
+  añadidos a pages76.ADD_OLD por título). Sin referencias nuevas.
