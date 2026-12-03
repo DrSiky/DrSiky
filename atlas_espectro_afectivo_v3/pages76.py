@@ -30,7 +30,7 @@ def _retag(items, prefix, old, new):
 
 
 # Páginas citadas con número literal (escritas sobre la paginación del lote 49): se desplazan con cada lámina insertada después.
-SHIFT_AT = [32, 36, 36, 50, 50, 76, 76, 80, 80, 145, 201, 202, 212]   # lote 50: apertura de antidepresivos (cap. 8); lote 58: segundo 80 (jaddx, tras isbddx); lote 63: dos 50 (neuroprog y dopamine, cap. 3); lote 64: 212 (guidemetro, cap. 11); lote 65: 201 (thermoguide, cap. 11); lote 68: dos 36 (bp2debate y crdcbp, cap. 2); lote 69: segundo 76 (rmslara, cap. 5)
+SHIFT_AT = [32, 36, 36, 50, 50, 76, 76, 80, 80, 145, 184, 199, 201, 202, 212, 258]   # lote 50: apertura de antidepresivos (cap. 8); lote 58: segundo 80 (jaddx, tras isbddx); lote 63: dos 50 (neuroprog y dopamine, cap. 3); lote 64: 212 (guidemetro, cap. 11); lote 65: 201 (thermoguide, cap. 11); lote 68: dos 36 (bp2debate y crdcbp, cap. 2); lote 69: segundo 76 (rmslara, cap. 5); lote 70: 184 (pgc18), 199 (chronoisbd), 258 (lithrev22)
 
 
 def _sh(p):

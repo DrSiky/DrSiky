@@ -962,3 +962,15 @@ Nuevo nivel de evidencia N7 (preclínico), decidido por el autor el 2-dic-2026.
   ficha del Rapid Mood Screener (6 ítems; ≥4: sensibilidad 0,88, especificidad 0,80; n = 139) y tabla de marcadores de conducta del
   estudio BRAINSTEP (71.247 autoinformes; 11 marcadores confirmados en el multivariante), con lectura (I) de sus sesgos culturales.
 - MAP5: entrada nueva en «Caracterizar y cribar»; portada «Veintiséis láminas». SHIFT_AT añade un segundo 76.
+
+## Lote 70 · PGC 2018, cronoterapia de la ISBD y litio 2022 (790 pp.)
+
+- `pages92.py` + `refs89.py` (P852–P855, verificadas en PubMed el 3-dic-2026):
+  - `pgc18` (cap. 10, p. 194): genómica conjunta TB–esquizofrenia del PGC (P852, texto completo): 114 loci compartidos, loci
+    diferenciales, puntuaciones poligénicas por subfenotipo (psicosis del TB con carga de esquizofrenia, también en el TB I).
+  - `chronoisbd` (cap. 11, p. 210): revisión sistemática del grupo de cronoterapia de la ISBD (P853), evidencia por técnica.
+  - `lithrev22` (cap. 14, p. 273): revisión sistemática de Fountoulakis, Tohen y Zarate (P854) y opinión de expertos de Sampogna y
+    cols. (P855), con su discrepancia sobre la prevención depresiva.
+- MAP10, MAP11 y MAP14 actualizados (en el cap. 14, `lidose` y `lithrev22` comparten entrada para no desbordar el mapa); portadas
+  «Doce», «Veintitrés» y «Setenta y dos láminas … litio (ocho)». SHIFT_AT añade 184, 199 y 258.
+- Kato 2022 (PMID 35397446) no se incorpora: es un comentario de tres páginas sin resumen ni texto completo accesible.

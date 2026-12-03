@@ -774,6 +774,7 @@ MAP10 = [
     [('Genética', BLUE, [(105, 'Heredabilidad y arquitectura genética', 'E · I'),
                          ('twins', 'Gemelos y adopción: la heredabilidad clásica', 'E · I'),
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
+                         ('pgc18', 'TB y esquizofrenia: PGC 2018', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
                                              (108, 'Genética compartida y neuroimagen', 'E · H'),
@@ -835,7 +836,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Once láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Doce láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
@@ -857,6 +858,7 @@ MAP11 = [
                                   ('psytrials1', 'Ensayos de psicoeducación y TCC', 'E · I'),
                                   ('psytrials2', 'Ensayos de IPSRT y terapia familiar', 'E · I'),
                                   ('chrono', 'Cronoterapia: sueño, fase y luz', 'E · F'),
+                                  ('chronoisbd', 'Cronoterapia: revisión de la ISBD, 2019', 'E · I'),
                                   (115, 'Cómo leer la evidencia farmacológica', 'I · E · G'),
                                   (116, 'Cuando los ensayos discrepan', 'F · I'),
                                   ('thermoguide', 'El termómetro de discrepancia', 'I · E'),
@@ -923,7 +925,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veintidós láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintitrés láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1125,7 +1127,7 @@ MAP14 = [
     [('Asenapina', BLUE, [(126, 'Evidencia, autorizaciones y discurso', 'E · F · G · I'),
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
-                     ('lidose', 'Litemia y prevención por polo, 2022', 'E · I'),
+                     (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
                      (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
                      ('lithcirc', 'Cronotipo, ritmo circadiano y respuesta', 'E · H · I')]),
      ('Antiepilépticos', OCHRE, [(('valtime', 'valfile'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · I'),
@@ -1203,7 +1205,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y una láminas: asenapina (dos), litio (siete), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Setenta y dos láminas: asenapina (dos), litio (ocho), cariprazina (una), veinte monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
