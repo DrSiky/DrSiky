@@ -473,7 +473,7 @@
   "titulo": "Curso 07 · Ciclación rápida",
   "texto": [
    "La carta vital (G) cubre doce meses, una barra por semana, con seis episodios: cinco alcanzan el umbral y uno es menor, y dos se suceden por viraje directo de polaridad. Un carril inferior marca el antidepresivo mantenido, que en el STEP-BD se asoció a 3,14 frente a 1,17 episodios al año (P858, 2015); otro, lo que se revisa antes de aceptar el especificador.",
-   "<b>Lectura clínica</b> (I). Es un especificador del curso, no un diagnóstico: cuatro o más episodios en doce meses, separados por remisión o por cambio de polaridad, y a menudo una fase transitoria (P11, 2008). Antes de aceptarlo se revisan antidepresivos, función tiroidea, sustancias y adherencia. La evidencia y el tratamiento están en las pp. 146–149 del atlas; la resistencia, en el curso 27 (p. 407)."
+   "<b>Lectura clínica</b> (I). Es un especificador del curso, no un diagnóstico: cuatro o más episodios en doce meses, separados por remisión o por cambio de polaridad, y a menudo una fase transitoria (P11, 2008). Antes de aceptarlo se revisan antidepresivos, función tiroidea, sustancias y adherencia. La evidencia y el tratamiento están en las pp. 146–149 del atlas; la resistencia, en el curso 27 (p. 412)."
   ]
  },
  "137": {
@@ -1744,7 +1744,14 @@
    "<b>Lectura clínica</b> (I). En EMBOLDEN I el litio no se separó del placebo. CANMAT/ISBD lo mantiene en primera línea por el conjunto de las fases (P91, 2018) y la BAP califica de decepcionante su eficacia aguda (P300, 2016); el termómetro de la p. 246 ordena esa discrepancia. En la revisión de 2022 solo mostró efecto combinado (P854)."
   ]
  },
- "409": {
+ "398": {
+  "titulo": "Curso 29 · Quetiapina: manía aguda y mantenimiento tras responder",
+  "texto": [
+   "La carta vital (G) dibuja dos años: una manía que cede en las tres semanas del ensayo y un mantenimiento sin recurrencias mientras se mantiene la quetiapina; la rama gris, retirada a placebo, recae en los dos polos. En monoterapia, la respuesta a 21 días fue del 53,3 % frente al 27,4 % (P354, 2005); añadida a litio o valproato tras responder, el riesgo de cualquier episodio bajó con HR de 0,28 y 0,32 (P358, 2008; P359, 2009).",
+   "<b>Lectura clínica</b> (I). La prevención se demostró en quien ya había respondido a la quetiapina en la fase aguda (ensayos 126, 127 y 144). Ese diseño enriquecido no se extiende a quien empieza el fármaco en eutimia, y el ensayo 144 no compara de forma neutral con el litio (P362, 2011). La cariprazina (p. 397) separó en la manía, pero no en el mantenimiento (P583, 2024)."
+  ]
+ },
+ "416": {
   "titulo": "Suicidio en el trastorno bipolar: fase, momento y letalidad",
   "texto": [
    "El suicidio bipolar se concentra en la fase depresiva o mixta, alrededor del ingreso y del alta, y con fármacos de alta letalidad a mano.",
@@ -1779,7 +1786,7 @@
   ],
   "nota": "Dosis letales en 34 muertes por autointoxicación (serie canadiense citada por P91; categorías no excluyentes): antipsicóticos 32 %, opioides 29 %, benzodiacepinas 27 %, carbamazepina 21 %, difenhidramina 15 %, litio 3 %."
  },
- "412": {
+ "419": {
   "titulo": "Litio y suicidio: qué dicen ensayos y registros",
   "texto": [
    "La señal antisuicida del litio es robusta en los metaanálisis y en los registros, pero no se reprodujo al añadirlo en una población de alto riesgo."
@@ -1838,7 +1845,7 @@
   ],
   "nota": "P100: 48 ECA, 6.674 participantes. P102: 51.535 personas en Suecia, 2005–2013, 10.648 eventos. P101: 519 veteranos tras un evento reciente, con litemias bajas; detenido por futilidad. P111: 585 pacientes de 12–45 años, diseño transversal, con confusión por indicación no excluible."
  },
- "417": {
+ "424": {
   "titulo": "Cronograma de riesgo y plan de seguridad",
   "texto": [
    "El riesgo suicida no es constante: se concentra en estados y periodos reconocibles, y el plan de seguridad debe anticiparlos. La lámina ordena cinco periodos de mayor riesgo; el orden y la anchura son ilustrativos y en la clínica se superponen (G)."

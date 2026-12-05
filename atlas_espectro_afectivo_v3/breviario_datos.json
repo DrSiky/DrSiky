@@ -5548,13 +5548,13 @@
    "num": "15",
    "title": "Cursos farmacológicos",
    "a": 387,
-   "z": 398,
+   "z": 403,
    "q": "¿Cómo se ve en el curso de una persona lo que un ensayo mide en un grupo?",
-   "qnote": "Los cursos no añaden evidencia. Traducen el resultado de un ensayo a una trayectoria cualitativa, con la carga adversa o la exposición en el panel inferior, para leer la fase, el polo y el tiempo a la vez.",
+   "qnote": "Las cartas no añaden evidencia. Traducen el resultado de los ensayos a una trayectoria semana a semana, con el tratamiento, la carga adversa o la exposición en los carriles inferiores, para leer la fase, el polo y el tiempo a la vez.",
    "ideas": [
     [
      "1 · Cada curso ilustra un ensayo, no lo sustituye",
-     "Las trayectorias son viñetas: la altura es cualitativa y las fases no están calibradas. El dato que ancla cada curso procede del dosier, como la respuesta del 57,6 % frente al 36,1 % con quetiapina en BOLDER I (D05).",
+     "Cada carta separa lo calibrado, con su clave y su año, de lo esquemático: el orden y la forma de los episodios. El dato que ancla cada curso procede del dosier, como la respuesta del 57,6 % frente al 36,1 % con quetiapina en BOLDER I (D05).",
      "p. 389"
     ],
     [
@@ -5591,6 +5591,18 @@
       [
        3,
        "Risperidona de acción prolongada: menos recurrencias con elevación del ánimo (p < 0,001) y sin diferencia en las depresivas (p = 0,805) en el ensayo de Quiroz de 2010 (D08)."
+      ],
+      [
+       3,
+       "Manía aguda: respuesta del 58,9 % frente al 44,1 % con cariprazina (P581, 2015), del 53,3 % frente al 27,4 % con quetiapina (P354, 2005) y del 48 % con valproato y 49 % con litio frente al 25 % con placebo (P332, 1994)."
+      ],
+      [
+       3,
+       "Quetiapina tras responder, añadida a litio o valproato: cualquier episodio, HR 0,28 y 0,32 (P358, 2008; P359, 2009)."
+      ],
+      [
+       3,
+       "Lumateperona 42 mg: MADRS −4,6 frente a placebo en la depresión del TB I y del TB II (P266, 2021)."
       ]
      ]
     ],
@@ -5621,6 +5633,10 @@
       [
        3,
        "Prevención depresiva. Aripiprazol y risperidona de acción prolongada protegen de la manía sin efecto depresivo demostrado (D09; D08)."
+      ],
+      [
+       3,
+       "Prevención tras la respuesta aguda. Cariprazina y lurasidona no separaron del placebo en sus ensayos de mantenimiento (P583, 2024; P796, 2017)."
       ]
      ]
     ]
@@ -5749,31 +5765,106 @@
       "D01"
      ],
      "levels": []
+    },
+    {
+     "p": 397,
+     "title": "Curso 28 · Cariprazina: manía aguda sin prevención demostrada",
+     "lead": "Manía: respuesta del 58,9 % frente al 44,1 %, con separación desde el día 4 (P581); mantenimiento: recaída del 17,9 % frente al 19,7 %.",
+     "keys": [
+      "P580",
+      "P581",
+      "P582",
+      "P583"
+     ],
+     "levels": []
+    },
+    {
+     "p": 398,
+     "title": "Curso 29 · Quetiapina: manía aguda y mantenimiento tras responder",
+     "lead": "Manía: respuesta del 53,3 % frente al 27,4 % el día 21 (P354). Tras responder, añadida: cualquier episodio, HR 0,28 y 0,32 (P358, P359).",
+     "keys": [
+      "P354",
+      "P355",
+      "P353",
+      "P358",
+      "P359",
+      "P362",
+      "N17–N20"
+     ],
+     "levels": []
+    },
+    {
+     "p": 399,
+     "title": "Curso 30 · Valproato y litio en la manía aguda: respuesta a tres semanas",
+     "lead": "Bowden 1994: mejoría ≥ 50 % a las 3 semanas en el 48 % con valproato, el 49 % con litio y el 25 % con placebo (P332).",
+     "keys": [
+      "P734",
+      "P332",
+      "P735",
+      "P744",
+      "P736",
+      "P722",
+      "P639",
+      "P94"
+     ],
+     "levels": []
+    },
+    {
+     "p": 400,
+     "title": "Curso 31 · Lurasidona: depresión bipolar aguda, prevención no demostrada",
+     "lead": "PREVAIL 2: MADRS −15,4 frente a −10,7 en 6 semanas (TE 0,51; P251); mantenimiento añadido: HR 0,71, sin significación (P796).",
+     "keys": [
+      "P251",
+      "P648",
+      "P791",
+      "P796",
+      "P792",
+      "P801",
+      "P803",
+      "P802"
+     ],
+     "levels": []
+    },
+    {
+     "p": 401,
+     "title": "Curso 32 · Lumateperona: depresión bipolar I y II en seis semanas",
+     "lead": "Con 42 mg/d, MADRS −4,6 frente a placebo en monoterapia (P266) y −2,4 añadida a litio o valproato (P889), en el TB I y en el TB II.",
+     "keys": [
+      "P266",
+      "P889",
+      "P891",
+      "P890",
+      "N75"
+     ],
+     "levels": [
+      "3",
+      "4"
+     ]
     }
    ]
   },
   {
    "num": "16",
    "title": "Resistencia y suicidio",
-   "a": 399,
-   "z": 419,
+   "a": 404,
+   "z": 426,
    "q": "¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?",
    "qnote": "La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.",
    "ideas": [
     [
      "1 · Antes de la resistencia, la pseudorresistencia",
      "El consenso define la depresión bipolar resistente como la falta de remisión sostenida 8 semanas tras dos ensayos adecuados, con dos monoterapias recomendadas o una monoterapia y una combinación. Antes se revisan diagnóstico, dosis, duración y adherencia (P98, 2019).",
-     "p. 400"
+     "p. 405"
     ],
     [
      "2 · El riesgo se concentra en fases y momentos",
      "En Finlandia, el 79 % de los suicidios con bipolar I ocurrió en un episodio depresivo (P208, 1994). En Dinamarca, el riesgo fue máximo justo tras el ingreso y justo tras el alta (P209, 2004).",
-     "p. 409"
+     "p. 416"
     ],
     [
      "3 · Litio: menos suicidios, pero no es una intervención de crisis",
      "En una revisión de 48 ECA en trastornos del ánimo, unipolares y bipolares, OR de suicidio frente a placebo 0,13 (0,03–0,66), con pocos eventos (P100, 2013); en el registro sueco, un 14 % menos de eventos en los periodos con litio (P102, 2017). Añadido tras un evento reciente no redujo los repetidos (P101, 2022).",
-     "p. 412"
+     "p. 419"
     ]
    ],
    "synth": [
@@ -5869,7 +5960,7 @@
    ],
    "entries": [
     {
-     "p": 400,
+     "p": 405,
      "title": "Resistencia al tratamiento: definiciones y niveles",
      "lead": "Llamar resistente a un cuadro exige antes comprobar diagnóstico, dosis, duración y adherencia; el consenso lo formaliza para la depresión bipolar.",
      "keys": [
@@ -5880,7 +5971,7 @@
      "levels": []
     },
     {
-     "p": 401,
+     "p": 406,
      "title": "Estrategias en resistencia: combinación y clozapina",
      "lead": "Cuando la monoterapia no basta, la combinación tiene ensayos controlados y la clozapina, series y estudios abiertos.",
      "keys": [
@@ -5891,7 +5982,7 @@
      "levels": []
     },
     {
-     "p": 402,
+     "p": 407,
      "title": "Resistencia: definición CINP de 2020 y fármacos añadidos",
      "lead": "La CINP fijó en 2020 criterios operativos de resistencia por fase; los fármacos añadidos con datos en la depresión resistente tienen evidencia de calidad baja.",
      "keys": [
@@ -5903,7 +5994,7 @@
      "levels": []
     },
     {
-     "p": 403,
+     "p": 408,
      "title": "Resistencia y diátesis bipolar: cuatro estudios de 2005",
      "lead": "Cuatro trabajos del mismo monográfico plantean que parte de la depresión resistente es bipolar no reconocida y que los antidepresivos prolongados pueden cronificarla.",
      "keys": [
@@ -5918,7 +6009,7 @@
      ]
     },
     {
-     "p": 404,
+     "p": 409,
      "title": "Ketamina en la depresión bipolar: revisiones de 2023",
      "lead": "En ocho estudios con 235 pacientes, la ketamina intravenosa añadida al eutimizante logró respuesta en el 48 %, frente al 5 % con placebo; la vía oral tiene menos ensayos y no separa el TB.",
      "keys": [
@@ -5930,7 +6021,7 @@
      ]
     },
     {
-     "p": 405,
+     "p": 410,
      "title": "TEC en la depresión bipolar resistente y en la manía (2014–2021)",
      "lead": "En el único ECA, la TEC dio más respuesta que los fármacos y la misma remisión; la cognición general no empeoró, la memoria autobiográfica sí.",
      "keys": [
@@ -5951,7 +6042,7 @@
      ]
     },
     {
-     "p": 406,
+     "p": 411,
      "title": "Esketamina en la depresión bipolar resistente (2023–2026)",
      "lead": "Sin ensayos aleatorizados: las cohortes describen respuestas parecidas a las de la unipolar, pocos virajes agudos y más en el mantenimiento.",
      "keys": [
@@ -5971,7 +6062,7 @@
      ]
     },
     {
-     "p": 407,
+     "p": 412,
      "title": "Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina",
      "lead": "Resistencia: sin remisión sostenida de 8 semanas tras dos ensayos adecuados (P98); clozapina: 15 estudios con 1.044 pacientes (P99).",
      "keys": [
@@ -5985,7 +6076,40 @@
      "levels": []
     },
     {
-     "p": 408,
+     "p": 413,
+     "title": "Curso 33 · TEC en la depresión bipolar resistente",
+     "lead": "ECA noruego (P870): respuesta del 73,9 % con TEC frente al 35,0 % con fármacos; remisión del 34,8 % frente al 30,0 %.",
+     "keys": [
+      "P870",
+      "P871",
+      "P872",
+      "P873",
+      "P876",
+      "P877",
+      "P874",
+      "P98"
+     ],
+     "levels": [
+      "2",
+      "3",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "p": 414,
+     "title": "Curso 34 · Ketamina intravenosa añadida en la depresión bipolar",
+     "lead": "Ocho estudios con 235 pacientes: respuesta del 48 % con ketamina intravenosa añadida al eutimizante frente al 5 % con placebo.",
+     "keys": [
+      "P868",
+      "P869"
+     ],
+     "levels": [
+      "2"
+     ]
+    },
+    {
+     "p": 415,
      "title": "Riesgo suicida: evaluación independiente en toda fase",
      "lead": "Capa transversal: aparece en todas las matrices y láminas como recordatorio, no como variable de un perfil.",
      "keys": [
@@ -5996,7 +6120,7 @@
      "levels": []
     },
     {
-     "p": 409,
+     "p": 416,
      "title": "Suicidio en el trastorno bipolar: fase, momento y letalidad",
      "lead": "El suicidio bipolar se concentra en la fase depresiva o mixta, alrededor del ingreso y del alta, y con fármacos de alta letalidad a mano.",
      "keys": [
@@ -6009,7 +6133,7 @@
      "levels": []
     },
     {
-     "p": 410,
+     "p": 417,
      "title": "Suicidio bipolar: mortalidad estandarizada y riesgo vital",
      "lead": "Las razones de mortalidad por suicidio rondan 15–22 en los metaanálisis; el riesgo vital baja del 19 % al 4–8 % según la gravedad de la muestra.",
      "keys": [
@@ -6019,7 +6143,7 @@
      "levels": []
     },
     {
-     "p": 411,
+     "p": 418,
      "title": "Genética del suicidio: gemelos y adopción",
      "lead": "Los gemelos monocigóticos concuerdan en suicidio o intento en torno al 23 %, pero el cociente de 175 con los dicigóticos se considera poco fiable.",
      "keys": [
@@ -6029,7 +6153,7 @@
      "levels": []
     },
     {
-     "p": 412,
+     "p": 419,
      "title": "Litio y suicidio: qué dicen ensayos y registros",
      "lead": "La señal antisuicida del litio es robusta en los metaanálisis y en los registros, pero no se reprodujo al añadirlo en una población de alto riesgo.",
      "keys": [
@@ -6040,7 +6164,7 @@
      "levels": []
     },
     {
-     "p": 413,
+     "p": 420,
      "title": "Litio y suicidio: metarrevisión de 1980 a 2017",
      "lead": "Una revisión de las revisiones sistemáticas de 37 años concluye que la evidencia favorece «abrumadoramente» al litio como antisuicida y que la práctica lo infrautiliza.",
      "keys": [
@@ -6051,7 +6175,7 @@
      ]
     },
     {
-     "p": 414,
+     "p": 421,
      "title": "Litio y suicidio: cifras fechadas, 1990–2025",
      "lead": "Cada década repite la señal con un diseño distinto: series clínicas, metaanálisis de ECA y revisiones; el litio sigue siendo el único fármaco con ella.",
      "keys": [
@@ -6064,7 +6188,7 @@
      "levels": []
     },
     {
-     "p": 415,
+     "p": 422,
      "title": "Litio: mortalidad, suicidio, prevención y riñón",
      "lead": "En la cohorte taiwanesa de 2000–2016, el litio se asoció a menos de la mitad de mortalidad total, por suicidio y natural; los datos son observacionales.",
      "keys": [
@@ -6080,7 +6204,7 @@
      "levels": []
     },
     {
-     "p": 416,
+     "p": 423,
      "title": "Litio: siete afirmaciones contra los mitos y un Delphi, 2023–2025",
      "lead": "Dos documentos de consenso italianos defienden el litio como primera elección; el panel no se puso de acuerdo en la depresión aguda ni en la manía aguda.",
      "keys": [
@@ -6091,7 +6215,7 @@
      "levels": []
     },
     {
-     "p": 417,
+     "p": 424,
      "title": "Cronograma de riesgo y plan de seguridad",
      "lead": "El riesgo no es constante: se concentra en estados y periodos reconocibles, que el plan de seguridad debe anticipar.",
      "keys": [
@@ -6106,25 +6230,25 @@
   {
    "num": "Ap.",
    "title": "Lecturas, glosario y método",
-   "a": 420,
-   "z": 428,
+   "a": 427,
+   "z": 435,
    "q": "¿De dónde sale cada cifra del atlas, y qué se corrigió de los materiales de partida?",
    "qnote": "El apéndice documenta el método: qué se cotejó, qué se retiró y cómo se citan los libros y el material docente. Las lecturas no aportan cifras salvo donde una lámina las cita.",
    "ideas": [
     [
      "1 · La adherencia condiciona cualquier resultado",
      "En una gran base de datos estadounidense, cerca de la mitad de los pacientes no fue adherente al litio ni a los fármacos de mantenimiento en 12 meses; la falta de adherencia se asocia a recaída, hospitalización e intento de suicidio (P141, 2018).",
-     "p. 421"
+     "p. 428"
     ],
     [
      "2 · Solo entra la cifra que respalda la fuente",
      "Cada cifra del documento de origen se cotejó con 66 registros de PubMed (P112–P177). La «mitad de los suicidios bipolares en estados mixtos» no figura en la revisión citada, que habla de los suicidios debidos a trastornos del ánimo (P175, 2014).",
-     "p. 423"
+     "p. 430"
     ],
     [
      "3 · Correcciones explícitas de los originales",
      "Para el bipolar I basta un episodio maníaco, sin depresión obligatoria (N1). El eje único depresión-manía se sustituye por dos dimensiones que pueden coexistir, síntomas depresivos y activación, y se retiran las escalas implícitas sin calibrar.",
-     "p. 422"
+     "p. 429"
     ]
    ],
    "synth": [
@@ -6192,7 +6316,7 @@
    ],
    "entries": [
     {
-     "p": 421,
+     "p": 428,
      "title": "Adherencia, ciclación rápida histórica e instrumentos",
      "lead": "Fuentes de contexto: la adherencia como condición de cualquier resultado y la ciclación rápida antes de los ensayos modernos.",
      "keys": [
@@ -6208,14 +6332,14 @@
      "levels": []
     },
     {
-     "p": 422,
+     "p": 429,
      "title": "Convenciones gráficas del atlas",
      "lead": "",
      "keys": [],
      "levels": []
     },
     {
-     "p": 423,
+     "p": 430,
      "title": "Cotejo de las cifras con PubMed",
      "lead": "Cada cifra de partida se comparó con el resumen de PubMed; solo entran en el atlas las que el resumen respalda.",
      "keys": [
@@ -6224,21 +6348,21 @@
      "levels": []
     },
     {
-     "p": 424,
+     "p": 431,
      "title": "Glosario bilingüe y equivalencias de términos",
      "lead": "Para leer la bibliografía en inglés y las fichas oficiales sin perder el matiz.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 425,
+     "p": 432,
      "title": "Lecturas recomendadas · artículos, 2002–2025",
      "lead": "Revisiones y ensayos útiles para estudiar el espectro bipolar, ordenados por año. Una línea describe qué es cada uno, no lo que concluye.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 426,
+     "p": 433,
      "title": "Lecturas recomendadas · libros y material docente",
      "lead": "Los libros de Ghaemi se citan como opinión de experto fechada; las presentaciones NEI, como material docente.",
      "keys": [
@@ -14252,14 +14376,14 @@
    ""
   ]
  ],
- "method": 429,
+ "method": 436,
  "annex": [
-  433,
-  653
+  440,
+  660
  ],
  "bib": [
-  654,
-  858
+  661,
+  865
  ],
- "last": 428
+ "last": 435
 }

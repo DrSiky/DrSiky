@@ -1096,3 +1096,10 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - Mecánica: pages101.SWAP sustituye las láminas replayadas por título (hook en P76.ADD_OLD) y PLACE inserta las tres variantes «b»; SHIFT_AT 100, 101 y 102. El atlas pasa a 858 páginas más la contraportada (bibliografía, pp. 654–858).
 - Breviario v1.3 (ilustrado y de texto) y volumen fusionado v4.3 (942 pp.) rehechos; recortes de las cartas y remisiones recalculados, y textos nuevos para las cartas en breviario_figtexto.json.
 - Volumen aparte `CARTAS_VITALES_CURSO_v4_3.pdf` (compendio_cursos.py, 33 pp.): portada clara con índice, glosario, las 30 cartas en el orden del libro con su folio del atlas y el índice en miniatura.
+
+## v4.4 · siete cartas vitales nuevas (5-dic-2026)
+
+- Cap. 15, tras el Curso 26 (pp. 397–401): Curso 28 · cariprazina en la manía aguda, sin prevención demostrada (P580–P583); Curso 29 · quetiapina en la manía aguda y mantenimiento tras responder (P353–P355, P358, P359, P362); Curso 30 · valproato y litio en la manía aguda, en escala diaria (P734, P332, P735, P744, P736, P722, P639, P94, P92, P333, P335); Curso 31 · lurasidona en la depresión bipolar aguda, prevención no demostrada (P251, P648, P791, P796, P792, P801–P803); Curso 32 · lumateperona en la depresión bipolar I y II (P266, P889–P891, N75).
+- Cap. 16, tras el Curso 27 (pp. 413–414): Curso 33 · TEC en la depresión bipolar resistente (P870–P877, P98); Curso 34 · ketamina intravenosa añadida, en escala diaria (P868, P869).
+- Todas las cifras proceden de láminas ya presentes en el atlas, con clave y año; lo esquemático va rotulado como tal. Portadas de los caps. 15 y 16, síntesis del cap. 15 y síntesis ampliadas al día. pages101: `_native` + PLACE con anclas encadenadas; SHIFT_AT cinco 358 y dos 369.
+- El atlas pasa a 865 páginas más la contraportada (bibliografía, pp. 661–865). Breviario v1.4 (ilustrado, 126 pp.; de texto, 128 pp.), con una figura nueva del Curso 29 en el cap. 15; volumen fusionado v4.4 (950 pp.); compendio de las 37 cartas (40 pp.).

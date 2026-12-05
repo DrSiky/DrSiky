@@ -127,7 +127,7 @@ from refs92 import REFS92
 from refs93 import REFS93
 from refs94 import REFS94
 import annex313 as AX
-AX.VERSION = 'v4.3'
+AX.VERSION = 'v4.4'
 
 FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  5 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
