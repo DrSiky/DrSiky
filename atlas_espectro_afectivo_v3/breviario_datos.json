@@ -4,7 +4,7 @@
    "num": "1",
    "title": "Gramática, historia y fenomenología",
    "a": 5,
-   "z": 27,
+   "z": 36,
    "q": "¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?",
    "qnote": "Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.",
    "ideas": [
@@ -47,6 +47,10 @@
       [
        5,
        "En las series clínicas de 1965 a 2005, la irritabilidad (71 %) fue más frecuente que la euforia (63 %), y el 61 % de los pacientes maníacos tenía o había tenido psicosis (L13, 2007, tablas 2–1 y 2–7)."
+      ],
+      [
+       4,
+       "En la manía aguda el tiempo se vive acelerado y los intervalos largos se acortan al reproducirlos; en la depresión el flujo se enlentece y los intervalos cortos se alargan (P917, 2004; P918, 2008)."
       ]
      ]
     ],
@@ -68,6 +72,14 @@
       [
        6,
        "Cada temperamento tendría una naturaleza dual: atributos con sentido evolutivo y vulnerabilidad a los cambios del ánimo (P28, 2005)."
+      ],
+      [
+       5,
+       "La manía tendría una anticipación global positiva no templada por la retención, que explicaría un insight asimétrico: se reconocen los episodios pasados y se niegan el actual y los futuros (P909, 2019; 12 entrevistas)."
+      ],
+      [
+       6,
+       "En la manía, el cuerpo vivido se expande y pierde resistencia, la euforia nace del exceso de impulso y el tiempo interno se adelanta al del mundo (L22, 2019)."
       ]
      ]
     ],
@@ -93,6 +105,14 @@
       [
        4,
        "Comorbilidad límite. Se estabilizaron 3 de 12 pacientes con bipolar I y trastorno límite (25 %), frente a 43 de 58 sin él (74 %); la muestra con comorbilidad es mínima (P117, 2005)."
+      ],
+      [
+       4,
+       "Typus melancholicus. Se asoció al temperamento hipertímico en 116 pacientes italianos (P919, 2007), pero un estudio japonés con 140 pacientes no lo halló en la depresión unipolar (P920, 1997)."
+      ],
+      [
+       6,
+       "Estados mixtos vividos. Para Fuchs, exceso de impulso frente a un mundo que resiste (L22, 2019); para Fernandez, un cambio global de la intensidad del ánimo (L25, 2014). No hay estudios cualitativos de fases mixtas."
       ]
      ]
     ]
@@ -261,7 +281,7 @@
     {
      "p": 22,
      "title": "Vivencia y tiempo vivido en la depresión",
-     "lead": "Lo que la p. 105 dejó como capa descriptiva: el tiempo, el cuerpo y la relación con los otros, con bibliografía propia.",
+     "lead": "Lo que la p. 114 dejó como capa descriptiva: el tiempo, el cuerpo y la relación con los otros, con bibliografía propia.",
      "keys": [
       "P64",
       "P66",
@@ -306,31 +326,162 @@
       "P687"
      ],
      "levels": []
+    },
+    {
+     "p": 26,
+     "title": "Tiempo vivido en la manía (I): Minkowski y sus tres hipótesis (1923–1933)",
+     "lead": "Minkowski propuso que la manía altera la forma del tiempo vivido; de sus tres hipótesis, las entrevistas de 2019 apoyan la primera y refutan la segunda.",
+     "keys": [
+      "L18",
+      "P909"
+     ],
+     "levels": [
+      "5"
+     ]
+    },
+    {
+     "p": 27,
+     "title": "Tiempo vivido en la manía (II): los dos modelos de Binswanger (1933 y 1960)",
+     "lead": "El primer modelo, heideggeriano, no resiste las entrevistas; el segundo, husserliano, ofrece la variante que mejor explica el insight de la manía aguda.",
+     "keys": [
+      "L19",
+      "L20",
+      "P909"
+     ],
+     "levels": [
+      "5"
+     ]
+    },
+    {
+     "p": 28,
+     "title": "Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)",
+     "lead": "Dos estudios controlados miden la velocidad y la duración del tiempo en la manía; las entrevistas de 2019 describen otra cosa: cómo se anticipa el futuro.",
+     "keys": [
+      "P909",
+      "P917",
+      "P918",
+      "P685",
+      "P910",
+      "P911",
+      "P912"
+     ],
+     "levels": [
+      "2",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "p": 29,
+     "title": "Cuerpo, temple y mundo en la manía: de Binswanger a Fuchs (1933–2019)",
+     "lead": "En la manía el cuerpo vivido se expande y pierde resistencia, y la euforia es sobre todo exceso de impulso; es la imagen inversa de la depresión.",
+     "keys": [
+      "L19",
+      "P909",
+      "L21",
+      "L22",
+      "P917",
+      "P918"
+     ],
+     "levels": [
+      "4",
+      "6"
+     ]
+    },
+    {
+     "p": 30,
+     "title": "El otro, el yo y el delirio: desincronización, identidad y estructura (2001–2026)",
+     "lead": "La depresión cae fuera del tiempo compartido y la manía lo adelanta; tras los episodios, lo que se resiente es la continuidad del sentido de sí.",
+     "keys": [
+      "P64",
+      "L22",
+      "L24",
+      "P914",
+      "P913",
+      "P776"
+     ],
+     "levels": [
+      "5",
+      "6"
+     ]
+    },
+    {
+     "p": 31,
+     "title": "Typus melancholicus: de Tellenbach a los criterios operativos (1961–2007)",
+     "lead": "Tellenbach describió una personalidad ordenada y escrupulosa, vulnerable a la melancolía; en Italia se ha ligado al temperamento hipertímico.",
+     "keys": [
+      "L23",
+      "L24",
+      "P922",
+      "P919",
+      "P920",
+      "P915",
+      "P916"
+     ],
+     "levels": [
+      "4"
+     ]
+    },
+    {
+     "p": 32,
+     "title": "Estados mixtos y transiciones en la tradición fenomenológica (1960–2019)",
+     "lead": "Para la fenomenología lo mixto no es una suma de síntomas opuestos: o bien el impulso choca con un mundo que resiste, o bien la intensidad del ánimo cambia en bloque.",
+     "keys": [
+      "L20",
+      "P909",
+      "L22",
+      "L25",
+      "P910",
+      "P921"
+     ],
+     "levels": [
+      "4",
+      "6"
+     ]
+    },
+    {
+     "p": 33,
+     "title": "Matriz de estatuto: qué afirma la fenomenología del espectro y con qué respaldo",
+     "lead": "El tiempo vivido en la manía es el eje mejor documentado; el cuerpo y el otro descansan en marcos de experto, y lo mixto, en propuestas que se contradicen.",
+     "keys": [
+      "L18–L20",
+      "L23",
+      "P909–P922",
+      "L21",
+      "L22",
+      "L24",
+      "L25"
+     ],
+     "levels": [
+      "2",
+      "6"
+     ]
     }
    ]
   },
   {
    "num": "2",
    "title": "El espectro bipolar",
-   "a": 28,
-   "z": 45,
+   "a": 37,
+   "z": 54,
    "q": "¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?",
    "qnote": "El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas y las propuestas de tipos se leen por separado.",
    "ideas": [
     [
      "1 · La anchura depende de cómo se defina la hipomanía",
      "En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave completo llegó al 23,7 % y el bipolar II de definición amplia al 10,9 %. Los autores proponen no exigir duración mínima si hay tres de siete síntomas (P78, 2003).",
-     "p. 30"
+     "p. 39"
     ],
     [
      "2 · La forma subumbral es la más frecuente",
      "En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 1,4 al 2,4 % según cómo se defina (P155, 2007). En el bipolar II, los síntomas depresivos ocuparon el 50,3 % de las semanas y los hipomaníacos el 1,3 %, unos 39 a 1, en 86 pacientes seguidos 13,4 años (P892, 2003; P118, 2025); 37 a 1 en la comparación con el bipolar I (P01, 2003).",
-     "p. 31"
+     "p. 40"
     ],
     [
      "3 · Una propuesta operativa que su autor declara no validada",
      "El trastorno del espectro bipolar exige un episodio depresivo mayor sin hipomanía espontánea, y combina dos criterios fuertes (familiar bipolar de primer grado, viraje con antidepresivos) con nueve rasgos menores (P197, 2001).",
-     "p. 36"
+     "p. 45"
     ]
    ],
    "synth": [
@@ -422,14 +573,14 @@
    ],
    "entries": [
     {
-     "p": 29,
+     "p": 38,
      "title": "El espectro: cuatro propuestas y sus límites",
      "lead": "",
      "keys": [],
      "levels": []
     },
     {
-     "p": 30,
+     "p": 39,
      "title": "El espectro bipolar: prototipos y prevalencias",
      "lead": "Entre la normalidad y el trastorno bipolar I hay un territorio extenso; su anchura depende de cómo se defina la hipomanía.",
      "keys": [
@@ -439,7 +590,7 @@
      "levels": []
     },
     {
-     "p": 31,
+     "p": 40,
      "title": "Espectro: epidemiología y carga depresiva",
      "lead": "La forma subumbral es la más frecuente del espectro y la depresión ocupa la mayor parte del tiempo enfermo.",
      "keys": [
@@ -454,7 +605,7 @@
      "levels": []
     },
     {
-     "p": 32,
+     "p": 41,
      "title": "Espectro y bipolaridad subumbral: historia familiar y propuestas",
      "lead": "Las formas no especificadas comparten con el bipolar I y II el inicio precoz y la historia familiar; los intentos de suicidio, en cambio, separan la gravedad y no el espectro.",
      "keys": [
@@ -469,7 +620,7 @@
      "levels": []
     },
     {
-     "p": 33,
+     "p": 42,
      "title": "WPA 2002: límites del espectro y pronóstico",
      "lead": "En 2002, Akiskal daba por consistente un espectro más amplio que el DSM-IV y la CIE-10; Marneros y Brieger rebajaban el suicidio consumado al 7–10 %.",
      "keys": [
@@ -479,7 +630,7 @@
      "levels": []
     },
     {
-     "p": 34,
+     "p": 43,
      "title": "WPA 2002: depresión, dimensiones y bipolaridad blanda",
      "lead": "Cuatro comentarios al capítulo de diagnóstico del volumen de depresión de la WPA (2002): cómo medir, qué hay debajo de una depresión y dónde empieza la bipolaridad.",
      "keys": [
@@ -488,7 +639,7 @@
      "levels": []
     },
     {
-     "p": 35,
+     "p": 44,
      "title": "Bipolar I en la población: siete países, 1980–2005",
      "lead": "La prevalencia vital del bipolar I va del 0,3 % en Taiwán al 1,7 % en Estados Unidos, y en todos los sitios multiplica el riesgo de intento de suicidio.",
      "keys": [
@@ -499,7 +650,7 @@
      "levels": []
     },
     {
-     "p": 36,
+     "p": 45,
      "title": "El espectro bipolar según Ghaemi: criterios, cribado y conceptos",
      "lead": "Una propuesta operativa para la depresión con rasgos bipolares sin hipomanía espontánea, que su propio autor declara no validada.",
      "keys": [
@@ -511,7 +662,7 @@
      "levels": []
     },
     {
-     "p": 37,
+     "p": 46,
      "title": "Tipos bipolares de 0 a VI; temperamento y personalidad",
      "lead": "Una propuesta ampliada del espectro ordena once tipos según su anclaje: psicosis, episodio, temperamento, sustancia o fármaco, cerebro.",
      "keys": [
@@ -520,7 +671,7 @@
      "levels": []
     },
     {
-     "p": 38,
+     "p": 47,
      "title": "Temperamento y rasgo clínico: qué temperamento acompaña a cada forma",
      "lead": "El hipertímico acompaña a la manía clásica, el ciclotímico al TB II, a la ansiedad y a la suicidalidad, y el depresivo al TB III.",
      "keys": [
@@ -529,7 +680,7 @@
      "levels": []
     },
     {
-     "p": 39,
+     "p": 48,
      "title": "Bipolar II: dos síndromes o un continuo (2019–2022)",
      "lead": "Tondo y Baldessarini leen las diferencias entre el TB I y el TB II como prueba de dos síndromes; Malhi responde que son el resultado circular de separar por gravedad.",
      "keys": [
@@ -543,7 +694,7 @@
      ]
     },
     {
-     "p": 40,
+     "p": 49,
      "title": "CRDC-BP (2022): criterios de investigación frente al DSM",
      "lead": "Ghaemi, Angst, Vieta y otros proponen criterios basados solo en datos de investigación, a partir del grupo diagnóstico de la ISBD, como alternativa al DSM.",
      "keys": [
@@ -554,7 +705,7 @@
      ]
     },
     {
-     "p": 41,
+     "p": 50,
      "title": "Creatividad y trastorno del ánimo: escritores y artistas",
      "lead": "En escritores y artistas destacados, la depresión, la bipolaridad y el suicidio son más frecuentes que en la población y que en controles emparejados.",
      "keys": [
@@ -563,7 +714,7 @@
      "levels": []
     },
     {
-     "p": 42,
+     "p": 51,
      "title": "Creatividad y trastorno del ánimo: familiares y adoptados",
      "lead": "Los familiares de escritores tienen más trastornos afectivos que los de controles, y los adoptados muy creativos, más enfermedad en sus padres biológicos.",
      "keys": [
@@ -572,7 +723,7 @@
      "levels": []
     },
     {
-     "p": 43,
+     "p": 52,
      "title": "Creatividad: los estudios de 2005 a 2014",
      "lead": "Tras 2007, los registros poblacionales suecos confirmaron el exceso de trastorno bipolar en los creativos, pero lo restringieron a los escritores.",
      "keys": [
@@ -585,25 +736,25 @@
   {
    "num": "3",
    "title": "Modelos de la enfermedad",
-   "a": 46,
-   "z": 60,
+   "a": 55,
+   "z": 69,
    "q": "¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?",
    "qnote": "Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, sin renunciar a la utilidad de las categorías.",
    "ideas": [
     [
      "1 · Un factor general explica la comorbilidad",
      "En la cohorte de Dunedin, seguida 20 años, los trastornos se explicaban con tres factores de orden superior, pero mejor con una sola dimensión general, el factor p, que se asoció a más deterioro (P80, 2014).",
-     "p. 47"
+     "p. 56"
     ],
     [
      "2 · Mirar fuera del síndrome actual",
      "RDoC es un marco de investigación por dimensiones neurobiológicas y conductuales, no un sistema diagnóstico (P81, 2013). La estadificación ordena el trastorno de un estadio latente al IV, con el acento entre episodios (P82, 2009).",
-     "p. 48"
+     "p. 57"
     ],
     [
      "3 · Una enfermedad, dos o un sistema",
      "Dos procesos con mecanismos propios (P240, 1999); una enfermedad unida por la recurrencia (P241, 2007); o dos o más dimensiones latentes continuas, cuya predicción se degrada en pocos días (P239, 2025).",
-     "p. 51"
+     "p. 60"
     ]
    ],
    "synth": [
@@ -703,7 +854,7 @@
    ],
    "entries": [
     {
-     "p": 47,
+     "p": 56,
      "title": "Modelos jerárquicos: HiTOP y el factor p",
      "lead": "En lugar de cajas yuxtapuestas, una jerarquía de dimensiones construida a partir de cómo se agrupan los síntomas en la población.",
      "keys": [
@@ -713,7 +864,7 @@
      "levels": []
     },
     {
-     "p": 48,
+     "p": 57,
      "title": "RDoC y estadificación clínica",
      "lead": "Dos propuestas que miran fuera del síndrome actual: una hacia los sistemas biocomportamentales, otra hacia la progresión.",
      "keys": [
@@ -723,7 +874,7 @@
      "levels": []
     },
     {
-     "p": 49,
+     "p": 58,
      "title": "El modelo ACE: actividad, cognición y emoción",
      "lead": "Una propuesta para devolver especificidad al diagnóstico: describir cada trastorno del ánimo en tres dominios que cambian con el tiempo.",
      "keys": [
@@ -734,14 +885,14 @@
      "levels": []
     },
     {
-     "p": 50,
+     "p": 59,
      "title": "Mapa de los modelos y lugar del atlas",
      "lead": "Ningún modelo responde a todas las preguntas; situarlos en un mismo plano ayuda a ver qué ilumina cada uno y qué deja en sombra.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 51,
+     "p": 60,
      "title": "Modelos del eje maníaco-depresivo: una, dos o un sistema",
      "lead": "Tres posiciones teóricas, fechadas, sobre lo que une la manía y la depresión; la última trata el espacio del atlas como modelo, no como metáfora.",
      "keys": [
@@ -754,7 +905,7 @@
      "levels": []
     },
     {
-     "p": 52,
+     "p": 61,
      "title": "Kindling y sensibilización: cuatro predicciones, pruebas parciales",
      "lead": "Post propuso que cada episodio facilita el siguiente; el libro de 2007 concluye que la hipótesis vale para algunos pacientes, no que esté demostrada.",
      "keys": [
@@ -763,7 +914,7 @@
      "levels": []
     },
     {
-     "p": 53,
+     "p": 62,
      "title": "Primacía de la manía: una hipótesis de Koukopoulos sin prueba directa",
      "lead": "La manía sería primaria y la depresión, su consecuencia; el libro la presenta como contrastable y heurísticamente útil, no como probada.",
      "keys": [
@@ -772,7 +923,7 @@
      "levels": []
     },
     {
-     "p": 54,
+     "p": 63,
      "title": "Ritmos sociales y circadianos: de la hipótesis a un ensayo aleatorizado",
      "lead": "La desorganización de los ritmos sociales y circadianos sería el puente entre vulnerabilidad e episodio; la terapia derivada regulariza los ritmos, pero no redujo los episodios.",
      "keys": [
@@ -781,7 +932,7 @@
      "levels": []
     },
     {
-     "p": 55,
+     "p": 64,
      "title": "Activación conductual y recompensa: un modelo de rasgo con apoyo preliminar",
      "lead": "Un sistema biológico de aproximación a la recompensa predeciría la manía; un estudio de 39 pacientes lo apoya solo en parte y el libro lo califica de especulativo.",
      "keys": [
@@ -790,7 +941,7 @@
      "levels": []
     },
     {
-     "p": 56,
+     "p": 65,
      "title": "Neuroprogresión y estadios: del curso clínico a los biomarcadores",
      "lead": "La estadificación ha pasado de ordenar episodios a integrar biología; sus biomarcadores por estadio son transversales y el tratamiento por estadio está por validar.",
      "keys": [
@@ -800,7 +951,7 @@
      "levels": []
     },
     {
-     "p": 57,
+     "p": 66,
      "title": "Hipótesis dopaminérgica: de la anfetamina a la neuroimagen",
      "lead": "La hiperdopaminergia de la manía tiene apoyo convergente; en la depresión los datos son inconsistentes, y el modelo homeostático es, según sus autores, especulativo.",
      "keys": [
@@ -809,7 +960,7 @@
      "levels": []
     },
     {
-     "p": 58,
+     "p": 67,
      "title": "Matriz de modelos: tipo, pruebas y estado",
      "lead": "Once modelos en una tabla: de qué tipo son, qué se ha puesto a prueba y qué tratamiento derivan sus propias fuentes.",
      "keys": [
@@ -825,25 +976,25 @@
   {
    "num": "4",
    "title": "Mixticidad",
-   "a": 61,
-   "z": 81,
+   "a": 70,
+   "z": 90,
    "q": "¿Hay síntomas del polo contrario dentro del episodio, según qué definición, y qué cambia eso en el pronóstico y en el tratamiento?",
    "qnote": "Lo mixto no tiene una frontera única. Cada lámina declara con qué definición trabaja, porque una cifra de lo mixto sin su definición no es interpretable.",
    "ideas": [
     [
      "1 · La definición decide el número",
      "En la misma muestra de 2.811 pacientes con un episodio depresivo mayor, el especificador DSM-5 identificó un 7,5 % de episodios mixtos y los criterios de investigación del estudio, un 29,1 % (P35, 2015). En otra muestra, exigir dos síntomas hipomaníacos en lugar de tres hizo pasar las depresiones unipolares «mixtas» del 7,8 % al 42,1 % (P213, 2001).",
-     "p. 62"
+     "p. 71"
     ],
     [
      "2 · Lo más frecuente es lo que el DSM-5 no cuenta",
      "La irritabilidad (32,6 %), la labilidad emocional (29,8 %), la distraibilidad (24,4 %) y la agitación (16,1 %) fueron los síntomas contrapolares más frecuentes en BRIDGE-II-MIX, y son justamente los que el DSM-5 excluye del recuento en la depresión por solaparse con ella (P35).",
-     "p. 62"
+     "p. 71"
     ],
     [
      "3 · El tratamiento descansa en subgrupos",
      "La guía CANMAT/ISBD de 2021 no sitúa ningún fármaco en primera línea para los episodios con rasgos mixtos DSM-5 (P142). Desde 2012, las revisiones coinciden en no usar antidepresivos en monoterapia, pero casi toda la evidencia procede de análisis post hoc. En el TB solo el ensayo de la lumateperona tenía los rasgos mixtos como objetivo primario preespecificado (P232, 2025); en la depresión unipolar mixta hay un ECA dedicado (P692, 2016).",
-     "p. 75"
+     "p. 84"
     ]
    ],
    "synth": [
@@ -935,7 +1086,7 @@
    ],
    "entries": [
     {
-     "p": 62,
+     "p": 71,
      "title": "Mixticidad: cuatro definiciones, cuatro conjuntos de casos",
      "lead": "La misma depresión con síntomas contrapolares entra o no en el constructo según la definición empleada.",
      "keys": [
@@ -947,7 +1098,7 @@
      "levels": []
     },
     {
-     "p": 63,
+     "p": 72,
      "title": "Tres maneras de definir lo mixto y la cronología ACE",
      "lead": "Cuanto más laxa la definición, más casos capta y menos se parecen entre sí: el umbral decide qué se llama mixto.",
      "keys": [
@@ -958,7 +1109,7 @@
      "levels": []
     },
     {
-     "p": 64,
+     "p": 73,
      "title": "Estados mixtos: genealogía y definiciones",
      "lead": "La frecuencia de lo mixto depende casi por completo de la definición y de la muestra en que se mide.",
      "keys": [
@@ -974,7 +1125,7 @@
      "levels": []
     },
     {
-     "p": 65,
+     "p": 74,
      "title": "Las seis formas mixtas de Kraepelin",
      "lead": "Kraepelin separó ánimo, actividad y pensamiento: cuando no van en el mismo polo, el estado es mixto, y así describió seis formas.",
      "keys": [
@@ -983,7 +1134,7 @@
      "levels": []
     },
     {
-     "p": 66,
+     "p": 75,
      "title": "Estados mixtos en ACE: dominios fuera de sincronía",
      "lead": "Si cada dominio puede moverse por su cuenta, el estado mixto deja de ser una rareza y pasa a ser una combinación esperable.",
      "keys": [
@@ -992,7 +1143,7 @@
      "levels": []
     },
     {
-     "p": 67,
+     "p": 76,
      "title": "Estados mixtos: frecuencia y síntomas, 1969–2003",
      "lead": "Algo más de una manía de cada cuatro es mixta en los estudios anteriores al DSM-5, pero la cifra va del 10 al 67 % según la definición.",
      "keys": [
@@ -1001,7 +1152,7 @@
      "levels": []
     },
     {
-     "p": 68,
+     "p": 77,
      "title": "Estados mixtos: correlatos clínicos",
      "lead": "Antecedente familiar, impulsividad, trauma y ansiedad acompañan a lo mixto en muestras muy distintas.",
      "keys": [
@@ -1016,7 +1167,7 @@
      "levels": []
     },
     {
-     "p": 69,
+     "p": 78,
      "title": "Lo mixto: definiciones de Kraepelin a 2008 y su curso",
      "lead": "La frecuencia de lo mixto depende de la regla: del 14 al 22 % de las manías y del 26 al 44 % de las depresiones, y en las mujeres aumenta con cada episodio.",
      "keys": [
@@ -1032,7 +1183,7 @@
      "levels": []
     },
     {
-     "p": 70,
+     "p": 79,
      "title": "Síntomas maníacos subumbrales en la depresión bipolar",
      "lead": "Tres de cada cuatro episodios depresivos bipolares tuvieron algún síntoma maníaco clínicamente apreciable, sobre todo irritabilidad y agitación.",
      "keys": [
@@ -1042,7 +1193,7 @@
      "levels": []
     },
     {
-     "p": 71,
+     "p": 80,
      "title": "Depresión mixta: el umbral cambia el diagnóstico",
      "lead": "Con dos síntomas hipomaníacos casi la mitad de las depresiones unipolares serían «mixtas»; con tres, menos de una de cada diez.",
      "keys": [
@@ -1053,7 +1204,7 @@
      "levels": []
     },
     {
-     "p": 72,
+     "p": 81,
      "title": "Dinámica momentánea de las configuraciones mixtas",
      "lead": "Registros dos veces al día muestran que lo mixto nace y termina casi siempre en un contexto depresivo, y que rara vez dura días enteros.",
      "keys": [
@@ -1062,7 +1213,7 @@
      "levels": []
     },
     {
-     "p": 73,
+     "p": 82,
      "title": "Rasgos mixtos: prevalencia por diagnóstico, 2017–2018",
      "lead": "Con criterios DSM-5, uno de cada cinco ambulatorios con trastorno del ánimo tiene rasgos mixtos; la proporción es máxima en el bipolar II.",
      "keys": [
@@ -1072,7 +1223,7 @@
      "levels": []
     },
     {
-     "p": 74,
+     "p": 83,
      "title": "Depresión mixta: la definición de Benazzi frente a la del DSM-5 (2025)",
      "lead": "En 160 episodios depresivos mayores, la definición inclusiva de Benazzi halló un estado mixto en casi la mitad; la del DSM-5, en menos del 2 %.",
      "keys": [
@@ -1083,7 +1234,7 @@
      ]
     },
     {
-     "p": 75,
+     "p": 84,
      "title": "Estados mixtos: tratamiento",
      "lead": "Ningún fármaco alcanzó la primera línea para los episodios con rasgos mixtos DSM-5; las recomendaciones dependen de la definición.",
      "keys": [
@@ -1096,7 +1247,7 @@
      "levels": []
     },
     {
-     "p": 76,
+     "p": 85,
      "title": "Tratamiento de lo mixto: cronología de la evidencia, 2012–2025",
      "lead": "Trece años de revisiones: casi toda la evidencia procede de subgrupos post hoc; solo un ensayo reciente tuvo los rasgos mixtos como objetivo primario.",
      "keys": [
@@ -1105,7 +1256,7 @@
      "levels": []
     },
     {
-     "p": 77,
+     "p": 86,
      "title": "Episodios mixtos y ciclación rápida según Fountoulakis, 2014",
      "lead": "Diez de veintisiete fármacos tienen datos en el episodio mixto; solo aripiprazol y carbamazepina constan como eficaces en los dos componentes.",
      "keys": [
@@ -1114,7 +1265,7 @@
      "levels": []
     },
     {
-     "p": 78,
+     "p": 87,
      "title": "Estados mixtos según Ghaemi, 2015–2019",
      "lead": "Para Ghaemi la mitad de los episodios depresivos mayores son mixtos, en el TDM y en el TB; la cifra cae al 10 % con el DSM-5.",
      "keys": [
@@ -1128,7 +1279,7 @@
      "levels": []
     },
     {
-     "p": 79,
+     "p": 88,
      "title": "Estados mixtos graves: seis subtipos fenomenológicos (2014)",
      "lead": "En los mixtos más graves, seis de cada diez pacientes no son predominantemente maníacos ni depresivos: dominan psicosis, ansiedad, síntomas negativos o desorientación.",
      "keys": [
@@ -1142,25 +1293,25 @@
   {
    "num": "5",
    "title": "Evaluación y diagnóstico diferencial",
-   "a": 82,
-   "z": 110,
+   "a": 91,
+   "z": 119,
    "q": "¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que descartar antes de afirmarlo?",
    "qnote": "Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. Por eso ninguna puntuación entra en la geometría del atlas.",
    "ideas": [
     [
      "1 · Un cribado positivo no es un diagnóstico",
      "Con siete o más ítems, el MDQ tuvo una sensibilidad de 0,73 y una especificidad de 0,90 en 198 pacientes de clínicas de trastornos del ánimo (P19, 2000). El HCL-32 distinguió el trastorno bipolar de la depresión mayor con una sensibilidad del 80 % y una especificidad del 51 % (P20, 2005). Los cribados orientan la entrevista; no la sustituyen.",
-     "p. 84"
+     "p. 93"
     ],
     [
      "2 · La bipolaridad se esconde en la depresión",
      "En 5.635 adultos con un episodio depresivo mayor, el 16,0 % cumplía criterios DSM-IV-TR de trastorno bipolar y el 47,0 % los del especificador de bipolaridad, más amplio (P34, 2011). El retraso diagnóstico mediano fue de 6,7 años, casi el doble que el retraso en pedir ayuda, de 3,5 años (P222, 2022).",
-     "p. 89"
+     "p. 98"
     ],
     [
      "3 · El esquizoafectivo es la frontera menos estable",
      "El 36 % de los diagnosticados de trastorno esquizoafectivo cambió de diagnóstico en el seguimiento (P125, 2016). Su fiabilidad fue de κ 0,57 entre evaluadores y de κ 0,50 en test-retest, unos 0,2 puntos por debajo de la esquizofrenia y de los trastornos del ánimo (P126, 2016; P127, 2015).",
-     "p. 107"
+     "p. 116"
     ]
    ],
    "synth": [
@@ -1252,7 +1403,7 @@
    ],
    "entries": [
     {
-     "p": 83,
+     "p": 92,
      "title": "Caracterización clínica en dieciséis dominios",
      "lead": "McIntyre y colaboradores proponen describir a cada paciente adulto en dieciséis dominios para personalizar el manejo.",
      "keys": [
@@ -1261,7 +1412,7 @@
      "levels": []
     },
     {
-     "p": 84,
+     "p": 93,
      "title": "Cribado de bipolaridad: qué detecta cada instrumento",
      "lead": "Los cribados orientan la entrevista; no diagnostican ni asignan un perfil de la matriz.",
      "keys": [
@@ -1270,7 +1421,7 @@
      "levels": []
     },
     {
-     "p": 85,
+     "p": 94,
      "title": "Escalas de gravedad y de temperamento",
      "lead": "Miden intensidad o rasgo, no polaridad ni temporalidad: esas se establecen en la entrevista.",
      "keys": [
@@ -1279,7 +1430,7 @@
      "levels": []
     },
     {
-     "p": 86,
+     "p": 95,
      "title": "Escalas psicométricas por dominio",
      "lead": "La lista básica del autor reúne 46 instrumentos en diez dominios; las escalas cuantifican y registran, pero no confirman un diagnóstico dudoso.",
      "keys": [
@@ -1288,7 +1439,7 @@
      "levels": []
     },
     {
-     "p": 87,
+     "p": 96,
      "title": "Phelps (2016): la cuña de la hipomanía y el índice de bipolaridad",
      "lead": "Para Phelps la pregunta no es si el paciente es bipolar, sino cuánto: entre la depresión mayor y el bipolar I hay un continuo, y la decisión depende de marcadores que no son la manía.",
      "keys": [
@@ -1298,7 +1449,7 @@
      "levels": []
     },
     {
-     "p": 88,
+     "p": 97,
      "title": "Cribado breve y marcadores de conducta: RMS y «regla de tres»",
      "lead": "Dos atajos para sospechar la bipolaridad ante una depresión: seis preguntas validadas frente a entrevista y una lista de conductas que alertan, pero no diagnostican.",
      "keys": [
@@ -1310,7 +1461,7 @@
      ]
     },
     {
-     "p": 89,
+     "p": 98,
      "title": "Marcadores de bipolaridad en el episodio depresivo",
      "lead": "Qué datos transversales, longitudinales y de respuesta a tratamiento se asocian con una evolución bipolar.",
      "keys": [
@@ -1322,7 +1473,7 @@
      "levels": []
     },
     {
-     "p": 90,
+     "p": 99,
      "title": "Depresión bipolar o unipolar: gradiente de gravedad y cribado",
      "lead": "En la población general, la depresión es más grave en el bipolar I que en el II y en este que en la unipolar; el primer episodio llega unos diez años antes en los bipolares.",
      "keys": [
@@ -1336,7 +1487,7 @@
      "levels": []
     },
     {
-     "p": 91,
+     "p": 100,
      "title": "Depresión bipolar frente a unipolar: qué las distingue",
      "lead": "La depresión bipolar I tiene más labilidad, psicosis, enlentecimiento y consumo; la unipolar, más ansiedad, agitación, insomnio y quejas físicas.",
      "keys": [
@@ -1345,7 +1496,7 @@
      "levels": []
     },
     {
-     "p": 92,
+     "p": 101,
      "title": "Bipolar I frente a bipolar II: diferencias clínicas",
      "lead": "El bipolar II tiene depresiones más frecuentes, crónicas y ansiosas; el bipolar I, depresiones más graves y largas, con psicosis e ingresos.",
      "keys": [
@@ -1354,7 +1505,7 @@
      "levels": []
     },
     {
-     "p": 93,
+     "p": 102,
      "title": "La guía diagnóstica de la ISBD (2008)",
      "lead": "Ocho subgrupos de expertos puntuaron cuánto informa cada validador clásico sobre cada subtipo y propusieron definiciones para el DSM-V y la CIE-11.",
      "keys": [
@@ -1366,7 +1517,7 @@
      ]
     },
     {
-     "p": 94,
+     "p": 103,
      "title": "Bipolaridad oculta en la depresión: el monográfico de 2005",
      "lead": "En 2005 Akiskal reunió en un número del J Affect Disord 24 trabajos sobre la fenomenología de la depresión bipolar. Diez de ellos tratan de cómo reconocerla cuando se presenta como «unipolar».",
      "keys": [
@@ -1380,7 +1531,7 @@
      ]
     },
     {
-     "p": 95,
+     "p": 104,
      "title": "Predictores de bipolaridad, marcadores y bienestar",
      "lead": "Los predictores clásicos del desenlace bipolar son muy específicos y poco sensibles; los marcadores de laboratorio, aún modestos.",
      "keys": [
@@ -1391,7 +1542,7 @@
      "levels": []
     },
     {
-     "p": 96,
+     "p": 105,
      "title": "Infradiagnóstico: las cifras de 1994–2000 y su alcance",
      "lead": "A finales del siglo XX el trastorno bipolar se estudiaba poco, se preguntaba mal por la manía y se diagnosticaba tarde.",
      "keys": [
@@ -1402,7 +1553,7 @@
      "levels": []
     },
     {
-     "p": 97,
+     "p": 106,
      "title": "Latencias del diagnóstico bipolar: 2002 y 2022",
      "lead": "El trastorno empieza entre los 15 y los 25 años y el tratamiento recomendado llega entre los 25 y los 35: seis a siete años de demora.",
      "keys": [
@@ -1412,7 +1563,7 @@
      "levels": []
     },
     {
-     "p": 98,
+     "p": 107,
      "title": "Causas médicas y farmacológicas de síndromes afectivos",
      "lead": "Un síndrome maníaco o depresivo puede ser secundario; descartarlo forma parte de leer cualquier perfil del atlas.",
      "keys": [
@@ -1422,7 +1573,7 @@
      "levels": []
     },
     {
-     "p": 99,
+     "p": 108,
      "title": "Diagnóstico diferencial y comorbilidad: preguntas clave",
      "lead": "Un diferencial no excluye al otro: la comorbilidad es frecuente y la atribución se hace por cronología e historia.",
      "keys": [
@@ -1435,7 +1586,7 @@
      "levels": []
     },
     {
-     "p": 100,
+     "p": 109,
      "title": "Bipolar II frente a trastorno límite: qué discrimina",
      "lead": "Discriminan la historia familiar, el curso y la fenomenología del ánimo; no lo hacen la impulsividad, el sexo ni la respuesta al tratamiento.",
      "keys": [
@@ -1447,7 +1598,7 @@
      "levels": []
     },
     {
-     "p": 101,
+     "p": 110,
      "title": "Límite frente a bipolar: los criterios DSM uno por uno",
      "lead": "Separan el temor al abandono y la alteración de la identidad; la inestabilidad afectiva, el criterio más frecuente del límite, es el que peor discrimina.",
      "keys": [
@@ -1456,7 +1607,7 @@
      "levels": []
     },
     {
-     "p": 102,
+     "p": 111,
      "title": "Bipolar y límite: solapamiento, orden de aparición y coste",
      "lead": "Uno de cada cinco bipolares cumple criterios de límite y casi nueve de cada diez tienen algún rasgo; la comorbilidad depende de cómo se diagnostique.",
      "keys": [
@@ -1472,7 +1623,7 @@
      "levels": []
     },
     {
-     "p": 103,
+     "p": 112,
      "title": "TOC y trastorno bipolar: comorbilidad o síntoma del ánimo",
      "lead": "Entre el 11 % y el 21 % de los bipolares tiene TOC a lo largo de la vida; en ellos, los síntomas obsesivos suelen ser episódicos y seguir la polaridad.",
      "keys": [
@@ -1482,7 +1633,7 @@
      "levels": []
     },
     {
-     "p": 104,
+     "p": 113,
      "title": "Personalidad y límite: desarrollo, eje II y fármacos",
      "lead": "Bipolar y límite comparten factores de riesgo desde la infancia; la comorbilidad con el eje II va del 29 al 62 % según el método, y ningún fármaco ha demostrado eficacia sobre el núcleo del límite.",
      "keys": [
@@ -1497,14 +1648,14 @@
      "levels": []
     },
     {
-     "p": 105,
+     "p": 114,
      "title": "Psicosis, catatonía y contexto perinatal",
      "lead": "",
      "keys": [],
      "levels": []
     },
     {
-     "p": 106,
+     "p": 115,
      "title": "Psicosis cicloide (Leonhard) en el diferencial",
      "lead": "Una tradición nosológica no recogida por los sistemas actuales, a medio camino entre la esquizofrenia y los trastornos del ánimo.",
      "keys": [
@@ -1514,7 +1665,7 @@
      "levels": []
     },
     {
-     "p": 107,
+     "p": 116,
      "title": "Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco",
      "lead": "Es el diagnóstico menos estable y menos fiable del espectro psicótico-afectivo, y su biología no lo separa con nitidez.",
      "keys": [
@@ -1526,7 +1677,7 @@
      "levels": []
     },
     {
-     "p": 108,
+     "p": 117,
      "title": "Psicosis en la depresión: frecuencia, polaridad y pronóstico",
      "lead": "Las alucinaciones son raras en la depresión unipolar; la depresión psicótica se asocia al bipolar I y anuncia peor curso.",
      "keys": [
@@ -1543,25 +1694,25 @@
   {
    "num": "6",
    "title": "Curso, polaridad y residuo",
-   "a": 111,
-   "z": 154,
+   "a": 120,
+   "z": 163,
    "q": "¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un episodio y el siguiente?",
    "qnote": "Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, semanas por polaridad, recaída, residuo y discapacidad.",
    "ideas": [
     [
      "1 · El curso real es subsindrómico y depresivo",
      "En el seguimiento semanal del Collaborative Depression Study del NIMH, con trece años de media, los síntomas menores y subsindrómicos fueron unas tres veces más frecuentes que los sindrómicos. Las semanas depresivas superaron a las maníacas o hipomaníacas en razón de 3 a 1 en el bipolar I y de 37 a 1 en el bipolar II (P01, 2003; P13, 2003).",
-     "p. 125"
+     "p. 134"
     ],
     [
      "2 · Tras un episodio, el riesgo es alto y temprano",
      "En un metaanálisis de 12 estudios naturalistas (5.837 pacientes), el riesgo de un nuevo episodio se concentró en el primer año y siguió la polaridad del episodio índice. Con síntomas subsindrómicos, el riesgo fue 2,17 veces mayor; la mediana hasta el nuevo episodio fue de 0,75 años con síntomas residuales y de 2,30 sin ellos (P180, 2017).",
-     "p. 138"
+     "p. 147"
     ],
     [
      "3 · La polaridad predominante depende de la regla",
      "En los mismos 773 pacientes con diez o más años de enfermedad, la polaridad indeterminada fue del 33,6 % con la regla de Barcelona (dos tercios de los episodios de un polo) y del 12,3 % con el índice de Harvard (más de la mitad) (P291, 2021).",
-     "p. 133"
+     "p. 142"
     ]
    ],
    "synth": [
@@ -1665,7 +1816,7 @@
    ],
    "entries": [
     {
-     "p": 112,
+     "p": 121,
      "title": "Curso 01 · Episodio depresivo único",
      "lead": "Un episodio puede remitir por completo o dejar síntomas residuales; no se infiere recurrencia.",
      "keys": [
@@ -1678,7 +1829,7 @@
      "levels": []
     },
     {
-     "p": 113,
+     "p": 122,
      "title": "Curso 02 · Depresión recurrente",
      "lead": "Recurrencia DSM: al menos dos meses consecutivos entre episodios sin cumplir criterios de episodio mayor (N4).",
      "keys": [
@@ -1691,7 +1842,7 @@
      "levels": []
     },
     {
-     "p": 114,
+     "p": 123,
      "title": "Curso 03 · Depresión persistente",
      "lead": "La persistencia del ánimo depresivo puede coexistir con episodios mayores superpuestos.",
      "keys": [
@@ -1704,7 +1855,7 @@
      "levels": []
     },
     {
-     "p": 115,
+     "p": 124,
      "title": "Curso 04 · Ciclotimia DSM",
      "lead": "DSM: ≥2 años en adultos, síntomas ≥mitad del tiempo y sin intervalos libres >2 meses; malestar o deterioro (N6).",
      "keys": [
@@ -1717,7 +1868,7 @@
      "levels": []
     },
     {
-     "p": 116,
+     "p": 125,
      "title": "Curso 05 · Bipolar II",
      "lead": "Al menos una hipomanía y una depresión mayor; la hipomanía no incluye psicosis.",
      "keys": [
@@ -1730,7 +1881,7 @@
      "levels": []
     },
     {
-     "p": 117,
+     "p": 126,
      "title": "Curso 06 · Bipolar I",
      "lead": "Una manía basta para el diagnóstico; pueden darse episodios depresivos, pero no se exigen.",
      "keys": [
@@ -1743,7 +1894,7 @@
      "levels": []
     },
     {
-     "p": 118,
+     "p": 127,
      "title": "Curso 07 · Ciclación rápida",
      "lead": "DSM: ≥4 episodios umbral en 12 meses; separar por remisión o cambio de polaridad. Viñeta de ejemplo, no patrón típico.",
      "keys": [
@@ -1756,7 +1907,7 @@
      "levels": []
     },
     {
-     "p": 119,
+     "p": 128,
      "title": "Curso 08 · Mixticidad predominante",
      "lead": "Constructo fenomenológico: activación y síntomas depresivos coocurren. Aplicar el especificador formal solo si se cumplen sus criterios.",
      "keys": [
@@ -1769,7 +1920,7 @@
      "levels": []
     },
     {
-     "p": 120,
+     "p": 129,
      "title": "Curso 09 · Dimensión psicótica episódica",
      "lead": "Los síntomas psicóticos se anotan respecto del episodio y su temporalidad; no son un polo adicional.",
      "keys": [
@@ -1782,7 +1933,7 @@
      "levels": []
     },
     {
-     "p": 121,
+     "p": 130,
      "title": "Transiciones y revisión diagnóstica",
      "lead": "",
      "keys": [
@@ -1791,9 +1942,9 @@
      "levels": []
     },
     {
-     "p": 122,
+     "p": 131,
      "title": "Conversión de depresión a bipolar: tasas y predictores, 2017–2025",
-     "lead": "Las flechas de la p. 121 tienen ya cifras: entre el 3 % y el 23 % de las depresiones se convierten, según el ámbito y el seguimiento.",
+     "lead": "Las flechas de la p. 130 tienen ya cifras: entre el 3 % y el 23 % de las depresiones se convierten, según el ámbito y el seguimiento.",
      "keys": [
       "P217",
       "P218",
@@ -1804,7 +1955,7 @@
      "levels": []
     },
     {
-     "p": 123,
+     "p": 132,
      "title": "Conversión e incidencia: registros, comunidad y juventud",
      "lead": "Una de cada nueve depresiones hospitalizadas cambia de diagnóstico en quince años; en la comunidad, la manía acumula el 2,9 % a los 33 años y casi siempre llega después de la depresión.",
      "keys": [
@@ -1819,7 +1970,7 @@
      "levels": []
     },
     {
-     "p": 124,
+     "p": 133,
      "title": "Conversión, cribado, suicidio y cognición: cuatro metaanálisis",
      "lead": "La conversión a bipolar se concentra en los primeros años; ningún predictor es constante, y el bipolar II no tiene menos suicidio consumado que el I.",
      "keys": [
@@ -1832,7 +1983,7 @@
      "levels": []
     },
     {
-     "p": 125,
+     "p": 134,
      "title": "Curso semanal a veinte años: bipolar I frente a bipolar II",
      "lead": "Con valoraciones semanales durante trece años de media, el bipolar II resulta más crónico y casi siempre depresivo; el bipolar I, más grave y bipolar.",
      "keys": [
@@ -1843,7 +1994,7 @@
      "levels": []
     },
     {
-     "p": 126,
+     "p": 135,
      "title": "Bipolar I frente a II: tiempo en cada polo, 2001–2025",
      "lead": "Con registro diario, los dos tipos pasan unas tres veces más días deprimidos que elevados; el bipolar II acumula más fases depresivas, no fases más largas.",
      "keys": [
@@ -1859,7 +2010,7 @@
      "levels": []
     },
     {
-     "p": 127,
+     "p": 136,
      "title": "Episodios a diez años: fenotipo, comorbilidad y tratamiento",
      "lead": "Los diez años posteriores al episodio índice muestran más episodios depresivos en el bipolar II y más ciclados en el bipolar I.",
      "keys": [
@@ -1869,7 +2020,7 @@
      "levels": []
     },
     {
-     "p": 128,
+     "p": 137,
      "title": "Edad de inicio: de 28 a 22 años de media, con tres modas",
      "lead": "Los estudios posteriores a 1990 sitúan el inicio seis años antes que los anteriores; la causa no está resuelta.",
      "keys": [
@@ -1878,7 +2029,7 @@
      "levels": []
     },
     {
-     "p": 129,
+     "p": 138,
      "title": "Polaridad predominante y depresión bipolar o unipolar",
      "lead": "Dos preguntas longitudinales distintas: hacia qué polo tiende un curso bipolar y qué hace más probable que una depresión sea bipolar.",
      "keys": [
@@ -1888,7 +2039,7 @@
      "levels": []
     },
     {
-     "p": 130,
+     "p": 139,
      "title": "Polaridad predominante: reglas y continuo de cinco fenotipos",
      "lead": "Si se cuenta la proporción de episodios de cada polo a lo largo de la vida, unipolares y bipolares caben en un mismo eje.",
      "keys": [
@@ -1898,7 +2049,7 @@
      "levels": []
     },
     {
-     "p": 131,
+     "p": 140,
      "title": "El primer episodio anticipa la polaridad predominante",
      "lead": "En una muestra hospitalaria, nueve de cada diez pacientes con predominio de un polo habían empezado por ese mismo polo.",
      "keys": [
@@ -1907,7 +2058,7 @@
      "levels": []
     },
     {
-     "p": 132,
+     "p": 141,
      "title": "Polaridad de inicio y predominante a lo largo de la vida",
      "lead": "Dos de cada tres TB I debutan con depresión; pasados los 50 años, la mayoría no tiene una polaridad predominante.",
      "keys": [
@@ -1918,7 +2069,7 @@
      "levels": []
     },
     {
-     "p": 133,
+     "p": 142,
      "title": "Polaridad predominante: cohortes, definiciones y contradicciones",
      "lead": "La proporción de cada polaridad cambia con la regla de clasificación y la población; el pronóstico de la maníaca se contradice entre cohortes.",
      "keys": [
@@ -1932,7 +2083,7 @@
      "levels": []
     },
     {
-     "p": 134,
+     "p": 143,
      "title": "Ciclación rápida: prevalencia, curso, sexo y tiroides",
      "lead": "Alrededor de una de cada cinco personas con TB cicla rápido en el momento del estudio y casi una de cada tres lo ha hecho alguna vez.",
      "keys": [
@@ -1941,7 +2092,7 @@
      "levels": []
     },
     {
-     "p": 135,
+     "p": 144,
      "title": "Patrón estacional: criterios y picos del año",
      "lead": "La depresión unipolar tiende a un pico primaveral, la bipolar a uno otoñal e invernal y la manía al verano; el especificador estacional del DSM es más amplio que el TAE.",
      "keys": [
@@ -1950,7 +2101,7 @@
      "levels": []
     },
     {
-     "p": 136,
+     "p": 145,
      "title": "Ciclación rápida y estación: concepto, tratamiento y fenotipos",
      "lead": "La ciclación rápida es frecuente y transitoria; casi la mitad de los pacientes describe un patrón estacional que se asocia a otro fenotipo y a otra respuesta.",
      "keys": [
@@ -1966,7 +2117,7 @@
      "levels": []
     },
     {
-     "p": 137,
+     "p": 146,
      "title": "Ciclación rápida: qué tratamientos tienen pruebas (2015–2022)",
      "lead": "La única síntesis reciente de ensayos halla pocas pruebas sólidas para casi todos los fármacos; el único ensayo aleatorizado con antidepresivos modernos indica que mantenerlos empeora el curso.",
      "keys": [
@@ -1979,7 +2130,7 @@
      ]
     },
     {
-     "p": 138,
+     "p": 147,
      "title": "Riesgo de un nuevo episodio tras el episodio índice",
      "lead": "El riesgo se concentra en el primer año, sigue la polaridad del episodio índice y se duplica con síntomas subsindrómicos.",
      "keys": [
@@ -1989,7 +2140,7 @@
      "levels": []
     },
     {
-     "p": 139,
+     "p": 148,
      "title": "Pródromos, sueño y ritmos",
      "lead": "Los síntomas que preceden a la recaída son identificables en la mayoría de los casos; el sueño es el más constante antes de la manía.",
      "keys": [
@@ -2001,7 +2152,7 @@
      "levels": []
     },
     {
-     "p": 140,
+     "p": 149,
      "title": "Curso 10 · Pródromo y recaída maníaca",
      "lead": "La alteración del sueño precede a la activación y al umbral de manía; la trayectoria discontinua ilustra un pródromo reconocido que no llega a episodio.",
      "keys": [
@@ -2013,7 +2164,7 @@
      "levels": []
     },
     {
-     "p": 141,
+     "p": 150,
      "title": "Viraje entre estados: disparadores y modelos",
      "lead": "Los disparadores conocidos empujan mucho más hacia la manía que hacia la depresión; los modelos explicativos siguen siendo hipótesis.",
      "keys": [
@@ -2024,7 +2175,7 @@
      "levels": []
     },
     {
-     "p": 142,
+     "p": 151,
      "title": "Residuo funcional y cognitivo entre episodios",
      "lead": "La remisión sintomática no equivale a recuperación completa: función y cognición pueden mantener déficits entre episodios.",
      "keys": [
@@ -2033,7 +2184,7 @@
      "levels": []
     },
     {
-     "p": 143,
+     "p": 152,
      "title": "Funcionamiento, cognición y síntomas residuales en la eutimia",
      "lead": "La recuperación funcional va por detrás de la sintomática; en remisión clínica, cuatro de cada cinco pacientes conservan síntomas residuales.",
      "keys": [
@@ -2045,7 +2196,7 @@
      "levels": []
     },
     {
-     "p": 144,
+     "p": 153,
      "title": "Cognición por dominio y fase: tamaños del efecto",
      "lead": "Los déficits no desaparecen en la eutimia: atención, memoria verbal y función ejecutiva siguen entre 0,4 y 0,9 desviaciones típicas por debajo.",
      "keys": [
@@ -2054,7 +2205,7 @@
      "levels": []
     },
     {
-     "p": 145,
+     "p": 154,
      "title": "Cognición y tratamiento: litio, antipsicóticos y otros fármacos",
      "lead": "El litio enlentece algo la velocidad psicomotora, pero el efecto global es pequeño; ningún fármaco mejora de forma sustancial la cognición.",
      "keys": [
@@ -2063,7 +2214,7 @@
      "levels": []
     },
     {
-     "p": 146,
+     "p": 155,
      "title": "Pruebas neuropsicológicas por dominio",
      "lead": "Doce dominios cognitivos con las pruebas que el autor considera más útiles; su aplicación exige formación específica.",
      "keys": [
@@ -2072,7 +2223,7 @@
      "levels": []
     },
     {
-     "p": 147,
+     "p": 156,
      "title": "Cognición en el bipolar I y el II, y su peso en la función",
      "lead": "Dos muestras de 2008 discrepan sobre si el bipolar II rinde mejor que el I; la cognición se asocia con la función cotidiana con una r media de 0,27 (2012).",
      "keys": [
@@ -2084,7 +2235,7 @@
      "levels": []
     },
     {
-     "p": 148,
+     "p": 157,
      "title": "Discapacidad psicosocial según el nivel de síntomas",
      "lead": "La discapacidad sube peldaño a peldaño con la gravedad de los síntomas y vuelve casi a la normalidad en los meses sin síntomas.",
      "keys": [
@@ -2093,7 +2244,7 @@
      "levels": []
     },
     {
-     "p": 149,
+     "p": 158,
      "title": "Resultado a largo plazo: pocas remisiones completas",
      "lead": "En las cohortes prospectivas posteriores a 1990, la recuperación completa es la excepción y la sintomática precede a la funcional.",
      "keys": [
@@ -2103,7 +2254,7 @@
      "levels": []
     },
     {
-     "p": 150,
+     "p": 159,
      "title": "Carga social, funcionamiento y factores protectores",
      "lead": "El trastorno pesa sobre el trabajo, la pareja y la autonomía incluso en eutimia, y no mejora a largo plazo sin intervenciones específicas.",
      "keys": [
@@ -2118,7 +2269,7 @@
      "levels": []
     },
     {
-     "p": 151,
+     "p": 160,
      "title": "Carga social: empleo, estudios e ingresos a lo largo de la vida",
      "lead": "Con diagnóstico hospitalario antes de los 25 años, a los 30 está fuera del mercado laboral el 62 % de los bipolares, frente al 19 % de la población; la desventaja dura toda la vida laboral.",
      "keys": [
@@ -2134,25 +2285,25 @@
   {
    "num": "7",
    "title": "Riesgo y estadificación",
-   "a": 155,
-   "z": 165,
+   "a": 164,
+   "z": 174,
    "q": "¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el tratamiento?",
    "qnote": "Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno predice todavía el caso individual.",
    "ideas": [
     [
      "1 · Lo que precede a la manía es inespecífico",
      "En 391 hijos de progenitores bipolares y 248 de la comunidad, de 6 a 18 años y seguidos 6,8 años de media, el sueño, la ansiedad y la conducta disruptiva fueron más frecuentes en los de alto riesgo. Prospectivamente, solo la manía o hipomanía subumbral predijo el primer episodio (HR 7,57) (P172, 2015).",
-     "p. 156"
+     "p. 165"
     ],
     [
      "2 · El pródromo es dimensional",
      "De 299 hijos de riesgo, 44 (14,7 %) desarrollaron el espectro bipolar en unos ocho años. La labilidad afectiva, la ansiedad-depresión y los síntomas maníacos subumbrales predijeron el inicio mejor que los diagnósticos; aun así, más de la mitad de los jóvenes con el perfil de mayor riesgo no convirtió (P181, 2016).",
-     "p. 157"
+     "p. 166"
     ],
     [
      "3 · Los estadios son todavía una propuesta",
      "A tres años, el 23,3 % de los pacientes retrocedió de estadio, el 49,6 % se mantuvo y el 20,9 % progresó (P122, 2020). El consenso de la ISBD propone puntuar por separado ánimo, psicopatología no afectiva y funcionamiento, sin validación (P182, 2026).",
-     "p. 159"
+     "p. 168"
     ]
    ],
    "synth": [
@@ -2236,7 +2387,7 @@
    ],
    "entries": [
     {
-     "p": 156,
+     "p": 165,
      "title": "Descendencia de alto riesgo y estadios",
      "lead": "Los hijos de personas con trastorno bipolar muestran antecedentes inespecíficos antes de la manía; el estadio se valida a tres años.",
      "keys": [
@@ -2251,7 +2402,7 @@
      "levels": []
     },
     {
-     "p": 157,
+     "p": 166,
      "title": "Pródromo dimensional en descendencia de riesgo",
      "lead": "Labilidad afectiva, ansiedad-depresión y síntomas maníacos subumbrales predicen el inicio mejor que los diagnósticos categoriales.",
      "keys": [
@@ -2261,7 +2412,7 @@
      "levels": []
     },
     {
-     "p": 158,
+     "p": 167,
      "title": "Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento",
      "lead": "Los criterios BAR separaron un grupo que convirtió a manía en el 22,7 %; a 30 años, la bipolaridad apareció en quienes seguían mal tras tratar su ansiedad o depresión.",
      "keys": [
@@ -2273,7 +2424,7 @@
      ]
     },
     {
-     "p": 159,
+     "p": 168,
      "title": "Estadiaje tridimensional MNF del consenso ISBD",
      "lead": "El grupo de trabajo de la ISBD propone puntuar por separado el ánimo (M), la psicopatología no afectiva (N) y el funcionamiento (F).",
      "keys": [
@@ -2283,7 +2434,7 @@
      "levels": []
     },
     {
-     "p": 160,
+     "p": 169,
      "title": "Estadificación: cinco modelos alineados por fase",
      "lead": "Los cinco modelos coinciden en los extremos (riesgo y fase tardía) y difieren en el pródromo y en cuántos escalones tiene la recurrencia.",
      "keys": [
@@ -2292,7 +2443,7 @@
      "levels": []
     },
     {
-     "p": 161,
+     "p": 170,
      "title": "Estadificación: qué cambia en cada fase y qué la sostiene",
      "lead": "Pronto, episodios nítidos con buena respuesta y sin discapacidad; tarde, depresión predominante, refractariedad y discapacidad grave.",
      "keys": [
@@ -2301,7 +2452,7 @@
      "levels": []
     },
     {
-     "p": 162,
+     "p": 171,
      "title": "Estadiaje: del marco teórico a la utilidad clínica (Berk, 2017)",
      "lead": "El estadiaje supone que la enfermedad recorre un camino predecible, del riesgo al estadio tardío, y que el tratamiento debe cambiar con el estadio.",
      "keys": [
@@ -2315,7 +2466,7 @@
      ]
     },
     {
-     "p": 163,
+     "p": 172,
      "title": "Consensos de la ISBD: curso, estados mixtos y precursores",
      "lead": "Tres grupos de trabajo de la ISBD: nueve términos para describir el curso, criterios de lo mixto y siete precursores cuyo valor predictivo sigue sin conocerse.",
      "keys": [
@@ -2330,25 +2481,25 @@
   {
    "num": "8",
    "title": "Moduladores: antidepresivos, sustancias, minorías",
-   "a": 166,
-   "z": 190,
+   "a": 175,
+   "z": 201,
    "q": "¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?",
-   "qnote": "La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, pero por sí sola no demuestra causalidad (p. 170).",
+   "qnote": "La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, pero por sí sola no demuestra causalidad (p. 180).",
    "ideas": [
     [
      "1 · El riesgo de manía se concentra en la monoterapia",
      "En 3.240 pacientes bipolares que iniciaron un antidepresivo, la monoterapia se asoció con más manía (HR 2,83); con un estabilizador concurrente no hubo aumento en los primeros tres meses (HR 0,79) y el riesgo fue menor entre los tres y los nueve (HR 0,63) (P38, 2014).",
-     "p. 169"
+     "p. 179"
     ],
     [
      "2 · La tasa de viraje depende del diseño",
      "En los ensayos aleatorizados, el viraje con antidepresivo (3,8 %) no difirió del placebo (4,7 %) (P212, 2004). En la observación clínica las cifras son mucho mayores: del 20 al 25 % con ISRS y del 30 al 60 % con tricíclicos (L02, 2006).",
-     "p. 168"
+     "p. 177"
     ],
     [
      "3 · El posparto es la ventana de mayor riesgo",
      "En 37 artículos con 5.700 partos, la recaída posparto global fue del 35 %. En mujeres con trastorno bipolar fue del 66 % sin medicación durante el embarazo y del 23 % con profilaxis (P41, 2016).",
-     "p. 176"
+     "p. 186"
     ]
    ],
    "synth": [
@@ -2448,7 +2599,7 @@
    ],
    "entries": [
     {
-     "p": 167,
+     "p": 176,
      "title": "Antidepresivos en el bipolar: la regla de Fountoulakis (2008)",
      "lead": "En 2008 Fountoulakis resumió el uso del antidepresivo en una regla: nunca solo, siempre con un antimaníaco. Las láminas del bloque la contrastan.",
      "keys": [
@@ -2464,7 +2615,7 @@
      "levels": []
     },
     {
-     "p": 168,
+     "p": 177,
      "title": "Viraje con antidepresivos: lo que miden ensayos y observación",
      "lead": "La tasa de viraje depende del diseño: en ensayos breves apenas difiere del placebo; en la observación clínica es mucho mayor.",
      "keys": [
@@ -2478,7 +2629,20 @@
      "levels": []
     },
     {
-     "p": 169,
+     "p": 178,
+     "title": "Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo",
+     "lead": "Veintinueve estudios con definiciones dispares: el viraje es más frecuente en el TB que en el TDM y se asocia a tricíclicos, venlafaxina y antidepresivo en monoterapia.",
+     "keys": [
+      "P904",
+      "P905"
+     ],
+     "levels": [
+      "2",
+      "6"
+     ]
+    },
+    {
+     "p": 179,
      "title": "Antidepresivos, activación y reclasificación",
      "lead": "Qué describen los metaanálisis y los registros sobre manía asociada a antidepresivos, y qué regla ordena la atribución.",
      "keys": [
@@ -2491,7 +2655,7 @@
      "levels": []
     },
     {
-     "p": 170,
+     "p": 180,
      "title": "Curso 11 · Exposición, síntomas y reevaluación",
      "lead": "",
      "keys": [
@@ -2504,9 +2668,9 @@
      "levels": []
     },
     {
-     "p": 171,
+     "p": 181,
      "title": "Curso 12 · Reclasificación tras hipomanía observada",
-     "lead": "Tras una hipomanía observada puede reclasificarse un curso depresivo recurrente, si cumple criterios y no se atribuye a otra causa (p. 121).",
+     "lead": "Tras una hipomanía observada puede reclasificarse un curso depresivo recurrente, si cumple criterios y no se atribuye a otra causa (p. 130).",
      "keys": [
       "P14",
       "P18"
@@ -2514,9 +2678,9 @@
      "levels": []
     },
     {
-     "p": 172,
+     "p": 182,
      "title": "Curso 13 · Activación asociada al tratamiento",
-     "lead": "Dos trayectorias posibles tras la exposición a un antidepresivo: activación subumbral que cede, o síndrome completo que persiste más allá del efecto fisiológico (pp. 169–170).",
+     "lead": "Dos trayectorias posibles tras la exposición a un antidepresivo: activación subumbral que cede, o síndrome completo que persiste más allá del efecto fisiológico (pp. 179–180).",
      "keys": [
       "N4",
       "P38",
@@ -2525,7 +2689,7 @@
      "levels": []
     },
     {
-     "p": 173,
+     "p": 183,
      "title": "Antidepresivos y ciclación rápida: de la sospecha a la medida",
      "lead": "La asociación entre antidepresivos y ciclación rápida se encoge cuanto más estricta es la prueba de causalidad.",
      "keys": [
@@ -2538,7 +2702,7 @@
      "levels": []
     },
     {
-     "p": 174,
+     "p": 184,
      "title": "Antidepresivos en el trastorno bipolar: cifras fechadas, 2001–2019",
      "lead": "La prescripción de antidepresivos en el TB ha superado siempre a la de litio; los ensayos posteriores a 2004 no muestran beneficio añadido.",
      "keys": [
@@ -2554,7 +2718,7 @@
      "levels": []
     },
     {
-     "p": 175,
+     "p": 185,
      "title": "Duración del ensayo y depresión bipolar: 6 frente a 8 semanas",
      "lead": "Si el ensayo dura más que el episodio natural, la remisión espontánea alcanza al fármaco: el aripiprazol fue positivo hasta la semana 6 y no en la 8.",
      "keys": [
@@ -2568,9 +2732,9 @@
      "levels": []
     },
     {
-     "p": 176,
+     "p": 186,
      "title": "Periparto: ventana, riesgo y vigilancia",
-     "lead": "El periodo perinatal concentra riesgo de episodios graves; la lámina 14 (p. 177) lo ilustra sin calibrarlo.",
+     "lead": "El periodo perinatal concentra riesgo de episodios graves; la lámina 14 (p. 187) lo ilustra sin calibrarlo.",
      "keys": [
       "N1",
       "N3",
@@ -2581,16 +2745,16 @@
      "levels": []
     },
     {
-     "p": 177,
+     "p": 187,
      "title": "Curso 14 · Periparto",
-     "lead": "Ejemplo: elevación con psicosis tras el parto y depresión posterior sobre un curso bipolar; la ventana formal depende del sistema (p. 176).",
+     "lead": "Ejemplo: elevación con psicosis tras el parto y depresión posterior sobre un curso bipolar; la ventana formal depende del sistema (p. 186).",
      "keys": [
       "P40–P41"
      ],
      "levels": []
     },
     {
-     "p": 178,
+     "p": 188,
      "title": "Sustancias emergentes, chemsex y episodios afectivos",
      "lead": "La cronología de exposición, intoxicación y abstinencia se reconstruye por sustancia; no existe una regla común de duración.",
      "keys": [
@@ -2599,7 +2763,7 @@
      "levels": []
     },
     {
-     "p": 179,
+     "p": 189,
      "title": "Patología dual: psicosis, ánimo y consumo de sustancias",
      "lead": "La guía canadiense pide tratamiento integrado; para elegir antipsicótico solo hay ensayos en psicosis por cannabis y metanfetamina.",
      "keys": [
@@ -2612,7 +2776,7 @@
      "levels": []
     },
     {
-     "p": 180,
+     "p": 190,
      "title": "Comorbilidad bipolar: alcohol y ansiedad, con su fecha",
      "lead": "Casi la mitad de los TB I del ECA había tenido abuso o dependencia de alcohol; en muestras clínicas, hasta tres de cada cuatro.",
      "keys": [
@@ -2622,7 +2786,7 @@
      "levels": []
     },
     {
-     "p": 181,
+     "p": 191,
      "title": "Comorbilidad psiquiátrica: tasas agrupadas, actuales y de por vida",
      "lead": "Dos de cada tres personas con TB tienen otro trastorno mental. La ansiedad pasa del 14 % actual al 42 % de por vida; el pánico y el TOC apenas cambian.",
      "keys": [
@@ -2631,7 +2795,7 @@
      "levels": []
     },
     {
-     "p": 182,
+     "p": 192,
      "title": "Comorbilidad médica: tasas agrupadas y comparación con la población",
      "lead": "La mitad de las personas con TB tiene otra enfermedad médica; el síndrome metabólico afecta a casi un tercio.",
      "keys": [
@@ -2640,7 +2804,7 @@
      "levels": []
     },
     {
-     "p": 183,
+     "p": 193,
      "title": "Rasgos límite elevados y trayectorias de consumo",
      "lead": "Los rasgos límite elevan la carga depresiva sin cambiar el ritmo de mejoría; seguir con el alcohol casi duplica las recaídas.",
      "keys": [
@@ -2651,7 +2815,7 @@
      "levels": []
     },
     {
-     "p": 184,
+     "p": 194,
      "title": "Impulsividad rasgo: del bipolar a la agresión y el consumo",
      "lead": "La impulsividad rasgo está elevada entre episodios, aparece en hermanos sanos y se suma a la del consumo; marca un curso más grave.",
      "keys": [
@@ -2665,7 +2829,7 @@
      "levels": []
     },
     {
-     "p": 185,
+     "p": 195,
      "title": "Sustancias en el bipolar: cifras basales y riesgo de sobrediagnóstico",
      "lead": "Hacia 2000, seis de cada diez bipolares ingresados habían abusado de sustancias; y menos de la mitad de los consumidores con diagnóstico bipolar lo confirmaba en una entrevista estructurada.",
      "keys": [
@@ -2678,7 +2842,7 @@
      "levels": []
     },
     {
-     "p": 186,
+     "p": 196,
      "title": "Trastornos de la personalidad en el bipolar I",
      "lead": "Entre el 22 y el 62 % de los pacientes con bipolar I cumplen criterios de algún trastorno de la personalidad, más que en la población general.",
      "keys": [
@@ -2687,7 +2851,7 @@
      "levels": []
     },
     {
-     "p": 187,
+     "p": 197,
      "title": "Estrés de minorías: personas LGTB y salud mental",
      "lead": "Mayor prevalencia de trastornos mentales y de conducta suicida en personas LGB; el modelo de Meyer la atribuye al estrés social, no a la orientación.",
      "keys": [
@@ -2698,7 +2862,7 @@
      "levels": []
     },
     {
-     "p": 188,
+     "p": 198,
      "title": "Apoyo social y emoción expresada: predictores del curso",
      "lead": "El poco apoyo social y la emoción expresada predicen peor evolución, sobre todo depresiva; casi ningún estudio los asoció con la manía.",
      "keys": [
@@ -2711,25 +2875,25 @@
   {
    "num": "9",
    "title": "Poblaciones especiales",
-   "a": 191,
-   "z": 205,
+   "a": 202,
+   "z": 216,
    "q": "¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la comorbilidad médica?",
    "qnote": "Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato y no lo traslada a otra.",
    "ideas": [
     [
      "1 · La manía pediátrica existe, con otro fenotipo",
      "En 19 estudios con 56.103 jóvenes, el espectro bipolar fue del 3,9 % y el bipolar I del 0,6 % (P710, 2019). En el ensayo TEAM, con 279 niños de 6 a 15 años, la manía fue mixta en el 97,5 % y con ciclación diaria en el 99,3 %; respondió el 68,5 % con risperidona y el 35,6 % con litio (P92, 2012).",
-     "p. 192"
+     "p. 203"
     ],
     [
      "2 · En mayores, litio y divalproato a concentraciones dirigidas",
      "En el primer ensayo específico de la manía tardía (224 pacientes de 60 años o más, nueve semanas), respondió el 79 % con litio y el 73 % con divalproato, sin diferencia significativa (P94, 2017). La ISBD pide dianas de litemia ajustadas por edad (P711, 2026).",
-     "p. 197"
+     "p. 208"
     ],
     [
      "3 · Embarazo: un riesgo moderado y medible",
      "Tras exposición al litio en el primer trimestre, las malformaciones mayores fueron del 7,4 % frente al 4,3 % (P95, 2018). En 1,34 millones de embarazos, los antipsicóticos atípicos no aumentaron las malformaciones tras ajustar por la enfermedad (RR 1,05) (P96, 2016).",
-     "p. 200"
+     "p. 211"
     ]
    ],
    "synth": [
@@ -2809,7 +2973,7 @@
    ],
    "entries": [
     {
-     "p": 192,
+     "p": 203,
      "title": "Infancia y adolescencia",
      "lead": "La manía pediátrica existe con una prevalencia comparable entre países; su fenotipo y su tratamiento difieren del adulto.",
      "keys": [
@@ -2820,7 +2984,7 @@
      "levels": []
     },
     {
-     "p": 193,
+     "p": 204,
      "title": "Curso 15 · Inicio en la adolescencia: manía mixta y ciclación",
      "lead": "TEAM: 77,1 % con psicosis, 97,5 % mixta y 99,3 % con ciclación diaria; respuesta 68,5 % con risperidona y 35,6 % con litio.",
      "keys": [
@@ -2830,7 +2994,7 @@
      "levels": []
     },
     {
-     "p": 194,
+     "p": 205,
      "title": "Manía en la infancia: síntomas y paso de la depresión",
      "lead": "La manía infantil se reconoce comparando con la conducta normal de la misma edad; el paso de la depresión infantil a bipolar va del 1 % al 49 %.",
      "keys": [
@@ -2839,7 +3003,7 @@
      "levels": []
     },
     {
-     "p": 195,
+     "p": 206,
      "title": "Manía pediátrica: comorbilidad en siete muestras",
      "lead": "Casi ningún niño con manía tiene solo manía: el TDAH va del 21 al 93 % y el trastorno negativista desafiante, del 38 al 100 %.",
      "keys": [
@@ -2848,7 +3012,7 @@
      "levels": []
     },
     {
-     "p": 196,
+     "p": 207,
      "title": "Manía pediátrica: lo que se sabía de los fármacos en 2007",
      "lead": "En 2007 solo el litio tenía autorización pediátrica, desde los 12 años; los ensayos con placebo eran pocos, pequeños y con resultados mixtos.",
      "keys": [
@@ -2857,7 +3021,7 @@
      "levels": []
     },
     {
-     "p": 197,
+     "p": 208,
      "title": "Edad avanzada: manía en mayores de 60 años",
      "lead": "El primer ensayo aleatorizado específico de la manía tardía comparó litio y divalproato a concentraciones dirigidas.",
      "keys": [
@@ -2869,7 +3033,7 @@
      "levels": []
     },
     {
-     "p": 198,
+     "p": 209,
      "title": "Edad de inicio, edad avanzada y sexo: cómo cambia la presentación",
      "lead": "Quien ingresa por primera vez después de los 50 años tiene menos manía psicótica y más depresión grave con psicosis; el inicio antes de los 18 años trae más episodios mixtos.",
      "keys": [
@@ -2882,7 +3046,7 @@
      "levels": []
     },
     {
-     "p": 199,
+     "p": 210,
      "title": "Curso 16 · Manía de inicio tardío tratada con litio",
      "lead": "GERI-BD (60 años o más): respuesta a 9 semanas del 79 % con litio y del 73 % con divalproato; más temblor con litio.",
      "keys": [
@@ -2891,7 +3055,7 @@
      "levels": []
     },
     {
-     "p": 200,
+     "p": 211,
      "title": "Embarazo y lactancia: litio y antipsicóticos",
      "lead": "Los datos que los dosieres no cubrían: malformaciones, morbilidad neonatal y exposición del lactante.",
      "keys": [
@@ -2903,7 +3067,7 @@
      "levels": []
     },
     {
-     "p": 201,
+     "p": 212,
      "title": "Comorbilidad médica y carga metabólica",
      "lead": "Un tercio de las personas con trastorno mental grave cumple criterios de síndrome metabólico; el fármaco puede agravarlo.",
      "keys": [
@@ -2915,7 +3079,7 @@
      "levels": []
     },
     {
-     "p": 202,
+     "p": 213,
      "title": "Mortalidad por todas las causas y por causa específica (2023)",
      "lead": "En 57 estudios con 678.353 personas con TB, la mortalidad total duplica la de la población general; el suicidio la multiplica por casi doce, y las causas naturales también cuentan.",
      "keys": [
@@ -2930,7 +3094,7 @@
      ]
     },
     {
-     "p": 203,
+     "p": 214,
      "title": "ISBD: el trastorno bipolar pediátrico y el vínculo vascular",
      "lead": "En 2017, la ISBD dio por superada la disputa sobre la irritabilidad en la infancia; en 2020 pidió estudiar el exceso de enfermedad vascular, descrito hace más de un siglo.",
      "keys": [
@@ -2945,25 +3109,25 @@
   {
    "num": "10",
    "title": "Biología y marcadores",
-   "a": 206,
-   "z": 220,
+   "a": 217,
+   "z": 231,
    "q": "¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?",
    "qnote": "Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha validado fuera de ella.",
    "ideas": [
     [
      "1 · Muy heredable, pero poligénico",
      "En familias suecas, la heredabilidad fue del 58 % (P104, 2015). El mayor estudio genómico, con 158.036 casos, identificó 298 loci, 267 de ellos nuevos (P183, 2025). Una heredabilidad alta no significa que exista un test diagnóstico ni que el 58 % del riesgo de una persona sea genético.",
-     "p. 207"
+     "p. 218"
     ],
     [
      "2 · La frontera genética depende del método y de la muestra",
      "En familias, el trastorno bipolar se correlacionó más con la depresión (0,62) que con la esquizofrenia (0,44) (P104, 2015); con SNP comunes ocurre lo contrario (0,47 y 0,68) (P105, 2013). Con casos autorreferidos, el trastorno más cercano pasa a ser la depresión mayor (P183, 2025).",
-     "p. 209"
+     "p. 220"
     ],
     [
      "3 · Ningún marcador es todavía una prueba clínica",
      "La puntuación poligénica explicó el 9,0 % de la varianza, con un área bajo la curva mediana de 0,70, y los autores afirman que aún no tiene utilidad clínica (P183, 2025). Los clasificadores de imagen y de ómica carecen de validación externa (P114, 2024; P249, 2026).",
-     "p. 211"
+     "p. 222"
     ]
    ],
    "synth": [
@@ -3051,7 +3215,7 @@
    ],
    "entries": [
     {
-     "p": 207,
+     "p": 218,
      "title": "Heredabilidad y arquitectura genética",
      "lead": "El trastorno bipolar es uno de los más heredables de la psiquiatría, pero su genética es poligénica y compartida.",
      "keys": [
@@ -3063,7 +3227,7 @@
      "levels": []
     },
     {
-     "p": 208,
+     "p": 219,
      "title": "Gemelos y adopción: de dónde sale la heredabilidad",
      "lead": "Los gemelos idénticos concuerdan en el bipolar en torno al 60–80 % y los fraternos en un 10–30 %; tres de los cuatro estudios de adopción apoyan la vía genética.",
      "keys": [
@@ -3073,7 +3237,7 @@
      "levels": []
     },
     {
-     "p": 209,
+     "p": 220,
      "title": "Mapa de calor de la correlación genética entre trastornos",
      "lead": "Con SNP comunes de cinco trastornos, la genética del bipolar se solapa sobre todo con la de la esquizofrenia y la depresión.",
      "keys": [
@@ -3082,7 +3246,7 @@
      "levels": []
     },
     {
-     "p": 210,
+     "p": 221,
      "title": "Bipolar y esquizofrenia: lo compartido y lo propio (PGC, 2018)",
      "lead": "El análisis conjunto halló 114 loci compartidos y, por primera vez, loci que separan ambos trastornos; la carga genética de la psicosis cruza la frontera.",
      "keys": [
@@ -3093,7 +3257,7 @@
      ]
     },
     {
-     "p": 211,
+     "p": 222,
      "title": "Genómica multiancestral del trastorno bipolar",
      "lead": "El mayor estudio hasta la fecha cuadruplica los loci y muestra que los casos autorreferidos se parecen genéticamente más al bipolar II.",
      "keys": [
@@ -3102,7 +3266,7 @@
      "levels": []
     },
     {
-     "p": 212,
+     "p": 223,
      "title": "Genética compartida y neuroimagen",
      "lead": "El solapamiento poligénico alcanza a la toma de riesgos; la neuroimagen ofrece clasificadores de grupo aún sin validar.",
      "keys": [
@@ -3114,7 +3278,7 @@
      "levels": []
     },
     {
-     "p": 213,
+     "p": 224,
      "title": "Ventrículos y surcos: los metaanálisis clásicos",
      "lead": "Los trastornos del ánimo tienen ventrículos laterales y surcos corticales algo mayores que los controles, con efectos moderados y menores que en la esquizofrenia.",
      "keys": [
@@ -3123,7 +3287,7 @@
      "levels": []
     },
     {
-     "p": 214,
+     "p": 225,
      "title": "Marcadores en investigación: autorregistro diario y neuroimagen",
      "lead": "La variabilidad diaria del ánimo separa el TB del límite mejor que los cuestionarios semanales; la conectividad de la red de recompensa clasifica al 69 %.",
      "keys": [
@@ -3135,7 +3299,7 @@
      "levels": []
     },
     {
-     "p": 215,
+     "p": 226,
      "title": "Eje microbiota-intestino-cerebro en la depresión bipolar",
      "lead": "Especies intestinales, metabolitos neuroactivos del suero y conectividad cerebral cambian juntos en pacientes deprimidos sin medicación.",
      "keys": [
@@ -3144,7 +3308,7 @@
      "levels": []
     },
     {
-     "p": 216,
+     "p": 227,
      "title": "Marco transdiagnóstico y biomarcadores candidatos, 2019–2026",
      "lead": "Redes de síntomas y conectividad compartidas entre diagnósticos; el término «transdiagnóstico» aún se usa sin definición común.",
      "keys": [
@@ -3158,7 +3322,7 @@
      "levels": []
     },
     {
-     "p": 217,
+     "p": 228,
      "title": "Biología del curso: poligenicidad, inflamación y sistemas dinámicos",
      "lead": "Tres líneas recientes sin aplicación clínica todavía: genética que enlaza cerebro y metabolismo, un marcador inflamatorio de respuesta y el trastorno como atractor de un sistema dinámico.",
      "keys": [
@@ -3171,7 +3335,7 @@
      "levels": []
     },
     {
-     "p": 218,
+     "p": 229,
      "title": "Respuesta al litio y biomarcadores digitales",
      "lead": "La respuesta al litio es en parte heredable y el ritmo actividad-reposo se altera en todas las fases; ninguno es aún un test clínico.",
      "keys": [
@@ -3186,25 +3350,25 @@
   {
    "num": "11",
    "title": "Leer la evidencia y las guías",
-   "a": 221,
-   "z": 246,
+   "a": 232,
+   "z": 259,
    "q": "¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?",
    "qnote": "Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, evidencia, autorización, exposición y seguridad.",
    "ideas": [
     [
      "1 · Afinidad, ocupación, respuesta y prevención",
      "La ocupación D2 de la asenapina cae del 79 % a las 3–4 horas al 38 % a las 15 horas, y la de la quetiapina de liberación inmediata, del 50 % en el pico al 7 % en el valle (D11; D05). Ninguna de esas cifras define un umbral de eficacia, y un ensayo agudo no informa sobre la prevención.",
-     "p. 228"
+     "p. 241"
     ],
     [
      "2 · Una línea de guía no es un recuento de ensayos",
      "CANMAT/ISBD 2018 mantiene el litio en primera línea en la depresión bipolar I aunque el único ensayo grande con placebo fue negativo, con una litemia media de 0,61 mEq/L, y la lamotrigina pese a ensayos negativos en el objetivo primario: cuatro según la guía y cinco en el análisis conjunto, que no da por positivo el de 1999 (P91, 2018; P348, 2008).",
-     "p. 229"
+     "p. 242"
     ],
     [
      "3 · Las guías discrepan por fecha y por método",
      "En la depresión bipolar, NICE (2014) ofrece fluoxetina con olanzapina o quetiapina; la BAP (2016) considera quetiapina, lurasidona u olanzapina (P300); la RANZCP (2020) antepone los estabilizadores a los antipsicóticos (P136).",
-     "p. 241"
+     "p. 254"
     ]
    ],
    "synth": [
@@ -3288,7 +3452,7 @@
    ],
    "entries": [
     {
-     "p": 222,
+     "p": 233,
      "title": "Moduladores y tratamiento: capa separada",
      "lead": "",
      "keys": [
@@ -3298,7 +3462,7 @@
      "levels": []
     },
     {
-     "p": 223,
+     "p": 234,
      "title": "Intervenciones psicosociales: línea y nivel de evidencia",
      "lead": "La guía canadiense gradúa las psicoterapias como adyuvantes; ninguna tiene evidencia específica en la manía aguda.",
      "keys": [
@@ -3307,7 +3471,7 @@
      "levels": []
     },
     {
-     "p": 224,
+     "p": 235,
      "title": "Psicoterapias (1): psicoeducación y terapia cognitivo-conductual",
      "lead": "La psicoeducación estructurada y la terapia cognitiva redujeron las recaídas en ensayos medianos; el ensayo más grande, con pacientes heterogéneos, no.",
      "keys": [
@@ -3316,7 +3480,7 @@
      "levels": []
     },
     {
-     "p": 225,
+     "p": 236,
      "title": "Psicoterapias (2): ritmos sociales y familia",
      "lead": "La terapia focalizada en la familia redujo las recaídas frente al manejo de crisis y frente a la terapia individual; la IPSRT alargó el tiempo sin episodio.",
      "keys": [
@@ -3325,7 +3489,37 @@
      "levels": []
     },
     {
-     "p": 226,
+     "p": 237,
+     "title": "Ritmos sociales en la práctica: de Pittsburgh a Tanta (1997–2024)",
+     "lead": "La IPSRT regulariza la rutina diaria aunque los síntomas cambien igual; dos ensayos pequeños y recientes añaden mejoría sintomática a corto plazo.",
+     "keys": [
+      "P897",
+      "P899",
+      "P900",
+      "P898"
+     ],
+     "levels": [
+      "3",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "p": 238,
+     "title": "Psicoterapias a examen: la polémica NICE (2016) y la red de 2017",
+     "lead": "La crítica halló una evidencia escasa y de calidad baja; la guía respondió que recomendar no exige certeza; la red solo halló menos recaídas con las intervenciones para cuidadores.",
+     "keys": [
+      "P901",
+      "P902",
+      "P903"
+     ],
+     "levels": [
+      "2",
+      "6"
+     ]
+    },
+    {
+     "p": 239,
      "title": "Cronoterapia: privación de sueño, avance de fase y luz",
      "lead": "La privación de sueño mejora en horas a la mitad o más de los deprimidos, pero casi todos recaen tras dormir; la luz, el litio o el avance de fase prolongan el efecto.",
      "keys": [
@@ -3334,7 +3528,7 @@
      "levels": []
     },
     {
-     "p": 227,
+     "p": 240,
      "title": "Cronoterapia: revisión y recomendaciones de la ISBD (2019)",
      "lead": "El grupo de cronoterapia y cronobiología de la ISBD revisó seis tratamientos: la evidencia varía en tamaño, calidad y protocolos, y todos se usan como complemento.",
      "keys": [
@@ -3345,7 +3539,7 @@
      ]
     },
     {
-     "p": 228,
+     "p": 241,
      "title": "Cómo leer la evidencia farmacológica",
      "lead": "Afinidad, ocupación, respuesta aguda y prevención son cuatro preguntas distintas, y cada ensayo responde solo a una.",
      "keys": [
@@ -3358,7 +3552,7 @@
      "levels": []
     },
     {
-     "p": 229,
+     "p": 242,
      "title": "Cuando los ensayos discrepan: cómo razona una guía",
      "lead": "La línea de un fármaco no es un recuento de ensayos positivos: el panel pondera litemias, duración, titulación y ensayos fallidos.",
      "keys": [
@@ -3367,7 +3561,7 @@
      "levels": []
     },
     {
-     "p": 230,
+     "p": 243,
      "title": "El termómetro de discrepancia: cómo se lee una contradicción",
      "lead": "Cuando las fuentes chocan, el atlas las coloca en la escala E1–E7 y dice cuál prevalece y por qué; el mercurio sube hasta la posición que prevalece.",
      "keys": [
@@ -3383,7 +3577,7 @@
      "levels": []
     },
     {
-     "p": 231,
+     "p": 244,
      "title": "Qué es un estabilizador: el criterio de Ghaemi, 2001–2022",
      "lead": "Para Ghaemi un estabilizador es lo que previene episodios; su lista se ha estrechado y su juicio sobre la lamotrigina ha cambiado.",
      "keys": [
@@ -3398,7 +3592,7 @@
      "levels": []
     },
     {
-     "p": 232,
+     "p": 245,
      "title": "Tratar el espectro medio según Phelps (2016)",
      "lead": "Phelps ordena las opciones para quien no tiene manías: primero lo que no expone al viraje ni al aumento de peso.",
      "keys": [
@@ -3408,7 +3602,7 @@
      "levels": []
     },
     {
-     "p": 233,
+     "p": 246,
      "title": "Farmacología del TB: mapa de autorizaciones",
      "lead": "Quince principios activos, tres fases y dos agencias: la autorización delimita el uso de ficha, no la jerarquía de eficacia.",
      "keys": [
@@ -3417,7 +3611,7 @@
      "levels": []
     },
     {
-     "p": 234,
+     "p": 247,
      "title": "Guías de 1994 a 2014: quién, cuándo y con qué ideas",
      "lead": "Hasta 2014 hubo 52 publicaciones de algoritmos oficiales; el litio, primera opción para todo en 1994, compartía ya la primera línea con los antipsicóticos.",
      "keys": [
@@ -3426,7 +3620,7 @@
      "levels": []
     },
     {
-     "p": 235,
+     "p": 248,
      "title": "NICE, CANMAT/ISBD y WFSBP en 2014: fase por fase",
      "lead": "Las tres guías coincidían en pocos fármacos de primera línea; según el autor, los desacuerdos superaban a los acuerdos aunque todas se declaraban basadas en pruebas.",
      "keys": [
@@ -3435,7 +3629,7 @@
      "levels": []
     },
     {
-     "p": 236,
+     "p": 249,
      "title": "Guías WFSBP y CINP, 2002–2020: método y evolución",
      "lead": "La WFSBP pasó de cuatro a seis niveles de evidencia entre 2004 y 2009; la CINP de 2017 solo admitió ensayos aleatorizados y sus metaanálisis.",
      "keys": [
@@ -3447,7 +3641,7 @@
      "levels": []
     },
     {
-     "p": 237,
+     "p": 250,
      "title": "WPA 2002: tratamiento, sexo y edad, psicoterapia y costes",
      "lead": "En 2002, la lamotrigina era el único fármaco con evidencia consistente en la depresión bipolar, y el 83 % del coste del trastorno era indirecto.",
      "keys": [
@@ -3457,7 +3651,7 @@
      "levels": []
     },
     {
-     "p": 238,
+     "p": 251,
      "title": "Posición en las guías por fase",
      "lead": "Las líneas de una guía integran eficacia, seguridad y experiencia; leerlas por fase evita trasladar una recomendación aguda al mantenimiento.",
      "keys": [
@@ -3467,7 +3661,7 @@
      "levels": []
     },
     {
-     "p": 239,
+     "p": 252,
      "title": "Jerarquía CANMAT/ISBD 2018: depresión bipolar I y mantenimiento",
      "lead": "La guía ordena las opciones de cada línea según su eficacia en todas las fases, su seguridad, su tolerabilidad y el riesgo de viraje.",
      "keys": [
@@ -3476,7 +3670,7 @@
      "levels": []
     },
     {
-     "p": 240,
+     "p": 253,
      "title": "Primera línea según la población: lo que cambia y lo que no",
      "lead": "Una misma guía da listas distintas según el subtipo, la presencia de rasgos mixtos y la edad; trasladarlas entre grupos es un error frecuente.",
      "keys": [
@@ -3487,7 +3681,7 @@
      "levels": []
     },
     {
-     "p": 241,
+     "p": 254,
      "title": "Guía de la British Association for Psychopharmacology, 2016",
      "lead": "La BAP coincide con NICE en el litio como primera línea a largo plazo y se aparta en la depresión bipolar: quetiapina, lurasidona u olanzapina.",
      "keys": [
@@ -3497,7 +3691,7 @@
      "levels": []
     },
     {
-     "p": 242,
+     "p": 255,
      "title": "Guía RANZCP 2020: acciones, elecciones y alternativas por fase",
      "lead": "La guía australiana ordena cada fase en acciones imprescindibles, elecciones farmacológicas y alternativas; el litio ocupa la primera posición.",
      "keys": [
@@ -3506,7 +3700,7 @@
      "levels": []
     },
     {
-     "p": 243,
+     "p": 256,
      "title": "Mapa de metro de las guías, 2002–2026: ediciones y cambios de línea",
      "lead": "Siete organismos, una línea cada uno y una estación por edición; los números marcan dónde la fuente documenta que un fármaco sube o baja de línea.",
      "keys": [
@@ -3522,7 +3716,7 @@
      "levels": []
     },
     {
-     "p": 244,
+     "p": 257,
      "title": "Antes de elegir: un mapa de preguntas, no un algoritmo",
      "lead": "Cada caja remite a la página que la desarrolla; las flechas marcan un orden de lectura, no una secuencia obligada de fármacos.",
      "keys": [],
@@ -3533,25 +3727,25 @@
   {
    "num": "12",
    "title": "Eficacia por fase",
-   "a": 247,
-   "z": 268,
+   "a": 260,
+   "z": 281,
    "q": "¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?",
    "qnote": "La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene recaídas no protege por igual de la manía y de la depresión.",
    "ideas": [
     [
      "1 · La manía tiene más opciones eficaces que la depresión",
      "En la red de Cipriani (68 ensayos, 16.073 participantes, 3 semanas), todos los antimaníacos estudiados superaron al placebo, desde −0,56 del haloperidol hasta −0,20 del valproato y la ziprasidona; lamotrigina, gabapentina y topiramato no lo superaron (P83, 2011).",
-     "p. 248"
+     "p. 261"
     ],
     [
      "2 · En la depresión, pocas moléculas separan del placebo",
      "Con confianza moderada, olanzapina-fluoxetina, quetiapina, olanzapina, lurasidona, lumateperona, cariprazina y lamotrigina superaron al placebo, con DME de 0,41 a 0,16 (P84, 2023). Los ensayos de aripiprazol y de ziprasidona fueron negativos (D09; D12).",
-     "p. 252"
+     "p. 265"
     ],
     [
      "3 · Prevenir no equivale a prevenir los dos polos",
      "El litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66), sin diferencias en la depresiva (P88, 2014). La lamotrigina previene la depresión (57 % frente a 45 % sin intervención al año), no la manía (D04).",
-     "p. 258"
+     "p. 271"
     ]
    ],
    "synth": [
@@ -3635,7 +3829,7 @@
    ],
    "entries": [
     {
-     "p": 248,
+     "p": 261,
      "title": "Manía aguda: magnitud comparada",
      "lead": "Todos los antimaníacos estudiados superan al placebo, pero la magnitud varía; los antipsicóticos agrupados superaron a los estabilizadores.",
      "keys": [
@@ -3644,7 +3838,7 @@
      "levels": []
     },
     {
-     "p": 249,
+     "p": 262,
      "title": "Fase aguda: número necesario a tratar",
      "lead": "El NNT convierte una diferencia de respuesta en personas: cuántas hay que tratar para que una más responda que con placebo.",
      "keys": [
@@ -3657,7 +3851,7 @@
      "levels": []
     },
     {
-     "p": 250,
+     "p": 263,
      "title": "Manía aguda: ensayos frente a placebo y respuesta",
      "lead": "En 2007, el libro recoge nueve fármacos con ensayos aleatorizados frente a placebo en mania aguda; el placebo respondió en torno al 25 %.",
      "keys": [
@@ -3667,7 +3861,7 @@
      "levels": []
     },
     {
-     "p": 251,
+     "p": 264,
      "title": "Manía aguda: grados de evidencia por fármaco según Fountoulakis, 2014",
      "lead": "Trece fármacos alcanzan el grado A en monoterapia y seis tienen datos negativos; el autor separa la eficacia global de la de cada dominio sintomático.",
      "keys": [
@@ -3676,7 +3870,7 @@
      "levels": []
     },
     {
-     "p": 252,
+     "p": 265,
      "title": "Depresión bipolar: qué separa del placebo",
      "lead": "Pocas moléculas superan al placebo en depresión bipolar, y varias eficaces en manía fracasan en este polo.",
      "keys": [
@@ -3685,7 +3879,7 @@
      "levels": []
     },
     {
-     "p": 253,
+     "p": 266,
      "title": "Depresión bipolar: ensayos frente a placebo y litio",
      "lead": "Hasta 2005, treinta y un ensayos con placebo (3.005 pacientes) sostenían la eficacia aguda de nueve fármacos; el litio tuvo diez, con 179 pacientes.",
      "keys": [
@@ -3695,7 +3889,7 @@
      "levels": []
     },
     {
-     "p": 254,
+     "p": 267,
      "title": "Depresión bipolar aguda: grados de evidencia según Fountoulakis, 2014",
      "lead": "Grado A en monoterapia solo para fluoxetina, lurasidona, olanzapina-fluoxetina y quetiapina; la mayoría de los cruces no tiene datos.",
      "keys": [
@@ -3704,7 +3898,7 @@
      "levels": []
     },
     {
-     "p": 255,
+     "p": 268,
      "title": "Metaanálisis en red: manía (2022) y depresión bipolar (2024)",
      "lead": "Trece fármacos superaron al placebo en la manía y los cinco antipsicóticos aprobados por la FDA en la depresión bipolar; difieren en tolerancia, no en la dirección del efecto.",
      "keys": [
@@ -3718,7 +3912,7 @@
      "levels": []
     },
     {
-     "p": 256,
+     "p": 269,
      "title": "Depresión bipolar: el modelo de círculos de Fountoulakis",
      "lead": "Un modelo derivado de ensayos y de afinidades por receptor: ninguna diana basta por sí sola y la recaptación de serotonina no explica el efecto.",
      "keys": [
@@ -3728,7 +3922,7 @@
      "levels": []
     },
     {
-     "p": 257,
+     "p": 270,
      "title": "Perfil de receptores de los tratamientos con y sin eficacia en la depresión bipolar",
      "lead": "La diferencia de porcentajes entre tratamientos eficaces e ineficaces ordena las dianas: α1, D1 y H1 primero; recaptación de NA y 5-HT1A, después.",
      "keys": [
@@ -3738,7 +3932,7 @@
      "levels": []
     },
     {
-     "p": 258,
+     "p": 271,
      "title": "Mantenimiento: prevención por polaridad",
      "lead": "La pregunta preventiva útil no es si un fármaco previene, sino qué polo previene en qué población estabilizada.",
      "keys": [
@@ -3748,7 +3942,7 @@
      "levels": []
     },
     {
-     "p": 259,
+     "p": 272,
      "title": "Índice de polaridad de los tratamientos de mantenimiento",
      "lead": "Cociente entre el NNT para prevenir depresión y el NNT para prevenir manía: por encima de 1, perfil preventivo más antimaníaco.",
      "keys": [
@@ -3758,7 +3952,7 @@
      "levels": []
     },
     {
-     "p": 260,
+     "p": 273,
      "title": "Brújula preventiva: manía frente a depresión",
      "lead": "Cada punto sitúa un ensayo según cuánto reduce la recaída maníaca (eje horizontal) y la depresiva (eje vertical) frente a placebo.",
      "keys": [
@@ -3771,7 +3965,7 @@
      "levels": []
     },
     {
-     "p": 261,
+     "p": 274,
      "title": "Mantenimiento: polaridad prevenida y viraje según Fountoulakis, 2014",
      "lead": "Solo litio, lamotrigina, olanzapina y quetiapina previenen las dos polaridades en monoterapia; en la mayoría de los fármacos con datos, la muestra del ensayo era enriquecida.",
      "keys": [
@@ -3780,7 +3974,7 @@
      "levels": []
     },
     {
-     "p": 262,
+     "p": 275,
      "title": "Mantenimiento: tiempo hasta la recaída y NNT",
      "lead": "Dos maneras complementarias de leer un ensayo de mantenimiento: cuánto se retrasa la recaída y a cuántas personas hay que tratar para evitar una.",
      "keys": [
@@ -3792,7 +3986,7 @@
      "levels": []
     },
     {
-     "p": 263,
+     "p": 276,
      "title": "Profilaxis: ensayos frente a placebo y fuerza de la evidencia",
      "lead": "Hasta 2006 había 26 ensayos aleatorizados frente a placebo (3.720 pacientes); 17 eran de litio. Los autores distinguen profilaxis verdadera y continuación.",
      "keys": [
@@ -3802,7 +3996,7 @@
      "levels": []
     },
     {
-     "p": 264,
+     "p": 277,
      "title": "Curso 17 · Mantenimiento con litio: antes y después",
      "lead": "Ejemplo conceptual: con litio desaparecen las manías y queda una depresión subumbral (RR 0,52 maníaco; 0,78 depresivo).",
      "keys": [
@@ -3816,7 +4010,7 @@
      ]
     },
     {
-     "p": 265,
+     "p": 278,
      "title": "Curso 18 · Lamotrigina: titulación y prevención depresiva",
      "lead": "Ejemplo conceptual: la titulación retrasa la dosis eficaz; después se espacian las depresiones, pero la hipomanía no queda prevenida.",
      "keys": [
@@ -3829,7 +4023,7 @@
      ]
     },
     {
-     "p": 266,
+     "p": 279,
      "title": "Lamotrigina y anticonvulsivos: qué es un eutimizante",
      "lead": "En 2024, la lamotrigina añadida mejora poco la depresión bipolar y previene algo frente al placebo, sin superar al litio; «eutimizante» sigue sin una definición aceptada.",
      "keys": [
@@ -3849,25 +4043,25 @@
   {
    "num": "13",
    "title": "Exposición y seguridad",
-   "a": 269,
-   "z": 288,
+   "a": 282,
+   "z": 301,
    "q": "¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?",
    "qnote": "Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.",
    "ideas": [
     [
      "1 · Afinidad, ocupación y semivida no son lo mismo",
      "Los umbrales de ocupación D2 de Kapur (más del 65 % para la respuesta, del 72 % para la hiperprolactinemia y del 78 % para los síntomas extrapiramidales) proceden de primeros episodios psicóticos con haloperidol y no son objetivos en la manía (D13).",
-     "p. 272"
+     "p. 285"
     ],
     [
      "2 · La exposición cambia con la comedicación",
      "La carbamazepina reduce un 73 % el AUC del aripiprazol (D03) y el valproato casi duplica la semivida de la lamotrigina (D02). Al retirar el inductor o el inhibidor, el efecto se invierte y la pauta debe revisarse.",
-     "p. 274"
+     "p. 287"
     ],
     [
      "3 · El peso decide la adherencia",
      "En 6–8 semanas, el aumento de peso frente a placebo fue de 2,88 kg con olanzapina, 1,17 con quetiapina y 0,65 con cariprazina; con lurasidona (0,34) y aripiprazol (0,20) el intervalo incluye el cero (P85, 2021).",
-     "p. 279"
+     "p. 292"
     ]
    ],
    "synth": [
@@ -3951,7 +4145,7 @@
    ],
    "entries": [
     {
-     "p": 270,
+     "p": 283,
      "title": "Perfil receptorial y mecanismos",
      "lead": "La afinidad se expresa como pKi (a mayor valor, mayor afinidad); los ensayos, las especies y los radioligandos difieren entre fuentes.",
      "keys": [
@@ -3964,7 +4158,7 @@
      "levels": []
     },
     {
-     "p": 271,
+     "p": 284,
      "title": "Mecanismos de los antibipolares: el modelo de Kato (2022)",
      "lead": "Kato propone que cada familia de fármacos actúa sobre una capa distinta de un mismo circuito: calcio intracelular, excitabilidad neuronal y serotonina en los circuitos emocionales.",
      "keys": [
@@ -3975,7 +4169,7 @@
      ]
     },
     {
-     "p": 272,
+     "p": 285,
      "title": "Ocupación D2 y exposición en el tiempo",
      "lead": "La ocupación depende de la dosis, de la hora de la medida y de la semivida; los rangos proceden de poblaciones no bipolares.",
      "keys": [
@@ -3984,7 +4178,7 @@
      "levels": []
     },
     {
-     "p": 273,
+     "p": 286,
      "title": "Titulación: cuánto se tarda en llegar a la dosis de referencia",
      "lead": "La velocidad de titulación es una propiedad clínica: separa los fármacos útiles en urgencia de los que solo encajan en un plan preventivo.",
      "keys": [
@@ -3996,21 +4190,21 @@
      "levels": []
     },
     {
-     "p": 274,
+     "p": 287,
      "title": "Interacciones que cambian la exposición",
      "lead": "Un cambio de concentración no se traduce en un porcentaje de efecto clínico, pero obliga a revisar dosis, niveles y síntomas.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 275,
+     "p": 288,
      "title": "Monitorización: qué se controla y cuándo",
      "lead": "La monitorización no es un trámite: detecta toxicidad de margen estrecho, daño de órgano y carga metabólica antes de que limiten el tratamiento.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 276,
+     "p": 289,
      "title": "Seguridad: alertas por fármaco y carga motora",
      "lead": "Cada molécula tiene su alerta dominante; la acatisia, frecuente con los agonistas parciales, se confunde con ansiedad, agitación o manía.",
      "keys": [
@@ -4019,7 +4213,7 @@
      "levels": []
     },
     {
-     "p": 277,
+     "p": 290,
      "title": "Seguridad, tolerabilidad y viraje por fármaco",
      "lead": "El riesgo de viraje se concentra en antidepresivos y estimulantes; la carga de seguridad, en clozapina, olanzapina y haloperidol.",
      "keys": [
@@ -4028,7 +4222,7 @@
      "levels": []
     },
     {
-     "p": 278,
+     "p": 291,
      "title": "Antipsicóticos en depresión bipolar: NNT y juicio de experto",
      "lead": "Los NNT ordenan los fármacos con indicación; Ghaemi añade lo que el diseño de cada ensayo deja fuera.",
      "keys": [
@@ -4043,7 +4237,7 @@
      "levels": []
     },
     {
-     "p": 279,
+     "p": 292,
      "title": "Carga metabólica y endocrina comparada",
      "lead": "El aumento de peso es el efecto adverso que más condiciona la adherencia y el riesgo cardiovascular en el mantenimiento.",
      "keys": [
@@ -4056,7 +4250,7 @@
      "levels": []
     },
     {
-     "p": 280,
+     "p": 293,
      "title": "Peso y metabolismo de cuatro antipsicóticos nuevos (2012)",
      "lead": "A corto plazo, la asenapina, la iloperidona y la paliperidona aumentaron el riesgo de ganar un 7 % de peso; la lurasidona no lo hizo de forma significativa.",
      "keys": [
@@ -4065,7 +4259,7 @@
      "levels": []
     },
     {
-     "p": 281,
+     "p": 294,
      "title": "Adherencia: cuánto se abandona el litio y por qué",
      "lead": "Entre un cuarto y la mitad de los pacientes deja el litio; ellos lo atribuyen a que la medicación controle su ánimo, y los clínicos, a que se sienten bien.",
      "keys": [
@@ -4074,7 +4268,7 @@
      "levels": []
     },
     {
-     "p": 282,
+     "p": 295,
      "title": "Litio, productividad y creatividad",
      "lead": "Tres de cada cuatro artistas y escritores con litio dijeron producir igual o más; uno de cada seis lo dejó por sus efectos sobre el trabajo.",
      "keys": [
@@ -4083,7 +4277,7 @@
      "levels": []
     },
     {
-     "p": 283,
+     "p": 296,
      "title": "Seguridad reproductiva, anticoncepción y periparto",
      "lead": "La capacidad de gestación cambia la ecuación terapéutica desde la primera prescripción, no solo cuando se planifica un embarazo.",
      "keys": [
@@ -4093,7 +4287,7 @@
      "levels": []
     },
     {
-     "p": 284,
+     "p": 297,
      "title": "Fichas sintéticas por fármaco · 1",
      "lead": "Cada ficha condensa el dosier correspondiente; las cifras completas, sus intervalos y las fuentes primarias están en cada dosier.",
      "keys": [
@@ -4102,7 +4296,7 @@
      "levels": []
     },
     {
-     "p": 285,
+     "p": 298,
      "title": "Fichas sintéticas por fármaco · 2",
      "lead": "Cada ficha condensa el dosier correspondiente; las cifras completas, sus intervalos y las fuentes primarias están en cada dosier.",
      "keys": [
@@ -4112,7 +4306,7 @@
      "levels": []
     },
     {
-     "p": 286,
+     "p": 299,
      "title": "Hoja longitudinal farmacológica del caso",
      "lead": "Atribuir una mejoría, una recaída o un efecto adverso exige saber qué cambió, cuándo y con qué exposición medida.",
      "keys": [
@@ -4126,25 +4320,25 @@
   {
    "num": "14",
    "title": "Monografías farmacológicas",
-   "a": 289,
-   "z": 369,
+   "a": 302,
+   "z": 383,
    "q": "¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?",
    "qnote": "La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los manuales. El receptorama procede de una sola fuente, la ficha de la FDA.",
    "ideas": [
     [
      "1 · Lo probado: antimaníaco y preventivo",
      "Tras 549 pacientes en fase abierta y 253 aleatorizados, la asenapina redujo la recurrencia de cualquier episodio, HR 0,22 (0,11–0,43) (P321, 2018). En la red de antimaníacos, su DME fue −0,30, por debajo de haloperidol y risperidona (P83, 2011).",
-     "p. 290"
+     "p. 303"
     ],
     [
      "2 · Solo la quetiapina tiene ensayos positivos en las tres fases",
      "Manía, depresión bipolar y mantenimiento; el mantenimiento en monoterapia descansa en un solo ensayo enriquecido (P353–P363). La lamotrigina previene la depresión, pero en la depresión aguda la monoterapia no separó del placebo (P341–P352).",
-     "p. 325"
+     "p. 338"
     ],
     [
      "3 · Usar no es haber probado",
      "La oxcarbazepina lleva cuarenta años sin un ensayo con placebo positivo en el TB (P365–P377); la clozapina no tiene ninguno (P390–P400). Tamoxifeno, pramipexol y hormona tiroidea se apoyan en ensayos pequeños o series, sin autorización en el TB.",
-     "p. 328"
+     "p. 341"
     ]
    ],
    "synth": [
@@ -4244,7 +4438,7 @@
    ],
    "entries": [
     {
-     "p": 290,
+     "p": 303,
      "title": "Asenapina: evidencia, autorizaciones y discurso (1990–2026)",
      "lead": "Lo probado es antimaníaco y preventivo; lo autorizado lo sigue con años de retraso; el discurso antidepresivo nace del receptorama y se apaga a medias.",
      "keys": [
@@ -4260,7 +4454,7 @@
      "levels": []
     },
     {
-     "p": 291,
+     "p": 304,
      "title": "Asenapina: origen, receptorama y depresión",
      "lead": "El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); ningún ensayo ha confirmado ese efecto.",
      "keys": [
@@ -4276,7 +4470,7 @@
      "levels": []
     },
     {
-     "p": 292,
+     "p": 305,
      "title": "Litio: del urato a la profilaxis, 1800–1976",
      "lead": "El litio pasó por la gota y la neurología antes de llegar a la manía en 1949; la medida de la litemia y el ensayo de Schou lo hicieron utilizable.",
      "keys": [
@@ -4285,7 +4479,7 @@
      "levels": []
     },
     {
-     "p": 293,
+     "p": 306,
      "title": "Litemia y prevención: depresión frente a manía (2022)",
      "lead": "En seis ensayos, prevenir la depresión exigió litemias más altas que prevenir la manía: 1,13 frente a 0,60 mmol/L para el mismo efecto.",
      "keys": [
@@ -4296,7 +4490,7 @@
      "levels": []
     },
     {
-     "p": 294,
+     "p": 307,
      "title": "Litio: revisión de los ensayos y opinión de expertos (2022)",
      "lead": "Fountoulakis, Tohen y Zarate separan la evidencia del litio por fase y faceta clínica; Sampogna y cols. explican su declive y cómo devolverlo a la práctica.",
      "keys": [
@@ -4309,7 +4503,7 @@
      ]
     },
     {
-     "p": 295,
+     "p": 308,
      "title": "Litio: la evidencia, de Cade a los ensayos pragmáticos",
      "lead": "Lo probado es antimaníaco y preventivo de la manía; en la depresión aguda y en el suicidio, los ensayos diseñados para ello no confirman lo esperado.",
      "keys": [
@@ -4323,7 +4517,7 @@
      "levels": []
     },
     {
-     "p": 296,
+     "p": 309,
      "title": "Litio: autorizaciones, guías y discurso (1970–2025)",
      "lead": "Las fichas apenas cambian en medio siglo; las guías lo mantienen en cabeza en todas las fases; los manuales y consensos defienden más de lo que los ensayos sostienen.",
      "keys": [
@@ -4339,7 +4533,7 @@
      "levels": []
     },
     {
-     "p": 297,
+     "p": 310,
      "title": "Litio: la ficha, la litemia y tres discrepancias",
      "lead": "Las fichas de la FDA y de la AEMPS describen el mismo ion con indicaciones, edades y litemias distintas; en depresión y suicidio, la opinión va por delante de los ensayos.",
      "keys": [
@@ -4355,7 +4549,7 @@
      "levels": []
     },
     {
-     "p": 298,
+     "p": 311,
      "title": "El litio en la práctica: IGSLi (2019) y Kessing (2024)",
      "lead": "Dos textos de autores partidarios del litio: cómo dosificarlo, vigilarlo y retirarlo, y por qué se receta poco.",
      "keys": [
@@ -4367,7 +4561,7 @@
      ]
     },
     {
-     "p": 299,
+     "p": 312,
      "title": "Litio, cronotipo y ritmo circadiano",
      "lead": "El cronotipo vespertino es frecuente en el trastorno bipolar; en 2019, los que respondían al litio eran más matutinos, pero el efecto del litio sobre el ritmo sigue sin demostrarse (2021).",
      "keys": [
@@ -4378,7 +4572,7 @@
      "levels": []
     },
     {
-     "p": 300,
+     "p": 313,
      "title": "Litio: empezar pronto y vigilar el riñón (2014–2025)",
      "lead": "Empezar el litio tras el primer contacto o el primer episodio maníaco se asoció a mejor respuesta; con el uso prolongado, el 15 % desarrolló enfermedad renal crónica de grado 3 o más.",
      "keys": [
@@ -4390,7 +4584,7 @@
      ]
     },
     {
-     "p": 301,
+     "p": 314,
      "title": "Valproato: la evidencia, de Pope (1991) a EURAP (2018)",
      "lead": "Antimaníaco en tres ensayos con placebo y fallido en dos; en la prevención, el análisis principal fue negativo y BALANCE lo dejó por detrás del litio. Las cohortes de exposición fetal cambian su lugar.",
      "keys": [
@@ -4406,7 +4600,7 @@
      "levels": []
     },
     {
-     "p": 302,
+     "p": 315,
      "title": "Valproato: autorizaciones, guías y discurso (2003–2026)",
      "lead": "La FDA lo aprobó en la epilepsia en 1983 y después en la manía, solo a corto plazo; las guías lo mantienen en primera línea. Lo que ha cambiado su lugar es la seguridad reproductiva.",
      "keys": [
@@ -4420,7 +4614,7 @@
      "levels": []
     },
     {
-     "p": 303,
+     "p": 316,
      "title": "Valproato: la ficha, los niveles y tres discrepancias",
      "lead": "Las dos fichas difieren en la indicación, la continuación y el embarazo; coinciden en el recuadro de hepatotoxicidad, riesgo fetal y pancreatitis.",
      "keys": [
@@ -4435,7 +4629,7 @@
      "levels": []
     },
     {
-     "p": 304,
+     "p": 317,
      "title": "Carbamazepina: la evidencia, de Okuma (1973) a 2026",
      "lead": "Estudiada en Japón en los setenta, sin litio disponible; los ensayos modernos con placebo son de 2004–2006. Frente al litio empata en la manía y pierde en la prevención.",
      "keys": [
@@ -4446,7 +4640,7 @@
      "levels": []
     },
     {
-     "p": 305,
+     "p": 318,
      "title": "Carbamazepina: autorizaciones, guías y discurso (2004–2026)",
      "lead": "España autoriza la profilaxis; en EE. UU. solo la forma ER, y solo en la manía aguda. Las guías la dejan en segunda línea por tolerancia e interacciones.",
      "keys": [
@@ -4460,7 +4654,7 @@
      "levels": []
     },
     {
-     "p": 306,
+     "p": 319,
      "title": "Carbamazepina: la ficha, la autoinducción y tres discrepancias",
      "lead": "Las fichas difieren en la profilaxis; coinciden en el riesgo ligado al HLA-B*1502, el hematológico y la pérdida de eficacia anticonceptiva.",
      "keys": [
@@ -4474,7 +4668,7 @@
      "levels": []
     },
     {
-     "p": 307,
+     "p": 320,
      "title": "Olanzapina y OFC: la evidencia, de 1999 a 2026",
      "lead": "Casi todo el expediente lo diseñó y financió el fabricante entre 1999 y 2007. La manía tiene seis ensayos positivos; la prevención, un diseño enriquecido; la depresión, la OFC.",
      "keys": [
@@ -4490,7 +4684,7 @@
      "levels": []
     },
     {
-     "p": 308,
+     "p": 321,
      "title": "Olanzapina y OFC: autorizaciones, guías y discurso (1996–2026)",
      "lead": "En EE. UU. la depresión bipolar se autorizó para la combinación, nunca para la olanzapina sola; en España la OFC no existe como producto. Las guías la ponen entre la segunda y la primera línea.",
      "keys": [
@@ -4505,7 +4699,7 @@
      "levels": []
     },
     {
-     "p": 309,
+     "p": 322,
      "title": "Olanzapina y OFC: la ficha, el peso y tres discrepancias",
      "lead": "La ficha estadounidense da el peso por tramos de exposición hasta 36 meses; los ensayos agudos solo ven las primeras semanas, y en los adolescentes la ganancia es mayor.",
      "keys": [
@@ -4521,7 +4715,7 @@
      "levels": []
     },
     {
-     "p": 310,
+     "p": 323,
      "title": "Lurasidona: la evidencia, de 2010 a 2026",
      "lead": "Casi todo el expediente lo diseñó y financió el fabricante. La depresión bipolar aguda tiene tres ensayos positivos y uno negativo; la prevención, un ensayo que no alcanzó su objetivo principal.",
      "keys": [
@@ -4537,7 +4731,7 @@
      "levels": []
     },
     {
-     "p": 311,
+     "p": 324,
      "title": "Lurasidona: autorizaciones, guías y síntesis (2010–2026)",
      "lead": "En EE. UU. es fármaco de la depresión bipolar desde 2013; en España, solo de la esquizofrenia. Las guías van de la ausencia (NICE 2014) a la primera línea (CANMAT 2018, IPS 2025).",
      "keys": [
@@ -4553,7 +4747,7 @@
      "levels": []
     },
     {
-     "p": 312,
+     "p": 325,
      "title": "Lurasidona: la ficha, la dosis y tres discrepancias",
      "lead": "La ficha estadounidense admite hasta 120 mg, pero dice que el tramo alto no añadió eficacia; en ciclación rápida la ventaja desaparece. En España no hay indicación en el TB.",
      "keys": [
@@ -4567,7 +4761,7 @@
      "levels": []
     },
     {
-     "p": 313,
+     "p": 326,
      "title": "Aripiprazol: la evidencia, de 2003 a 2026",
      "lead": "Casi todos los ensayos los financiaron Bristol-Myers Squibb u Otsuka. La manía aguda tiene siete ensayos positivos y uno negativo; la prevención protege de la manía, no de la depresión.",
      "keys": [
@@ -4580,7 +4774,7 @@
      "levels": []
     },
     {
-     "p": 314,
+     "p": 327,
      "title": "Aripiprazol: autorizaciones, guías y manuales (2002–2026)",
      "lead": "EE. UU. lo autorizó en la manía (2004) y en el mantenimiento (2005); España lo limita a la manía y a la prevención de la manía. Los manuales leen el mismo expediente con más reservas.",
      "keys": [
@@ -4594,7 +4788,7 @@
      "levels": []
     },
     {
-     "p": 315,
+     "p": 328,
      "title": "Aripiprazol: la ficha, la prevención y tres discrepancias",
      "lead": "Los cuatro ensayos de prevención usan retirada aleatorizada en pacientes estabilizados con el fármaco: prueban que retirarlo hace recaer en la manía, no que prevenga el trastorno.",
      "keys": [
@@ -4608,7 +4802,7 @@
      "levels": []
     },
     {
-     "p": 316,
+     "p": 329,
      "title": "Risperidona: la evidencia, de 1998 a 2026",
      "lead": "Cinco ensayos positivos frente a placebo en la manía, casi todos de Johnson & Johnson; la prevención, solo con el inyectable, protege de la manía y no de la depresión.",
      "keys": [
@@ -4622,7 +4816,7 @@
      "levels": []
     },
     {
-     "p": 317,
+     "p": 330,
      "title": "Risperidona: autorizaciones, guías y manuales (2003–2026)",
      "lead": "La FDA aprobó la manía en 2003 y pidió un estudio a largo plazo; el mantenimiento llegó en 2009, pero con el inyectable. En España, la indicación bipolar es solo oral y solo de la manía.",
      "keys": [
@@ -4636,7 +4830,7 @@
      "levels": []
     },
     {
-     "p": 318,
+     "p": 331,
      "title": "Risperidona: la ficha, la manía y tres discrepancias",
      "lead": "Con risperidona, la YMRS baja de 10 a 23 puntos en 3 semanas; con placebo, de 5 a 11. La gravedad basal y la respuesta al placebo explican más diferencias entre ensayos que la dosis.",
      "keys": [
@@ -4650,7 +4844,7 @@
      "levels": []
     },
     {
-     "p": 319,
+     "p": 332,
      "title": "Venlafaxina: la evidencia, de 1998 a 2026",
      "lead": "En el TB II, sola, supera al litio sin más hipomanía, en estudios de un único grupo; añadida en poblaciones mixtas, vira más que la sertralina, el bupropión o la paroxetina.",
      "keys": [
@@ -4665,7 +4859,7 @@
      "levels": []
     },
     {
-     "p": 320,
+     "p": 333,
      "title": "Venlafaxina: fichas, guías y manuales (1999–2026)",
      "lead": "Ninguna agencia la autoriza en el TB y ambas fichas advierten del viraje. Las guías la admiten en el TB II, en segunda línea; en el TB I, solo añadida y en líneas posteriores.",
      "keys": [
@@ -4679,7 +4873,7 @@
      "levels": []
     },
     {
-     "p": 321,
+     "p": 334,
      "title": "Venlafaxina: la ficha, el viraje y tres discrepancias",
      "lead": "Con eutimizante, la venlafaxina vira en el 13 al 29 % de los pacientes en ensayos de 6 a 10 semanas; en el TB II, sola, no produjo más hipomanía que el litio.",
      "keys": [
@@ -4693,7 +4887,7 @@
      "levels": []
     },
     {
-     "p": 322,
+     "p": 335,
      "title": "Lamotrigina: la evidencia, de 1999 a CEQUEL",
      "lead": "Lo probado es la prevención de la depresión en el TB-I; en la depresión aguda, la monoterapia no separa del placebo y la señal aparece en los graves y añadida a otro fármaco.",
      "keys": [
@@ -4702,7 +4896,7 @@
      "levels": []
     },
     {
-     "p": 323,
+     "p": 336,
      "title": "Lamotrigina: autorizaciones, guías y discurso (1994–2025)",
      "lead": "Las agencias autorizan solo el mantenimiento; las guías la usan en la depresión aguda, fuera de ficha; los manuales de 2007 y 2015 leen los mismos ensayos en sentidos opuestos.",
      "keys": [
@@ -4717,7 +4911,7 @@
      "levels": []
     },
     {
-     "p": 324,
+     "p": 337,
      "title": "Lamotrigina: la ficha, el exantema y tres discrepancias",
      "lead": "Las dos fichas autorizan cosas distintas, retiran el fármaco de forma distinta y cuentan el riesgo cutáneo con denominadores distintos.",
      "keys": [
@@ -4733,7 +4927,7 @@
      "levels": []
     },
     {
-     "p": 325,
+     "p": 338,
      "title": "Quetiapina: la evidencia, de la manía al ensayo 144",
      "lead": "Es el único fármaco del capítulo con ensayos positivos en los tres frentes: manía, depresión bipolar y mantenimiento. El mantenimiento en monoterapia descansa en un solo ensayo enriquecido.",
      "keys": [
@@ -4745,7 +4939,7 @@
      "levels": []
     },
     {
-     "p": 326,
+     "p": 339,
      "title": "Quetiapina: autorizaciones, guías y discurso (1997–2025)",
      "lead": "La FDA añadió una indicación cada pocos años, de 2004 a 2009; la AEMPS autoriza hoy algo más amplio en el mantenimiento y algo más estrecho en la edad.",
      "keys": [
@@ -4758,7 +4952,7 @@
      "levels": []
     },
     {
-     "p": 327,
+     "p": 340,
      "title": "Quetiapina: la ficha, el receptorama y tres discrepancias",
      "lead": "Las dos fichas difieren en la dosis antidepresiva, en el mantenimiento sin estabilizador, en la edad y en el mecanismo que atribuyen al efecto antidepresivo.",
      "keys": [
@@ -4774,7 +4968,7 @@
      "levels": []
     },
     {
-     "p": 328,
+     "p": 341,
      "title": "Oxcarbazepina: la evidencia, de Múnich a los metaanálisis",
      "lead": "Cuarenta años de uso y ningún ensayo con placebo positivo en el trastorno bipolar: el único, en la manía juvenil, fue negativo; el resto son comparativos pequeños.",
      "keys": [
@@ -4784,7 +4978,7 @@
      "levels": []
     },
     {
-     "p": 329,
+     "p": 342,
      "title": "Oxcarbazepina: autorizaciones, guías y discurso (1983–2025)",
      "lead": "Ninguna agencia la ha autorizado en el trastorno bipolar. Su lugar en la clínica procede de los manuales y de la analogía con la carbamazepina, no de un expediente regulatorio.",
      "keys": [
@@ -4797,7 +4991,7 @@
      "levels": []
     },
     {
-     "p": 330,
+     "p": 343,
      "title": "Oxcarbazepina: la ficha, la seguridad y tres discrepancias",
      "lead": "Las dos fichas son de un antiepiléptico. Lo psiquiátrico queda fuera de ellas; lo que sí comparten es el sodio, la piel, los anticonceptivos y la hipersensibilidad cruzada con la carbamazepina.",
      "keys": [
@@ -4810,7 +5004,7 @@
      "levels": []
     },
     {
-     "p": 331,
+     "p": 344,
      "title": "Ziprasidona: la evidencia, de la manía a la réplica juvenil",
      "lead": "Antimaníaca en monoterapia, en adultos y en jóvenes; negativa en la depresión bipolar, salvo un ensayo pequeño de depresión mixta, y negativa añadida en la manía.",
      "keys": [
@@ -4821,7 +5015,7 @@
      "levels": []
     },
     {
-     "p": 332,
+     "p": 345,
      "title": "Ziprasidona: autorizaciones, guías y discurso (2001–2025)",
      "lead": "La FDA la autorizó en la manía y en el mantenimiento añadido; la AEMPS, en la manía de adultos y jóvenes. Las guías la relegan por su seguridad, no por su eficacia.",
      "keys": [
@@ -4835,7 +5029,7 @@
      "levels": []
     },
     {
-     "p": 333,
+     "p": 346,
      "title": "Ziprasidona: la ficha, el receptorama y tres discrepancias",
      "lead": "Las dos fichas difieren en la edad, en el mantenimiento y en la interacción serotoninérgica; coinciden en el QT, que es la razón de que las guías la releguen.",
      "keys": [
@@ -4850,7 +5044,7 @@
      "levels": []
     },
     {
-     "p": 334,
+     "p": 347,
      "title": "Clozapina: la evidencia, de la esquizofrenia resistente a los registros",
      "lead": "Ningún ensayo con placebo en el trastorno bipolar: estudios abiertos en la manía resistente, un ensayo abierto de un año y cohortes que la sitúan, en ingresos, junto al litio.",
      "keys": [
@@ -4860,7 +5054,7 @@
      "levels": []
     },
     {
-     "p": 335,
+     "p": 348,
      "title": "Clozapina: autorizaciones, guías y discurso (1989–2026)",
      "lead": "Autorizada solo en la esquizofrenia. En el trastorno bipolar, las guías la dejan para la resistencia, en tercera línea o más abajo, con evidencia de nivel 4.",
      "keys": [
@@ -4874,7 +5068,7 @@
      "levels": []
     },
     {
-     "p": 336,
+     "p": 349,
      "title": "Clozapina: la ficha, el receptorama y tres discrepancias",
      "lead": "Las dos fichas coinciden en el techo de dosis y en la neutropenia, pero vigilan con calendarios distintos y solo la estadounidense reconoce el efecto sobre la conducta suicida.",
      "keys": [
@@ -4888,7 +5082,7 @@
      "levels": []
     },
     {
-     "p": 337,
+     "p": 350,
      "title": "Brexpiprazol: la evidencia, de la depresión mayor a la manía negativa",
      "lead": "Eficaz en la esquizofrenia y añadido en la depresión mayor; en el trastorno bipolar, dos ensayos negativos en la manía, sin artículo localizado, y un piloto abierto en la depresión.",
      "keys": [
@@ -4898,7 +5092,7 @@
      "levels": []
     },
     {
-     "p": 338,
+     "p": 351,
      "title": "Brexpiprazol: autorizaciones y discurso (2015–2026)",
      "lead": "La FDA lo autoriza en tres indicaciones y la EMA en una; ninguna es afectiva bipolar. El discurso procede de revisiones, porque los dos manuales de referencia son anteriores.",
      "keys": [
@@ -4912,7 +5106,7 @@
      "levels": []
     },
     {
-     "p": 339,
+     "p": 352,
      "title": "Brexpiprazol: la ficha, el receptorama y tres lecturas",
      "lead": "La afinidad más alta es la 5-HT1A, por delante de la D2; ninguna de las dos fichas trata el trastorno bipolar ni advierte del viraje.",
      "keys": [
@@ -4924,7 +5118,7 @@
      "levels": []
     },
     {
-     "p": 340,
+     "p": 353,
      "title": "Cariprazina: de la manía aguda al mantenimiento, 2015–2024",
      "lead": "Dos ensayos de tres semanas mostraron eficacia en la manía (2015); el ensayo de mantenimiento de 2024 no separó del placebo, con una recaída del placebo inusualmente baja.",
      "keys": [
@@ -4936,7 +5130,7 @@
      "levels": []
     },
     {
-     "p": 341,
+     "p": 354,
      "title": "Cariprazina en la depresión del bipolar I (2016–2020)",
      "lead": "Tres de cuatro ensayos separaron del placebo con 1,5 mg/día, con diferencias de 2,5 a 4,0 puntos en la MADRS; la FDA aprobó la indicación en la depresión del bipolar I el 24 de mayo de 2019.",
      "keys": [
@@ -4953,7 +5147,7 @@
      ]
     },
     {
-     "p": 342,
+     "p": 355,
      "title": "Lumateperona en la depresión bipolar I y II (2021–2025)",
      "lead": "Con 42 mg/día separó del placebo sola (−4,6 en la MADRS) y con litio o valproato (−2,4), en el TB I y II; la FDA la aprobó en diciembre de 2021.",
      "keys": [
@@ -4969,7 +5163,23 @@
      ]
     },
     {
-     "p": 343,
+     "p": 356,
+     "title": "Dextrometorfano en el TB: memantina (2020) y Auvelity (2022–2026)",
+     "lead": "El único ECA en el espectro bipolar usó dosis bajas de dextrometorfano con memantina sobre valproato; Auvelity está indicado en el TDM y su ficha obliga a cribar el TB.",
+     "keys": [
+      "P906",
+      "P907",
+      "N77",
+      "P908"
+     ],
+     "levels": [
+      "3",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "p": 357,
      "title": "ISRS: la evidencia en el trastorno bipolar, fármaco por fármaco",
      "lead": "Paroxetina, fluoxetina y sertralina reúnen casi todos los ensayos; citalopram y escitalopram, pilotos de 10 a 20 pacientes; la fluvoxamina, ninguno específico.",
      "keys": [
@@ -4978,7 +5188,7 @@
      "levels": []
     },
     {
-     "p": 344,
+     "p": 358,
      "title": "ISRS: autorizaciones y discurso (1987–2026)",
      "lead": "Ningún ISRS está autorizado en el trastorno bipolar en monoterapia. Manuales y consensos convergen en un viraje bajo y en una eficacia dudosa.",
      "keys": [
@@ -4994,7 +5204,7 @@
      "levels": []
     },
     {
-     "p": 345,
+     "p": 359,
      "title": "ISRS: las seis fichas, el viraje por brazo y tres lecturas",
      "lead": "Las seis fichas de la FDA piden cribar el trastorno bipolar y dan cifras de manía de ensayos en la depresión unipolar; las españolas solo piden precaución.",
      "keys": [
@@ -5008,7 +5218,7 @@
      "levels": []
     },
     {
-     "p": 346,
+     "p": 360,
      "title": "Bupropión: la evidencia, de las series de casos al metaanálisis",
      "lead": "Casi toda la evidencia en el trastorno bipolar es añadida y pequeña: series, pilotos y dos ensayos mayores, uno frente a sertralina y venlafaxina y otro, junto con la paroxetina, frente al placebo.",
      "keys": [
@@ -5017,7 +5227,7 @@
      "levels": []
     },
     {
-     "p": 347,
+     "p": 361,
      "title": "Bupropión: autorizaciones y discurso (1983–2026)",
      "lead": "Autorizado en la depresión mayor, nunca en la bipolar. El discurso pasa de la promesa de las series a la cautela de los metaanálisis.",
      "keys": [
@@ -5033,7 +5243,7 @@
      "levels": []
     },
     {
-     "p": 348,
+     "p": 362,
      "title": "Bupropión: las dos fichas, el viraje y tres lecturas",
      "lead": "La FDA advierte que no está aprobado en la depresión bipolar; la AEMPS añade que, con eutimizantes, podría virar menos. Los datos de viraje van del 0 al 54,5 %.",
      "keys": [
@@ -5048,7 +5258,7 @@
      "levels": []
     },
     {
-     "p": 349,
+     "p": 363,
      "title": "Clonidina: la evidencia, de Jouvent a la dexmedetomidina",
      "lead": "Casi todo es de los años ochenta: series abiertas, dos ensayos negativos y dos cruzados perdidos. En 2022, un ensayo añadido al litio y la dexmedetomidina.",
      "keys": [
@@ -5057,7 +5267,7 @@
      "levels": []
     },
     {
-     "p": 350,
+     "p": 364,
      "title": "Clonidina: fichas y discurso (1980–2026)",
      "lead": "Antihipertensivo desde 1972 (España) y 1974 (EE. UU.), nunca autorizado en el TB; la dexmedetomidina, solo en la agitación.",
      "keys": [
@@ -5070,7 +5280,7 @@
      "levels": []
     },
     {
-     "p": 351,
+     "p": 365,
      "title": "Clonidina: cuatro fichas, las dosis y tres lecturas",
      "lead": "Ninguna ficha menciona la manía. La española advierte de la depresión; la de liberación prolongada mide la somnolencia; la de Igalmi, la hipotensión de la dexmedetomidina.",
      "keys": [
@@ -5084,7 +5294,7 @@
      "levels": []
     },
     {
-     "p": 352,
+     "p": 366,
      "title": "Tamoxifeno: la evidencia, del NIMH al endoxifeno",
      "lead": "Inhibidor de la PKC: cinco ensayos pequeños frente a placebo entre 2007 y 2016; después, su metabolito, el endoxifeno, frente a divalproato.",
      "keys": [
@@ -5093,7 +5303,7 @@
      "levels": []
     },
     {
-     "p": 353,
+     "p": 367,
      "title": "Tamoxifeno: fichas y discurso (2000–2026)",
      "lead": "Antiestrógeno oncológico, nunca autorizado en el TB en Europa ni en EE. UU.; las guías lo dejan en tercera línea.",
      "keys": [
@@ -5106,7 +5316,7 @@
      "levels": []
     },
     {
-     "p": 354,
+     "p": 368,
      "title": "Tamoxifeno: dos fichas, la respuesta y tres lecturas",
      "lead": "Ninguna ficha menciona la manía. La española pide evitar los inhibidores del CYP2D6, porque reducen el endoxifeno; la estadounidense no los nombra.",
      "keys": [
@@ -5116,7 +5326,7 @@
      "levels": []
     },
     {
-     "p": 355,
+     "p": 369,
      "title": "Pramipexol: la evidencia, de las series a PAX-BD",
      "lead": "Agonista D2/D3 del Parkinson: dos ensayos pequeños positivos en 2004, dos negativos en cognición y un ensayo pragmático cerrado antes de tiempo.",
      "keys": [
@@ -5125,7 +5335,7 @@
      "levels": []
     },
     {
-     "p": 356,
+     "p": 370,
      "title": "Pramipexol: fichas y discurso (1998–2026)",
      "lead": "Autorizado en el Parkinson y las piernas inquietas, nunca en la depresión; CANMAT lo deja en tercera línea.",
      "keys": [
@@ -5140,7 +5350,7 @@
      "levels": []
     },
     {
-     "p": 357,
+     "p": 371,
      "title": "Pramipexol: dos fichas, la respuesta y tres lecturas",
      "lead": "Ninguna ficha menciona la depresión, pero las dos avisan de la manía, los impulsos y la abstinencia. La europea pide evitar los antipsicóticos.",
      "keys": [
@@ -5150,7 +5360,7 @@
      "levels": []
     },
     {
-     "p": 358,
+     "p": 372,
      "title": "Hormona tiroidea: la evidencia, de Stancer a Walshaw",
      "lead": "Levotiroxina a dosis suprafisiológicas y T3: series abiertas muy favorables, un ECA fallido en depresión y uno en ciclación rápida.",
      "keys": [
@@ -5159,7 +5369,7 @@
      "levels": []
     },
     {
-     "p": 359,
+     "p": 373,
      "title": "Hormona tiroidea: fichas y discurso (2001–2026)",
      "lead": "Autorizada para el tiroides, nunca en el TB; CANMAT la deja en tercera línea y Goodwin y Jamison recomiendan la T3 pronto.",
      "keys": [
@@ -5173,7 +5383,7 @@
      "levels": []
     },
     {
-     "p": 360,
+     "p": 374,
      "title": "Hormona tiroidea: las fichas, lo que mide cada estudio y tres lecturas",
      "lead": "Ninguna ficha menciona el TB. Las dos avisan del exceso: la ansiedad, el hueso y el corazón; la española, además, de la psicosis.",
      "keys": [
@@ -5183,7 +5393,7 @@
      "levels": []
     },
     {
-     "p": 361,
+     "p": 375,
      "title": "Combinaciones frecuentes: la evidencia (2000–2016)",
      "lead": "Añadir un antipsicótico al litio o al valproato acelera la respuesta en la manía y retrasa la recaída en muestras enriquecidas; añadir un antidepresivo no aporta.",
      "keys": [
@@ -5199,7 +5409,7 @@
      "levels": []
     },
     {
-     "p": 362,
+     "p": 376,
      "title": "Combinaciones frecuentes: fichas, práctica real y discurso",
      "lead": "La FDA nombra la combinación en la ficha del antipsicótico; en la práctica, una de cada cinco personas ingresadas toma cuatro psicofármacos o más.",
      "keys": [
@@ -5215,7 +5425,7 @@
      "levels": []
     },
     {
-     "p": 363,
+     "p": 377,
      "title": "Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas",
      "lead": "Las combinaciones mejor estudiadas son las de un antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.",
      "keys": [
@@ -5231,7 +5441,7 @@
      "levels": []
     },
     {
-     "p": 364,
+     "p": 378,
      "title": "Los demás fármacos del trastorno bipolar: orígenes",
      "lead": "Ninguno de estos fármacos se diseñó para el trastorno bipolar: llegaron desde la epilepsia, la anestesia y la tuberculosis.",
      "keys": [
@@ -5244,25 +5454,25 @@
   {
    "num": "15",
    "title": "Cursos farmacológicos",
-   "a": 370,
-   "z": 381,
+   "a": 384,
+   "z": 395,
    "q": "¿Cómo se ve en el curso de una persona lo que un ensayo mide en un grupo?",
    "qnote": "Los cursos no añaden evidencia. Traducen el resultado de un ensayo a una trayectoria cualitativa, con la carga adversa o la exposición en el panel inferior, para leer la fase, el polo y el tiempo a la vez.",
    "ideas": [
     [
      "1 · Cada curso ilustra un ensayo, no lo sustituye",
      "Las trayectorias son viñetas: la altura es cualitativa y las fases no están calibradas. El dato que ancla cada curso procede del dosier, como la respuesta del 57,6 % frente al 36,1 % con quetiapina en BOLDER I (D05).",
-     "p. 372"
+     "p. 386"
     ],
     [
      "2 · La respuesta aguda no garantiza la prevención",
      "La cariprazina separó del placebo en la depresión (MD-56: −4,0 en la MADRS con 1,5 mg/d), pero en MD-25 no previno la recaída: HR 0,89 (0,52–1,51) con 3 mg/d (D10).",
-     "p. 376"
+     "p. 390"
     ],
     [
      "3 · La exposición cambia sin cambiar la dosis",
      "La semivida de la carbamazepina pasa de unas 36 horas tras dosis única a 16–24 en administración repetida y a 9–10 con otros inductores (D03). Tiazidas, IECA/ARA-II, AINE y deshidratación pueden elevar la litemia (D01).",
-     "p. 378"
+     "p. 392"
     ]
    ],
    "synth": [
@@ -5330,14 +5540,14 @@
    ],
    "entries": [
     {
-     "p": 371,
+     "p": 385,
      "title": "Láminas de curso farmacológico: índice en miniatura",
      "lead": "Diez cursos ilustrativos que traducen a la geometría del atlas el efecto por fase y por polo, la exposición y la seguridad.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 372,
+     "p": 386,
      "title": "Curso 19 · Quetiapina: depresión aguda y continuación",
      "lead": "Respuesta en BOLDER I del 57,6 % frente al 36,1 %; en la continuación, HR depresivo 0,43 y maníaco 0,75 (IC incluye 1).",
      "keys": [
@@ -5346,7 +5556,7 @@
      "levels": []
     },
     {
-     "p": 373,
+     "p": 387,
      "title": "Curso 20 · Litio en depresión bipolar aguda: efecto incierto",
      "lead": "EMBOLDEN I: MADRS −13,60 con litio frente a −11,81 con placebo (p=0,123); RR de respuesta 1,18 [0,99–1,41].",
      "keys": [
@@ -5357,7 +5567,7 @@
      ]
     },
     {
-     "p": 374,
+     "p": 388,
      "title": "Curso 21 · Aripiprazol: manía aguda y mantenimiento antimaníaco",
      "lead": "Manía: YMRS −12,0 frente a −9,7 (Young 2009). Mantenimiento: HR maníaco 0,35 [0,16–0,75]; depresivo 0,81 [0,36–1,81].",
      "keys": [
@@ -5366,7 +5576,7 @@
      "levels": []
     },
     {
-     "p": 375,
+     "p": 389,
      "title": "Curso 22 · Olanzapina-fluoxetina en depresión bipolar I",
      "lead": "Tohen 2003: respuesta 56,1 % frente a 30,4 %; manía emergente 6,4 % frente a 6,7 % (p=0,86); duración óptima abierta.",
      "keys": [
@@ -5375,7 +5585,7 @@
      "levels": []
     },
     {
-     "p": 376,
+     "p": 390,
      "title": "Curso 23 · Cariprazina: respuesta depresiva sin prevención demostrada",
      "lead": "MD-56: diferencia MADRS −4,0 con 1,5 mg/d. MD-25: HR de recaída 0,89 [0,52–1,51] con 3 mg/d, sin superioridad.",
      "keys": [
@@ -5384,7 +5594,7 @@
      "levels": []
     },
     {
-     "p": 377,
+     "p": 391,
      "title": "Curso 24 · Risperidona de acción prolongada: prevención por polo",
      "lead": "Quiroz 2010: recurrencia con elevación del ánimo p<0,001, depresiva p=0,805. Latencia de liberación de unas 3 semanas.",
      "keys": [
@@ -5393,7 +5603,7 @@
      "levels": []
     },
     {
-     "p": 378,
+     "p": 392,
      "title": "Curso 25 · Carbamazepina: autoinducción y exposición",
      "lead": "Semivida ≈36 h tras dosis única, 16–24 h en administración repetida y 9–10 h con otros inductores; respuesta ERC 52 % frente a 26 %.",
      "keys": [
@@ -5402,7 +5612,7 @@
      "levels": []
     },
     {
-     "p": 379,
+     "p": 393,
      "title": "Curso 26 · Litio e interacción: ascenso de la litemia",
      "lead": "Tiazidas, IECA/ARA-II, AINE y deshidratación pueden elevar la litemia; vómitos, temblor grosero, ataxia o confusión: valoración urgente.",
      "keys": [
@@ -5415,25 +5625,25 @@
   {
    "num": "16",
    "title": "Resistencia y suicidio",
-   "a": 382,
-   "z": 402,
+   "a": 396,
+   "z": 416,
    "q": "¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?",
    "qnote": "La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.",
    "ideas": [
     [
      "1 · Antes de la resistencia, la pseudorresistencia",
      "El consenso define la depresión bipolar resistente como la falta de remisión sostenida 8 semanas tras dos ensayos adecuados, con dos monoterapias recomendadas o una monoterapia y una combinación. Antes se revisan diagnóstico, dosis, duración y adherencia (P98, 2019).",
-     "p. 383"
+     "p. 397"
     ],
     [
      "2 · El riesgo se concentra en fases y momentos",
      "En Finlandia, el 79 % de los suicidios con bipolar I ocurrió en un episodio depresivo (P208, 1994). En Dinamarca, el riesgo fue máximo justo tras el ingreso y justo tras el alta (P209, 2004).",
-     "p. 392"
+     "p. 406"
     ],
     [
      "3 · Litio: menos suicidios, pero no es una intervención de crisis",
      "En una revisión de 48 ECA en trastornos del ánimo, unipolares y bipolares, OR de suicidio frente a placebo 0,13 (0,03–0,66), con pocos eventos (P100, 2013); en el registro sueco, un 14 % menos de eventos en los periodos con litio (P102, 2017). Añadido tras un evento reciente no redujo los repetidos (P101, 2022).",
-     "p. 395"
+     "p. 409"
     ]
    ],
    "synth": [
@@ -5529,7 +5739,7 @@
    ],
    "entries": [
     {
-     "p": 383,
+     "p": 397,
      "title": "Resistencia al tratamiento: definiciones y niveles",
      "lead": "Llamar resistente a un cuadro exige antes comprobar diagnóstico, dosis, duración y adherencia; el consenso lo formaliza para la depresión bipolar.",
      "keys": [
@@ -5540,7 +5750,7 @@
      "levels": []
     },
     {
-     "p": 384,
+     "p": 398,
      "title": "Estrategias en resistencia: combinación y clozapina",
      "lead": "Cuando la monoterapia no basta, la combinación tiene ensayos controlados y la clozapina, series y estudios abiertos.",
      "keys": [
@@ -5551,7 +5761,7 @@
      "levels": []
     },
     {
-     "p": 385,
+     "p": 399,
      "title": "Resistencia: definición CINP de 2020 y fármacos añadidos",
      "lead": "La CINP fijó en 2020 criterios operativos de resistencia por fase; los fármacos añadidos con datos en la depresión resistente tienen evidencia de calidad baja.",
      "keys": [
@@ -5563,7 +5773,7 @@
      "levels": []
     },
     {
-     "p": 386,
+     "p": 400,
      "title": "Resistencia y diátesis bipolar: cuatro estudios de 2005",
      "lead": "Cuatro trabajos del mismo monográfico plantean que parte de la depresión resistente es bipolar no reconocida y que los antidepresivos prolongados pueden cronificarla.",
      "keys": [
@@ -5578,7 +5788,7 @@
      ]
     },
     {
-     "p": 387,
+     "p": 401,
      "title": "Ketamina en la depresión bipolar: revisiones de 2023",
      "lead": "En ocho estudios con 235 pacientes, la ketamina intravenosa añadida al eutimizante logró respuesta en el 48 %, frente al 5 % con placebo; la vía oral tiene menos ensayos y no separa el TB.",
      "keys": [
@@ -5590,7 +5800,7 @@
      ]
     },
     {
-     "p": 388,
+     "p": 402,
      "title": "TEC en la depresión bipolar resistente y en la manía (2014–2021)",
      "lead": "En el único ECA, la TEC dio más respuesta que los fármacos y la misma remisión; la cognición general no empeoró, la memoria autobiográfica sí.",
      "keys": [
@@ -5611,7 +5821,7 @@
      ]
     },
     {
-     "p": 389,
+     "p": 403,
      "title": "Esketamina en la depresión bipolar resistente (2023–2026)",
      "lead": "Sin ensayos aleatorizados: las cohortes describen respuestas parecidas a las de la unipolar, pocos virajes agudos y más en el mantenimiento.",
      "keys": [
@@ -5631,7 +5841,7 @@
      ]
     },
     {
-     "p": 390,
+     "p": 404,
      "title": "Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina",
      "lead": "Resistencia: sin remisión sostenida de 8 semanas tras dos ensayos adecuados (P98); clozapina: 15 estudios, 1.044 pacientes (P99).",
      "keys": [
@@ -5642,7 +5852,7 @@
      "levels": []
     },
     {
-     "p": 391,
+     "p": 405,
      "title": "Riesgo suicida: evaluación independiente en toda fase",
      "lead": "Capa transversal: aparece en todas las matrices y láminas como recordatorio, no como variable de un perfil.",
      "keys": [
@@ -5653,7 +5863,7 @@
      "levels": []
     },
     {
-     "p": 392,
+     "p": 406,
      "title": "Suicidio en el trastorno bipolar: fase, momento y letalidad",
      "lead": "El suicidio bipolar se concentra en la fase depresiva o mixta, alrededor del ingreso y del alta, y con fármacos de alta letalidad a mano.",
      "keys": [
@@ -5666,7 +5876,7 @@
      "levels": []
     },
     {
-     "p": 393,
+     "p": 407,
      "title": "Suicidio bipolar: mortalidad estandarizada y riesgo vital",
      "lead": "Las razones de mortalidad por suicidio rondan 15–22 en los metaanálisis; el riesgo vital baja del 19 % al 4–8 % según la gravedad de la muestra.",
      "keys": [
@@ -5676,7 +5886,7 @@
      "levels": []
     },
     {
-     "p": 394,
+     "p": 408,
      "title": "Genética del suicidio: gemelos y adopción",
      "lead": "Los gemelos monocigóticos concuerdan en suicidio o intento en torno al 23 %, pero el cociente de 175 con los dicigóticos se considera poco fiable.",
      "keys": [
@@ -5686,7 +5896,7 @@
      "levels": []
     },
     {
-     "p": 395,
+     "p": 409,
      "title": "Litio y suicidio: qué dicen ensayos y registros",
      "lead": "La señal antisuicida del litio es robusta en los metaanálisis y en los registros, pero no se reprodujo al añadirlo en una población de alto riesgo.",
      "keys": [
@@ -5697,7 +5907,7 @@
      "levels": []
     },
     {
-     "p": 396,
+     "p": 410,
      "title": "Litio y suicidio: metarrevisión de 1980 a 2017",
      "lead": "Una revisión de las revisiones sistemáticas de 37 años concluye que la evidencia favorece «abrumadoramente» al litio como antisuicida y que la práctica lo infrautiliza.",
      "keys": [
@@ -5708,7 +5918,7 @@
      ]
     },
     {
-     "p": 397,
+     "p": 411,
      "title": "Litio y suicidio: cifras fechadas, 1990–2025",
      "lead": "Cada década repite la señal con un diseño distinto: series clínicas, metaanálisis de ECA y revisiones; el litio sigue siendo el único fármaco con ella.",
      "keys": [
@@ -5721,7 +5931,7 @@
      "levels": []
     },
     {
-     "p": 398,
+     "p": 412,
      "title": "Litio: mortalidad, suicidio, prevención y riñón",
      "lead": "En la cohorte taiwanesa de 2000–2016, el litio se asoció a menos de la mitad de mortalidad total, por suicidio y natural; los datos son observacionales.",
      "keys": [
@@ -5737,7 +5947,7 @@
      "levels": []
     },
     {
-     "p": 399,
+     "p": 413,
      "title": "Litio: siete afirmaciones contra los mitos y un Delphi, 2023–2025",
      "lead": "Dos documentos de consenso italianos defienden el litio como primera elección; el panel no se puso de acuerdo en la depresión aguda ni en la manía aguda.",
      "keys": [
@@ -5748,7 +5958,7 @@
      "levels": []
     },
     {
-     "p": 400,
+     "p": 414,
      "title": "Cronograma de riesgo y plan de seguridad",
      "lead": "El riesgo no es constante: se concentra en estados y periodos reconocibles, que el plan de seguridad debe anticipar.",
      "keys": [
@@ -5763,25 +5973,25 @@
   {
    "num": "Ap.",
    "title": "Lecturas, glosario y método",
-   "a": 403,
-   "z": 411,
+   "a": 417,
+   "z": 425,
    "q": "¿De dónde sale cada cifra del atlas, y qué se corrigió de los materiales de partida?",
    "qnote": "El apéndice documenta el método: qué se cotejó, qué se retiró y cómo se citan los libros y el material docente. Las lecturas no aportan cifras salvo donde una lámina las cita.",
    "ideas": [
     [
      "1 · La adherencia condiciona cualquier resultado",
      "En una gran base de datos estadounidense, cerca de la mitad de los pacientes no fue adherente al litio ni a los fármacos de mantenimiento en 12 meses; la falta de adherencia se asocia a recaída, hospitalización e intento de suicidio (P141, 2018).",
-     "p. 404"
+     "p. 418"
     ],
     [
      "2 · Solo entra la cifra que respalda la fuente",
      "Cada cifra del documento de origen se cotejó con 66 registros de PubMed (P112–P177). La «mitad de los suicidios bipolares en estados mixtos» no figura en la revisión citada, que habla de los suicidios debidos a trastornos del ánimo (P175, 2014).",
-     "p. 406"
+     "p. 420"
     ],
     [
      "3 · Correcciones explícitas de los originales",
      "Para el bipolar I basta un episodio maníaco, sin depresión obligatoria (N1). El eje único depresión-manía se sustituye por dos dimensiones que pueden coexistir, síntomas depresivos y activación, y se retiran las escalas implícitas sin calibrar.",
-     "p. 405"
+     "p. 419"
     ]
    ],
    "synth": [
@@ -5849,7 +6059,7 @@
    ],
    "entries": [
     {
-     "p": 404,
+     "p": 418,
      "title": "Adherencia, ciclación rápida histórica e instrumentos",
      "lead": "Fuentes de contexto: la adherencia como condición de cualquier resultado y la ciclación rápida antes de los ensayos modernos.",
      "keys": [
@@ -5865,14 +6075,14 @@
      "levels": []
     },
     {
-     "p": 405,
+     "p": 419,
      "title": "Convenciones gráficas del atlas",
      "lead": "",
      "keys": [],
      "levels": []
     },
     {
-     "p": 406,
+     "p": 420,
      "title": "Cotejo de las cifras con PubMed",
      "lead": "Cada cifra de partida se comparó con el resumen de PubMed; solo entran en el atlas las que el resumen respalda.",
      "keys": [
@@ -5881,21 +6091,21 @@
      "levels": []
     },
     {
-     "p": 407,
+     "p": 421,
      "title": "Glosario bilingüe y equivalencias de términos",
      "lead": "Para leer la bibliografía en inglés y las fichas oficiales sin perder el matiz.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 408,
+     "p": 422,
      "title": "Lecturas recomendadas · artículos, 2002–2025",
      "lead": "Revisiones y ensayos útiles para estudiar el espectro bipolar, ordenados por año. Una línea describe qué es cada uno, no lo que concluye.",
      "keys": [],
      "levels": []
     },
     {
-     "p": 409,
+     "p": 423,
      "title": "Lecturas recomendadas · libros y material docente",
      "lead": "Los libros de Ghaemi se citan como opinión de experto fechada; las presentaciones NEI, como material docente.",
      "keys": [
@@ -13627,16 +13837,296 @@
    "Consultado el 3-dic-2026.",
    "accessdata.fda.gov · NDA 211243",
    ""
+  ],
+  [
+   "P897",
+   "Inducing lifestyle regularity in recovering bipolar disorder patients: results from the maintenance therapies in bipolar disorder protocol.",
+   "E Frank, S Hlastala, A Ritenour et al.",
+   "Biol Psychiatry. 1997;41(12):1165-73.",
+   "10.1016/s0006-3223(96)00241-7",
+   "9171907"
+  ],
+  [
+   "P898",
+   "Social Rhythm Therapies for Mood Disorders: an Update.",
+   "P L Haynes, D Gengler, M Kelly",
+   "Curr Psychiatry Rep. 2016;18(8):75.",
+   "10.1007/s11920-016-0712-3",
+   "27338753"
+  ],
+  [
+   "P899",
+   "Efficacy of the interpersonal and social rhythm therapy (IPSRT) in patients with bipolar disorder: results from a real-world, controlled trial.",
+   "L Steardo Jr, M Luciano, G Sampogna et al.",
+   "Ann Gen Psychiatry. 2020;19:15.",
+   "10.1186/s12991-020-00266-7",
+   "32165907"
+  ],
+  [
+   "P900",
+   "Effect of combining social rhythm therapy to treatment of bipolar disorder versus treatment as usual: a comparative study on a sample of Egyptian patients.",
+   "E Darwish, A Mubarak, M Eissa, R Amer",
+   "Middle East Curr Psychiatry. 2024;31:6.",
+   "10.1186/s43045-024-00393-x",
+   ""
+  ],
+  [
+   "P901",
+   "NICE guidance on psychological treatments for bipolar disorder: searching for the evidence.",
+   "S Jauhar, P J McKenna, K R Laws",
+   "Lancet Psychiatry. 2016;3(4):386-8. Personal View.",
+   "10.1016/S2215-0366(15)00545-3",
+   "26853311"
+  ],
+  [
+   "P902",
+   "NICE guidance on psychological treatments for bipolar disorder.",
+   "T Kendall, R Morriss, E Mayo-Wilson et al.",
+   "Lancet Psychiatry. 2016;3(4):317-20. Comentario del grupo de elaboración de la guía.",
+   "10.1016/S2215-0366(16)00082-1",
+   "27063379"
+  ],
+  [
+   "P903",
+   "Psychosocial therapies for the adjunctive treatment of bipolar disorder in adults: network meta-analysis.",
+   "M L Chatterton, E Stockings, M Berk et al.",
+   "Br J Psychiatry. 2017;210(5):333-341.",
+   "10.1192/bjp.bp.116.195321",
+   "28209591"
+  ],
+  [
+   "P904",
+   "Mania and Mood Destabilization Induced by Antidepressant Therapy in Bipolar and Unipolar Depression: A Systematic Review.",
+   "C Sardinha, F Novais",
+   "Curr Treat Options Psychiatry. 2026;13:21.",
+   "10.1007/s40501-026-00391-2",
+   ""
+  ],
+  [
+   "P905",
+   "Treating Depression in the Context of Mania or Mania Risk in Youth.",
+   "M K Kapur, I Zalpuri, S Tran, M K Singh",
+   "Curr Treat Options Psychiatry. 2020;7:400-415.",
+   "10.1007/s40501-020-00225-9",
+   ""
+  ],
+  [
+   "P906",
+   "Combination of dextromethorphan and memantine in treating bipolar spectrum disorder: a 12-week double-blind randomized clinical trial.",
+   "S-Y Lee, T-Y Wang, S-L Chen et al.",
+   "Int J Bipolar Disord. 2020;8(1):11.",
+   "10.1186/s40345-019-0174-8",
+   "32115672"
+  ],
+  [
+   "P907",
+   "Dextromethorphan-induced manic symptoms in a bipolar patient on lithium.",
+   "J M Bostwick",
+   "Psychosomatics. 1996;37(6):571-3. Caso clínico.",
+   "10.1016/S0033-3182(96)71523-2",
+   "8942208"
+  ],
+  [
+   "P908",
+   "Dextromethorphan/Bupropion: Pharmacology, Indications, Dosing Guidelines and Adverse Effects. Brain Guide, documento de formación médica continuada [∆] (editorial no consignada en el documento; versión de agosto de 2026).",
+   "S Malleza",
+   "Material docente, 2026.",
+   "",
+   ""
+  ],
+  [
+   "N77",
+   "Auvelity (NDA 215430): ficha vigente (suplementos S-009 y S-018, 2026), indicaciones en el trastorno depresivo mayor y, desde abril de 2026, en la agitación asociada a la demencia de la enfermedad de Alzheimer; advertencia 5.4, activación de manía o hipomanía.",
+   "US Food and Drug Administration (Drugs@FDA).",
+   "Consultado el 3-dic-2026.",
+   "accessdata.fda.gov · NDA 215430",
+   ""
+  ],
+  [
+   "P909",
+   "Manic temporality.",
+   "W Martin, T Gergel, G S Owen",
+   "Philos Psychol. 2019;32(1):72-97.",
+   "10.1080/09515089.2018.1502873",
+   "30416391"
+  ],
+  [
+   "P910",
+   "Varieties of temporal experience in depression.",
+   "M Ratcliffe",
+   "J Med Philos. 2012;37(2):114-38.",
+   "10.1093/jmp/jhs010",
+   "22474140"
+  ],
+  [
+   "P911",
+   "Taking subjectivity seriously: towards a unification of phenomenology, psychiatry, and neuroscience.",
+   "E J Kyzar, G H Denfield",
+   "Mol Psychiatry. 2023;28(1):10-16.",
+   "10.1038/s41380-022-01891-2",
+   "36460728"
+  ],
+  [
+   "P912",
+   "Can disorders of subjective time inform the differential diagnosis of psychiatric disorders? A transdiagnostic taxonomy of time.",
+   "L Kent, B Nelson, G Northoff",
+   "Early Interv Psychiatry. 2023;17(3):231-243.",
+   "10.1111/eip.13333",
+   "36935204"
+  ],
+  [
+   "P913",
+   "\"I actually don't know who I am\": the impact of bipolar disorder on the development of self.",
+   "M L Inder, M T Crowe, S Moor et al.",
+   "Psychiatry. 2008;71(2):123-33.",
+   "10.1521/psyc.2008.71.2.123",
+   "18573034"
+  ],
+  [
+   "P914",
+   "Delusions: Concept, Structure, and Clinical Boundaries.",
+   "J Nordgaard, M G Henriksen",
+   "Psychiatr Clin North Am. 2026;49(4):655-667.",
+   "10.1016/j.psc.2026.02.003",
+   "42914488"
+  ],
+  [
+   "P915",
+   "[Endogenicity as the cause of melancholia and of typus melancholicus]. Artículo en alemán, sin resumen.",
+   "H Tellenbach",
+   "Folia Psychiatr Neurol Jpn. 1967;21(4):241-9.",
+   "",
+   "5632089"
+  ],
+  [
+   "P916",
+   "[Critical remarks on Tellenbach's concept of \"typus melancholicus\"]. Artículo en alemán, sin resumen.",
+   "J Glatzel",
+   "Arch Psychiatr Nervenkr. 1974;219(2):197-206.",
+   "",
+   "4848402"
+  ],
+  [
+   "P917",
+   "Time experience and time judgment in major depression, mania and healthy subjects. A controlled study of 93 subjects.",
+   "T Bschor, M Ising, M Bauer et al.",
+   "Acta Psychiatr Scand. 2004;109(3):222-9.",
+   "10.1046/j.0001-690x.2003.00244.x",
+   "14984395"
+  ],
+  [
+   "P918",
+   "Evaluation of time memory in acutely depressed patients, manic patients, and healthy controls using a time reproduction task.",
+   "R Mahlberg, T Kienast, T Bschor, M Adli",
+   "Eur Psychiatry. 2008;23(6):430-3.",
+   "10.1016/j.eurpsy.2007.07.001",
+   "18515048"
+  ],
+  [
+   "P919",
+   "Exploring the margins of the bipolar spectrum: temperamental features of the typus melancholicus.",
+   "G Stanghellini, A Raballo",
+   "J Affect Disord. 2007;100(1-3):13-21.",
+   "10.1016/j.jad.2006.09.039",
+   "17223199"
+  ],
+  [
+   "P920",
+   "Typus melancholicus is not the premorbid personality trait of unipolar (endogenous) depression.",
+   "T Furukawa, M Nakanishi, T Hamanaka",
+   "Psychiatry Clin Neurosci. 1997;51(4):197-202.",
+   "10.1111/j.1440-1819.1997.tb02582.x",
+   "9316163"
+  ],
+  [
+   "P921",
+   "Towards a reconceptualization of mixed states, based on an emotional-reactivity dimensional model.",
+   "C Henry, K M'Baïlara, A Desage et al.",
+   "J Affect Disord. 2007;101(1-3):35-41.",
+   "10.1016/j.jad.2006.10.027",
+   "17240456"
+  ],
+  [
+   "P922",
+   "Typus melancholicus: personality structure and the characteristics of major unipolar depressive episode.",
+   "G Stanghellini, M Bertelli, A Raballo",
+   "J Affect Disord. 2006;93(1-3):159-67.",
+   "10.1016/j.jad.2006.03.005",
+   "16650481"
+  ],
+  [
+   "L18",
+   "Le temps vécu. Études phénoménologiques et psychopathologiques.",
+   "E Minkowski.",
+   "Paris: d'Artrey; 1933. Trad. inglesa: Lived Time, trad. N Metzel. Evanston: Northwestern University Press; 1970. Contenido citado a través de P909.",
+   "",
+   ""
+  ],
+  [
+   "L19",
+   "Über Ideenflucht.",
+   "L Binswanger.",
+   "Zürich: Orell Füssli; 1933. Contenido citado a través de P909.",
+   "",
+   ""
+  ],
+  [
+   "L20",
+   "Melancholie und Manie. Phänomenologische Studien.",
+   "L Binswanger.",
+   "Pfullingen: Neske; 1960. Contenido citado a través de P909, que da sus páginas.",
+   "",
+   ""
+  ],
+  [
+   "L21",
+   "Temporality and psychopathology.",
+   "T Fuchs.",
+   "Phenomenol Cogn Sci. 2013;12(1):75-104. Revista filosófica, sin registro en PubMed.",
+   "10.1007/s11097-010-9189-4",
+   ""
+  ],
+  [
+   "L22",
+   "The life-world of persons with mood disorders.",
+   "T Fuchs.",
+   "En: G Stanghellini, M Broome, A Raballo, A V Fernandez, P Fusar-Poli, R Rosfort (eds.). The Oxford Handbook of Phenomenological Psychopathology. Oxford: Oxford University Press; 2019. págs. 617-633.",
+   "10.1093/oxfordhb/9780198803157.013.64",
+   ""
+  ],
+  [
+   "L23",
+   "Affective temperaments.",
+   "A Raballo, L Pelizza.",
+   "En: The Oxford Handbook of Phenomenological Psychopathology (véase L22). Oxford: Oxford University Press; 2019. Capítulo desde la pág. 803.",
+   "10.1093/oxfordhb/9780198803157.013.76",
+   ""
+  ],
+  [
+   "L24",
+   "Delusion and mood disorders.",
+   "O Doerr-Zegers.",
+   "En: The Oxford Handbook of Phenomenological Psychopathology (véase L22). Oxford: Oxford University Press; 2019. Capítulo desde la pág. 753.",
+   "10.1093/oxfordhb/9780198803157.013.73",
+   ""
+  ],
+  [
+   "L25",
+   "Reconsidering the affective dimension of depression and mania: towards a phenomenological dissolution of the paradox of mixed states.",
+   "A V Fernandez.",
+   "J Psychopathol. 2014;20:414-422. Sin registro en PubMed.",
+   "",
+   ""
   ]
  ],
- "method": 412,
+ "method": 426,
  "annex": [
-  416,
-  636
+  430,
+  650
  ],
  "bib": [
-  637,
-  834
+  651,
+  855
  ],
- "last": 411
+ "last": 425
 }
