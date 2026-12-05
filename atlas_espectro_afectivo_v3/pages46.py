@@ -1552,7 +1552,13 @@ MAP1 = [
      ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
                                (27, 'Fenomenología diferencial y frontera con el trastorno límite', 'F · E · I'),
                                (25, 'Bipolos de síntomas: depresión y manía en espejo', 'I · G'),
-                               (28, 'Temperamentos afectivos', 'E · H · I')])],
+                               (28, 'Temperamentos afectivos', 'E · H · I')]),
+     ('Mundo vivido del espectro', BLUE, [(('fenminkow', 'fenclock'), 'Tiempo vivido en la manía: Minkowski, Binswanger, entrevistas', 'H · E · I'),
+                                          ('fenbody', 'Cuerpo, temple y mundo en la manía', 'E · H · I'),
+                                          ('fenother', 'El otro, el yo y el delirio', 'E · I'),
+                                          ('fentypus', 'Typus melancholicus', 'E · H · I'),
+                                          ('fenmixed', 'Estados mixtos y transiciones', 'E · H · I'),
+                                          ('fenmatrix', 'Matriz de estatuto', 'I')])],
 ]
 
 IDEAS1 = [
@@ -1577,6 +1583,8 @@ EST1 = [
         'caía en los estudios más recientes y sólidos (P73, 2012).'),
     (5, 'En las series clínicas de 1965 a 2005, la irritabilidad (71 %) fue más frecuente que la euforia (63 %), y el 61 % de los '
         'pacientes maníacos tenía o había tenido psicosis (L13, 2007, tablas 2–1 y 2–7).'),
+    (4, 'En la manía aguda el tiempo se vive acelerado y los intervalos largos se acortan al reproducirlos; en la depresión el '
+        'flujo se enlentece y los intervalos cortos se alargan (P917, 2004; P918, 2008).'),
 ]
 PROP1 = [
     (6, 'La melancolía como desacoplamiento temporal entre organismo y entorno, con una «terapia resincronizadora» esbozada '
@@ -1586,6 +1594,10 @@ PROP1 = [
     (6, 'Cada síntoma depresivo tendría un opuesto maníaco, y casi cualquier combinación sería posible en la clínica (P206, 2008).'),
     (6, 'Cada temperamento tendría una naturaleza dual: atributos con sentido evolutivo y vulnerabilidad a los cambios del ánimo '
         '(P28, 2005).'),
+    (5, 'La manía tendría una anticipación global positiva no templada por la retención, que explicaría un insight asimétrico: '
+        'se reconocen los episodios pasados y se niegan el actual y los futuros (P909, 2019; 12 entrevistas).'),
+    (6, 'En la manía, el cuerpo vivido se expande y pierde resistencia, la euforia nace del exceso de impulso y el tiempo interno '
+        'se adelanta al del mundo (L22, 2019).'),
 ]
 OPEN1 = [
     (1, 'Ciclotimia. El DSM exige síntomas subumbrales y la CIE-11 admite periodos hipomaníacos umbral; sus reglas no son '
@@ -1598,12 +1610,16 @@ OPEN1 = [
         'psicosis bipolar (P133, 2017).'),
     (4, 'Comorbilidad límite. Se estabilizaron 3 de 12 pacientes con bipolar I y trastorno límite (25 %), frente a 43 de 58 sin '
         'él (74 %); la muestra con comorbilidad es mínima (P117, 2005).'),
+    (4, 'Typus melancholicus. Se asoció al temperamento hipertímico en 116 pacientes italianos (P919, 2007), pero un estudio '
+        'japonés con 140 pacientes no lo halló en la depresión unipolar (P920, 1997).'),
+    (6, 'Estados mixtos vividos. Para Fuchs, exceso de impulso frente a un mundo que resiste (L22, 2019); para Fernandez, un '
+        'cambio global de la intensidad del ánimo (L25, 2014). No hay estudios cualitativos de fases mixtas.'),
 ]
 
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Veinte láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la vivencia y la clínica clásica de la manía y la depresión bipolar.',
+                  'Veintiocho láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido del espectro.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
