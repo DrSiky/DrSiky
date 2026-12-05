@@ -13,6 +13,13 @@ from pages33 import ctext
 from pages38 import num
 
 PG = None
+from curkeys101 import KEY
+TITLES = {}   # (tipo, mixto) → título definitivo en el atlas
+
+
+def _p(cur):
+    """Número de página final de una lámina citada por su número en la v4.2."""
+    return PG(KEY[cur]) if PG else cur
 
 DEPC = (0.20, 0.46, 0.65)       # depresión
 DEPL = (0.62, 0.76, 0.86)
@@ -299,7 +306,7 @@ def bp_sheet(n, part, kind, mixed):
         k = max(1, round(len(cand) * P224[kind] / 100.0))
         caps = tuple(cand[-k:])
     name = 'bipolar I' if kind == 'I' else 'bipolar II'
-    title = 'Curso del %s %s fases mixtas' % (name, 'con' if mixed else 'sin')
+    title = TITLES.get((kind, mixed), 'Curso del %s %s fases mixtas' % (name, 'con' if mixed else 'sin'))
     tag = ('E · P01 (tablas 3 y 4, 2003), P178 (2003), P61 (2006), P62 (2014)%s | F · N4, N6 | G · secuencia esquemática calibrada'
            % (', P224 (2018), P503 (2008), P179 (2012), P184 (2026)' if mixed else ''))
     it = new_page(title, 'CAP. 6 · CARTA VITAL', tag, n)
@@ -399,10 +406,10 @@ def bp_sheet(n, part, kind, mixed):
     if kind == 'I' and not mixed:
         lect = ('Basta una manía para el diagnóstico, pero el tiempo enfermo es sobre todo depresivo y subumbral. El objetivo del '
                 'mantenimiento no es solo prevenir la manía: es reducir las semanas deprimidas y el residuo entre episodios (p. %d).'
-                % (PG('p151') if PG else 151))
+                % _p(151))
     elif kind == 'I':
         lect = ('Las semanas mixtas son pocas pero largas, nacen junto a la depresión y se acumulan en el curso avanzado. Ante una '
-                'depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y agitación (p. 7).')
+                'depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y agitación (p. %d).' % _p(7))
     elif not mixed:
         lect = ('El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía, breve y '
                 'egosintónica, apenas deja huella en la carta: hay que buscarla con un informante y fecharla.')
@@ -445,9 +452,9 @@ def cyclo_weeks(mixed):
 
 def cyclo_sheet(n, part, mixed):
     weeks = cyclo_weeks(mixed)
-    title = 'Curso de la ciclotimia %s fases mixtas' % ('con' if mixed else 'sin')
-    tag = ('F · N6 (DSM-5-TR), N3 (CDDR 2024, p. 240) | E · P78 (2003), P687 (2016), P866 (2010) | H · P06 (2000), L16 (2002)%s | '
-           'G · reglas dibujadas, no frecuencias' % (' | H · P76 (2013) | E · P184 (2026)' if mixed else ''))
+    title = TITLES.get(('C', mixed), 'Curso de la ciclotimia %s fases mixtas' % ('con' if mixed else 'sin'))
+    tag = ('F · N6 (DSM-5-TR), N3 (CDDR 2024, p. %d) | E · P78 (2003), P687 (2016), P866 (2010) | H · P06 (2000), L16 (2002)%s | '
+           'G · reglas dibujadas, no frecuencias' % (_p(240), ' | H · P76 (2013) | E · P184 (2026)' if mixed else ''))
     it = new_page(title, 'CAP. 6 · CARTA VITAL', tag, n)
     subtitle(it, ('Tres años de oscilaciones que nunca cruzan un umbral: lo que se calibra son las reglas del diagnóstico, no una '
                   'frecuencia poblacional.') if not mixed else
@@ -550,12 +557,12 @@ def cyclo_sheet(n, part, mixed):
                 ('Riesgo (P866, 2010)', 'BAR, con rasgos ciclotímicos: manía 22,7 % frente a 0,7 %'),
                 ('Análogo subumbral (P516, 2008)', 'bipolar no especificado como análogo (propuesta)')]
     else:
-        rows = [('Temperamento (P04)', 'ciclotímico y factor «depresión» de la manía (p. 25)'),
+        rows = [('Temperamento (P04)', 'ciclotímico y factor «depresión» de la manía (p. %d)' % _p(25)),
                 ('Dominios fuera de sincronía (P76)', 'ACE: combinación esperable de dominios (H, 2013)'),
                 ('Cosíntomas subumbrales (P184)', 'entrada en lo mixto: OR 3,03 frente a «sin síntomas»'),
                 ('Duración breve (P184)', 'lo mixto clínico rara vez dura días; ninguno llegó a 14'),
                 ('Lo que no hay', 'cifras de mixticidad propias de la ciclotimia'),
-                ('Lo que no es', 'cambios de horas: diferencial con el límite (p. 72)')]
+                ('Lo que no es', 'cambios de horas: diferencial con el límite (p. %d)' % _p(72))]
     yb = m0 + 52
     for lab_, val in rows:
         it.append(text(592, yb, lab_, 'Roboto-Medium', 9.4, INK))
@@ -567,7 +574,7 @@ def cyclo_sheet(n, part, mixed):
     esq = ('Altura, ritmo y alternancia de las oscilaciones son ilustrativos. La banda coloreada marca el territorio que, al cruzarse, '
            'cambia el diagnóstico.' + (' Las semanas moradas son descriptivas (H).' if mixed else ''))
     lect = ('La ciclotimia se diagnostica por el tiempo, no por la intensidad: hay que documentar dos años, la proporción sintomática y los '
-            'intervalos. El temperamento ciclotímico es otra cosa: rasgo de base, no diagnóstico (p. 25).') if not mixed else \
+            'intervalos. El temperamento ciclotímico es otra cosa: rasgo de base, no diagnóstico (p. %d).' % _p(25)) if not mixed else \
            ('Disforia, irritabilidad e inquietud en la misma semana se registran como descripción. Si una de esas fases cumple criterios de '
             'episodio, el diagnóstico pasa a bipolar y entonces sí puede aplicarse el especificador mixto.')
     card_row(it, [dict(title='Lo calibrado', pill='F', body=[calib]),

@@ -144,7 +144,7 @@ class Doc(BaseDocTemplate):
         c.drawString(ML, 72, 'Fernando José Segovia Vera')
         c.setFillColor(GRAY)
         c.setFont('Roboto-Regular', 7.8)
-        c.drawString(ML, 58, ('Breviario v1.2, edición de texto · %s · precede al atlas v4.2 en este volumen' % DATE) if FUSION else 'Breviario v1.2, edición %s · %s · remite a las páginas de la edición v4.2 del atlas' % ('de texto' if TEXTO else 'ilustrada', DATE))
+        c.drawString(ML, 58, ('Breviario v1.3, edición de texto · %s · precede al atlas v4.3 en este volumen' % DATE) if FUSION else 'Breviario v1.3, edición %s · %s · remite a las páginas de la edición v4.3 del atlas' % ('de texto' if TEXTO else 'ilustrada', DATE))
         c.restoreState()
 
     def chrome(self, c, doc):
@@ -162,7 +162,7 @@ class Doc(BaseDocTemplate):
         c.setStrokeColor(LINE)
         c.setLineWidth(0.5)
         c.line(ML, 28, W - MR, 28)
-        c.drawString(ML, 18, 'F. J. SEGOVIA VERA · BREVIARIO v1.2 · %s' % DATE.upper())
+        c.drawString(ML, 18, 'F. J. SEGOVIA VERA · BREVIARIO v1.3 · %s' % DATE.upper())
         c.setFont('Roboto-Bold', 7.5)
         c.setFillColor(NAVY)
         c.drawRightString(W - MR, 18, '%d' % doc.page)
@@ -292,7 +292,7 @@ def build(data, atlas_pdf, out):
     st_.append(Paragraph('Cómo se usa este breviario', S['h1']) if False else Paragraph('Cómo se usa este breviario', st('h1x', 'Roboto-Bold', 15.5, 19, NAVY, spaceAfter=6)))
     intro = [
         'Este breviario reúne, para la consulta clínica, lo esencial de cada capítulo del <i>Atlas clínico-geométrico del espectro '
-        'afectivo</i> (edición v4.2, %s): la pregunta clínica que lo abre, tres ideas clave, lo que está establecido, lo que es '
+        'afectivo</i> (edición v4.3, %s): la pregunta clínica que lo abre, tres ideas clave, lo que está establecido, lo que es '
         'propuesta y lo que sigue abierto, y una entrada por lámina.' % DATE,
         ('Cada capítulo incluye además, en recuadros malva, lo que muestran sus láminas más representativas: los datos de la figura '
          'transcritos en prosa o en tabla, con sus fuentes, y la página del atlas donde está la lámina completa.') if TEXTO else
