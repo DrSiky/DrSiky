@@ -77,6 +77,7 @@ import pages94 as P94   # lote 72: addendum del inventario (P857–P869)
 import pages97 as P97   # lote 74: TEC, esketamina, cariprazina y lumateperona (P870–P891)
 import pages99 as P99   # mundo vivido del espectro (P909–P922, L18–L25)
 import pages98 as P98   # lote 79: ritmos sociales, NICE, viraje 2026, dextrometorfano (P897–P908)
+import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
 import pages96 as P96   # lote 73: glosario y portada clara   # lote 73: síntesis ampliada lámina a lámina
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
@@ -126,7 +127,7 @@ from refs92 import REFS92
 from refs93 import REFS93
 from refs94 import REFS94
 import annex313 as AX
-AX.VERSION = 'v4.2'
+AX.VERSION = 'v4.4'
 
 FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  5 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
@@ -202,7 +203,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -417,6 +418,9 @@ P98.POS = POS48
 P99.PG = P46.PG
 P99.POS = POS48
 P76.ADD_OLD.update(P89.HOOKS)   # lote 67
+P101.PG = P46.PG
+P101.P100.PG = P46.PG
+P76.ADD_OLD.update(P101.SWAP)   # v4.3: cartas vitales en lugar de las láminas de curso replayadas (sustituye los ganchos de P88/P89)
 P80.PG = P46.PG
 P80.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}

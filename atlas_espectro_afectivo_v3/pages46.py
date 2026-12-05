@@ -1305,8 +1305,13 @@ MAP15 = [
      ('Fase aguda y continuación', BLUE, [(150, 'Curso 19 · Quetiapina: depresión aguda y continuación', 'G · E · F'),
                                           (151, 'Curso 20 · Litio en depresión bipolar aguda: efecto incierto', 'G · E'),
                                           (153, 'Curso 22 · Olanzapina-fluoxetina en depresión bipolar I', 'G · E · F'),
-                                          (154, 'Curso 23 · Cariprazina: respuesta depresiva sin prevención demostrada', 'G · E · F')])],
-    [('Prevención por polo', TEAL, [(152, 'Curso 21 · Aripiprazol: manía aguda y mantenimiento antimaníaco', 'G · E · F'),
+                                          (154, 'Curso 23 · Cariprazina: respuesta depresiva sin prevención demostrada', 'G · E · F'),
+                                          ('nc31', 'Curso 31 · Lurasidona: depresión aguda, prevención no demostrada', 'G · E'),
+                                          ('nc32', 'Curso 32 · Lumateperona: depresión bipolar I y II', 'G · E · F')])],
+    [('Manía aguda y prevención por polo', TEAL, [(152, 'Curso 21 · Aripiprazol: manía aguda y mantenimiento antimaníaco', 'G · E · F'),
+                                    ('nc28', 'Curso 28 · Cariprazina: manía aguda sin prevención demostrada', 'G · E'),
+                                    ('nc29', 'Curso 29 · Quetiapina: manía aguda y mantenimiento tras responder', 'G · E · F'),
+                                    ('nc30', 'Curso 30 · Valproato y litio en la manía aguda', 'G · E'),
                                     (155, 'Curso 24 · Risperidona de acción prolongada: prevención por polo', 'G · E · F')]),
      ('Exposición', PURPLE, [(156, 'Curso 25 · Carbamazepina: autoinducción y exposición', 'G · E'),
                              (157, 'Curso 26 · Litio e interacción: ascenso de la litemia', 'G · E')])],
@@ -1314,8 +1319,8 @@ MAP15 = [
 
 IDEAS15 = [
     ('1 · Cada curso ilustra un ensayo, no lo sustituye',
-     'Las trayectorias son viñetas: la altura es cualitativa y las fases no están calibradas. El dato que ancla cada curso procede '
-     'del dosier, como la respuesta del 57,6 % frente al 36,1 % con quetiapina en BOLDER I (D05).', 150),
+     'Cada carta separa lo calibrado, con su clave y su año, de lo esquemático: el orden y la forma de los episodios. El dato que '
+     'ancla cada curso procede del dosier, como la respuesta del 57,6 % frente al 36,1 % con quetiapina en BOLDER I (D05).', 150),
     ('2 · La respuesta aguda no garantiza la prevención',
      'La cariprazina separó del placebo en la depresión (MD-56: −4,0 en la MADRS con 1,5 mg/d), pero en MD-25 no previno la '
      'recaída: HR 0,89 (0,52–1,51) con 3 mg/d (D10).', 154),
@@ -1335,6 +1340,10 @@ EST15 = [
         '(P255, 2003; D07).'),
     (3, 'Risperidona de acción prolongada: menos recurrencias con elevación del ánimo (p < 0,001) y sin diferencia en las '
         'depresivas (p = 0,805) en el ensayo de Quiroz de 2010 (D08).'),
+    (3, 'Manía aguda: respuesta del 58,9 % frente al 44,1 % con cariprazina (P581, 2015), del 53,3 % frente al 27,4 % con quetiapina '
+        '(P354, 2005) y del 48 % con valproato y 49 % con litio frente al 25 % con placebo (P332, 1994).'),
+    (3, 'Quetiapina tras responder, añadida a litio o valproato: cualquier episodio, HR 0,28 y 0,32 (P358, 2008; P359, 2009).'),
+    (3, 'Lumateperona 42 mg: MADRS −4,6 frente a placebo en la depresión del TB I y del TB II (P266, 2021).'),
 ]
 PROP15 = [
     (1, 'Con litio, los vómitos, el temblor grosero, la ataxia o la confusión piden valoración urgente, con suspensión y litemia '
@@ -1348,15 +1357,17 @@ OPEN15 = [
         '(D01).'),
     (3, 'Prevención depresiva. Aripiprazol y risperidona de acción prolongada protegen de la manía sin efecto depresivo '
         'demostrado (D09; D08).'),
+    (3, 'Prevención tras la respuesta aguda. Cariprazina y lurasidona no separaron del placebo en sus ensayos de mantenimiento '
+        '(P583, 2024; P796, 2017).'),
 ]
 
 
 def chap15cover(n, part):
     return _cover(n, part, '15', 'Cursos farmacológicos',
-                  'Ocho cursos ilustrativos y su índice: el efecto por fase y por polo de cada fármaco, dibujado en la geometría del atlas.',
+                  'Trece cartas vitales y su índice: el efecto por fase y por polo de cada fármaco, dibujado semana a semana.',
                   '¿Cómo se ve en el curso de una persona lo que un ensayo mide en un grupo?',
-                  'Los cursos no añaden evidencia. Traducen el resultado de un ensayo a una trayectoria cualitativa, con la carga '
-                  'adversa o la exposición en el panel inferior, para leer la fase, el polo y el tiempo a la vez.',
+                  'Las cartas no añaden evidencia. Traducen el resultado de los ensayos a una trayectoria semana a semana, con el '
+                  'tratamiento, la carga adversa o la exposición en los carriles inferiores, para leer la fase, el polo y el tiempo a la vez.',
                   IDEAS15, MAP15, 157)
 
 
@@ -1379,7 +1390,9 @@ MAP16 = [
                              ('ketabd', 'Ketamina en la depresión bipolar, 2023', 'E · I'),
                              ('tecbd', 'TEC en la depresión resistente y en la manía', 'E · I'),
                              ('eskbd', 'Esketamina: solo datos de práctica real', 'E · I'),
-                             (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H')]),
+                             (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H'),
+                             ('nc33', 'Curso 33 · TEC en la depresión bipolar resistente', 'G · E'),
+                             ('nc34', 'Curso 34 · Ketamina intravenosa añadida', 'G · E')]),
      ('Riesgo suicida', NAVY, [(161, 'Riesgo suicida: evaluación independiente en toda fase', 'E · I'),
                                (162, 'Suicidio en el trastorno bipolar: fase, momento y letalidad', 'E · G · I')])],
     [('Litio y suicidio', TEAL, [(163, 'Litio y suicidio: qué dicen ensayos y registros', 'E · I'),
@@ -1444,7 +1457,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Dieciocho láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Veinte láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
