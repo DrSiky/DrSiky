@@ -258,4 +258,56 @@ LEADS = {
         'Ghaemi estima mixtos la mitad de los episodios depresivos mayores con definiciones amplias (L05, 2015 y 2017). La síntesis de 19.198 pacientes da el 35,2 % en la depresión bipolar y el 23,8 % en la unipolar (P693, 2018).',
     'Estados mixtos graves: seis subtipos fenomenológicos (2014)':
         'En 202 mixtos graves ingresados, seis factores; el 61,9 % no era predominantemente maníaco ni depresivo (P293, 2014). Con TEC remitió el 30,5 % de 197 pacientes (P694, 2015).',
+    'Caracterización clínica en dieciséis dominios':
+        'Describir a cada adulto en dieciséis dominios; el atlas lo usa como lista de comprobación (P193, 2022).',
+    'Cribado de bipolaridad: qué detecta cada instrumento':
+        'MDQ ≥ 7: sensibilidad 0,73 y especificidad 0,90 (P19, 2000); HCL-32: 80 % y 51 % (P20, 2005). Un negativo no excluye.',
+    'Escalas de gravedad y de temperamento':
+        'YMRS (P22, 1978), MADRS (P23, 1979), PHQ-9 (P26, 2001), QIDS-SR16 (P24, 2003) y TEMPS-A (P28, 2005) miden intensidad o rasgo, no polaridad.',
+    'Escalas psicométricas por dominio':
+        'Fountoulakis reúne 46 escalas en diez dominios y advierte que ninguna confirma un diagnóstico dudoso (L14, 2015).',
+    'Phelps (2016): la cuña de la hipomanía y el índice de bipolaridad':
+        'La bipolaridad como continuo de cinco puntos; el índice de Sachs, con 50 puntos, dio sensibilidad 0,91 y especificidad 0,90 (L17, 2016; P924, 2015).',
+    'Cribado breve y marcadores de conducta: RMS y «regla de tres»':
+        'El RMS dio sensibilidad 0,88 y especificidad 0,80 para el TB I en una sola muestra (P850, 2021); la «regla de tres» aparece en el 5–30 % (P851, 2015).',
+    'Marcadores de bipolaridad en el episodio depresivo':
+        'BRIDGE: 16,0 % de bipolares y 47,0 % con especificador (P34, 2011); viró el 19,6 % en 17,5 años (P14, 2011).',
+    'Depresión bipolar o unipolar: gradiente de gravedad y cribado':
+        'La depresión es más grave en el bipolar I que en el II y en la unipolar, y empieza unos diez años antes en los bipolares (P520, 2012; P521, 2013).',
+    'Depresión bipolar frente a unipolar: qué las distingue':
+        'La bipolar I, más labilidad, psicosis, enlentecimiento y consumo; la unipolar, más ansiedad, agitación e insomnio; diferencias de grupo (L13, 2007).',
+    'Bipolar I frente a bipolar II: diferencias clínicas':
+        'El bipolar II, depresiones más crónicas y ansiosas; el I, más graves y psicóticas. Los subtipos «crían en pureza» (6,1 % frente a 1,8 %) (L13, 2007).',
+    'La guía diagnóstica de la ISBD (2008)':
+        'La ISBD propuso hipomanía de 2 días, polaridad predominante y suprimir el esquizoafectivo; el DSM-5 no lo adoptó (P264, 2008).',
+    'Bipolaridad oculta en la depresión: el monográfico de 2005':
+        'En once trabajos de 2005, la bipolaridad oculta va del 16 al 80 % según el criterio, en muestras de referencia sin enmascarar (P777–P787).',
+    'Predictores de bipolaridad, marcadores y bienestar':
+        'Predictores muy específicos y poco sensibles (P06, 2000); PCR alta en todas las fases (P695, 2016).',
+    'Infradiagnóstico: las cifras de 1994–2000 y su alcance':
+        'Hacia 2000, el 40 % de los bipolares ingresados no tenía diagnóstico previo (P202, 2000) y el 37 % se diagnosticaba de unipolar (P210, 2000).',
+    'Latencias del diagnóstico bipolar: 2002 y 2022':
+        'Demora mediana de 3,5 años hasta pedir ayuda y de 6,7 hasta el diagnóstico (P222, 2022); las cifras de 2002 miden otro intervalo (P223).',
+    'Causas médicas y farmacológicas de síndromes afectivos':
+        'La manía puede ser secundaria a fármacos, infecciones o metabolismo (P42, 1978), y en el VIH puede anunciar la demencia (P44, 2009).',
+    'Diagnóstico diferencial y comorbilidad: preguntas clave':
+        'Límite, TDAH, sustancias y ansiedad son diferencial y comorbilidad a la vez (P29, P30, P35, P37); se atribuye por cronología e historia.',
+    'Bipolar II frente a trastorno límite: qué discrimina':
+        'Discriminan la familia, el curso y la fenomenología del ánimo; no la impulsividad ni la respuesta al tratamiento (P247, 2019; P262, 2013).',
+    'Límite frente a bipolar: los criterios DSM uno por uno':
+        'El abandono y la identidad clasifican bien al 85 %; la inestabilidad afectiva, presente en el 60 % de los bipolares, es la que peor discrimina (P450, 2020).',
+    'Bipolar y límite: solapamiento, orden de aparición y coste':
+        'Límite en el 9,3 % de 5.635 deprimidos (P447, 2013); menos comorbilidad con inicio más tardío (OR 0,91; P451, 2009).',
+    'TOC y trastorno bipolar: comorbilidad o síntoma del ánimo':
+        'TOC en el 11–21 % de los bipolares, con síntomas episódicos que empeoran en la depresión (P460, 2014).',
+    'Personalidad y límite: desarrollo, eje II y fármacos':
+        'Eje II del 28,8 % en remisión (P527, 2003) al 62 % (P526, 2004); el brexpiprazol falló en el límite (P499, 2025).',
+    'Psicosis, catatonía y contexto perinatal':
+        'Psicosis, catatonía y periparto se registran como capas con criterios formales (N3); el esquizoafectivo no es depresión más psicosis.',
+    'Psicosis cicloide (Leonhard) en el diferencial':
+        'El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003).',
+    'Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco':
+        'Cambia de diagnóstico el 36 % (P125, 2016); κ 0,57 y 0,50 (P126, P127); intermedio entre unipolar y esquizofrenia (P696, 2016).',
+    'Psicosis en la depresión: frecuencia, polaridad y pronóstico':
+        'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026).',
 }

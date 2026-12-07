@@ -518,39 +518,32 @@ IDEAS5 = [
 ]
 
 EST5 = [
-    (2, 'Las medianas de demora fueron de 3,5 años hasta pedir ayuda, 6,7 hasta el diagnóstico y 5,9 de enfermedad bipolar no '
-        'tratada, en 59 estudios con más de 40.000 personas (P222, 2022).'),
-    (4, 'De 550 personas con depresión mayor seguidas 17,5 años, el 19,6 % tuvo hipomanía o manía; predijeron el paso los síntomas '
-        'hipomaníacos subumbrales, la psicosis y la edad de inicio (P14, 2011).'),
-    (2, 'Predijeron el paso de depresión a trastorno bipolar el antecedente familiar (OR 2,89) y los síntomas psicóticos '
-        '(OR 4,76), en un metaanálisis de 56 estudios (P217, 2017).'),
-    (4, 'La depresión psicótica señala el bipolar I frente a la depresión recurrente (OR 4,61), pero no el bipolar II (OR 1,05), '
-        'en 4.724 sujetos de estudios familiares (P234, 2007).'),
-    (2, 'El trastorno esquizoafectivo es el diagnóstico menos estable y fiable del espectro psicótico-afectivo (P125, P126, '
-        'P127; 2015–2016).'),
-    (4, 'En los estudios comparativos de 1959 a 2006, la depresión bipolar I mostró más psicosis, enlentecimiento y estados mixtos, '
-        'y la unipolar más ansiedad, agitación y quejas somáticas; son diferencias de grupo (L13, 2007, tabla 1–3).'),
-    (4, 'Rapid Mood Screener: seis ítems; con cuatro o más, sensibilidad 0,88 y especificidad 0,80 para el TB I frente a la depresión mayor, en una sola muestra con un TB I cercano al 50 % y solo para el TB I (P850, 2021).'),
+    (2, 'Demora mediana: 3,5 años hasta pedir ayuda y 6,7 hasta el diagnóstico (P222, 2022).'),
+    (4, 'BRIDGE: 16,0 % de bipolares DSM-IV-TR y 47,0 % con especificador en 5.635 depresiones (P34, 2011).'),
+    (4, 'MDQ ≥ 7: sensibilidad 0,73 y especificidad 0,90 (P19, 2000).'),
+    (4, 'El 19,6 % de 550 depresiones viró a bipolar en 17,5 años (P14, 2011).'),
+    (4, 'Gravedad depresiva: bipolar I > bipolar II > unipolar (P520, 2012; P521, 2013).'),
+    (2, 'Predicen el viraje la familia (OR 2,89) y la psicosis (OR 4,76) (P217, 2017); la psicosis señala el bipolar I, no el II (P234, 2007).'),
+    (4, 'Límite en el 9,3 % de los deprimidos (P447, 2013); el abandono discrimina y la labilidad no (P450, 2020).'),
+    (2, 'TOC en el 11–21 % de los bipolares (P460, 2014).'),
+    (2, 'La PCR sube en todas las fases y no discrimina (P695, 2016).'),
+    (2, 'Esquizoafectivo: el diagnóstico menos estable y fiable (P125–P127, 2015–2016).'),
 ]
 PROP5 = [
-    (6, 'Describir a cada paciente adulto en dieciséis dominios para personalizar el manejo. Es una revisión narrativa sin grados '
-        'de evidencia; el atlas la usa como lista de comprobación (P193, 2022).'),
-    (6, 'La manía como síndrome de causas múltiples, igual que la hipertensión, que obliga a buscar causas secundarias cuando las '
-        'condiciones lo justifican (P42, 1978).'),
-    (6, 'El espectro bipolar como proceso de enfermedad y el trastorno límite como cuadro definido por rasgos (P262, 2013; L03, '
-        '2019, apéndice II). Es juicio de experto.'),
-    (4, 'La psicosis cicloide de Leonhard: el 10,3 % de 660 ingresados psicóticos, con buena validez discriminante y escasa '
-        'concordancia con los sistemas actuales (κ < 0,22) (P71, 2003).'),
+    (6, 'Describir a cada paciente en dieciséis dominios, como lista de comprobación (P193, 2022).'),
+    (6, 'La manía como síndrome de causas múltiples, que obliga a buscar causas secundarias (P42, 1978).'),
+    (6, 'Guía de la ISBD: hipomanía de 2 días, polaridad predominante y supresión del esquizoafectivo (P264, 2008).'),
+    (6, 'Índice de bipolaridad de Sachs según Phelps: con 50 puntos, sensibilidad 0,91 y especificidad 0,90 en una consulta (L17, 2016; P924, 2015).'),
+    (6, 'El espectro bipolar como proceso de enfermedad y el límite como cuadro de rasgos (P262, 2013; L03, 2019).'),
+    (4, 'Psicosis cicloide de Leonhard: el 10,3 % de 660 ingresados psicóticos, con escasa concordancia con los sistemas actuales (P71, 2003).'),
 ]
 OPEN5 = [
-    (6, 'Bipolar II o trastorno límite. Discriminan la historia familiar, el curso y la fenomenología del ánimo; no la '
-        'impulsividad ni la respuesta al tratamiento. Es una revisión narrativa que pide estudios directos (P247, 2019).'),
-    (4, 'Marcadores de laboratorio. Un modelo con analítica habitual alcanzó un área bajo la curva de 0,724, en un estudio '
-        'retrospectivo sin validación externa (P189, 2026).'),
-    (4, 'Especificidad de los cribados. El HCL-32 es sensible pero poco específico y no distingue el bipolar I del II (P20, 2005).'),
-    (4, 'Si la demora ha disminuido. Las cifras de 2002 y de 2022 miden intervalos distintos y no permiten afirmarlo (P223, 2002; '
-        'P222, 2022).'),
-    (4, 'Marcadores de conducta. La «regla de tres» y el «signo rojo» de Akiskal discriminan en grupo (OR > 4 en varios ítems), pero cada conducta aparece solo en el 5–30 % de los pacientes; alertan, no diagnostican (P851, 2015; 71.247 personas, autoinforme).'),
+    (4, '¿Sirve algún cribado para clasificar? El HCL-32 es poco específico (P20, 2005), y el Rapid Mood Screener se validó en una sola muestra y solo para el TB I (P850, 2021).'),
+    (4, '¿Ha disminuido la demora? Las cifras de 2002 y 2022 miden intervalos distintos (P223, 2002; P222, 2022).'),
+    (4, '¿Aportan los marcadores? La analítica habitual da un AUC de 0,724 sin validación externa (P189, 2026); las conductas de la «regla de tres» aparecen en el 5–30 % (P851, 2015).'),
+    (6, '¿Cuánto del límite comórbido es efecto del estado? (P454, 2006; P527, 2003). Discriminan la familia y el curso, no la impulsividad (P247, 2019).'),
+    (6, '¿El TOC del bipolar es comorbilidad o síntoma del ánimo? (P460, 2014, opinión de los autores).'),
+    (6, '¿Debe sobrevivir la categoría esquizoafectiva? Malhi propone suprimirla (P131, 2008); el metaanálisis de 2016 la sitúa entre ambos polos (P696).'),
 ]
 
 
@@ -565,7 +558,7 @@ def chap5cover(n, part):
 
 def chap5synth(n, part):
     return _synthpage(n, part, '5', 'cómo se sospecha y se delimita',
-                      'Lo establecido se refiere a la demora diagnóstica y a los predictores de bipolaridad; lo abierto, a los marcadores.',
+                      'Lo establecido es la demora, cuánto rinden los cribados y qué historia predice la bipolaridad; lo abierto, los marcadores y las fronteras.',
                       EST5, PROP5, OPEN5,
                       ['Sospecha de bipolaridad: los metaanálisis (E2: P217, P222) y las grandes cohortes (E4: P14, P34) prevalecen sobre las '
                        'series y concuerdan en que la historia (antecedente familiar, psicosis, hipomanía subumbral) pesa más que cualquier '

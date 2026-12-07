@@ -1150,3 +1150,15 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_8.pdf`. Inf
 - **Términos en todo el libro:** «distraibilidad» y «agitación psicomotora» (forma mayoritaria del libro); «ansiedad» por «angustia ansiosa»; González-Pinto; Rávena-San Diego; cita de L01 en español.
 - **Síntesis (pages46):** Establecido con los metaanálisis de prevalencia (P674, P693), P224, P689, P503, P293, el ECA de la lurasidona (P692), CANMAT/ISBD (P142) y las revisiones (P227, P230, P231); Abierto en preguntas.
 - **Síntesis ampliada (leads95):** 18 entradas del cap. 4.
+
+## v4.9 · revisión del capítulo 5 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Informe: REVISION_cap05_v4_8.md.
+
+- **Remisiones:** p. 99 (tabla ISBD → p. 102); pp. 105–106 (latencias en p. 106, infradiagnóstico en p. 105); p. 104 (frecuencia de mixtos → p. 76); p. 117 (conversión → p. 134); p. 108 (fila 09: pp. 7 y 11–13); p. 113 (añade p. 199); p. 114 (marco fenomenológico en pp. 26–33, sin «esta edición»; pie recolocado sin solaparse con la nota).
+- **Pastillas:** sin niveles de evidencia como pastilla (pp. 97, 102, 103); H para opiniones de experto (pp. 95, 96, 102, 103, 109, 112). La tarjeta «Un error frecuente» (p. 95) conserva «E · L14» porque comparte texto con la tarjeta contigua.
+- **Fechas:** cabeceras de pp. 92–94, 98, 104–108, 112, 115–117; P787 en el rango de la p. 103; P206 y P45–P51 en sus cabeceras; Judd 2003 con su clave (P13).
+- **Autorreferencias retiradas:** «texto completo» (pp. 104, 106, 110), «el registro indexa» (p. 107), «la comparación del resumen» (p. 115), «no se ha cotejado» y «no se transcriben aquí» (p. 96), «conflictos impresa» (p. 92).
+- **Nueva clave P924:** Aiken, Weisler y Sachs 2015, índice de bipolaridad (PMID 25745836), refs95.py.
+- **Precisión:** p. 104, pie de P189 (87 unipolares y 87 bipolares, 2022–2024; PMID 42867166); p. 99, «Análisis de respuesta al ítem»; miles (1.000, 2.161, 81.932, 3.714); «págs.» de las CDDR; comillas latinas; «%» unido a su cifra (pp. 95 y 101).
+- **Síntesis (pages46):** Establecido con P222, P34, P19, P14, P520/P521, P217/P234, P447/P450, P460, P695 y P125–P127; Propuesta añade la ISBD 2008 y el índice de bipolaridad; RMS pasa a Abierto; Abierto en preguntas (cribados, demora, marcadores, límite, TOC, esquizoafectivo).
+- **Síntesis ampliada (leads95):** 26 entradas del cap. 5.
