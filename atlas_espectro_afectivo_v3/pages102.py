@@ -219,6 +219,15 @@ SUB = [
     ('(28 estudios; n = 5273)', '(28 estudios; n = 5.273)', 1),
     ('(14 estudios; n = 1814)', '(14 estudios; n = 1.814)', 1),
     ('7466 adolescentes estadounidenses', '7.466 adolescentes estadounidenses', 1),
+    # Cap. 9 (v4.13)
+    ('Lámina 15 en la p. 207.', 'Curso 15 en la p.\u00a0207.', 1),
+    ('(p. 107). Lámina 16', '(p. 107). Curso 16', 1),
+    ('o Europa; 1383 jóvenes', 'o Europa; 1.383 jóvenes', 1),
+    ('observacionales (8808 mayores)', 'observacionales (8.808 mayores)', 1),
+    ('cualquier causa (p. 415). En el trastorno', 'cualquier causa (p. 216). En el trastorno', 1),
+    ('con la mortalidad de la p. 374.', 'con la mortalidad de la p.\u00a0216.', 1),
+    ('(Goldstein y cols.), revisión', '(Goldstein y colaboradores), revisión', 1),
+    ('(Goldstein y cols., 2020), revisión selectiva de', '(Goldstein y colaboradores, 2020), revisión selectiva de', 1),
 ]
 
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
@@ -378,6 +387,17 @@ PARA = [
       'es percibida y autoinformada, y la orientación sexual de los participantes no se analiza por separado en el resumen.'],
      'Mide síntomas en una escala, no diagnósticos de trastorno bipolar, por lo que la nota de la derecha sigue vigente. La discriminación '
      'es percibida y autoinformada, y la orientación sexual de los participantes no se informa por separado.', 2),
+    # Cap. 9 (v4.13)
+    (['Las cifras de la izquierda agrupan los tres diagnósticos. Por separado, el resumen solo precisa que el trastorno bipolar, como los',
+      'otros dos, aumentó el riesgo de muerte cardiovascular; los aumentos de cardiopatía, ictus e insuficiencia cardiaca los especifica',
+      'solo para la esquizofrenia o la depresión mayor.'],
+     'Las cifras de la izquierda agrupan los tres diagnósticos. Por separado, el trastorno bipolar aumentó, como los otros dos, el riesgo '
+     'de muerte cardiovascular; los aumentos de cardiopatía, ictus e insuficiencia cardiaca se especifican solo para la esquizofrenia o '
+     'la depresión mayor.', 3),
+    (['Carvalho, Firth y Vieta (NEJM, 2020) es una revisión clínica de', 'todo el trastorno; según su indexación en PubMed, trata',
+      'factores de riesgo, suicidio, antipsicóticos, psicoterapia y', 'TEC. Lectura recomendada; no aporta datos propios.'],
+     'Carvalho, Firth y Vieta (NEJM, 2020) es una revisión clínica de todo el trastorno: factores de riesgo, suicidio, antipsicóticos, '
+     'psicoterapia y TEC. Lectura recomendada; no aporta datos propios.', 4),
 ]
 
 # Cap. 3 (v4.7) · sustituciones exactas en una página concreta (texto idéntico en otras páginas)
@@ -537,6 +557,28 @@ SUBP = [
     (187, 'E · L03', 'H · L03'),
     (188, 'E · L01, L05, L03', 'H · L01, L05, L03'),
     (188, 'E · L03, L05', 'H · L03, L05'),
+    # Cap. 9 (v4.13)
+    (206, 'E · P92, P93, P710 (2019) | I · fenotipo pediátrico y definiciones | relación con pp. 39, 130 y 291',
+          'E · P92 (2012), P93 (2011), P710 (2019) | I · fenotipo pediátrico y definiciones | relación con pp. 39, 130 y 291'),
+    (211, 'E · P94, P711 (2026) | E · D01, D11 (exposición en mayores) | I · riñón, interacciones y polifarmacia',
+          'E · P94 (2017), P711 (2026) | E · D01, D11 (exposición en mayores) | I · riñón, interacciones y polifarmacia'),
+    (212, 'E · P533 (2006), P534 (2006), P529 (2001), P482 (2004), P503 (2008) | E · Blazer, cap. 68 (2002) | relación con pp. 206, 211 y 78',
+          'E · P533 (2006), P534 (2006), P529 (2001), P482 (2004), P503 (2008) | H · Blazer, cap. 68 (2002) | relación con pp. 206, 211 y 78'),
+    (213, 'E · P94 (2017), P533 (2006), P711 (2026) | F · D01 (R1–R2), N12 | E · Blazer (2002) | G · solo el tramo de 9 semanas tiene base',
+          'E · P94 (2017), P533 (2006), P711 (2026) | F · D01 (R1–R2), N12 | H · Blazer (2002) | G · solo el tramo de 9 semanas tiene base'),
+    (214, 'E · P95, P96, P109, P712 (2017) | complementa la p. 299 (valproato, carbamazepina, lamotrigina) y las pp. 189–190',
+          'E · P95 (2018), P96 (2016), P109 (2023), P712 (2017) | complementa la p. 299 (valproato, carbamazepina, lamotrigina) y las pp. 189–190'),
+    (215, 'E · P97, P31, P713 (2017) | E · dosieres D01–D13 (órganos diana) | G · matriz | relación con pp. 107, 291, 295 y 415',
+          'E · P97 (2015), P31 (2014), P713 (2017) | E · dosieres D01–D13 (órganos diana) | G · matriz | relación con pp. 107, 216, 291 y 295'),
+    (216, 'E2 · P860 (2023) · P895 (2022) · P896 (2026) | E6 · P861 (revisión clínica, 2020) | I · estado del atlas | relación con pp. 215 y 422',
+          'E · P860 (2023), P895 (2022), P896 (2026) | H · P861 (revisión clínica, 2020) | I · estado del atlas | relación con pp. 215 y 422'),
+    (217, 'E · revisión P574 (2008) | E · grupos de trabajo P573 (2017) y P575 (2020) | relación con pp. 206, 210 y 215',
+          'H · revisión P574 (2008) | H · grupos de trabajo P573 (2017) y P575 (2020) | relación con pp. 206, 210 y 215'),
+    (216, 'E2 · P860', 'E · P860'),
+    (216, 'E6 · P861', 'H · P861'),
+    (216, 'Parcial · k =', 'Parcial ·'),
+    (216, '3', 'k\u00a0=\u00a03'),
+    (217, 'E', 'H'),
 ]
 
 

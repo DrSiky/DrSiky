@@ -410,4 +410,17 @@ LEADS = {
     'Trastornos de la personalidad en el bipolar I': 'Algún trastorno de la personalidad en el 22–62\xa0% del bipolar I (once estudios, 1990–2003); el estado infla la cifra: 53\xa0% en manía, 45\xa0% en eutimia (L13, 2007).',
     'Estrés de minorías: personas LGTB y salud mental': 'Intento de suicidio 2,47 veces más frecuente en personas LGB (P68, 2008); la discriminación por orientación precedió a más síntomas maníacos (IRR 1,36; P709, 2025).',
     'Apoyo social y emoción expresada: predictores del curso': 'En once estudios (1985–2004), poco apoyo social y emoción expresada alta predijeron más depresión, no más manía (L13, 2007).',
+    # Cap. 9 (v4.13)
+    'Infancia y adolescencia': 'Espectro bipolar en el 3,9\xa0% de los jóvenes y bipolar I en el 0,6\xa0% (P710, 2019); en TEAM respondió el 68,5\xa0% con risperidona frente al 35,6\xa0% con litio (P92, 2012).',
+    'Curso 15 · Inicio en la adolescencia: manía mixta y ciclación': 'Curso 15: manía mixta en el 97,5\xa0%, ciclación diaria en el 99,3\xa0% y psicosis en el 77,1\xa0%; la risperidona casi duplicó la respuesta del litio, con más peso y prolactina (P92, 2012).',
+    'Manía en la infancia: síntomas y paso de la depresión': 'La manía infantil se reconoce frente a la conducta normal de la misma edad; el paso de la depresión infantil a bipolar va de menos del 1\xa0% al 49\xa0% según la muestra (L13, 2007).',
+    'Manía pediátrica: comorbilidad en siete muestras': 'En siete muestras clínicas (1997–2003), TDAH en el 21–93\xa0% y negativista desafiante en el 38–100\xa0%; casi ningún niño tenía solo manía (L13, 2007).',
+    'Manía pediátrica: lo que se sabía de los fármacos en 2007': 'En 2007 solo el litio tenía autorización pediátrica, desde los 12 años; los ensayos con placebo eran pocos, pequeños y con resultados mixtos (L13, 2007).',
+    'Edad avanzada: manía en mayores de 60 años': 'GERI-BD: respuesta del 79\xa0% con litio y del 73\xa0% con divalproato en mayores de 60 años (P94, 2017); la ISBD asocia litemias de 0,82–1,00 con más efectos adversos (P711, 2026).',
+    'Edad de inicio, edad avanzada y sexo: cómo cambia la presentación': 'Con un primer ingreso después de los 50 años, menos manía psicótica y más depresión grave con psicosis (32,0\xa0% frente a 17,0\xa0%; P533, 2006); el inicio antes de los 18 años trae más episodios mixtos (P534, 2006).',
+    'Curso 16 · Manía de inicio tardío tratada con litio': 'Curso 16: manía tardía tratada con litio a 0,80–0,99 mEq/L durante 9 semanas; solo ese tramo tiene base empírica (P94, 2017). Riñón e interacciones condicionan la litemia (D01, N12).',
+    'Embarazo y lactancia: litio y antipsicóticos': 'Con litio en el primer trimestre, malformaciones mayores del 7,4\xa0% frente al 4,3\xa0% (P95, 2018) y cardiacas con gradiente por dosis (RR 1,65; P712, 2017); atípicos ajustados, RR 1,05 (P96, 2016).',
+    'Comorbilidad médica y carga metabólica': 'Síndrome metabólico en el 32,6\xa0% del trastorno mental grave (P97, 2015); incidencia cardiovascular con HR 1,78 y muerte cardiovascular con HR 1,85 (P713, 2017).',
+    'Mortalidad por todas las causas y por causa específica (2023)': 'Mortalidad total doble (RR 2,02), suicida 11,69 veces y natural 1,90 veces; el cáncer no difiere (P860, 2023). Unos 12,9 años de vida perdidos (P895, 2022).',
+    'ISBD: el trastorno bipolar pediátrico y el vínculo vascular': 'La ISBD dio por atenuada la disputa sobre la irritabilidad infantil (P573, 2017) y pidió estudiar el vínculo vascular, grande y constante (P575, 2020); son revisiones de expertos.',
 }

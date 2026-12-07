@@ -778,18 +778,17 @@ IDEAS9 = [
 ]
 
 EST9 = [
-    (2, 'En jóvenes de la comunidad, el espectro bipolar llegó al 3,9 % y el bipolar I al 0,6 % (P710, 2019), frente al 1,8 % de '
-        '2011 (P93), sin aumento en el tiempo; las definiciones amplias dan las cifras más altas.'),
-    (3, 'En la manía pediátrica, la risperidona superó al litio y al divalproato, con más aumento de peso, de IMC y de prolactina '
-        '(P92, 2012).'),
-    (3, 'En la manía de los mayores de 60 años, litio (0,80–0,99 mEq/L) y divalproato fueron eficaces (P94, 2017); la ISBD asocia '
-        'litemias de 0,82–1,00 con más efectos adversos en mayores y pide dianas por edad (P711, 2026).'),
-    (4, 'Con litio en el primer trimestre, el riesgo de malformaciones mayores fue mayor (aOR 1,71) y también el de reingreso '
-        'neonatal (aOR 1,62), en seis cohortes con 727 expuestos (P95, 2018).'),
-    (2, 'Un tercio de las personas con trastorno mental grave (32,6 %) cumple criterios de síndrome metabólico, sin diferencias '
-        'entre esquizofrenia y trastorno bipolar (P97, 2015; 198 estudios).'),
-    (4, 'En siete muestras clínicas de manía pediátrica (1997–2003), el TDAH comórbido fue del 21 al 93 % y el trastorno negativista desafiante, del 38 al 100 % (L13, 2007).'),
-    (2, 'En 57 estudios con 678.353 personas con TB, la mortalidad total fue el doble de la general (RR 2,02), la suicida 11,69 veces y la natural 1,90 veces; la de cáncer no difirió (RR 0,99) (P860, 2023).'),
+    (2, 'Espectro bipolar en el 3,9 % de los jóvenes de la comunidad y bipolar I en el 0,6 %, sin aumento en el tiempo (P710, 2019).'),
+    (3, 'En la manía pediátrica, la risperidona superó al litio y al divalproato, con más peso, IMC y prolactina (P92, 2012).'),
+    (3, 'En mayores de 60 años, litio (0,80–0,99 mEq/L) y divalproato fueron eficaces (P94, 2017); la ISBD pide dianas de litemia '
+        'ajustadas por edad (P711, 2026).'),
+    (4, 'Con litio en el primer trimestre, más malformaciones mayores (aOR 1,71) y más reingresos neonatales (aOR 1,62) '
+        '(P95, 2018; 727 expuestos).'),
+    (4, 'Tras ajustar por la enfermedad, los antipsicóticos atípicos no aumentaron las malformaciones (RR 1,05) (P96, 2016).'),
+    (2, 'Síndrome metabólico en el 32,6 % del trastorno mental grave, sin diferencias entre esquizofrenia y TB (P97, 2015).'),
+    (2, 'En el trastorno mental grave, más incidencia cardiovascular (HR 1,78) y más muerte cardiovascular (HR 1,85) (P713, 2017).'),
+    (4, 'En la manía pediátrica (1997–2003), TDAH en el 21–93 % y negativista desafiante en el 38–100 % (L13, 2007).'),
+    (2, 'Mortalidad total doble (RR 2,02), suicida 11,69 veces y natural 1,90 veces; cáncer sin diferencia (P860, 2023; 57 estudios).'),
 ]
 PROP9 = [
     (4, 'Sopesar el riesgo de malformaciones del litio frente a su eficacia para prevenir la recaída, que es alta en el posparto '
@@ -819,7 +818,7 @@ def chap9cover(n, part):
 
 def chap9synth(n, part):
     return _synthpage(n, part, '9', 'poblaciones especiales',
-                      'Lo establecido procede de ensayos propios de cada grupo y de grandes cohortes; lo abierto, de sus límites.',
+                      'Lo establecido procede de ensayos propios de cada grupo, de grandes cohortes y de metaanálisis; lo abierto, de sus límites.',
                       EST9, PROP9, OPEN9,
                       ['Los ensayos específicos de cada población (E3: P92, P94) prevalecen sobre la extrapolación desde adultos. En el embarazo, '
                        'las cohortes grandes con ajuste por la enfermedad (E4: P95, P96) prevalecen sobre los datos brutos; las decisiones '

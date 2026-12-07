@@ -1189,3 +1189,11 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Texto publicable en las pp. 186, 188 y 200; millares y cifras con espacio indivisible; «y colaboradores».
 - Síntesis: P212 en el Establecido, P41 con sus cifras, entrada STEP-BD (P705, P858) y subtítulo nuevo.
 - Síntesis ampliada: 23 entradas redactadas (leads95); pages95 reparte las entradas entre las páginas reservadas cuando sobra una entera.
+
+## v4.13 (7 dic 2026) · revisión del capítulo 9 (poblaciones especiales)
+
+- Remisiones de mortalidad de la p. 215 corregidas a la p. 216; «Curso 15/16» en lugar de «Lámina».
+- Pastillas: P860 y P861 sin niveles E2/E6; Blazer y los documentos de la ISBD con H.
+- Años en las cabeceras de las pp. 206, 211, 214 y 215; millares; «y colaboradores»; «k = 3» sin partir.
+- Texto publicable en las pp. 215 (P713) y 216 (P861).
+- Síntesis: P96 y P713 en el Establecido (nueve entradas, más breves); subtítulo nuevo. Síntesis ampliada redactada (12 entradas).
