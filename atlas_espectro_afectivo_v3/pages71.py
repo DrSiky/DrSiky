@@ -248,7 +248,7 @@ def lithcirc(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Revisión sistemática de Melo y cols. (2017): 42 estudios con 3432 pacientes.', w, size=S,
+        b = para(tmp, x, t0 + 56, 'Revisión sistemática de Melo y colaboradores (2017): 42 estudios con 3.432 pacientes.', w, size=S,
                  lead=LD, color=NAVY, font='Roboto-Medium') + 4
         return _bul(tmp, x, b, w, [
             'El ritmo biológico está alterado incluso en pacientes sin tratamiento previo y con independencia del estado de '
@@ -264,14 +264,14 @@ def lithcirc(n, part):
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'McCarthy y cols. (2019), dentro de un ensayo prospectivo multicéntrico de litio en monoterapia', w,
+        b = para(tmp, x, t0 + 56, 'McCarthy y colaboradores (2019), dentro de un ensayo prospectivo multicéntrico de litio en monoterapia', w,
                  size=S, lead=LD, color=NAVY, font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'En 193 pacientes, los que respondían al litio eran más matutinos que los que no; el cronotipo '
                  'vespertino se asoció con más síntomas basales (depresión, manía, insomnio). En fibroblastos de 59 donantes, las '
                  'células de los respondedores tenían con más frecuencia un periodo circadiano corto y el litio lo acortaba.', w,
                  size=S, lead=LD, color=INK)
         tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
-        b = para(tmp, x, b + 30, 'Metaanálisis de Xu y cols. (2021), búsqueda hasta septiembre de 2020', w, size=S, lead=LD,
+        b = para(tmp, x, b + 30, 'Metaanálisis de Xu y colaboradores (2021), búsqueda hasta septiembre de 2020', w, size=S, lead=LD,
                  color=NAVY, font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'Cuatro estudios observacionales (n = 668) y uno experimental (n = 29). Diferencia de medias '
                  'estandarizada con el litio:', w, size=S, lead=LD, color=INK)

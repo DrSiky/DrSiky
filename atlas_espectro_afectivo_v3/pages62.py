@@ -84,7 +84,7 @@ def brexguides(n, part):
                  'revisiones, porque los dos manuales de referencia son anteriores.')
     axis(it, 140)
     lane(it, 158, 470, 'Autorizaciones', 'FDA, EMA y AEMPS.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 476, 790, 'Discurso de revisiones', 'Opinión de experto fechada (E).', OCHRE, DISC, width=196)
+    lane(it, 476, 790, 'Discurso de revisiones', 'Opinión de experto fechada (H).', OCHRE, DISC, width=196)
     return it
 
 

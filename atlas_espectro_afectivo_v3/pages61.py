@@ -96,12 +96,12 @@ def cloztime(n, part):
 
 def clozguides(n, part):
     it = new_page('Clozapina: autorizaciones, guías y discurso (1989–2026)', 'PARTE %s  ·  MONOGRAFÍA · CLOZAPINA II' % part,
-                  tag_ok(f'F · N27, N28 | G · P91, P323, WFSBP | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cloztime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N27, N28 | G · P91, P323, WFSBP | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cloztime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'Autorizada solo en la esquizofrenia. En el trastorno bipolar, las guías la dejan para la resistencia, en '
                  'tercera línea o más abajo, con evidencia de nivel 4.')
     axis(it, 140)
     lane(it, 158, 420, 'Autorizaciones y guías', 'FDA, AEMPS, WFSBP y CANMAT.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 

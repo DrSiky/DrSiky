@@ -39,11 +39,11 @@ EVID = [
     (2006.9, 'BOLDER II, 509, 8 semanas: tamaño del efecto 0,61 con 300 mg y 0,54 con 600 mg; menos viraje que con placebo.', 'P357'),
     (2008.6, 'Ensayo 126, mantenimiento añadida a litio o valproato: episodios 18,5 frente a 49,0 %; HR 0,28 (manía 0,30, '
              'depresión 0,26). Muestra enriquecida.', 'P358'),
-    (2009.3, 'Ensayo 127, Norteamérica, 628 aleatorizados de 1953: 20,3 frente a 52,1 %; HR 0,32 (manía 0,30, depresión 0,33).', 'P359'),
+    (2009.3, 'Ensayo 127, Norteamérica, 628 aleatorizados de 1.953: 20,3 frente a 52,1 %; HR 0,32 (manía 0,30, depresión 0,33).', 'P359'),
     (2010.0, 'EMBOLDEN II, 740: MADRS −16,19 y −16,31 frente a −12,60; la paroxetina (−13,76) no separó del placebo (p = 0,313).', 'P360'),
     (2010.1, 'EMBOLDEN I: MADRS −15,4 y −16,1 frente a −11,8; con 600 mg superó también al litio (p = 0,013).', 'P336'),
     (2010.2, 'Forma prolongada, 300 mg, 270 pacientes, 8 semanas: MADRS −17,4 frente a −11,9.', 'P361'),
-    (2011.9, 'Ensayo 144: de 2438 en fase abierta, 1226 aleatorizados; cualquier episodio, HR 0,29 (quetiapina) y 0,46 (litio); '
+    (2011.9, 'Ensayo 144: de 2.438 en fase abierta, 1.226 aleatorizados; cualquier episodio, HR 0,29 (quetiapina) y 0,46 (litio); '
              'depresión, 0,30 y 0,59.', 'P362'),
     (2014.6, 'Depresión bipolar de 10 a 17 años, forma prolongada, 193: CDRS-R −29,6 frente a −27,3 (p = 0,25), negativo.', 'P363'),
     (2016.0, 'Bipolar CHOICE, 482 pacientes, 6 meses: litio y quetiapina sin diferencia; el litio se tolera mejor.', 'P340'),
@@ -91,12 +91,12 @@ def quettime(n, part):
 
 def quetguides(n, part):
     it = new_page('Quetiapina: autorizaciones, guías y discurso (1997–2025)', 'PARTE %s  ·  MONOGRAFÍA · QUETIAPINA II' % part,
-                  tag_ok(f'F · N17–N21 | G · N13, P91 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("quettime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N17–N21 | G · N13, P91 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("quettime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'La FDA añadió una indicación cada pocos años, de 2004 a 2009; la AEMPS autoriza hoy algo más amplio en el '
                  'mantenimiento y algo más estrecho en la edad.')
     axis(it, 140)
     lane(it, 158, 470, 'Autorizaciones y guías', 'FDA, AEMPS, NICE y CANMAT.', TEAL, REG, width=168, size=9.0, lead=10.9)
-    lane(it, 476, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=176)
+    lane(it, 476, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=176)
     return it
 
 
@@ -107,9 +107,9 @@ KI = [  # receptor, quetiapina, norquetiapina (nM, ficha FDA 12.2)
     ('5-HT2A', 38, 2.9),
     ('D1', 428, 99.8),
     ('D2', 626, 489),
-    ('α2', 617, 1290),
-    ('5-HT1A', 1040, 191),
-    ('M1', 1086, 38.3),
+    ('α2', 617, 1.290),
+    ('5-HT1A', 1.040, 191),
+    ('M1', 1.086, 38.3),
 ]
 
 

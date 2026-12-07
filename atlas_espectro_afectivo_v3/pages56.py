@@ -117,10 +117,10 @@ EVID = [
     (2009.6, 'BALANCE, 330 pacientes, abierto: litio frente a valproato, HR 0,71 (0,51–1,00) para una nueva intervención.', 'P335'),
     (2010.1, 'EMBOLDEN I, depresión bipolar, 8 semanas: MADRS −13,6 con litio y −11,8 con placebo (p = 0,123).', 'P336'),
     (2011.6, 'Red de antimaníacos: DME −0,37 (−0,63 a −0,11), por debajo del haloperidol (−0,56).', 'P83'),
-    (2012.1, 'Toxicidad, 385 estudios: hipotiroidismo OR 5,78; tratamiento renal sustitutivo en 18 de 3369 (0,5 %).', 'P337'),
+    (2012.1, 'Toxicidad, 385 estudios: hipotiroidismo OR 5,78; tratamiento renal sustitutivo en 18 de 3.369 (0,5 %).', 'P337'),
     (2013.0, 'LiTMUS, 283 pacientes, 6 meses: añadir litio a dosis moderada no mejora la gravedad; menos antipsicóticos (48 % frente a 63 %).', 'P338'),
     (2013.5, 'Suicidio, 48 ECA: OR 0,13 (0,03–0,66) frente a placebo; autolesiones sin diferencia clara.', 'P100'),
-    (2014.9, 'Actualización, 7 ECA (1580): RR 0,66; maníaca 0,52; depresiva 0,78 (0,59–1,03) con efectos aleatorios y 0,73 con fijos.', 'P88'),
+    (2014.9, 'Actualización, 7 ECA (1.580): RR 0,66; maníaca 0,52; depresiva 0,78 (0,59–1,03) con efectos aleatorios y 0,73 con fijos.', 'P88'),
     (2015.8, 'Pediatría, 7 a 17 años, n = 81: YMRS 5,5 puntos mejor que con placebo (0,5 a 10,5).', 'P339'),
     (2016.0, 'Bipolar CHOICE, 482 pacientes, 6 meses: litio y quetiapina sin diferencia; el litio se tolera mejor.', 'P340'),
     (2022.0, 'VA, 519 veteranos tras conducta suicida: HR 1,10 (0,77–1,55); se detiene por futilidad, con litemias de 0,46–0,54.', 'P101'),
@@ -141,9 +141,9 @@ DISC = [
     (2007.6, 'Goodwin y Jamison: «strong choice» en monoterapia para la depresión bipolar I sin tratamiento previo y «powerful antisuicide agent».', 'L13 · págs. 751, 967'),
     (2015.0, 'Fountoulakis: pese a la creencia extendida, «no hay datos» a favor del litio en la depresión bipolar; solo EMBOLDEN I es riguroso.', 'L14 · pág. 530'),
     (2015.6, 'Fountoulakis: los ensayos profilácticos antiguos son difíciles de interpretar; Prien 1973 pone en duda la prevención de la depresión.', 'L14 · pág. 556'),
-    (2023.9, 'Consenso italiano: el litio debe ser la primera elección y tiene propiedades antisuicidas; su prescripción cae desde hace 20 años.', 'P302 · E'),
-    (2025.4, 'Delphi, 100 psiquiatras italianos: consenso casi completo en el litio como primera elección y en la prevención de ambas polaridades.', 'P303 · E'),
-    (2025.8, 'Revisión de 2025: mantener la litemia en el nivel terapéutico más bajo de cada paciente, con vigilancia estrecha.', 'P272 · E'),
+    (2023.9, 'Consenso italiano: el litio debe ser la primera elección y tiene propiedades antisuicidas; su prescripción cae desde hace 20 años.', 'P302 · H'),
+    (2025.4, 'Delphi, 100 psiquiatras italianos: consenso casi completo en el litio como primera elección y en la prevención de ambas polaridades.', 'P303 · H'),
+    (2025.8, 'Revisión de 2025: mantener la litemia en el nivel terapéutico más bajo de cada paciente, con vigilancia estrecha.', 'P272 · H'),
 ]
 
 
@@ -159,11 +159,11 @@ def lithtime(n, part):
 
 def lithguides(n, part):
     it = new_page('Litio: autorizaciones, guías y discurso (1970–2025)', 'PARTE %s  ·  MONOGRAFÍA · LITIO II' % part,
-                  tag_ok(f'F · N11, N12 | G · N13, P91, P300 | E · L13 (2007), L14 (2015), P272, P302, P303, fechados | I · cada carril por separado | relación con pp. {pg_new("lithtime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N11, N12 | G · N13, P91, P300 | H · L13 (2007), L14 (2015), P272, P302, P303, fechados | I · cada carril por separado | relación con pp. {pg_new("lithtime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'Las fichas apenas cambian en medio siglo; las guías lo mantienen en cabeza en todas las fases; los manuales y consensos defienden más de lo que los ensayos sostienen.')
     axis(it, 140)
     lane(it, 158, 470, 'Autorizaciones y guías', 'FDA, AEMPS, NICE, BAP y CANMAT.', TEAL, REG, width=164, size=9.2, lead=11.2, back=True)
-    lane(it, 476, 790, 'Discurso de manuales y consensos', 'Opinión de experto fechada (E).', OCHRE, DISC, width=176, size=9.2, lead=11.2, back=True)
+    lane(it, 476, 790, 'Discurso de manuales y consensos', 'Opinión de experto fechada (H).', OCHRE, DISC, width=176, size=9.2, lead=11.2, back=True)
     return it
 
 

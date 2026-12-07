@@ -110,9 +110,9 @@ def lithrev22(n, part):
     _sync()
     return _lamina(
         n, part, 'Litio: revisión de los ensayos y opinión de expertos (2022)', 'LITIO · EVIDENCIA',
-        'E2 · P854 (revisión sistemática de ensayos y metaanálisis, 2022) | E6 · P855 (revisión exploratoria y opinión de expertos, 2022) | I · estado del atlas '
+        'E · P854 (revisión sistemática de ensayos y metaanálisis, 2022) | H · P855 (revisión exploratoria y opinión de expertos, 2022) | I · estado del atlas '
         '| relación con pp. %d–%d' % (pg_new('lithtime'), pg_new('lithfile')),
-        'Fountoulakis, Tohen y Zarate separan la evidencia del litio por fase y faceta clínica; Sampogna y cols. explican su declive y cómo devolverlo a la práctica.',
+        'Fountoulakis, Tohen y Zarate separan la evidencia del litio por fase y faceta clínica; Sampogna y colaboradores explican su declive y cómo devolverlo a la práctica.',
         'Revisión sistemática (P854, 2022)',
         [('Método', 'PRISMA en MEDLINE hasta el 1 de agosto de 2020: ensayos aleatorizados, análisis post hoc, metaanálisis y revisiones en adultos, '
                     'en monoterapia o combinación.'),
@@ -126,10 +126,10 @@ def lithrev22(n, part):
          ['Mantenimiento', 'En monoterapia, eficaz sobre todo para prevenir la manía; la prevención depresiva no está clara. Las combinaciones aumentan su valor.', 'Parcial'],
          ['Ciclación rápida', 'Igual de eficaz en cicladores rápidos y no rápidos.', 'Apoyada'],
          ['Otras facetas', 'Eficaz con síntomas obsesivo-compulsivos, abuso de alcohol y sustancias, déficit neurocognitivo, ideación suicida y fatiga.', 'Parcial']],
-        [dict(title='Opinión de expertos', pill='E6 · P855', body=[
+        [dict(title='Opinión de expertos', pill='H · P855', body=[
             'Considera el litio el patrón de referencia en el mantenimiento del TB y de la depresión unipolar recurrente, y eficaz también en la impulsividad, '
             'la agresividad y la prevención de la conducta suicida.']),
-         dict(title='Un «fármaco olvidado»', pill='E6 · P855', body=[
+         dict(title='Un «fármaco olvidado»', pill='H · P855', body=[
             'Su uso ha caído en los últimos 20–30 años, entre otras razones por falta de formación en el manejo de sus efectos adversos. Proponen, por ejemplo, '
             'formulaciones de liberación prolongada para mejorar la tolerancia.']),
          dict(title='Dónde discrepan', pill='I', body=[

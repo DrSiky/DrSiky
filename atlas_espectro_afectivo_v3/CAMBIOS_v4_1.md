@@ -1224,3 +1224,10 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Alusiones al proceso retiradas («resumen indexado», «afiliaciones en PubMed»).
 - Etiquetas de rangos de la p. 288 sin restos de flechas; NND en lugar de NNH (p. 296); DME en lugar de SMD (p. 301 y fichas); «post hoc» en todo el libro; separador de millares (también 6.221 y 3.340 en el cap. 14); espacios indivisibles ante «%».
 - Síntesis: P85 y P677 en el Establecido; subtítulo; síntesis ampliada con 17 entradas.
+
+## v4.18 (7 dic 2026) · revisión del cap. 14, primera mitad (pp. 305–343)
+- Portada: «Setenta y seis láminas», con el dextrometorfano; MAP14 incluye dxmbd (p. 359) tras la venlafaxina.
+- Pastillas: fuera los niveles E1–E7 de las pp. 310, 314 y 316; P728 con H; opinión de experto con H en las calles de discurso (pp. 306, 312, 318, 321, 324, 339, 342 y, por coherencia, 345–354) y en las cabeceras de manuales; «E · L · I» → «E · H · I».
+- Texto publicable: «cada artículo», «resumen publicado», «publicación sin resumen».
+- Remisiones de la p. 314 (pp. 419 y 422; p. 382). «y colaboradores», «Goodwin y Jamison» en tarjetas, separador de millares, «p» minúscula, DME.
+- Síntesis ampliada: 38 entradas nuevas (leads95) para pp. 306–343.

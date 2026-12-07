@@ -228,7 +228,7 @@ def liearly(n, part):
     _sync()
     return _lamina(
         n, part, 'Litio: empezar pronto y vigilar el riñón (2014–2025)', 'LITIO · INICIO Y RIÑÓN',
-        'E4 · P863 (registros daneses, 2014) | E4 · P864 (cohorte histórica, 2025) | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'E · P863 (registros daneses, 2014) | E · P864 (cohorte histórica, 2025) | I · estado asignado por el atlas | relación con pp. %d y %d'
         % (pg_new('lithprax'), pg_new('limort')),
         'Empezar el litio tras el primer contacto o el primer episodio maníaco se asoció a mejor respuesta; con el uso prolongado, el 15 % desarrolló '
         'enfermedad renal crónica de grado 3 o más.',
@@ -256,7 +256,7 @@ def liearly(n, part):
         [dict(title='Una ventana de oportunidad', pill='I', body=[
             'P863 es coherente con los modelos de estadiaje (p. %d): el litio rendiría más al principio. El diseño no excluye que quienes empiezan antes '
             'tengan formas más respondedoras.' % pg_new('berk17')]),
-         dict(title='Comorbilidad más que litio solo', pill='E4 · P864', body=[
+         dict(title='Comorbilidad más que litio solo', pill='E · P864', body=[
             'Los autores concluyen que la progresión renal podría depender de comorbilidades previas más que del litio solo, y recomiendan vigilar la función '
             'renal y los factores de riesgo individuales.']),
          dict(title='Relación con la p. %d' % pg_new('limort'), pill='I', body=[

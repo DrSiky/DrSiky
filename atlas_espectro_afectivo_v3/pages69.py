@@ -241,7 +241,7 @@ def lidose(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Metaanálisis dosis-respuesta de seis ensayos aleatorizados con 975 pacientes (Hsu y cols., '
+        b = para(tmp, x, t0 + 56, 'Metaanálisis dosis-respuesta de seis ensayos aleatorizados con 975 pacientes (Hsu y colaboradores, '
                  '2022), con búsqueda hasta enero de 2021. Odds ratio de recurrencia según la litemia:', w, size=11.2, lead=15.4,
                  color=INK)
         y = logdots(tmp, x, 560, b + 26, [('Cualquier episodio · 0,60 mmol/L', 0.50, GRAY, '0,50'),

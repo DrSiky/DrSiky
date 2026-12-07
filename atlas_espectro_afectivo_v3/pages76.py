@@ -2279,7 +2279,7 @@ T_LITEM = 'Litemia y prevención: depresión frente a manía (2022)'
 def add_litem(items, n):
     t0, t1 = 594.0, 781.0
     _free(items, t0, n)
-    _retag(items, 'E · P561 (2022)', 'F · P557 (2013) |', 'F · P557 (2013), P728 (2019) |')
+    _retag(items, 'E · P561 (2022)', 'F · P557 (2013) |', 'F · P557 (2013) | H · P728 (2019) |')
     panel(items, 50, t0, 1141, t1, 'La recomendación de consenso: grupo de trabajo ISBD/IGSLI sobre el litio (Nolen y colaboradores, 2019; P728)',
           accent=TEAL)
     xl = 68
@@ -2666,7 +2666,7 @@ def lithprax(n, part):
     from layout31 import new_page
     from pages41 import subtitle
     it = new_page('El litio en la práctica: IGSLi (2019) y Kessing (2024)', 'PARTE %s  ·  MONOGRAFÍA · LITIO' % part,
-                  'E6 · P732 (2019), consenso de expertos | E6 · P733 (2024), revisión narrativa | '
+                  'H · P732 (2019), consenso de expertos | H · P733 (2024), revisión narrativa | '
                   'I · contraste con las láminas del litio', n)
     subtitle(it, 'Dos textos de autores partidarios del litio: cómo dosificarlo, vigilarlo y retirarlo, y por qué se receta poco.')
     t0, t1, t2, t3 = 132, 352, 366, 566
@@ -2702,7 +2702,7 @@ def lithprax(n, part):
     _bkpanel(it, 48, 580, 1143, 690, 'Lectura del atlas', NAVY, [
         'Son opinión de expertos (E6) y no añaden ensayos. Discrepan en la diana: 0,5–1,0 mEq/L para el IGSLi y 0,6–0,8 '
         'para Kessing. Kessing señala que los ensayos de mantenimiento de la quetiapina están enriquecidos, como recoge '
-        'la síntesis del cap. 14. El efecto antisuicida tiene su nivel propio en P100 y P101 (cap. 16).'],
+        'la síntesis (p. 382). El efecto antisuicida tiene su nivel propio en P100 y P101 (pp. 419 y 422).'],
         'lithprax', size=11.6, lead=15.6)
     return it
 

@@ -1229,7 +1229,8 @@ MAP14 = [
                                ('lumabd', 'Lumateperona: depresión bipolar I y II', 'E · I')]),
      ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
                                (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
-                               (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I')])],
+                               (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I'),
+                               ('dxmbd', 'Dextrometorfano: memantina y Auvelity', 'E · F · H · I')])],
 ]
 
 IDEAS14 = [
@@ -1286,7 +1287,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y cinco láminas: asenapina (dos), litio (nueve), cariprazina (dos), lumateperona (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Setenta y seis láminas: asenapina (dos), litio (nueve), cariprazina (dos), lumateperona (una), dextrometorfano (una), veinte monografías de tres láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)

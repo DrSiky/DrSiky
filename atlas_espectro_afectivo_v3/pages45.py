@@ -120,25 +120,25 @@ REG = [
     (2025.0, 'Ficha FDA vigente: sin indicación en depresión; mecanismo «desconocido».', 'N7'),
 ]
 DISC = [
-    (2008.0, 'Stahl, 3.ª ed.: «relacionada con la mirtazapina», con «posibles acciones antidepresivas»; futuro estabilizador.', 'L07 · E', 0),
-    (2008.6, 'Ghaemi, Mood Disorders, 2.ª ed.: no la menciona.', 'L01 · E', 2),
-    (2010.0, 'Stahl, Illustrated: 5-HT2C y α2 «sugieren» acción antidepresiva; «hace falta más investigación».', 'L11 · E', 1),
-    (2013.0, 'Stahl, 4.ª ed.: perfil antidepresivo «teórico» y «convincente», pendiente de estudio; «solo se han probado» acciones antipsicóticas y antimaníacas.', 'L08 · E'),
-    (2019.0, 'Ghaemi: probada en manía, no en depresión bipolar; mejora síntomas depresivos en los mixtos.', 'L03 · E'),
-    (2021.0, 'Stahl, 5.ª ed.: desaparece el párrafo antidepresivo; ganan la vía sublingual y la tolerancia.', 'L09 · E', 0),
-    (2021.5, 'Prescriber\'s Guide, 7.ª ed.: conserva la «perla» del uso potencial en depresión resistente y bipolar.', 'L10 · E', 1),
-    (2024.0, 'Schatzberg, 6.ª ed.: formulaciones, cinética y ensayos de manía; sin apartado de depresión.', 'L12 · E', 2),
+    (2008.0, 'Stahl, 3.ª ed.: «relacionada con la mirtazapina», con «posibles acciones antidepresivas»; futuro estabilizador.', 'L07 · H', 0),
+    (2008.6, 'Ghaemi, Mood Disorders, 2.ª ed.: no la menciona.', 'L01 · H', 2),
+    (2010.0, 'Stahl, Illustrated: 5-HT2C y α2 «sugieren» acción antidepresiva; «hace falta más investigación».', 'L11 · H', 1),
+    (2013.0, 'Stahl, 4.ª ed.: perfil antidepresivo «teórico» y «convincente», pendiente de estudio; «solo se han probado» acciones antipsicóticas y antimaníacas.', 'L08 · H'),
+    (2019.0, 'Ghaemi: probada en manía, no en depresión bipolar; mejora síntomas depresivos en los mixtos.', 'L03 · H'),
+    (2021.0, 'Stahl, 5.ª ed.: desaparece el párrafo antidepresivo; ganan la vía sublingual y la tolerancia.', 'L09 · H', 0),
+    (2021.5, 'Prescriber\'s Guide, 7.ª ed.: conserva la «perla» del uso potencial en depresión resistente y bipolar.', 'L10 · H', 1),
+    (2024.0, 'Schatzberg, 6.ª ed.: formulaciones, cinética y ensayos de manía; sin apartado de depresión.', 'L12 · H', 2),
 ]
 
 
 def asenatime(n, part):
     it = new_page('Asenapina: evidencia, autorizaciones y discurso (1990–2026)', 'PARTE %s  ·  MONOGRAFÍA · ASENAPINA I' % part,
-                  tag_ok('E · P309–P321, P83 | F · N7–N10 | G · P91, P142, P323 | E · manuales L01, L03, L07–L12, fechados | I · cada carril por separado | relación con p. 93 y D11'), n)
+                  tag_ok('E · P309–P321, P83 | F · N7–N10 | G · P91, P142, P323 | H · manuales L01, L03, L07–L12, fechados | I · cada carril por separado | relación con p. 93 y D11'), n)
     subtitle(it, 'Lo probado es antimaníaco y preventivo; lo autorizado lo sigue con años de retraso; el discurso antidepresivo nace del receptorama y se apaga a medias.')
     axis(it, 140)
     lane(it, 158, 424, 'Evidencia', 'Ensayos, post hoc y redes. Año de publicación o de registro.', RED, EVID, width=134)
     lane(it, 430, 610, 'Autorizaciones y guías', 'FDA, EMA, AEMPS y CANMAT.', TEAL, REG, width=124)
-    lane(it, 616, 790, 'Discurso de los manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=150)
+    lane(it, 616, 790, 'Discurso de los manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=150)
     return it
 
 
@@ -157,7 +157,7 @@ def pki(k):
 
 def asenareceptors(n, part):
     it = new_page('Asenapina: origen, receptorama y depresión', 'PARTE %s  ·  MONOGRAFÍA · ASENAPINA II' % part,
-                  tag_ok('E · P309–P311, P316–P318, P321, P322, P324–P327 | F · N7 (fuente única de Ki), N10 | E · L03, L07–L11 | H · predicción por afinidad | I · Ki ≠ efecto'), n)
+                  tag_ok('E · P309–P311, P316–P318, P321, P322, P324–P327 | F · N7 (fuente única de Ki), N10 | H · L03, L07–L11 | H · predicción por afinidad | I · Ki ≠ efecto'), n)
     subtitle(it, 'El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); ningún ensayo ha confirmado ese efecto.')
     # ---- origen
     t0, t1 = 128.0, 336.0
@@ -185,7 +185,7 @@ def asenareceptors(n, part):
         it.append(text(xl, yb + 4, r, 'Roboto-Medium', 9.6, INK))
         L = (xb1 - xb0) * (v - lo) / (hi - lo)
         it.append(rect_top(xb0, yb - 5, xb0 + L, yb + 5, 2, fill=GCOL[g]))
-        s = '%s · Ki %s nM' % (('%.2f' % v).replace('.', ','), ('%g' % ki).replace('.', ','))
+        s = '%s · Ki %s nM' % (('%.2f' % v).replace('.', ','), (('{:,}'.format(int(ki)).replace(',', '.') if ki >= 1000 and ki == int(ki) else ('%g' % ki).replace('.', ','))))
         it.append(text(xb0 + L + 6, yb + 3.5, s, 'Roboto-Regular', 8.6, GRAY))
     base = top + len(KI) * pitch + 4
     for v in range(5, 12):

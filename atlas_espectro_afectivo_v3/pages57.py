@@ -99,7 +99,7 @@ def lane(it, t0, t1, label, sub, col, events, width=170, size=9.2, lead=11.2):
 # ------------------------------------------------------------------ carriles
 EVID = [
     (1999.1, 'Depresión bipolar I, 195 ambulatorios, 7 semanas: respuesta CGI-I del 51 % con 200 mg, 41 % con 50 mg y 26 % con '
-             'placebo; el resumen la da por superior en la HAM-D.', 'P341'),
+             'placebo; el resumen publicado la da por superior en la HAM-D.', 'P341'),
     (2000.9, 'Ciclación rápida, 182 aleatorizados: el tiempo hasta otra medicación no difirió; estables 6 meses, 41 % frente a 26 %.', 'P342'),
     (2003.3, 'Tras manía o hipomanía, 175 aleatorizados: lamotrigina y litio superan al placebo; la lamotrigina retrasa la '
              'depresión y el litio la manía.', 'P343'),
@@ -113,7 +113,7 @@ EVID = [
              'frente a 59,7 % (p = 0,073).', 'P347'),
     (2008.2, 'Cinco ECA de monoterapia en depresión bipolar: ninguno separó del placebo en la variable primaria, tampoco el de '
              '1999.', 'P348'),
-    (2009.0, 'Metaanálisis de datos individuales, 1072: RR de respuesta 1,27 (HAM-D); 1,47 con HAM-D > 24 y 1,07 (n. s.) con ≤ 24.', 'P349'),
+    (2009.0, 'Metaanálisis de datos individuales, 1.072: RR de respuesta 1,27 (HAM-D); 1,47 con HAM-D > 24 y 1,07 (n. s.) con ≤ 24.', 'P349'),
     (2009.1, 'Añadida al litio, 124, 8 semanas: MADRS −15,4 frente a −11,0 (p = 0,024); viraje 7,8 frente a 3,3 % (n. s.).', 'P350'),
     (2015.9, 'Pediatría, 10–17 años, 173 aleatorizados: HR 0,63 (p = 0,072), sin significación; en 13–17 años, HR 0,46.', 'P351'),
     (2016.0, 'CEQUEL, añadida a quetiapina, 202: QIDS −1,73 a las 12 semanas (p = 0,066) y −2,69 a las 52; el ácido fólico anula '
@@ -137,7 +137,7 @@ DISC = [
              'ensayos no publicados fueron negativos.', 'L13 · pág. 764'),
     (2007.3, 'Goodwin y Jamison: su algoritmo de la depresión bipolar empieza por iniciar o añadir lamotrigina.', 'L13 · pág. 753'),
     (2007.6, 'Goodwin y Jamison: el litio actúa «desde arriba» y la lamotrigina «desde abajo»; en el TB-I deberían combinarse.', 'L13 · pág. 834'),
-    (2007.9, 'Goodwin y Jamison: registro alemán, exantema grave en torno a 1 de cada 5000; no hay rango terapéutico.', 'L13 · pág. 811'),
+    (2007.9, 'Goodwin y Jamison: registro alemán, exantema grave en torno a 1 de cada 5.000; no hay rango terapéutico.', 'L13 · pág. 811'),
     (2015.0, 'Fountoulakis: en la depresión bipolar los datos son «negativos», aunque no puede descartarse una señal débil.', 'L14 · pág. 533'),
     (2015.4, 'Fountoulakis: tres ECA de mantenimiento protegen de la depresión, no de la manía; muestras enriquecidas en '
              'respondedores.', 'L14 · pág. 559'),
@@ -157,11 +157,11 @@ def lamotime(n, part):
 
 def lamoguides(n, part):
     it = new_page('Lamotrigina: autorizaciones, guías y discurso (1994–2025)', 'PARTE %s  ·  MONOGRAFÍA · LAMOTRIGINA II' % part,
-                  tag_ok(f'F · N14, N15, N16 | G · N13, P91 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("lamotime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N14, N15, N16 | G · N13, P91 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("lamotime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'Las agencias autorizan solo el mantenimiento; las guías la usan en la depresión aguda, fuera de ficha; los manuales de 2007 y 2015 leen los mismos ensayos en sentidos opuestos.')
     axis(it, 140)
     lane(it, 158, 470, 'Autorizaciones y guías', 'FDA, AEMPS, NICE y CANMAT.', TEAL, REG, width=176)
-    lane(it, 476, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=176)
+    lane(it, 476, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=176)
     return it
 
 
@@ -249,7 +249,7 @@ def lamofile(n, part):
     t3 = 622.0
     tq = card_row(it, [
         dict(title='Depresión bipolar aguda', pill='E · G', body=[
-            'El resumen de 1999 la da por superior en la HAM-D (P341); la reunión de los cinco ensayos dice que tampoco ese separó en la '
+            'El resumen publicado de 1999 la da por superior en la HAM-D (P341); la reunión de los cinco ensayos dice que tampoco ese separó en la '
             'variable primaria (P348, 2008). Goodwin y Jamison la ven «quite suggestive» (L13); Fountoulakis, negativa (L14). NICE la '
             'usa fuera de ficha y CANMAT en primera línea.']),
         dict(title='Prevención de la manía', pill='E · F', body=[

@@ -97,12 +97,12 @@ def ziptime(n, part):
 
 def zipguides(n, part):
     it = new_page('Ziprasidona: autorizaciones, guías y discurso (2001–2025)', 'PARTE %s  ·  MONOGRAFÍA · ZIPRASIDONA II' % part,
-                  tag_ok(f'F · N24–N26 | G · P91, P323, N13 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("ziptime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N24–N26 | G · P91, P323, N13 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("ziptime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'La FDA la autorizó en la manía y en el mantenimiento añadido; la AEMPS, en la manía de adultos y jóvenes. Las '
                  'guías la relegan por su seguridad, no por su eficacia.')
     axis(it, 140)
     lane(it, 158, 420, 'Autorizaciones y guías', 'FDA, AEMPS, CANMAT y NICE.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 

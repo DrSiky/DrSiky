@@ -67,19 +67,19 @@ AGUDA = [
     (2014.1, 'Añadida a litio o valproato, 348: MADRS −17,1 frente a −13,5 (TE 0,34).', 'P648'),
     (2015.3, 'Post hoc de PREVAIL 2: el 56 % tenía YMRS ≥ 4; en ellos, −15,7 frente a −10,9 (TE 0,48).', 'P792'),
     (2015.8, 'Post hoc de recuperación: remisión de síntomas y función del 33,3 frente al 21,0 % (NNT 9).', 'P793'),
-    (2016.4, 'Segundo ensayo añadido, 356: −11,8 frente a −10,4 en la semana 6 (P = 0,176); separa solo en las semanas 2–5.',
+    (2016.4, 'Segundo ensayo añadido, 356: −11,8 frente a −10,4 en la semana 6 (p = 0,176); separa solo en las semanas 2–5.',
      'P791'),
     (2016.8, '≥ 55 años, post hoc: en monoterapia, −14,8 frente a −7,1 (TE 0,83); añadida, −13,9 frente a −11,1, sin '
              'diferencia.', 'P794'),
     (2018.0, 'Red del fabricante, 14 ECA y 6221 pacientes: MADRS −4,70 frente a placebo; mejor que aripiprazol y ziprasidona, '
              'igual que olanzapina y quetiapina.', 'P726'),
     (2020.2, 'Siete estudios de adición juntos: MADRS −4,31 frente a placebo; respuesta RR 1,73.', 'P275'),
-    (2020.9, 'Kato, Asia, 525: 20–60 mg, −13,6 frente a −10,6 (TE 0,33; P = 0,007); 80–120 mg, −12,6 (P = 0,057).', 'P798'),
+    (2020.9, 'Kato, Asia, 525: 20–60 mg, −13,6 frente a −10,6 (TE 0,33; p = 0,007); 80–120 mg, −12,6 (p = 0,057).', 'P798'),
     (2021.4, 'Red financiada por el fabricante: NNT 5 frente a placebo (quetiapina, 6); peso +0,34 kg, con un IC que incluye '
              'el cero.', 'P85'),
-    (2023.7, 'Ciclación rápida, 85 de 1024: TE 0,04 y 0,02, frente a 0,47 y 0,41 sin ciclación rápida.', 'P801'),
-    (2024.9, 'Dosis-respuesta, 5 ECA y 2032 pacientes: el óptimo está en 40–60 mg (SMD −0,60 a 50 mg).', 'P803'),
-    (2026.3, 'Transdiagnóstico, 14 ECA y 5239 participantes: −0,26 [−0,37 a −0,15]; sesgo y heterogeneidad altos.', 'P161'),
+    (2023.7, 'Ciclación rápida, 85 de 1.024: TE 0,04 y 0,02, frente a 0,47 y 0,41 sin ciclación rápida.', 'P801'),
+    (2024.9, 'Dosis-respuesta, 5 ECA y 2.032 pacientes: el óptimo está en 40–60 mg (DME −0,60 a 50 mg).', 'P803'),
+    (2026.3, 'Transdiagnóstico, 14 ECA y 5.239 participantes: −0,26 [−0,37 a −0,15]; sesgo y heterogeneidad altos.', 'P161'),
 ]
 LARGO = [
     (2012.7, 'De Hert, en esquizofrenia y TB: no aumenta de forma significativa el riesgo de ganar un 7 % de peso (RR 1,42); '
@@ -88,7 +88,7 @@ LARGO = [
              'el TB.', 'P328'),
     (2015.9, 'Depresión mayor con rasgos mixtos, 209: MADRS −20,5 frente a −13,0 (TE 0,80). Es depresión unipolar.', 'P692'),
     (2017.7, 'Mantenimiento añadido a litio o valproato, 496, 28 semanas: HR 0,71, sin significación; tras un episodio índice '
-             'depresivo, HR 0,57 (P = 0,039).', 'P796'),
+             'depresivo, HR 0,57 (p = 0,039).', 'P796'),
     (2017.95, 'De 10 a 17 años, 347, 6 semanas: CDRS-R −21,0 frente a −15,3 (TE 0,45).', 'P795'),
     (2018.1, '≥ 55 años, fase abierta de 6 meses, 141: peso −1,0 kg en monoterapia y −0,4 kg añadida.', 'P797'),
     (2021.1, 'Japón, extensión abierta de 28 semanas: completa el 73,3 % (303 de 413); la acatisia, el efecto adverso más '
@@ -254,7 +254,7 @@ def lurafile(n, part):
         it.append(line_top(H(v), base - 3, H(v), base + 3, stroke=INK, lw=0.7))
         s = ('%d' % v).replace('-', '−')
         it.append(text(H(v) - sw(s, 'Roboto-Regular', 8.2) / 2, base + 13, s, 'Roboto-Regular', 8.2, GRAY))
-    para(it, 589, base + 28, 'Diferencia calculada con las medias del resumen de cada estudio (lurasidona menos placebo, en '
+    para(it, 589, base + 28, 'Diferencia calculada con las medias publicadas de cada estudio (lurasidona menos placebo, en '
          'positivo a su favor). Gris: sin significación; rojo: peor que el placebo. Los post hoc no tienen potencia propia.',
          534, size=9.0, lead=11.6, color=INK)
     # ---- a uno y otro lado
@@ -279,7 +279,7 @@ def lurafile(n, part):
     tq = card_row(it, [
         dict(title='Dos ensayos añadidos', pill='E · I', body=[
             'Loebel 2014 (P648) separa del placebo (TE 0,34) y sostiene la indicación añadida; Suppes 2016 (P791), con 356 '
-            'pacientes y el mismo diseño, no lo hace en la semana 6 (P = 0,176). El metaanálisis de Wang (P275) los agrupa.']),
+            'pacientes y el mismo diseño, no lo hace en la semana 6 (p = 0,176). El metaanálisis de Wang (P275) los agrupa.']),
         dict(title='Más dosis no es más eficacia', pill='F · E · I', body=[
             'La ficha admite 120 mg, pero el tramo de 80–120 mg no superó al de 20–60 mg (N59); en Kato 2020 el tramo alto '
             'no fue significativo (P798) y Lin 2024 sitúa el óptimo en 40–60 mg (P803).']),

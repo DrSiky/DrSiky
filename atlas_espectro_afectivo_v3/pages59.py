@@ -163,12 +163,12 @@ def oxctime(n, part):
 
 def oxcguides(n, part):
     it = new_page('Oxcarbazepina: autorizaciones, guías y discurso (1983–2025)', 'PARTE %s  ·  MONOGRAFÍA · OXCARBAZEPINA II' % part,
-                  tag_ok(f'F · N22, N23 | G · N13 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("oxctime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N22, N23 | G · N13 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("oxctime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'Ninguna agencia la ha autorizado en el trastorno bipolar. Su lugar en la clínica procede de los manuales y de la '
                  'analogía con la carbamazepina, no de un expediente regulatorio.')
     axis(it, 140)
     lane(it, 158, 380, 'Autorizaciones y guías', 'FDA, AEMPS y NICE.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 386, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 386, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 

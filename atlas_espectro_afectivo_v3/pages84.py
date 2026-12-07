@@ -68,12 +68,12 @@ BTII = [
              'remisión 44,2 frente a 7,5 %.', 'P833'),
     (2008.4, 'Mismo ensayo por ciclación: la ventaja no depende de ciclar rápido y no hay más conversiones del ánimo.',
      'P834'),
-    (2009.6, '17 que no respondieron al litio pasan a venlafaxina: la HAM-D mejora (P < 0,0005); la YMRS no cambia '
-             '(P = 0,179).', 'P835'),
-    (2015.5, 'Continuación de 6 meses en respondedores: recaen 7,5 frente a 26,7 % (P = 0,079); igual hipomanía.', 'P836'),
+    (2009.6, '17 que no respondieron al litio pasan a venlafaxina: la HAM-D mejora (p < 0,0005); la YMRS no cambia '
+             '(p = 0,179).', 'P835'),
+    (2015.5, 'Continuación de 6 meses en respondedores: recaen 7,5 frente a 26,7 % (p = 0,079); igual hipomanía.', 'P836'),
     (2016.1, 'Doble ciego, 65 frente a 64, 12 semanas: respuesta 67,7 frente a 34,4 %; remisión 58,5 frente a 28,1 %; '
              'hipomanía sin diferencia.', 'P837'),
-    (2016.3, 'Cicladores rápidos en la continuación: hipomanía en el 17,6 % con venlafaxina y el 42,9 % con litio (P = 0,31).',
+    (2016.3, 'Cicladores rápidos en la continuación: hipomanía en el 17,6 % con venlafaxina y el 42,9 % con litio (p = 0,31).',
      'P473'),
     (2016.8, 'Cada antidepresivo previo reduce la respuesta (OR 0,75) y la remisión (OR 0,68), no la recaída.', 'P838'),
     (2017.85, 'Calidad de vida sin diferencia frente al litio, pese a la mejor HAM-D.', 'P839'),
@@ -157,7 +157,7 @@ DISC = [
 
 def venlguides(n, part):
     it = new_page('Venlafaxina: fichas, guías y manuales (1999–2026)', 'PARTE %s  ·  MONOGRAFÍA · VENLAFAXINA II' % part,
-                  tag_ok(f'F · N72, N73 | G · P417, P91 | L13, L14 · lectura de manual | I · cada carril por separado | relación con pp. {pg_new("venltime")} y {pg_new("venlfile")}'), n)
+                  tag_ok(f'F · N72, N73 | G · P417, P91 | H · L13, L14, lectura de manual | I · cada carril por separado | relación con pp. {pg_new("venltime")} y {pg_new("venlfile")}'), n)
     subtitle(it, 'Ninguna agencia la autoriza en el TB y ambas fichas advierten del viraje. Las guías la admiten en el TB II, en '
                  'segunda línea; en el TB I, solo añadida y en líneas posteriores.')
     axis(it, 140)
@@ -266,7 +266,7 @@ def venlfile(n, part):
             'Toda la evidencia en monoterapia del TB II procede del equipo de Amsterdam (P831–P840): dos estudios pequeños, '
             'un ensayo abierto y uno doble ciego de 129 pacientes con sus análisis secundarios. Sobre esa base, CANMAT/ISBD '
             'le da nivel 2 (P91).']),
-        dict(title='Vira añadida, no sola en el TB II', pill='E · L · I', body=[
+        dict(title='Vira añadida, no sola en el TB II', pill='E · H · I', body=[
             'Con eutimizante, en muestras de TB I y II, viró más que la paroxetina, la sertralina o el bupropión (P411, P211; '
             'L14, p. 591). Sola en el TB II no subió la hipomanía frente al litio (P837). Población y definición difieren.']),
         dict(title='Mejor HAM-D, misma calidad de vida', pill='E · G · I', body=[
