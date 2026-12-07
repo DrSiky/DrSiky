@@ -574,4 +574,7 @@ LEADS = {
     'Combinaciones frecuentes: fichas, práctica real y discurso': 'La FDA nombra la combinación en la ficha del antipsicótico; en la práctica, el 21–36\xa0% de los ingresados toma cuatro psicofármacos o más.',
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
+    # ── cap. 15 (v4.20) ──
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 280–281) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
 }

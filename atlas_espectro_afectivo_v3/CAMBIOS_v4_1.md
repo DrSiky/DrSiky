@@ -1238,3 +1238,9 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Brexpiprazol «sin publicar»; «resumen publicado» (Singal, Ahmad); síntesis remite a las pp. 419–423.
 - 23 «y colaboradores»; separador de millares; «L13/L14, pág.» en todo el libro (se retiran dos SUB ya innecesarios de pages102).
 - Síntesis ampliada: 38 entradas nuevas para pp. 344–381.
+
+## v4.20 (7 dic 2026) · revisión del cap. 15 (pp. 387–403)
+- Índice en miniatura (p. 388): quince cursos (17–26 y 28–32) en tres filas; los nuevos usan página definitiva (valor negativo en MINI).
+- p. 401 sin niveles E1–E7; Fountoulakis con H (p. 397); P809 (2008) y P772 (2012).
+- «p» minúscula, separador de millares e intervalos entre paréntesis (pp. 390, 391, 398, 400).
+- Síntesis: lurasidona en el Establecido; «Qué prevalece» remite a pp. 263–284 y 285–304; dos entradas nuevas de síntesis ampliada.

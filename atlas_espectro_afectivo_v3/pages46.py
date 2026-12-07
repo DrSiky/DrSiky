@@ -1352,7 +1352,8 @@ EST15 = [
     (3, 'Manía aguda: respuesta del 58,9 % frente al 44,1 % con cariprazina (P581, 2015), del 53,3 % frente al 27,4 % con quetiapina '
         '(P354, 2005) y del 48 % con valproato y 49 % con litio frente al 25 % con placebo (P332, 1994).'),
     (3, 'Quetiapina tras responder, añadida a litio o valproato: cualquier episodio, HR 0,28 y 0,32 (P358, 2008; P359, 2009).'),
-    (3, 'Lumateperona 42 mg: MADRS −4,6 frente a placebo en la depresión del TB I y del TB II (P266, 2021).'),
+    (3, 'Depresión aguda: lurasidona, MADRS −15,4 frente a −10,7 (TE 0,51; P251, 2014); lumateperona 42 mg, −4,6 frente a placebo '
+     'en el TB I y el TB II (P266, 2021).'),
 ]
 PROP15 = [
     (1, 'Con litio, los vómitos, el temblor grosero, la ataxia o la confusión piden valoración urgente, con suspensión y litemia '
@@ -1385,8 +1386,8 @@ def chap15synth(n, part):
                       'Lo establecido es el ensayo que ancla cada curso; lo propuesto, las pautas y el uso fuera de ficha; lo abierto, la continuación y la prevención depresiva.',
                       EST15, PROP15, OPEN15,
                       ['Cada curso remite a un ensayo de su dosier y no permite comparar fármacos entre sí: para eso prevalecen los '
-                       'metaanálisis del capítulo 12. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
-                       'recogidas en el capítulo 13.'])
+                       'metaanálisis de las pp. 263–284. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
+                       'recogidas en las pp. 285–304.'])
 
 
 # ───────────────────────── Capítulo 16 · Resistencia y suicidio ─────────────────────────
