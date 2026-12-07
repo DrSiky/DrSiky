@@ -1114,3 +1114,13 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_5.pdf` (866
 - **Remisiones:** p. 22 (relación con la p. 114 redactada como desarrollo) y p. 23 (p. 110, no 152).
 - **Síntesis del capítulo (p. 34):** Establecido añade P72, la estimación corregida de P73 (14 %, sin taxones en el ánimo), la catatonía (P680), la psicosis depresiva (P234, P683, P684), los temperamentos (P687) y el tiempo vivido (P685); la ciclotimia pasa de «Abierto» a «Establecido»; se retira el elemento de la EAWE. `_synth_geom` elige, si nada cabe, el reparto de columnas que menos se desborda.
 - **Síntesis ampliada (pp. 35–36):** leads95.py redacta la idea principal de las 28 láminas (conclusión, cifra, año y clave) en lugar del subtítulo.
+
+## v4.6 · revisión del capítulo 2 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_6.pdf`. Informe: REVISION_cap02_v4_5.md.
+
+- **Precisión (pages102, SUBC/SUB):** p. 40, la razón 39 : 1 son semanas, no episodios (P892, 2003; Judd 2003, PMID 12622659); portada (pages46, IDEAS2) distingue 39 : 1 (86 BP-II, P892) de 37 : 1 (otra muestra frente al BP-I, P01). Idea 2: «lo subumbral es lo más frecuente si se define con amplitud». Remisiones: p. 44 → p. 162 (P196); p. 47 → pp. 25 y 46; p. 41 «Es una posición teórica (véase la p. 60)».
+- **Fechas:** años en P06–P10, P04, P12–P13, P77, P78, P144, P147, P155–P157, P162–P163, P118, P217–P220, P21, P206; «L13, págs.»; rangos P09–P10; miles con punto (85.000, 276.221, 61.392, 95.786).
+- **Prosa (PARA/SUB):** cuatro tarjetas de la p. 38 en frases completas; viñetas «asimétricas a propósito»; recuadro E de Judd/Henry; p. 39 nota de ciclotimia; p. 52 sin la frase sobre lo que falta.
+- **Síntesis (pages46):** EST2 con NCS-R + P688, Zúrich, Múnich, semanas del BP-II, historia familiar (P518), viraje (P686), ciclación rápida (P675), Weissman y Kyaga 2013; hipomanía de Angst pasa a Propuesta; Abierto con preguntas.
+- **Síntesis ampliada (leads95):** 15 entradas del cap. 2.
+- **Pendiente:** P13 y P892 son el mismo artículo (Judd 2003, Arch Gen Psychiatry 60:261); se unificarán en la revisión de la bibliografía.

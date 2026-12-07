@@ -1672,49 +1672,53 @@ IDEAS2 = [
     ('1 · La anchura depende de cómo se defina la hipomanía',
      'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave completo llegó al 23,7 % y el bipolar II de definición '
      'amplia al 10,9 %. Los autores proponen no exigir duración mínima si hay tres de siete síntomas (P78, 2003).', 9),
-    ('2 · La forma subumbral es la más frecuente',
+    ('2 · Lo subumbral es lo más frecuente si se define con amplitud',
      'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 1,4 al 2,4 % según '
-     'cómo se defina (P155, 2007). En el bipolar II, los síntomas depresivos ocuparon el 50,3 % de las semanas '
-     'y los hipomaníacos el 1,3 %, unos 39 a 1, en 86 pacientes seguidos 13,4 años (P892, 2003; P118, 2025); 37 a 1 en la comparación con el bipolar I (P01, 2003).', 10),
+     'cómo se defina (P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
+     'las semanas y los hipomaníacos el 1,3 %, unos 39 a 1 (P892, 2003; P118, 2025); en otra muestra, comparada con el bipolar I, '
+     '37 a 1 (P01, 2003).', 10),
     ('3 · Una propuesta operativa que su autor declara no validada',
      'El trastorno del espectro bipolar exige un episodio depresivo mayor sin hipomanía espontánea, y combina dos criterios '
      'fuertes (familiar bipolar de primer grado, viraje con antidepresivos) con nueve rasgos menores (P197, 2001).', 11),
 ]
 
 EST2 = [
-    (4, 'En la cohorte de Múnich (2.210 jóvenes, diez años), el 41,4 % de los 488 con depresión mayor tenía síntomas maníacos '
-        'subumbrales, con más antecedente familiar de manía, más pánico y más conversión a bipolar (P144, 2009).'),
-    (4, 'En 1.130 pacientes con 16,7 años de riesgo, los episodios depresivos fueron mucho más largos que los maníacos en todos los '
-        'subtipos salvo el psicótico (P157, 2017).'),
-    (4, 'Los síntomas depresivos y subsindrómicos predominan en el seguimiento semanal del bipolar I y del II (P12, 2002; P13, 2003).'),
-    (4, 'En 322 pacientes con depresión mayor y 516 bipolares, el afecto deprimido fue el nodo central y la estructura de la red no '
-        'difirió (P162, 2023).'),
-    (4, 'La BSDS suma diecinueve frases y una casilla global; con 13 puntos o más, la probabilidad de bipolaridad es moderada o '
-        'alta (P21, 2005).'),
-    (4, 'En las encuestas transnacionales con entrevistadores legos, la prevalencia vital del bipolar I fue del 0,3 % en Taiwán al '
-        '1,7 % en Estados Unidos, y el riesgo de intento de suicidio se multiplicó entre 5,5 y 25,7 veces (Weissman 1996, según L13).'),
+    (4, 'En la NCS-R, la prevalencia vital fue del 1,0 % (bipolar I), del 1,1 % (II) y del 2,4 % (subumbral) (P155, 2007); en 25 '
+        'estudios, del 1,06 % y el 1,57 % (P688, 2015, E2).'),
+    (4, 'En Zúrich, a 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 % (P78, 2003).'),
+    (4, 'En Múnich, el 41,4 % de 488 jóvenes con depresión mayor tenía síntomas maníacos subumbrales y más conversión '
+        '(P144, 2009).'),
+    (4, 'En el bipolar II, los síntomas depresivos ocupan el 50,3 % de las semanas y los hipomaníacos el 1,3 % (P892, 2003); '
+        'los episodios depresivos duran más que los maníacos (P157, 2017).'),
+    (4, 'Un familiar de primer grado bipolar: 27–32 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
+    (2, 'El viraje con antidepresivos en la depresión unipolar fue del 3,42 % al año en 51 estudios (P686, 2013).'),
+    (2, 'La ciclación rápida afectó al 16,3 % de 2.054 ingresos, y más de la mitad respondió al menos en parte al litio '
+        '(P675, 2003).'),
+    (4, 'Bipolar I: del 0,3 % (Taiwán) al 1,7 % (EE. UU.), con 5,5 a 25,7 veces más intentos de suicidio (Weissman 1996, según L13).'),
+    (4, 'En los registros suecos, el exceso de trastorno bipolar en los creativos se restringió a los escritores (Kyaga 2013, '
+        'según L14, 2015).'),
 ]
 PROP2 = [
-    (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV ilustrados por casos prototípicos '
-        '(P77, 1999).'),
-    (6, 'Una escalera bipolar de 0 a VI que ancla la bipolaridad en la psicosis, el episodio, el temperamento, la sustancia o el '
-        'cerebro; el tipo 0 es una extensión del autor (P206, 2008).'),
-    (6, 'Cuatro definiciones de estabilizador, de la estricta (solo litio) a la liberal; Ghaemi prefiere la simple: es estabilizador '
-        'lo que previene episodios. La de dos de las tres fases, una de ellas la profilaxis, es la conservadora que propuso en 2001 (L01, 2008; P486).'),
-    (6, 'Temperamento y forma clínica: el hipertímico con la manía clásica; el ciclotímico con el TB II, la ansiedad y la suicidalidad; el '
-        'depresivo con el TB III. Es un resumen narrativo, sin magnitudes (L14, 2015).'),
-    (6, 'CRDC-BP: criterios solo de investigación, con hipomanía de dos días, tres tipos de depresión mixta y temperamentos afectivos; los autores dan por preliminares los cortes de duración (P849, 2022).'),
+    (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV (P77, 1999).'),
+    (6, 'Una hipomanía sin duración mínima si hay tres de siete síntomas, con la hiperactividad en el criterio principal '
+        '(P78, 2003).'),
+    (6, 'Una escalera bipolar de 0 a VI anclada en la psicosis, el episodio, el temperamento, la sustancia o el cerebro (P206, 2008).'),
+    (6, 'Es estabilizador lo que previene episodios (definición simple); la conservadora exige eficacia en dos de las tres fases, '
+        'una de ellas la profilaxis (L01, 2008; P486).'),
+    (6, 'El hipertímico acompañaría a la manía clásica, el ciclotímico al TB II y el depresivo al TB III; resumen sin magnitudes '
+        '(L14, 2015).'),
+    (6, 'CRDC-BP: criterios de investigación con hipomanía de dos días y tres tipos de depresión mixta (P849, 2022).'),
 ]
 OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
     (6, 'Validación. El trastorno del espectro bipolar sigue sin validación propia, como reconoce su autor (P197, 2001; L01, 2008).'),
-    (6, 'Depresión mixta. El constructo de Koukopoulos, centrado en la excitación y la agitación, tiene validación limitada '
-        '(P09, 2005; P10, 2015).'),
-    (4, 'Redes. En otra cohorte de 143 pacientes, la red bipolar estuvo guiada por la neurocognición; es asociación, no causalidad '
+    (6, 'Depresión mixta. El constructo de Koukopoulos tiene validación limitada (P09, 2005; P10, 2015).'),
+    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes la guió, pero es asociación, no causalidad '
         '(P163, 2023).'),
-    (4, 'Bipolar II: dos síndromes o un continuo. En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad y mejor funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular (P847, 2022, E6). Prevalece el dato de cohorte sobre la tesis, pero el dato no decide entre ambas lecturas.'),
+    (4, 'Bipolar II: ¿dos síndromes o un continuo? En 1.377 pacientes, el TB II tuvo depresiones más largas y mejor '
+        'funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
+        '(P847, 2022, E6).'),
 ]
-
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
@@ -1728,11 +1732,9 @@ def chap2synth(n, part):
     return _synthpage(n, part, '2', 'el espectro bipolar',
                       'Lo establecido son las cohortes con entrevista estructurada; lo propuesto, los tipos y las reglas de autor; lo abierto, su validación.',
                       EST2, PROP2, OPEN2,
-                      ['Prevalecen las cohortes epidemiológicas con entrevista estructurada (P155, P78, P144), cada una con su definición '
-                       'de hipomanía, sobre las propuestas de tipos, que son opinión de autor sin datos (P77, P206) o propuestas no '
-                       'validadas (P197). Como estimación agrupada, el metaanálisis de 25 estudios da una prevalencia vital del 1,06 % '
-                       'para el bipolar I y del 1,57 % para el II (P688, 2015). TB II: la cohorte de 2022 (P848, E4) prevalece como dato sobre la tesis '
-                       'del continuo (P847, E6), pero no decide si son uno o dos síndromes.'])
+                      ['Prevalecen las cohortes con entrevista estructurada (P155, P78, P144) y el metaanálisis poblacional (P688), cada '
+                       'uno con su definición de hipomanía, sobre las propuestas de tipos, que son opinión de autor (P77, P206) o no '
+                       'están validadas (P197). En el TB II, la cohorte de 2022 (P848) prevalece como dato, pero no decide si son uno o dos síndromes.'])
 
 
 # ───────────────────────── Capítulo 3 · Modelos de la enfermedad ─────────────────────────

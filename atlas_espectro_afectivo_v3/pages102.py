@@ -20,6 +20,44 @@ REGEN = [
 ]
 
 SUB = [
+    # ── cap. 2 (v4.6) ──
+    ('Akiskal · P06', 'Akiskal · P06 (2000)', 1),
+    ('Ghaemi · P07', 'Ghaemi · P07 (2013)', 1),
+    ('Angst y Gamma · P08', 'Angst y Gamma · P08 (2002)', 1),
+    ('Koukopoulos · P09–10', 'Koukopoulos · P09–P10', 1),
+    ('Centra la depresión mixta en excitación, agitación y otros signos clínicos.',
+     'Centra la depresión mixta en la excitación, la agitación y otros signos clínicos (2005; criterios revisados en 2015).', 1),
+    ('H: taxonomía de espectro; no implica que cada perfil sea un diagnóstico formal.',
+     'Es una propuesta de taxonomía (H): no implica que cada perfil sea un diagnóstico formal.', 1),
+    ('H: marco histórico y nosológico; no prueba una única dimensión biológica.',
+     'Es un marco histórico y nosológico (H): no prueba una única dimensión biológica.', 1),
+    ('E/H: la prevalencia y composición cambian con la definición; no valida cualquier ampliación.',
+     'La prevalencia y la composición cambian con la definición (E/H), lo que no valida cualquier ampliación.', 1),
+    ('H: constructo con validación limitada; no equivalente al especificador DSM.',
+     'Es un constructo con validación limitada (H) y no equivale al especificador DSM.', 1),
+    ('I · Las viñetas bipolares se han hecho menos simétricas; no son una reconstrucción de las semanas de Judd ni un patrón universal de enfermedad.',
+     'I · Las viñetas bipolares son asimétricas a propósito; no reconstruyen las semanas de Judd ni un patrón universal de la enfermedad.', 1),
+    ('H · propuesta de Akiskal y Pinto (P77) | E · cohorte de Zúrich (P78) |',
+     'H · propuesta de Akiskal y Pinto (P77, 1999) | E · cohorte de Zúrich (P78, 2003) |', 1),
+    ('E · Según el resumen, el 2,0 % correspondía a ciclotimia dentro del grupo bipolar menor.',
+     'E · El 2,0 % corresponde a la ciclotimia, dentro del grupo bipolar menor (P78, 2003).', 1),
+    ('E · P118, P144, P147, P155–P157, P162, P163 | L13, pp. 174–175 |',
+     'E · P118 (2025), P144 (2009), P147 (2004), P155 (2007), P156 (2019), P157 (2017), P162–P163 (2023) | L13, págs. 174–175 |', 1),
+    ('Prevalencia en adultos de EE. UU. · NCS-R (P155)', 'Prevalencia en adultos de EE. UU. · NCS-R (P155, 2007)', 1),
+    ('Bipolaridad subumbral dentro de la depresión mayor (P144)', 'Bipolaridad subumbral dentro de la depresión mayor (P144, 2009)', 1),
+    ('La forma subumbral es la más frecuente del espectro y la depresión ocupa la mayor parte del tiempo enfermo.',
+     'Definida con amplitud, la forma subumbral es la más frecuente del espectro, y la depresión ocupa la mayor parte del tiempo enfermo.', 1),
+    ('(L13, p. 175).', '(L13, pág. 175).', 1),
+    ('más de 85 000 adultos', 'más de 85.000 adultos', 1),
+    ('comórbidas. Posición teórica (p. 60).', 'comórbidas. Es una posición teórica (véase la p. 60).', 1),
+    ('(P217–P220).', '(P217–P220, 2017–2025).', 1),
+    ('276 221 participantes', '276.221 participantes', 1),
+    ('61 392 adultos de 11 países con la CIDI 3.0 (P196; véase la p. 133).', '61.392 adultos de 11 países con la CIDI 3.0 (P196; véase la p. 162).', 1),
+    ('95 786 pacientes', '95.786 pacientes', 1),
+    ('E · P21 (validación de la BSDS)', 'E · P21 (validación de la BSDS, 2005)', 1),
+    ('H · P206 (tablas 3 y 4; derivadas de Akiskal)', 'H · P206 (2008; tablas 3 y 4, derivadas de Akiskal)', 1),
+    ('| relación con pp. 46 y 7', '| relación con pp. 25 y 46', 1),
+    # ── cap. 1 (v4.5) ──
     # p. 7 · páginas de las CDDR de la OMS, no del atlas
     ('aplica reglas propias (N3, p. 240).', 'aplica reglas propias (N3, pág. 240).', 1),
     ('Fuentes y alcance en p. 436. Resumen clínico propio: el CDDR y los criterios DSM se cotejan por separado; la reproducción '
@@ -51,7 +89,25 @@ SUB = [
     ('relación con pp. 22, 108 y 152', 'relación con pp. 22, 108 y 110', 1),
 ]
 
+# Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
+SUBC = [
+    ('episodios depresivos por hipomaníaco', 'semanas depresivas por cada hipomaníaca', 1),
+    ('en el bipolar II (P118)', 'en el bipolar II (P892, 2003)', 1),
+]
+
 PARA = [
+    # p. 38 · recuadro de evidencia longitudinal, en prosa y con años
+    (['Judd: síntomas depresivos y subsindrómicos predominan en las cohortes de bipolar I y II (P12–13); esto informa sobre tiempo sintomático, no sobre altura de picos. Henry (P05): validación',
+      'dimensional en 141 pacientes dentro de un ensayo abierto con olanzapina; describe activación/inhibición como un eje y un componente emocional aparte, por lo que no sostiene por sí sola la',
+      'independencia de depresión y activación (P04 sí separa la activación de la valencia emocional). La estructura factorial no calibra este atlas ni establece una continuidad causal única.'],
+     'Judd: los síntomas depresivos y subsindrómicos predominan en el seguimiento semanal del bipolar I (P12, 2002) y del II (P13, '
+     '2003); eso mide el tiempo con síntomas, no la altura de los picos. Henry describe en 141 pacientes de un ensayo abierto un eje '
+     'de activación e inhibición y un componente emocional aparte (P05, 2013), lo que no prueba la independencia de depresión y '
+     'activación; P04 (2003) sí separa activación y valencia. La estructura factorial no calibra el atlas.', 3),
+    # p. 52 · sin aludir a lo que el libro no da
+    (['Las escalas de creatividad tienen una validez discutida, y las', 'biografías son muestras de conveniencia (pág. 694). La lámina reúne',
+      'lo que el libro cita; los tamaños de efecto de los registros suecos no', 'figuran en el texto.'],
+     'Las escalas de creatividad tienen una validez discutida, y las biografías son muestras de conveniencia (pág. 694).', 4),
     # p. 17 · ansiedad en la manía (Solé/Vieta, P193)
     (['La ansiedad en la manía alarga', 'la recuperación y se asocia a', 'suicidalidad. Sin ensayos.'],
      'En la manía, la ansiedad alarga la recuperación y se asocia a suicidalidad (P193); no hay ensayos de su tratamiento.', 4, 14.0),
@@ -133,6 +189,14 @@ def apply(pages, log):
             t = x['text'].replace(old, new)
             log.append((n, x['text'], t))
             x['text'] = t
+    for old, new, want in SUBC:
+        hits = [(n, x) for n, items in pages.items() for x in _texts(items) if x['text'] == old]
+        assert len(hits) == want, ('pages102 SUBC', old, len(hits))
+        for n, x in hits:
+            c = x['x'] + sw(old, x['font'], x['size']) / 2
+            x['text'] = new
+            x['x'] = c - sw(new, x['font'], x['size']) / 2
+            log.append((n, old, new))
     for entry in PARA:
         olds, new, maxl = entry[:3]
         up = entry[3] if len(entry) > 3 else 0.0

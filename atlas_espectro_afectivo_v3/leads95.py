@@ -1,7 +1,7 @@
 """Atlas v4.5 · síntesis ampliada: idea principal redactada para cada lámina (clave = título exacto de la lámina).
 
 Cuando una lámina figura aquí, su entrada de la síntesis ampliada usa este texto (conclusión, cifra principal con su año
-y su clave) en lugar del subtítulo; las claves ya van dentro del texto. Capítulo 1.
+y su clave) en lugar del subtítulo; las claves ya van dentro del texto. Capítulos 1 y 2.
 """
 
 LEADS = {
@@ -118,4 +118,65 @@ LEADS = {
         'El tiempo vivido es el eje mejor documentado: parcial en la manía (E4–E5; P909, P917, P918) y apoyado en la depresión '
         '(E2–E6; P64, P65, P685). El cuerpo y el otro descansan en marcos de experto (E6), y lo mixto en propuestas que se '
         'contradicen; ninguna de estas láminas sustituye los criterios.',
+    # ── capítulo 2 ──
+    'El espectro: cuatro propuestas y sus límites':
+        'Akiskal amplía la bipolaridad con temperamentos y formas atenuadas (P06, 2000); Ghaemi recupera el concepto amplio '
+        '(P07, 2013); Angst y Gamma amplían los umbrales de hipomanía (P08, 2002), y Koukopoulos centra la depresión mixta en la '
+        'excitación (P09, 2005). Son propuestas: ninguna valida por sí sola cualquier ampliación.',
+    'El espectro bipolar: prototipos y prevalencias':
+        'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 %; los '
+        'autores proponen una hipomanía sin duración mínima si hay tres de siete síntomas (P78, 2003). Akiskal y Pinto describen '
+        'los subtipos I a IV con casos prototípicos (P77, 1999).',
+    'Espectro: epidemiología y carga depresiva':
+        'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I, del 1,1 % para el II y del 2,4 % para el subumbral (P155, '
+        '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P892, 2003), y los '
+        'episodios depresivos duran más que los maníacos (P157, 2017).',
+    'Espectro y bipolaridad subumbral: historia familiar y propuestas':
+        'En 305 historias, el 27–32 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
+        'depresión mayor; los intentos de suicidio solo fueron más frecuentes en el bipolar I (P518, 2007). El sobrediagnóstico es '
+        'la objeción más citada a las propuestas subumbrales (P517, 2011).',
+    'WPA 2002: límites del espectro y pronóstico':
+        'En 2002, Akiskal daba por consistente un espectro más amplio que el DSM-IV (L15, opinión de experto) y Marneros y Brieger '
+        'rebajaban el suicidio consumado del 15–20 % al 7–10 %. La ciclación rápida afectó al 16,3 % de los ingresos, y más de la '
+        'mitad respondió al menos en parte al litio (P675, 2003).',
+    'WPA 2002: depresión, dimensiones y bipolaridad blanda':
+        'Cuatro comentarios de 2002 (L16): Angst propone describir la depresión por gravedad, duración y frecuencia; Akiskal '
+        'reclasificaría hasta la mitad de las depresiones unipolares. Esa cifra contrasta con las tasas de conversión medidas '
+        'después, del 2,82 al 22,5 % según el ámbito (P217–P220, 2017–2025).',
+    'Bipolar I en la población: siete países, 1980–2005':
+        'Con entrevistadores legos, la prevalencia vital del bipolar I fue del 0,3 % en Taiwán al 1,7 % en Estados Unidos, y el '
+        'riesgo de intento de suicidio fue de 5,5 a 25,7 veces mayor (L13, 2007). Un metaanálisis de 25 estudios da el 1,06 % '
+        'para el tipo I y el 1,57 % para el II (P688, 2015).',
+    'El espectro bipolar según Ghaemi: criterios, cribado y conceptos':
+        'El trastorno del espectro bipolar exige depresión mayor sin hipomanía espontánea y combina dos criterios fuertes con '
+        'nueve menores (P197, 2001); su autor lo declara no validado. El viraje con antidepresivos en la depresión unipolar fue '
+        'del 3,42 % al año en 51 estudios (P686, 2013).',
+    'Tipos bipolares de 0 a VI; temperamento y personalidad':
+        'Una escalera de once tipos ancla la bipolaridad en la psicosis, el episodio, el temperamento, la sustancia o el cerebro; '
+        'el tipo 0 (esquizofrenia) es una extensión del autor (P206, 2008). Ningún tipo es categoría oficial ni tiene criterios '
+        'validados.',
+    'Temperamento y rasgo clínico: qué temperamento acompaña a cada forma':
+        'Según un resumen narrativo, el hipertímico acompaña a la manía clásica, el ciclotímico al TB II, a la ansiedad y a la '
+        'suicidalidad, y el depresivo al TB III (L14, 2015). No hay magnitudes, y los datos sobre la hipertimia en familiares son '
+        'opuestos entre estudios.',
+    'Bipolar II: dos síndromes o un continuo (2019–2022)':
+        'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad y riesgo suicida y mejor '
+        'funcionamiento (P848, 2022). Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
+        '(P847, 2022). El debate sigue abierto, y el TB II no equivale a «leve».',
+    'CRDC-BP (2022): criterios de investigación frente al DSM':
+        'Proponen una hipomanía de dos días, el control cognitivo como frontera con la manía, tres tipos de depresión mixta y la '
+        'manía unipolar como categoría propia (P849, 2022). Es una revisión narrativa de consenso: sirve para investigar, no para '
+        'codificar.',
+    'Creatividad y trastorno del ánimo: escritores y artistas':
+        'En las biografías de personas eminentes, la depresión, la bipolaridad y el suicidio superan las tasas de la población '
+        '(Ludwig 1992). En Iowa, el 43 % de 30 escritores tuvo un trastorno bipolar, frente al 10 % de los controles (Andreasen '
+        '1987; L13, 2007).',
+    'Creatividad y trastorno del ánimo: familiares y adoptados':
+        'Los familiares de escritores tuvieron más trastornos afectivos que los de controles (Andreasen 1987), y los adoptados muy '
+        'creativos, más enfermedad mental en sus padres biológicos (30 %) que en los adoptivos (McNeil 1971; L13, 2007). Es una '
+        'asociación de grupo.',
+    'Creatividad: los estudios de 2005 a 2014':
+        'Los registros suecos confirmaron el exceso de trastorno bipolar en los creativos y lo restringieron después a los '
+        'escritores (Kyaga 2011, 2013). El 82 % de los pacientes se sentía creativo en hipomanía (McCraw 2013); la relación es con '
+        'las formas leves, no con las graves (L14, 2015).',
 }
