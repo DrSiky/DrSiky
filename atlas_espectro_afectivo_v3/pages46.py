@@ -342,6 +342,7 @@ MAP6 = [
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
+                                ('ageonset', 'Edad de inicio: de 28 a 22 años de media', 'E · H · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
                                 ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G'),
                                 (('rcseason', 'rctreat'), 'Ciclación rápida: estación y tratamiento', 'E · H · I')]),
@@ -361,6 +362,7 @@ MAP6 = [
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
                                   (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
+                                  ('longoutcome', 'Resultado a largo plazo', 'E · H · I'),
                                   (81, 'Carga social y factores protectores', 'E · I'),
                                   ('socload', 'Empleo, estudios e ingresos', 'E · I')])],
 ]
@@ -369,13 +371,14 @@ IDEAS6 = [
     ('1 · El curso real es subsindrómico y depresivo',
      'En el seguimiento semanal del Collaborative Depression Study del NIMH, con trece años de media, los síntomas menores y '
      'subsindrómicos fueron unas tres veces más frecuentes que los sindrómicos. Las semanas depresivas superaron a las maníacas o '
-     'hipomaníacas en razón de 3 a 1 en el bipolar I y de 37 a 1 en el bipolar II (P01, 2003; P13, 2003).', 67),
+     'hipomaníacas en razón de 3 a 1 en el bipolar I y de 37 a 1 en el bipolar II (P01, 2003); la serie de 86 pacientes con '
+     'bipolar II da 39 a 1 (P13, 2003).', 67),
     ('2 · Tras un episodio, el riesgo es alto y temprano',
      'En un metaanálisis de 12 estudios naturalistas (5.837 pacientes), el riesgo de un nuevo episodio se concentró en el primer '
      'año y siguió la polaridad del episodio índice. Con síntomas subsindrómicos, el riesgo fue 2,17 veces mayor; la mediana hasta '
      'el nuevo episodio fue de 0,75 años con síntomas residuales y de 2,30 sin ellos (P180, 2017).', 74),
     ('3 · La polaridad predominante depende de la regla',
-     'En los mismos 773 pacientes con diez o más años de enfermedad, la polaridad indeterminada fue del 33,6 % con la regla de '
+     'En 773 pacientes indios con diez o más años de enfermedad (estudio BiD-CoIN), la polaridad indeterminada fue del 33,6 % con la regla de '
      'Barcelona (dos tercios de los episodios de un polo) y del 12,3 % con el índice de Harvard (más de la mitad) (P291, 2021).', 73),
 ]
 
@@ -383,65 +386,57 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Treinta y ocho láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cuarenta y tres láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
               'semanas por polaridad, recaída, residuo y discapacidad.')
     _ideas(it, 48, 560, IDEAS6, 'portada cap. 6 (ideas)')
-    _map2(it, 590, 1143, MAP6, 81, 'portada cap. 6 (mapa)')
+    _map2(it, 590, 1143, MAP6, 81, 'portada cap. 6 (mapa)', '6')
     return it
 
 
 EST6 = [
-    (4, 'En dos cohortes con seguimiento semanal o gráfico vital, la mayor parte del curso fue subumbral (P01, 2003; P699, 2004).'),
-    (2, 'Tras un episodio mixto, el riesgo de otro mixto fue 4,26 veces el de tras una manía: siguió la polaridad del índice (P180, 2017).'),
-    (2, 'El hipotiroidismo se asoció con la ciclación rápida actual, no con la de toda la vida (Kupka, P675, 2003).'),
-    (2, 'Al menos el 80 % identifica algún pródromo; antes de la manía, el más constante es la alteración del sueño (mediana del '
-        '77 %); los depresivos son inconsistentes (P52, 2003).'),
-    (2, 'En eutimia hay déficits en las 11 medidas (d 0,26–0,63; N = 2.876), no explicados por síntomas residuales (P57, 2013).'),
-    (4, 'En 15 años y 291 pacientes, la discapacidad creció con la gravedad depresiva; la depresión incapacitó tanto o más que '
-        'la manía equivalente (P58, 2005).'),
-    (4, 'La ciclación rápida promedia el 18,1 % en el estudio (8.230 pacientes) y el 31,5 % en la vida (934); siete de cada diez '
-        'son mujeres (L14, 2015).'),
-    (3, 'Ciclación rápida: mantener el antidepresivo dio 3,14 frente a 1,17 episodios al año (STEP-BD, P858, 2015; 68 pacientes).'),
+    (4, 'El curso es sobre todo subumbral y depresivo, con seguimiento semanal o gráfico vital (P01, 2003; P699, 2004).'),
+    (2, 'El riesgo se concentra en el primer año y sigue la polaridad del índice; con residuo, 2,17 veces mayor (P180, 2017).'),
+    (4, 'STEP-BD: recayó el 48,5 % de 858 recuperados en dos años, sobre todo en depresión (P697, 2006).'),
+    (2, 'El 80 % identifica algún pródromo; antes de la manía, el sueño (77 %; P52, 2003).'),
+    (2, 'Eutimia: déficits en 11 medidas (d 0,26–0,63; P57, 2013); función, r 0,27 (P578, 2012).'),
+    (4, 'La depresión incapacitó tanto o más que la manía equivalente (291 pacientes, 15 años; P58, 2005).'),
+    (2, 'RME de suicidio 14,4 (31 estudios); el «30–60 veces» no se sostiene (P666, 2015).'),
+    (4, 'A los 30 años, fuera del mercado laboral el 62 % tras ingreso por TB antes de los 25, frente al 19 % (P536, 2019).'),
+    (3, 'Cicladores rápidos: mantener el antidepresivo dio 3,14 frente a 1,17 episodios al año (P858, 2015).'),
 ]
 PROP6 = [
-    (6, 'Continuo de cinco fenotipos, de la depresión unipolar a la manía unipolar, según la proporción de episodios de cada polo. '
-        'Las prevalencias que lo acompañan son estimaciones de los autores, no un estudio epidemiológico (P203, 2024).'),
-    (4, 'El primer episodio como marcador precoz: 78 de 83 pacientes con predominio de un polo habían empezado por ese polo, en '
-        '128 ingresados y con diseño retrospectivo (P204, 2025).'),
-    (6, 'La pérdida de sueño como vía final común hacia la manía, que a su vez produce insomnio y se autoperpetúa (P53, 1987). Es '
-        'un modelo, no una regla causal individual.'),
-    (7, 'Modelo catecolaminérgico-colinérgico del viraje, con base en modelos animales; su traslado a personas es una hipótesis '
-        '(P185, 2015).'),
-    (6, 'Tratar con más decisión la depresión subumbral y añadir rehabilitación cognitiva para mejorar el funcionamiento '
-        '(P294, 2017). Son propuestas de revisión, no recomendaciones de guía.'),
+    (6, 'Continuo de cinco fenotipos según la proporción de episodios de cada polo; prevalencias estimadas (P203, 2024).'),
+    (4, 'El primer episodio anticipa el polo predominante: 78 de 83, retrospectivo (P204, 2025).'),
+    (6, 'La pérdida de sueño como vía final común hacia la manía (P53, 1987); es un modelo.'),
+    (7, 'Modelo catecolaminérgico-colinérgico del viraje, de base animal (P185, 2015).'),
+    (6, 'Tratar la depresión subumbral y añadir rehabilitación cognitiva (P294, 2017); no es guía.'),
 ]
 OPEN6 = [
-    (4, 'Pronóstico de la polaridad maníaca. Una cohorte halló más intentos de suicidio en la polaridad depresiva (P287, 2008), '
-        'otra más en la maníaca (P289, 2018) y una tercera menos en la maníaca (P288, 2019).'),
-    (4, 'Qué regla usar. Sin polaridad predominante quedaron el 48 % en Finlandia (P288, 2019) y el 59,4 % de 101 mayores de '
-        '50 años en Barcelona (P238, 2025).'),
-    (2, 'Cuánto se convierte a bipolar. Las tasas van del 2,82 % al 22,5 % según el ámbito y el seguimiento (P217, 2017; '
-        'P218, 2018; P219, P220, 2025), y no se pueden promediar.'),
-    (4, 'Qué es residuo relevante. El 79,8 % de 773 pacientes en remisión tenía algún síntoma residual, pero con un umbral de '
-        '1 punto, que no equivale a síntoma clínicamente relevante (P295, 2021).'),
-    (4, 'Tiempo sintomático por subtipo. En el NIMH, el bipolar II pasó más semanas con síntomas, casi todas depresivas (P01, '
-        '2003); en una cohorte canadiense, el bipolar I pasó más tiempo con síntomas (P699, 2004).'),
-    (2, 'Tratamiento de la ciclación rápida. El metaanálisis de 2022 no halla una estrategia óptima: la mayoría de las señales procede de un ensayo por fármaco y la lamotrigina, con más de cinco estudios, no supera al placebo en ningún polo (P857). El litio rinde igual en cicladores rápidos y no rápidos según la revisión de 2022 (P854).'),
+    (4, 'Pronóstico de la polaridad maníaca: más intentos de suicidio en la depresiva (P287, 2008), en la maníaca (P289, 2018) '
+        'o menos en la maníaca (P288, 2019).'),
+    (4, 'Qué regla usar: sin polaridad predominante, el 48 % en Finlandia (P288, 2019) y el 59,4 % de 101 mayores de 50 años '
+        '(P238, 2025).'),
+    (4, 'Viraje por privación de sueño: «hasta 30 %» en una revisión (P185, 2015) frente al 4,85 % a manía y el 5,83 % a '
+        'hipomanía en Milán (P701, 1999).'),
+    (2, 'Conversión a bipolar: del 2,82 % al 22,5 % según ámbito y seguimiento (P217–P220, 2017–2025); no se promedia.'),
+    (4, 'Residuo relevante: el 79,8 % de 773 remitidos tenía algún síntoma, con un umbral de 1 punto (P295, 2021).'),
+    (4, 'Tiempo sintomático por subtipo: más en el bipolar II en el NIMH (P01, 2003), más en el I en Canadá (P699, 2004).'),
+    (2, 'Tratamiento de la ciclación rápida: sin estrategia óptima; la lamotrigina no supera al placebo (P857, 2022); el litio '
+        'rinde igual en cicladores y no cicladores (P854, 2022).'),
 ]
 
 
 def chap6synth(n, part):
     it = new_page('Capítulo 6 · Síntesis: qué se sabe del curso', 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
                   'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (E1–E7, véase la p. METODO) y su clave', n)
-    subtitle(it, 'Lo establecido se refiere a la recaída, al residuo y a la discapacidad; lo abierto, sobre todo a la polaridad predominante.')
+    subtitle(it, 'Lo establecido: el curso es sobre todo subumbral y depresivo, recae pronto y deja residuo y carga laboral; lo abierto: la polaridad predominante y la ciclación rápida.')
     _synth(it, [('Establecido', GREEN, EST6), ('Propuesta', PURPLE, PROP6), ('Abierto', OCHRE, OPEN6)],
-           ['Recaída y residuo: los metaanálisis (E2: P180, P57) prevalecen sobre las series y concuerdan con la cohorte de quince años '
-            '(E4: P58). Polaridad predominante: las tres cohortes que discrepan son del mismo nivel (E4) y ninguna prevalece; el atlas '
-            'da cada cifra con su regla y no usa la polaridad para estimar el riesgo suicida individual. Ciclación rápida: el ensayo STEP-BD '
-            '(E3: P858) prevalece sobre las series al desaconsejar el antidepresivo de mantenimiento.'], 'síntesis cap. 6')
+           ['Recaída y residuo: los metaanálisis (E2: P180, P57, P666) prevalecen sobre las series y concuerdan con las cohortes (E4: P58, '
+            'P697). Polaridad predominante: las cohortes discrepantes son del mismo nivel (E4); ninguna prevalece. Ciclación rápida: el '
+            'ensayo (E3: P858) prevalece al desaconsejar el antidepresivo de mantenimiento.'], 'síntesis cap. 6')
     return it
 
 

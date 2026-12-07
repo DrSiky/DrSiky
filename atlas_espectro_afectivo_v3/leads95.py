@@ -310,4 +310,64 @@ LEADS = {
         'Cambia de diagnóstico el 36 % (P125, 2016); κ 0,57 y 0,50 (P126, P127); intermedio entre unipolar y esquizofrenia (P696, 2016).',
     'Psicosis en la depresión: frecuencia, polaridad y pronóstico':
         'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026).',
+    'Transiciones y revisión diagnóstica':
+        'Desde cualquier fase depresiva puede observarse hipomanía, manía o rasgos mixtos; los caminos son clínicos y no llevan probabilidad (P14, 2011; P18, 2005).',
+    'Conversión de depresión a bipolar: tasas y predictores, 2017–2025':
+        'Se convierte a bipolar entre el 2,8 % y el 22,5 % de las depresiones, según ámbito y seguimiento; el riesgo se concentra en los dos primeros años (P217–P221, 2017–2025).',
+    'Conversión e incidencia: registros, comunidad y juventud':
+        'Una de cada nueve depresiones hospitalizadas cambia de diagnóstico en quince años; en la comunidad, la manía acumula el 2,9 % a los 33 años (P469–P472, 2009–2024).',
+    'Conversión, cribado, suicidio y cognición: cuatro metaanálisis':
+        'Ningún predictor de conversión es constante (P568, 2017); el HCL-32 detecta mejor el bipolar II que el MDQ (P569, 2015); el tipo II no tiene menos suicidio (P570, 2024).',
+    'Curso semanal a veinte años: bipolar I frente a bipolar II':
+        'Con valoración semanal, las semanas depresivas superan a las elevadas 3 a 1 en el bipolar I y 37 a 1 en el II (P01, 2003); el II es más crónico, el I más grave.',
+    'Bipolar I frente a II: tiempo en cada polo, 2001–2025':
+        'Con registro diario, los dos tipos pasan unas tres veces más días deprimidos que elevados (3,8 a 1; P467, 2007); el II acumula más fases depresivas (P509, 2020).',
+    'Episodios a diez años: fenotipo, comorbilidad y tratamiento':
+        'En los diez años tras el episodio índice, el bipolar II tiene más episodios depresivos y el I más episodios ciclados (P178, 2003; P700, 2010).',
+    'Edad de inicio: de 28 a 22 años de media, con tres modas':
+        'Los estudios posteriores a 1990 sitúan el inicio unos seis años antes que los anteriores; el descenso mezcla cohorte y definición (L13, 2007).',
+    'Polaridad predominante y depresión bipolar o unipolar':
+        'La polaridad predominante describe hacia qué polo tiende un curso bipolar (P61, 2006; P62, 2014); la guía probabilística de la ISBD orienta la sospecha en una depresión (P63, 2008).',
+    'Polaridad predominante: reglas y continuo de cinco fenotipos':
+        'Contando la proporción de episodios de cada polo, unipolares y bipolares caben en un eje de cinco fenotipos; las prevalencias son estimaciones de los autores (P203, 2024).',
+    'El primer episodio anticipa la polaridad predominante':
+        '78 de 83 pacientes con predominio de un polo habían empezado por ese polo, en 128 ingresados y con diseño retrospectivo (P204, 2025).',
+    'Polaridad de inicio y predominante a lo largo de la vida':
+        'Dos de cada tres TB I debutan con depresión (P236, 2009); el 59,4 % de 101 mayores de 50 años no tiene polaridad predominante (P238, 2025).',
+    'Polaridad predominante: cohortes, definiciones y contradicciones':
+        'La polaridad indeterminada va del 33,6 % al 12,3 % según la regla (P291, 2021); el riesgo suicida de la maníaca se contradice entre cohortes (P287–P289).',
+    'Ciclación rápida: prevalencia, curso, sexo y tiroides':
+        'Cicla rápido el 18,1 % en el momento del estudio y el 31,5 % a lo largo de la vida; siete de cada diez son mujeres y suele ser transitoria (L14, 2015).',
+    'Patrón estacional: criterios y picos del año':
+        'La depresión bipolar tiende a un pico otoñal e invernal y la manía al verano; el especificador estacional del DSM es más amplio que el TAE (L13, 2007).',
+    'Ciclación rápida y estación: concepto, tratamiento y fenotipos':
+        'El 44,6 % de 1.702 pacientes refirió un patrón estacional, asociado al bipolar I y al inicio precoz (OR 1,29; P475, 2026); el concepto, en P11 (2008).',
+    'Ciclación rápida: qué tratamientos tienen pruebas (2015–2022)':
+        'Pocas pruebas sólidas para casi todos los fármacos (P857, 2022); mantener el antidepresivo dio 3,14 frente a 1,17 episodios al año (P858, 2015).',
+    'Riesgo de un nuevo episodio tras el episodio índice':
+        'El riesgo se concentra en el primer año y es 2,17 veces mayor con síntomas subsindrómicos (P180, 2017); en STEP-BD recae el 48,5 % en dos años (P697, 2006).',
+    'Pródromos, sueño y ritmos':
+        'El 80 % identifica algún pródromo y el sueño es el más constante antes de la manía (P52, 2003); enseñar a reconocerlos reduce un 30 % las recaídas maníacas (P55, 1999).',
+    'Viraje entre estados: disparadores y modelos':
+        'Los disparadores empujan sobre todo hacia la manía; la privación de sueño viró al 4,85 % a manía en Milán (P701, 1999), no al «hasta 30 %» de la revisión (P185, 2015).',
+    'Residuo funcional y cognitivo entre episodios':
+        'En eutimia persisten déficits en las 11 medidas (d 0,26–0,63; P57, 2013); la depresión subsindrómica incapacita (P58, 2005); FAST mide la función (P59, 2007).',
+    'Funcionamiento, cognición y síntomas residuales en la eutimia':
+        'En remisión, el 79,8 % conserva algún síntoma residual con umbral de 1 punto (P295, 2021); la función va por detrás de la recuperación sintomática (P294, 2017).',
+    'Cognición por dominio y fase: tamaños del efecto':
+        'En eutimia, atención, memoria verbal diferida y función ejecutiva siguen entre 0,4 y 0,9 DE por debajo; los familiares sanos, 0,13–0,51 (L14, 2015).',
+    'Cognición y tratamiento: litio, antipsicóticos y otros fármacos':
+        'El litio enlentece la velocidad psicomotora (d 0,62), con efecto global pequeño (0,30); el topiramato afecta a la cognición; ninguno la mejora (L14, 2015).',
+    'Pruebas neuropsicológicas por dominio':
+        'Doce dominios cognitivos con las pruebas que el autor considera más útiles; es un inventario, no una batería validada para el TB (L14, 2015).',
+    'Cognición en el bipolar I y el II, y su peso en la función':
+        'Múnich y Oslo discrepan sobre el bipolar II (P576, P577, 2008); la cognición se asocia con la función cotidiana con r = 0,27 (P578, 2012).',
+    'Discapacidad psicosocial según el nivel de síntomas':
+        'La discapacidad sube con cada nivel depresivo; la hipomanía subsindrómica del bipolar II no incapacita; sin síntomas, casi normal (P58, 2005).',
+    'Resultado a largo plazo: pocas remisiones completas':
+        'En el primer episodio, 98 % de recuperación sindrómica y 43 % funcional (L13, 2007); en Zúrich, el 76 % había muerto a los 34–38 años de seguimiento (P702, 2002).',
+    'Carga social, funcionamiento y factores protectores':
+        'La RME de suicidio es 14,4 (P666, 2015) y el «30–60 veces» no se sostiene; en Dinamarca se suicidó el 7,77 % de los varones con TB (P667, 2011).',
+    'Carga social: empleo, estudios e ingresos a lo largo de la vida':
+        'A los 30 años está fuera del mercado laboral el 62 % de quienes ingresaron por TB antes de los 25, frente al 19 % de la población (P536, 2019).',
 }

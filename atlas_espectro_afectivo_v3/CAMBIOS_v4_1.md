@@ -1162,3 +1162,13 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - **Precisión:** p. 104, pie de P189 (87 unipolares y 87 bipolares, 2022–2024; PMID 42867166); p. 99, «Análisis de respuesta al ítem»; miles (1.000, 2.161, 81.932, 3.714); «págs.» de las CDDR; comillas latinas; «%» unido a su cifra (pp. 95 y 101).
 - **Síntesis (pages46):** Establecido con P222, P34, P19, P14, P520/P521, P217/P234, P447/P450, P460, P695 y P125–P127; Propuesta añade la ISBD 2008 y el índice de bipolaridad; RMS pasa a Abierto; Abierto en preguntas (cribados, demora, marcadores, límite, TOC, esquizoafectivo).
 - **Síntesis ampliada (leads95):** 26 entradas del cap. 5.
+
+## v4.10 (7 dic 2026) · revisión del capítulo 6
+
+- Portada: 43 láminas; mapa con las pp. 140 y 161 y síntesis en la p. 164; idea 1 separa 37 a 1 (P01) y 39 a 1 (P13); idea 3 con su muestra.
+- Remisiones corregidas: pp. 137 y 139 (p. 138), 136 (p. 93), 156 (p. 157), 157 (p. 158), 162 (p. 417); «lámina 10/12» → «curso».
+- Pastillas: opiniones con H (pp. 135, 140, 148, 157, 158, 161); p. 149 sin niveles E2/E3 como pastilla.
+- Años en las cabeceras de las pp. 133, 137, 139, 141, 150, 152–154, 160 y 162; «pág.» en libros y guías.
+- Sin alusiones al proceso («texto completo», «resumen del artículo», «cotejo»); la guía RANZCP (P136) nombrada.
+- Síntesis: Establecido con P697, P578, P666 y P536; Abierto con el viraje por privación de sueño (P185 frente a P701).
+- Síntesis ampliada: 30 entradas redactadas en leads95 (pp. 133–163).
