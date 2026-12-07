@@ -577,4 +577,12 @@ LEADS = {
     # ── cap. 15 (v4.20) ──
     'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 280–281) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
+    # ── cap. 16 (v4.21) ──
+    'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
+    'Estrategias en resistencia: combinación y clozapina': 'El antipsicótico añadido supera al placebo añadido (P87, 2021); BALANCE, litio frente a valproato, HR 0,71. Clozapina: evidencia limitada (P99, 2015).',
+    'Resistencia: definición CINP de 2020 y fármacos añadidos': 'CINP: criterios por fase (P551, 2020). Psicoestimulantes añadidos, remisión RR 1,37, NNT 16 (P562, 2021); pramipexol, series sin control (P564).',
+    'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina': 'De la monoterapia a la combinación y, tras el segundo ensayo, la clozapina: agranulocitosis 0,3\xa0% en 1.044 pacientes (P99, 2015).',
+    'Riesgo suicida: evaluación independiente en toda fase': 'Intento previo, OR 4,84; gravedad y desesperanza, 2,20 (P29, 2013). Ninguna escala predice el caso: VPP del 5,5\xa0% para suicidio (P32, 2017).',
+    'Suicidio en el trastorno bipolar: fase, momento y letalidad': 'Finlandia: el 79\xa0% de los suicidios con bipolar I, en un episodio depresivo (P208, 1994); el 14\xa0% durante el ingreso y el 26\xa0% tras el alta (P91).',
+    'Cronograma de riesgo y plan de seguridad': 'Riesgo concentrado en la depresión, los estados mixtos y el alta; el plan de seguridad con llamadas redujo la conducta suicida a 6 meses (OR 0,56; P103, 2018).',
 }

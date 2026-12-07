@@ -1424,7 +1424,7 @@ IDEAS16 = [
     ('3 · Litio: menos suicidios, pero no es una intervención de crisis',
      'En una revisión de 48 ECA en trastornos del ánimo, unipolares y bipolares, OR de suicidio frente a placebo 0,13 (0,03–0,66), '
      'con pocos eventos (P100, 2013); en el registro sueco, un 14 % menos de eventos en los periodos '
-     'con litio (P102, 2017). Añadido tras un evento reciente no redujo los repetidos (P101, 2022).', 163),
+     'con litio (P102, 2017). Añadido a la atención habitual tras un evento reciente, no redujo los eventos repetidos (P101, 2022).', 163),
 ]
 
 EST16 = [

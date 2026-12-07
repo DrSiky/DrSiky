@@ -270,7 +270,7 @@ def ketabd(n, part):
     _sync()
     return _lamina(
         n, part, 'Ketamina en la depresión bipolar: revisiones de 2023', 'RESISTENCIA · KETAMINA',
-        'E2 · P868 (revisión sistemática, 2023) | E2 · P869 (revisión sistemática de la vía oral, 2023) | I · estado asignado por el atlas | '
+        'E · P868 (revisión sistemática, 2023) | E · P869 (revisión sistemática de la vía oral, 2023) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(158), pg_old(159)),
         'En ocho estudios con 235 pacientes, la ketamina intravenosa añadida al eutimizante logró respuesta en el 48 %, frente al 5 % con placebo; '
         'la vía oral tiene menos ensayos y no separa el TB.',
@@ -301,8 +301,8 @@ def ketabd(n, part):
             'pronóstico.']),
          dict(title='El viraje, con eutimizante de base', pill='I', body=[
             'El 2 % de viraje se observó en pacientes que ya tomaban eutimizante. La revisión no permite saber qué ocurre sin él.']),
-         dict(title='La vía oral', pill='E2 · P869', body=[
-            'El resumen mezcla depresión unipolar y bipolar sin datos separados. Concluye que el efecto antidepresivo oral es posible, pero que faltan '
+         dict(title='La vía oral', pill='E · P869', body=[
+            'El resumen publicado mezcla depresión unipolar y bipolar sin datos separados. Concluye que el efecto antidepresivo oral es posible, pero que faltan '
             'muestras grandes y seguimientos largos.'])],
         'ketabd')
 
@@ -312,7 +312,7 @@ def lisuic17(n, part):
     _sync()
     return _lamina(
         n, part, 'Litio y suicidio: metarrevisión de 1980 a 2017', 'LITIO · SUICIDIO',
-        'E2 · P862 (metarrevisión de revisiones sistemáticas, 2017) | I · estado asignado por el atlas | relación con pp. %d, %d y %d'
+        'E · P862 (metarrevisión de revisiones sistemáticas, 2017) | I · estado asignado por el atlas | relación con pp. %d, %d y %d'
         % (pg_old(163), pg_old(164), pg_new('limort')),
         'Una revisión de las revisiones sistemáticas de 37 años concluye que la evidencia favorece «abrumadoramente» al litio como antisuicida y que la '
         'práctica lo infrautiliza.',

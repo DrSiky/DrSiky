@@ -1636,7 +1636,7 @@ def curso33(n, part=None):
     alt = alt_from(w, 18, 40, flat('dep', 'may', 6) + flat('dep', 'men', 8) + flat('dep', 'sub', 8))
     S = dict(
         title='Curso 33 · TEC en la depresión bipolar resistente', right=CAP16,
-        tag='E3 · P870 (2015), P871, P872 (ECA noruego) | E2 · P873 (2019), P876 (2021) | E5 · P877 (2021) | E6 · P874 | F · P98 | G · secuencia',
+        tag='E · P870 (2015), P871, P872 (ECA noruego) | E · P873 (2019), P876 (2021), P877 (2021) | H · P874 (2019) | F · P98 | G · secuencia',
         sub='ECA noruego (P870): respuesta del 73,9 % con TEC frente al 35,0 % con fármacos; remisión del 34,8 % frente al 30,0 %.',
         ptitle='Carta vital: 60 semanas, una barra por semana (abajo, depresión)',
         weeks=w, accent=OCHRE, ghost=alt, ghost_lab='fármacos guiados por algoritmo (ilustrativo)',
@@ -1682,7 +1682,7 @@ def curso34(n, part=None):
     inf = [1 if i == 14 else 0 for i in range(42)]
     S = dict(
         title='Curso 34 · Ketamina intravenosa añadida en la depresión bipolar', right=CAP16,
-        tag='E2 · P868 (revisión sistemática, 2023), P869 (vía oral, 2023) | I · estado asignado por el atlas | G · secuencia esquemática',
+        tag='E · P868 (revisión sistemática, 2023), P869 (vía oral, 2023) | I · estado asignado por el atlas | G · secuencia esquemática',
         sub='Ocho estudios con 235 pacientes: respuesta del 48 % con ketamina intravenosa añadida al eutimizante frente al 5 % con placebo.',
         ptitle='Carta vital: 6 semanas, una barra por día (abajo, depresión)',
         weeks=w, accent=OCHRE, ghost=alt, ghost_lab='placebo: respuesta del 5 % (ilustrativo)',

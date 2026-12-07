@@ -24,7 +24,7 @@ def tecbd(n, part):
     _sync()
     return _lamina(
         n, part, 'TEC en la depresión bipolar resistente y en la manía (2014–2021)', 'RESISTENCIA · TEC',
-        'E3 · P870, P871, P872 (ECA noruego, 2014–2018) | E2 · P873 (2019), P876 (2021) | E6 · P874 (2019), P875 (2021) | E5 · P877 (2021) | '
+        'E · P870, P871, P872 (ECA noruego, 2014–2018) | E · P873 (2019), P876 (2021) | H · P874 (2019), P875 (2021) | E · P877 (2021) | '
         'I · estado asignado por el atlas | relación con p. %d' % pg_new('ketabd'),
         'En el único ECA, la TEC dio más respuesta que los fármacos y la misma remisión; la cognición general no empeoró, la memoria autobiográfica sí.',
         'Ficha del ensayo noruego (P870, 2015)',
@@ -55,13 +55,13 @@ def tecbd(n, part):
           '12 ECA, 863 pacientes, de bases chinas e inglesas: TEC más fármacos frente a fármacos solos, DME −3,50 en los síntomas maníacos; más '
           'deterioro de memoria y heterogeneidad alta.',
           'Parcial · heterogeneidad alta']],
-        [dict(title='Respuesta no es remisión', pill='E3 · P870', body=[
+        [dict(title='Respuesta no es remisión', pill='E · P870', body=[
             'Los autores concluyen que la remisión siguió siendo modesta con cualquiera de los dos tratamientos. La ventaja de la TEC está en la '
             'respuesta, no en llevar al paciente a la eutimia en seis semanas.']),
-         dict(title='La TEC en la manía', pill='E6 · P875', body=[
+         dict(title='La TEC en la manía', pill='H · P875', body=[
             'La revisión de Elias, Thomas y Sackeim recuerda que las guías ya no sitúan la TEC en primera línea de la manía, y que el estigma y la '
             'logística la infrautilizan. Repasa la manía delirante, los estados mixtos y la TEC de mantenimiento.']),
-         dict(title='Viraje durante la TEC', pill='E5 · P877', body=[
+         dict(title='Viraje durante la TEC', pill='E · P877', body=[
             'La revisión sistemática de la hipomanía o manía emergente con TEC halló solo 12 artículos con 17 pacientes, 9 de ellos sin antecedentes '
             'bipolares. Los datos no permiten conclusiones firmes sobre cómo manejarla.'])],
         'tecbd')
@@ -72,7 +72,7 @@ def eskbd(n, part):
     _sync()
     return _lamina(
         n, part, 'Esketamina en la depresión bipolar resistente (2023–2026)', 'RESISTENCIA · ESKETAMINA',
-        'E4 · P878 (2023), P879 (2025), P881 (2025) | E5 · P880 (2024) | E6 · P882 (carta, 2026) | E2 · P883 (2025) | N76 (ficha FDA) | '
+        'E · P878 (2023), P879 (2025), P881 (2025), P880 (2024), P883 (2025) | H · P882 (carta, 2026) | F · N76 (ficha FDA) | '
         'I · estado asignado por el atlas | relación con p. %d' % pg_new('ketabd'),
         'Sin ensayos aleatorizados: las cohortes describen respuestas parecidas a las de la unipolar, pocos virajes agudos y más en el mantenimiento.',
         'Ficha regulatoria y del estudio REAL-ESK (N76, P878)',
@@ -97,7 +97,7 @@ def eskbd(n, part):
           'el 28,9 % tuvo síntomas hipomaníacos o maníacos durante el mantenimiento.',
           'Parcial · serie retrospectiva'],
          ['TriNetX, 1 año (P881)',
-          '2126 pacientes emparejados, esketamina más eutimizante frente a eutimizante solo: menos eventos suicidas (HR 0,485 a 30 días) y '
+          '2.126 pacientes emparejados, esketamina más eutimizante frente a eutimizante solo: menos eventos suicidas (HR 0,485 a 30 días) y '
           'viraje no aumentado (HR 0,673 al año).',
           'Parcial · discutido (P882)'],
          ['Ideación suicida (P883)',
@@ -107,7 +107,7 @@ def eskbd(n, part):
         [dict(title='Aguda frente a mantenimiento', pill='I', body=[
             'Las series coinciden en que el viraje es raro durante las sesiones agudas. En Yale aparece con el mantenimiento: un evento cada 2,7 '
             'años-paciente. El riesgo, si existe, se concentra en el uso prolongado.']),
-         dict(title='Datos que no se reproducen', pill='E6 · P882', body=[
+         dict(title='Datos que no se reproducen', pill='H · P882', body=[
             'La cohorte de TriNetX recibió en 2026 una carta titulada «datos no reproducibles». Hasta que se aclare, el HR antisuicida de P881 debe '
             'leerse con reserva.']),
          dict(title='Relación con la ketamina', pill='I', body=[

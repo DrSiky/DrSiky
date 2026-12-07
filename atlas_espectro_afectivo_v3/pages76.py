@@ -447,7 +447,7 @@ def add_suigen(items, n):
     y = t0 + 50
     for head, body in (
         ('El primer GWAS grande de la tentativa', 'El Psychiatric Genomics Consortium comparó, dentro de cada diagnóstico, a '
-         'quienes habían hecho una tentativa con quienes no: en el trastorno bipolar, 3264 frente a 5500. Halló tres loci '
+         'quienes habían hecho una tentativa con quienes no: en el trastorno bipolar, 3.264 frente a 5.500. Halló tres loci '
          'significativos, uno de ellos en el bipolar, que no se replicaron en UK Biobank ni en iPSYCH. La carga poligénica de '
          'depresión mayor se asoció con la tentativa en los tres trastornos, pero explicó muy poco: un 0,24 % de la varianza '
          'en el bipolar (Mullins 2019, P670).'),
@@ -2359,7 +2359,7 @@ def add_litdel(items, n):
     _cols(items, t0, t1, 600, 522, (
         ('El contexto del consenso', 'Los documentos italianos defienden el litio en un momento en que, al menos en EE. UU., los '
          'antipsicóticos de segunda generación han desplazado en gran parte a los estabilizadores (OR ajustada 0,18 para '
-         'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen.'),
+         'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen publicado.'),
         ('Antidepresivos', 'Su prescripción persistió (57,5 %% de las visitas en 2013–2016) pese a la falta de pruebas de '
          'eficacia en el trastorno bipolar, según los autores (pp. %d y %d).' % (_pg(85), _pg('depresstrials'))),
     ), 'add_litdel')

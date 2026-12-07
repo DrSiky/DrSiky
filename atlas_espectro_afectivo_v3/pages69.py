@@ -195,7 +195,7 @@ def trbd69(n, part):
                  'frente a placebo:', w, size=11.0, lead=15.0, color=INK)
         y = logdots(tmp, x, 560, b + 22, [('Remisión · NNT 16', 1.37, GREEN, '1,37 (1,06–1,77)'),
                                           ('Abandonos', 1.04, GRAY, '1,04'),
-                                          ('Efectos adversos · NNH 62', 1.30, RED, '1,30')],
+                                          ('Efectos adversos · NND 62', 1.30, RED, '1,30')],
                     0.7, 2.0, (0.7, 1.0, 1.5, 2.0), 190, pitch=30, lsize=10.2)
         return para(tmp, x, y + 26, 'Sin efecto sobre el viraje ni sobre la suicidalidad.', w, size=10.4, lead=14.0, color=GRAY)
     tl = _boxed(it, L[0], t0, L[1], 'Definición y guía de la CINP (P551, 2020)', OCHRE, left)

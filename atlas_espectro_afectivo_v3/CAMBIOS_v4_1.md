@@ -1244,3 +1244,11 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - p. 401 sin niveles E1–E7; Fountoulakis con H (p. 397); P809 (2008) y P772 (2012).
 - «p» minúscula, separador de millares e intervalos entre paréntesis (pp. 390, 391, 398, 400).
 - Síntesis: lurasidona en el Establecido; «Qué prevalece» remite a pp. 263–284 y 285–304; dos entradas nuevas de síntesis ampliada.
+
+## v4.21 (7-dic-2026) · revisión del capítulo 16 (pp. 404–426)
+- Pastillas: niveles E1–E7 sustituidos por E/H/F en las cabeceras y tarjetas de las pp. 408–411, 413, 414 y 420; N76 con F; opinión de experto con H (pp. 417, 421, 423).
+- Años en las cabeceras de las pp. 406, 415, 416, 419 y 424.
+- Remisiones a página (pp. 408, 418, 421, 423); «resumen publicado» (pp. 409, 416, 423).
+- «y colaboradores» (pp. 408, 415, 423); NND (p. 407); millares (pp. 411, 418); «Koukopoulos» en todo el libro.
+- Portada: idea 3 sobre Li+plus aclarada. Nota de la p. 415 que desbordaba la caja, acortada.
+- Síntesis ampliada: siete entradas con cifras (405, 406, 407, 412, 415, 416, 424).

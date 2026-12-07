@@ -532,7 +532,7 @@ SUBP = [
     (182, 'E · P37, P38, P39, P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas',
           'E · P37 (2019), P38 (2014), P39 (2010), P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas'),
     (186, 'E · P207, P210, P202, L02 (Kukopulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428',
-          'E · P207 (1988), P210 (2000), P202 (2000), L02 (2006; Kukopulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428'),
+          'E · P207 (1988), P210 (2000), P202 (2000), L02 (2006; Koukopoulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428'),
     (187, 'E · P256 (2007), P257 (2011), P258 (2008), P212 | E (experto) · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182',
           'E · P256 (2007), P257 (2011), P258 (2008), P212 (2004) | H · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182'),
     (188, 'E · P250 (2008), P251–P254, P707 (2015) | E (experto) · L01 (2007), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto',
@@ -577,6 +577,33 @@ SUBP = [
     (216, 'Parcial · k =', 'Parcial ·'),
     (216, '3', 'k\u00a0=\u00a03'),
     (217, 'E', 'H'),
+]
+
+
+# Cap. 16 (v4.21)
+SUB += [
+    ('(Kukopulos 1983, en L02)', '(Koukopoulos 1983, en L02)', 1),
+    ('observación de Kukopulos que recoge la lámina de ciclación del cap. 8.', 'observación de Koukopoulos que recoge la lámina de la p.\u00a0186.', 1),
+    ('Porcentajes redondeados del resumen.', 'Porcentajes redondeados del resumen publicado.', 1),
+    ('Carter et al. (P32): en un metaanálisis de valores predictivos positivos de escalas de riesgo,',
+     'Carter y colaboradores (P32): en un metaanálisis de valores predictivos positivos de escalas,', 1),
+    ('Completa el cap. 16 (p. 419) con la dimensión temporal;', 'Completa la p.\u00a0419 con la dimensión temporal;', 1),
+    ('junto a los ensayos del cap. 16.', 'junto a los ensayos de la p.\u00a0419.', 1),
+    ('Siete afirmaciones de Fiorillo y cols., 2023 (P302)', 'Siete afirmaciones de Fiorillo y colaboradores, 2023 (P302)', 1),
+    ('Delphi de Sampogna y cols., 2025 (P303)', 'Delphi de Sampogna y colaboradores, 2025 (P303)', 1),
+    ('No asigna riesgo a ningún perfil: se evalúa en todos (matrices pp. 11–13 y láminas pp. 121–124, 126, 128 y 130–132). Los factores de P29–P31 orientan la exploración; ninguna escala predice el suicidio individual (P32).',
+     'No asigna riesgo a ningún perfil y se evalúa en todos (pp. 11–13, 121–124, 126, 128 y 130–132). P29–P31 orientan la exploración; ninguna escala predice el suicidio individual (P32).', 1),
+]
+SUB += [
+    ('red de combinaciones (P87), clozapina (P99)', 'red de combinaciones (P87, 2021), clozapina (P99, 2015)', 1),
+    ('E · P27, P29–P32, P35 |', 'E · P27 (2011), P29 (2013), P30 (2015), P31 (2014), P32 (2017), P35 (2015) |', 1),
+    ('E · P208, P209, P91, P142, P206 |', 'E · P208 (1994), P209 (2004), P91 (2018), P142 (2021), P206 (2008) |', 1),
+    ('E · P666–P668 (2011–2019) | E · opinión de expertos, 2007', 'E · P666–P668 (2011–2019) | H · opinión de expertos, 2007', 1),
+    ('no es específico del trastorno bipolar | relación con el cap. 10', 'no es específico del trastorno bipolar | relación con la p. 222', 1),
+    ('E · P100 (ECA), P102 (registro intraindividual), P101 (ECA Li+plus)', 'E · P100 (ECA, 2013), P102 (registro intraindividual, 2017), P101 (ECA Li+plus, 2022)', 1),
+    ('P272 (2025) | E (experto) · L05 (2015, 2016)', 'P272 (2025) | H · L05 (2015, 2016)', 1),
+    ('E (experto) · P302 (revisión narrativa, 2023)', 'H · P302 (revisión narrativa, 2023)', 1),
+    ('factores de riesgo (P29), mixticidad (P35), alta de urgencias (P103)', 'factores de riesgo (P29, 2013), mixticidad (P35, 2015), alta de urgencias (P103, 2018)', 1),
 ]
 
 

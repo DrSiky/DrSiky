@@ -125,12 +125,12 @@ def jaddx(n, part):
 # ------------------------------------------------------------------ cap. 16 · resistencia y diátesis bipolar
 def jadtrd(n, part):
     it = new_page('Resistencia y diátesis bipolar: cuatro estudios de 2005', 'PARTE %s  ·  RESISTENCIA · MONOGRÁFICO FECHADO' % part,
-                  'E4 · P787, P788 (naturalísticos) | E5 · P789 (abierto), P790 (seis casos) | I · ninguno controlado; '
+                  'E · P787, P788 (naturalísticos) | E · P789 (abierto), P790 (seis casos) | I · ninguno controlado; '
                   'no prescriptivo | monográfico de Akiskal, J Affect Disord 2005;84(2–3)', n)
     subtitle(it, 'Cuatro trabajos del mismo monográfico plantean que parte de la depresión resistente es bipolar no reconocida '
                  'y que los antidepresivos prolongados pueden cronificarla.')
     t0, t1 = 132.0, 404.0
-    panel(it, 48, t0, 590, t1, 'Sharma y cols.: 61 depresiones «unipolares» resistentes (P787)', accent=PURPLE)
+    panel(it, 48, t0, 590, t1, 'Sharma y colaboradores: 61 depresiones «unipolares» resistentes (P787)', accent=PURPLE)
     xb0, xb1 = 300, 530
 
     def X(v):
@@ -176,11 +176,11 @@ def jadtrd(n, part):
         'ánimo disfórico, irritabilidad e insomnio de mitad de la noche, a menudo con deterioro laboral y social.',
         'La respuesta inicial era buena; después los síntomas volvían, mejoraban solo un tiempo al subir la dosis o cambiar '
         'de fármaco y se cronificaban. El eutimizante concomitante no alteró el patrón; al retirar el antidepresivo, la '
-        'mejoría fue lenta, a lo largo del año siguiente. Serie de casos (E5).'],
+        'mejoría fue lenta, a lo largo del año siguiente. Es una serie de casos.'],
         'jadtrd', size=10.2, lead=13.6)
     _bkpanel(it, 48, 662, 1143, 788, 'Lectura del atlas', NAVY, [
-        'Ninguno de los cuatro estudios es controlado: dos son naturalísticos (E4), uno es abierto y otro una serie de seis '
-        'casos (E5). Apoyan la hipótesis de que parte de la depresión resistente es bipolar no reconocida y de que conviene no '
+        'Ninguno de los cuatro estudios es controlado: dos son naturalísticos, uno es abierto y otro una serie de seis '
+        'casos. Apoyan la hipótesis de que parte de la depresión resistente es bipolar no reconocida y de que conviene no '
         'demorar el eutimizante, pero no la prueban. ACID retoma la observación de Kukopulos que recoge la lámina de ciclación '
         'del cap. 8.',
         'Discrepancia interna en EPIDEP: el texto y la tabla 2 (pág. 246) dan a los buenos respondedores más agitación (1,3 '
