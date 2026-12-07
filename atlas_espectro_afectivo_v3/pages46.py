@@ -1487,7 +1487,7 @@ def chap16synth(n, part):
 
 MAPAP = [
     [('Contexto', OCHRE, [(167, 'Adherencia, ciclación rápida histórica e instrumentos', 'E · F')]),
-     ('Auditoría', PURPLE, [(168, 'Auditoría de los originales disponibles', 'F · E · I · H · G'),
+     ('Cotejo', PURPLE, [(168, 'Auditoría de los originales disponibles', 'F · E · I · H · G'),
                             (169, 'Cotejo del corpus aportado con PubMed', 'E · I')])],
     [('Referencia', BLUE, [(170, 'Glosario bilingüe y equivalencias de términos', 'F · I'),
                            (171, 'Lecturas recomendadas · artículos, 2002–2025', 'E'),
@@ -1499,9 +1499,9 @@ IDEASAP = [
      'En una gran base de datos estadounidense, cerca de la mitad de los pacientes no fue adherente al litio ni a los fármacos de '
      'mantenimiento en 12 meses; la falta de adherencia se asocia a recaída, hospitalización e intento de suicidio (P141, 2018).', 167),
     ('2 · Solo entra la cifra que respalda la fuente',
-     'Cada cifra del documento de origen se cotejó con 66 registros de PubMed (P112–P177). La «mitad de los suicidios bipolares en '
+     'Las cifras que circulan en fuentes secundarias se cotejaron con el resumen publicado (P112–P177). La «mitad de los suicidios bipolares en '
      'estados mixtos» no figura en la revisión citada, que habla de los suicidios debidos a trastornos del ánimo (P175, 2014).', 169),
-    ('3 · Correcciones explícitas de los originales',
+    ('3 · Convenciones frente a simplificaciones frecuentes',
      'Para el bipolar I basta un episodio maníaco, sin depresión obligatoria (N1). El eje único depresión-manía se sustituye por dos '
      'dimensiones que pueden coexistir, síntomas depresivos y activación, y se retiran las escalas implícitas sin calibrar.', 168),
 ]
@@ -1535,20 +1535,20 @@ OPENAP = [
 
 def chapApcover(n, part):
     return _cover(n, part, 'Ap.', 'Lecturas, glosario y método',
-                  'Seis láminas de contexto, auditoría y referencia: adherencia, cotejo con PubMed, glosario y lecturas recomendadas.',
-                  '¿De dónde sale cada cifra del atlas, y qué se corrigió de los materiales de origen?',
-                  'El apéndice documenta el método: qué se cotejó, qué se retiró y cómo se citan los libros y el material docente. '
+                  'Seis láminas de contexto, cotejo y referencia: adherencia, convenciones gráficas, cifras cotejadas, glosario y lecturas.',
+                  '¿De dónde sale cada cifra del atlas y con qué criterio entra?',
+                  'El apéndice documenta el método: qué se cotejó, qué cifras no se sostienen y cómo se citan los libros y el material docente. '
                   'Las lecturas no aportan cifras salvo donde una lámina las cita.', IDEASAP, MAPAP, 172)
 
 
 def chapApsynth(n, part):
     return _synthpage(n, part, 'Ap.', 'lecturas, glosario y método',
-                      'Aquí las columnas no gradúan hallazgos clínicos: recogen lo cotejado, el contexto y los criterios, y lo retirado. Los niveles E indican el diseño de la fuente cotejada.',
+                      'Aquí las columnas no gradúan hallazgos clínicos: recogen lo cotejado, el contexto y los criterios, y lo que no se sostiene. Los niveles E indican el diseño de la fuente cotejada.',
                       ESTAP, PROPAP, OPENAP,
-                      ['El criterio de inclusión prevalece sobre el documento de origen: solo entra la cifra que respalda el resumen de '
-                       'PubMed o la fuente primaria, y lo no respaldado se corrige o se retira (P112–P177). Las lecturas recomendadas '
+                      ['Prevalece la cifra que respalda el resumen publicado o la fuente primaria; la que no tiene respaldo no entra en '
+                       'el atlas (P112–P177). Las lecturas recomendadas '
                        'no aportan cifras salvo donde una lámina las cita.'],
-                      labels=('Cotejado', 'Contexto y criterios', 'Retirado o corregido'))
+                      labels=('Cotejado', 'Contexto y criterios', 'Cifras que no se sostienen'))
 
 
 for _f in (chap15cover, chap15synth, chap16cover, chap16synth, chapApcover, chapApsynth):

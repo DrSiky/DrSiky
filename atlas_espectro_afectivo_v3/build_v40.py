@@ -129,7 +129,7 @@ from refs93 import REFS93
 from refs94 import REFS94
 from refs95 import REFS95   # v4.5: revisión del cap. 1 (P923)
 import annex313 as AX
-AX.VERSION = 'v4.21'
+AX.VERSION = 'v4.22'
 AX.FECHA = '7 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
@@ -772,10 +772,10 @@ def build(src, out):
     # método
     m = pages[METHOD]
     i = b.find_text(m, 'CORTE: 27 NOVIEMBRE 2026')
-    m[i]['text'] = 'CORTE: 30 NOVIEMBRE 2026'
+    m[i]['text'] = 'CORTE: 7 DICIEMBRE 2026'
     m[i]['x'] = 1143 - sw(m[i]['text'], 'Roboto-Medium', 10)
     i = b.find_text(m, 'Se verificaron metadatos', startswith=True)
-    m[i]['text'] = m[i]['text'].replace('200 artículos', '307 artículos')
+    m[i]['text'] = m[i]['text'].replace('200 artículos', '919 artículos')
     i = b.find_text(m, 'Cifras P##', startswith=True)
     m[i]['text'] = ('Cifras P##: resúmenes de PubMed; las páginas basadas en textos completos (21, 27, 28 y 29 nov 2026) se enumeran en la p. %d. '
                     'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (GRAND, AX0, AXEND))
@@ -932,14 +932,9 @@ def build(src, out):
     covers = {AXR[d][0]: d for d in AXR}
     # lote 77: texto publicable, sin referencias al proceso de trabajo
     PUB = [('Auditoría de los originales disponibles', 'Convenciones gráficas del atlas'),
-           ('Cotejo del corpus aportado con PubMed', 'Cotejo de las cifras con PubMed'),
-           ('Afirmaciones del documento de origen y resultado del cotejo', 'Afirmaciones de partida y resultado del cotejo'),
-           ('Cada cifra del documento de origen se comparó', 'Cada cifra de partida se comparó'),
-           ('Cada cifra del documento de origen se cotejó', 'Cada cifra de partida se cotejó'),
-           ('las afirmaciones del documento de origen sin referencia', 'las afirmaciones de partida sin referencia'),
-           ('prevalece sobre el documento de origen:', 'prevalece sobre las fuentes de partida:'),
-           ('materiales de origen?', 'materiales de partida?'),
+           ('Cotejo del corpus aportado con PubMed', 'Cifras que circulan y lo que dicen las fuentes'),
            ('CORRECCIONES EXPLÍCITAS', 'CONVENCIONES GRÁFICAS'),
+           ('AUDITORÍA DEL CORPUS', 'CIFRAS COTEJADAS'),
            ('incorporado en la v3.10', 'incorporado')]
     used = set()
     for n0, items in pages.items():
@@ -1008,6 +1003,8 @@ def build(src, out):
             c.bookmarkPage(key)
             c.addOutlineEntry(ttl, key, level=lvl)
         for rect, uri in links.get(n, []):
+            if 'drugsandalcohol.ie' in uri:
+                uri = 'https://www.who.int/publications/i/item/9789240077263'
             c.linkURL(uri, tuple(rect), relative=0, thickness=0)
         for rect, dest in INTERNAL.get(n, []):
             c.linkRect('', dest, tuple(rect), relative=0, thickness=0)

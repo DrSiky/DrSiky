@@ -17,6 +17,7 @@ from build_v3 import H, bbox
 # cuyas remisiones ya están en la numeración definitiva). La cabecera (etiqueta de fuentes) se corrige aparte con SUB.
 REGEN = [
     ('Línea histórica del concepto', 'p40', 100.0, 655.0),
+    ('Cotejo del corpus aportado con PubMed', 'pages38.p112', 120.0, 790.0),
 ]
 
 SUB = [
@@ -92,7 +93,7 @@ SUB = [
     ('E · H · P81 (marco de investigación) | H · P82 (modelo de estadios)',
      'E · H · P81 (2013, marco de investigación) | H · P82 (2009, modelo de estadios)', 1),
     ('H · modelo de Malhi et al. (P75, P76) | E · antecedente histórico (P74)',
-     'H · modelo de Malhi y cols. (P75, 2018; P76, 2019) | E · antecedente histórico (P74, 2002)', 1),
+     'H · modelo de Malhi y colaboradores (P75, 2018; P76, 2019) | E · antecedente histórico (P74, 2002)', 1),
     ('remite a pp. 6, 9–10, 39, 56–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56–58 y 75', 1),
     ('estadios ordinales (P82)', 'estadios ordinales (P82, 2009)', 1),
     ('tres dominios en el tiempo (P75)', 'tres dominios en el tiempo (P75, 2018)', 1),
@@ -284,11 +285,11 @@ PARA = [
      'bipolar no se distinguiría de la unipolar.', 3),
     (['Las guías diagnósticas de la ISBD (2008, Ghaemi y cols.)', 'describen el espectro bipolar con criterios operativos.',
       'Ninguna de las tres geometrías se ha contrastado como', 'predictor del tratamiento.'],
-     'Las guías diagnósticas de la ISBD (Ghaemi y cols., 2008) describen el espectro bipolar con criterios operativos. Ninguna '
+     'Las guías de la ISBD (Ghaemi y colaboradores, 2008) describen el espectro con criterios operativos. Ninguna '
      'de las tres fuentes contrasta su geometría como predictor del tratamiento (P239–P241).', 4),
     (['En el metaanálisis en red de 68 ensayos y 16.073 pacientes que', 'cita la revisión, las diferencias medias estandarizadas fueron',
       '−0,56 con haloperidol, −0,50 con risperidona, −0,43 con', 'olanzapina, −0,37 con litio, −0,36 con carbamazepina y −0,20', 'con valproato.'],
-     'En el metaanálisis en red de Cipriani y cols. (2011; 68 ensayos, 16.073 pacientes), citado en P845, la diferencia media '
+     'En el metaanálisis en red de Cipriani y colaboradores (2011; 68 ensayos, 16.073 pacientes), citado en P845, la diferencia media '
      'estandarizada frente a placebo fue −0,56 con haloperidol, −0,50 con risperidona, −0,43 con olanzapina, −0,37 con litio, '
      'quetiapina o aripiprazol, −0,36 con carbamazepina y −0,20 con valproato.', 6),
     (['El atlas dibuja la clínica afectiva como un espacio continuo, con la', 'polaridad y el curso como ejes, y conserva los criterios formales como',
@@ -316,7 +317,7 @@ PARA = [
     (['En 2015 cita a Angst y cols. (> 5.000 pacientes): el 47 % de los episodios depresivos mayores con ≥ 3 síntomas',
       'maníacos, también en el TDM (L05, feb. 2015). Ya en 2007 estimaba «about one-half» (L01, pág. 209). Cifras de',
       'experto, redondeadas; el estudio empírico de N3 da 21,9 % con DSM-5.'],
-     'En 2015 cita a Angst y cols. (> 5.000 pacientes): el 47 % de los episodios depresivos mayores con ≥ 3 síntomas '
+     'En 2015 cita a Angst y colaboradores (> 5.000 pacientes): el 47 % de los episodios depresivos mayores con ≥ 3 síntomas '
      'maníacos, también en el TDM (L05, feb. 2015). Ya en 2007 estimaba «aproximadamente la mitad» (L01, pág. 209). '
      'Son cifras de experto, redondeadas; P224 (2018) da el 21,9 % con el DSM-5 (p. 82).', 3),
     # Cap. 5 (v4.9)
@@ -607,6 +608,35 @@ SUB += [
 ]
 
 
+# Apéndice y barrido final (v4.22)
+SUB += [
+    ('E · 66 registros de PubMed leídos el 20-nov-2026 (P112–P177)', 'E · 66 registros de PubMed (P112–P177), consultados en noviembre de 2026', 1),
+    ('Cada cifra del documento de origen se comparó con el resumen de PubMed; solo entran en el atlas las que el resumen respalda.',
+     'Cifras repetidas en textos secundarios, cotejadas con el resumen publicado o la fuente primaria; el atlas solo usa las que tienen respaldo.', 1),
+    ('episodio; el resumen no da ese dato para el litio.', 'episodio; el resumen publicado no lo da para el litio.', 1),
+    ('E · P141, P149, P151, P153, P731 (2020) |', 'E · P141 (2018), P149 (2000), P151 (2000), P153 (2000), P731 (2020) |', 1),
+    ('Especificador DSM; p. 7 (fila 13).', 'Especificador DSM; p. 7 y fila 13 de la matriz (pp. 11–13).', 1),
+    ('Pp. 32 y 33.', 'P. 114.', 1),
+    ('Pp. 24, 31 y 35.', 'Pp. 180–182.', 1),
+    ('≥4 episodios en 12 meses (p. 130)', '≥\u00a04 episodios en 12 meses (p. 130)', 1),
+    ('Revisiones y ensayos útiles para estudiar', 'Revisiones y metaanálisis útiles para estudiar', 1),
+    ('Ghaemi y cols. (ISBD)', 'Ghaemi y colaboradores (ISBD)', 1),
+    ('Parker y cols. (AREDOC)', 'Parker y colaboradores (AREDOC)', 1),
+    (' y cols. · ', ' y colaboradores · ', 7),
+    ('| E (experto) cuando se citan en láminas', '| H cuando se citan en láminas', 1),
+    ('CG185: recomendaciones por fase; página accesible en búsqueda, apertura directa 403 en esta revisión.', 'CG185: recomendaciones por fase.', 1),
+    ('CDDR íntegro descargado de una copia del documento OMS alojada en drugsandalcohol.ie;', 'CDDR (OMS, 2024; ISBN 9789240077263):', 1),
+    ('Copia íntegra CDDR consultada: WHO 2024, ISBN 9789240077263 (enlace al PDF)', 'CDDR: WHO 2024, ISBN 9789240077263 (enlace a la OMS)', 1),
+    ('Stahl et al. 2017', 'Stahl y colaboradores, 2017', 1),
+    ('Stahl et al. argumentan', 'Stahl y colaboradores argumentan', 1),
+    ('Tondo y cols., 2018 (P224)', 'Tondo y colaboradores, 2018 (P224)', 1),
+    ('Metaanálisis de Scott y cols., 2022', 'Metaanálisis de Scott y colaboradores, 2022', 1),
+    ('E · Fiedorowicz et al. (P14):', 'E · Fiedorowicz y colaboradores (P14):', 1),
+    ('E · Angst et al. (P18):', 'E · Angst y colaboradores (P18):', 1),
+    ('533 frente a 1417', '533 frente a 1.417', 1),
+]
+
+
 def _texts(items):
     return [x for x in items if x['k'] == 'text']
 
@@ -619,7 +649,7 @@ def _top(x):
 
 
 def _regen(pages, log):
-    import pages31 as P31
+    import importlib
     for title, fn, t0, t1 in REGEN:
         hit = [n for n, items in pages.items()
                if any(x['k'] == 'text' and x['text'] == title and x['font'] == 'Roboto-Bold' and abs(x['size'] - 30) < .1
@@ -634,7 +664,8 @@ def _regen(pages, log):
                 bb = bbox(x['ops'])
                 return t >= t0 and H - bb[1] <= t1
             return t0 <= t <= t1
-        new = [x for x in getattr(P31, fn)() if inband(x)]
+        mod, _, f = fn.rpartition('.')
+        new = [x for x in getattr(importlib.import_module(mod or 'pages31'), f)() if inband(x)]
         old = [x for x in pages[n] if inband(x)]
         assert new and old, ('pages102 REGEN vacía', title)
         keep = [x for x in pages[n] if not inband(x)]

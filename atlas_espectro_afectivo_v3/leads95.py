@@ -585,4 +585,11 @@ LEADS = {
     'Riesgo suicida: evaluación independiente en toda fase': 'Intento previo, OR 4,84; gravedad y desesperanza, 2,20 (P29, 2013). Ninguna escala predice el caso: VPP del 5,5\xa0% para suicidio (P32, 2017).',
     'Suicidio en el trastorno bipolar: fase, momento y letalidad': 'Finlandia: el 79\xa0% de los suicidios con bipolar I, en un episodio depresivo (P208, 1994); el 14\xa0% durante el ingreso y el 26\xa0% tras el alta (P91).',
     'Cronograma de riesgo y plan de seguridad': 'Riesgo concentrado en la depresión, los estados mixtos y el alta; el plan de seguridad con llamadas redujo la conducta suicida a 6 meses (OR 0,56; P103, 2018).',
+    # ── apéndice (v4.22) ──
+    'Adherencia, ciclación rápida histórica e instrumentos': 'Cerca de la mitad de los pacientes con TB no es adherente en 12 meses (P141, 2018); en el metaanálisis, el 44\xa0% (P731, 2020). Lamotrigina en cicladores rápidos: tres de siete sin episodios (P149, 2000).',
+    'Auditoría de los originales disponibles': 'Siete simplificaciones gráficas frecuentes y la convención del atlas: el bipolar I no exige depresión, y síntomas depresivos y activación pueden coexistir.',
+    'Cotejo del corpus aportado con PubMed': 'Nueve cifras que circulan, cotejadas: dos sin respaldo, tres corregidas, dos parciales y dos confirmadas (P112–P177).',
+    'Glosario bilingüe y equivalencias de términos': 'Veinte términos ingleses con su equivalente en el atlas y su página; las traducciones son descriptivas, no las de la edición oficial.',
+    'Lecturas recomendadas · artículos, 2002–2025': 'Diecinueve revisiones y metaanálisis de 2002 a 2025, ordenados por año; una línea dice qué es cada uno, no lo que concluye.',
+    'Lecturas recomendadas · libros y material docente': 'Cinco libros y cinco presentaciones del NEI; los libros se citan como opinión de experto fechada (H) y las presentaciones, como material docente.',
 }

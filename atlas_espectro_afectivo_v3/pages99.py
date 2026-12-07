@@ -31,7 +31,7 @@ def fenminkow(n, part):
     _sync()
     return _lamina(
         n, part, 'Tiempo vivido en la manía (I): Minkowski y sus tres hipótesis (1923–1933)', 'FENOMENOLOGÍA · TIEMPO VIVIDO',
-        'H · L18 (1933), con las páginas que da P909 | E5 · P909 (2019, 12 entrevistas) | I · estado asignado por el atlas | '
+        'H · L18 (1933), con las páginas que da P909 | E · P909 (2019, 12 entrevistas) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(24), pg_old(26)),
         'Minkowski propuso que la manía altera la forma del tiempo vivido; de sus tres hipótesis, las entrevistas de 2019 apoyan la primera y refutan la segunda.',
         'El caso de 1923 y las hipótesis de 1933 (L18, según P909)',
@@ -83,7 +83,7 @@ def fenbinsw(n, part):
     _sync()
     return _lamina(
         n, part, 'Tiempo vivido en la manía (II): los dos modelos de Binswanger (1933 y 1960)', 'FENOMENOLOGÍA · TIEMPO VIVIDO',
-        'H · L19 (1933) y L20 (1960), con las páginas que da P909 | E5 · P909 (2019) | I · estado asignado por el atlas | '
+        'H · L19 (1933) y L20 (1960), con las páginas que da P909 | E · P909 (2019) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_new('fenminkow'), pg_new('fenclock')),
         'El primer modelo, heideggeriano, no resiste las entrevistas; el segundo, husserliano, ofrece la variante que mejor explica el insight de la manía aguda.',
         'Dos modelos de la temporalidad maníaca (L19, L20, según P909)',
@@ -129,7 +129,7 @@ def fenclock(n, part):
     return _lamina(
         n, part, 'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)',
         'FENOMENOLOGÍA · TIEMPO VIVIDO',
-        'E5 · P909 (2019) | E4 · P917 (2004), P918 (2008) | E2 · P685 (2015) | E6 · P910, P911, P912 | I · estado asignado por el '
+        'E · P909 (2019) | E · P917 (2004), P918 (2008) | E · P685 (2015) | H · P910, P911, P912 | I · estado asignado por el '
         'atlas | relación con pp. %d y %d' % (pg_old(26), pg_new('fenbinsw')),
         'Dos estudios controlados miden la velocidad y la duración del tiempo en la manía; las entrevistas de 2019 describen otra cosa: cómo se anticipa el futuro.',
         'Entrevistas en manía aguda (P909, 2019)',
@@ -162,11 +162,11 @@ def fenclock(n, part):
          ['Martin 2019 (P909)',
           'Protención positiva no templada por la retención, con la asimetría de insight descrita en la ficha.',
           'Estructura de la anticipación']],
-        [dict(title='Contrapunto depresivo', pill='E6 · P910 · E5 · P65', body=[
+        [dict(title='Contrapunto depresivo', pill='H · P910 · E · P65', body=[
             'Ratcliffe (2012) sostiene que la depresión abarca cambios de calidad distinta en la experiencia temporal, que la categoría '
             '«depresión mayor» no separa. De 100 personas con depresión mayor, 96 refirieron alguna experiencia temporal anómala '
             '(P65, 2017); Fuchs la describe como desincronización (P64).']),
-         dict(title='Una taxonomía y un programa', pill='E6 · P912 · P911', body=[
+         dict(title='Una taxonomía y un programa', pill='H · P912 · P911', body=[
             'Kent, Nelson y Northoff (2023) sitúan la depresión y la manía entre las alteraciones del tiempo vivido «de nivel macro», en '
             'un mapa heurístico de ocho diagnósticos. Kyzar y Denfield (2023) defienden que la fenomenología de la manía y la psicosis '
             'genere hipótesis para la neurociencia. Son propuestas, no marcadores.']),
@@ -181,7 +181,7 @@ def fenbody(n, part):
     _sync()
     return _lamina(
         n, part, 'Cuerpo, temple y mundo en la manía: de Binswanger a Fuchs (1933–2019)', 'FENOMENOLOGÍA · CUERPO VIVIDO',
-        'H · L19 vía P909 | E6 · L21 (2013), L22 (2019) | E4 · P917, P918 (citados en L22) | I · estado asignado por el atlas | '
+        'H · L19 vía P909 | H · L21 (2013), L22 (2019) | E · P917, P918 (citados en L22) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(26), pg_new('fenclock')),
         'En la manía el cuerpo vivido se expande y pierde resistencia, y la euforia es sobre todo exceso de impulso; es la imagen inversa de la depresión.',
         'El cuerpo vivido en la manía (Fuchs, L22, 2019)',
@@ -204,7 +204,7 @@ def fenbody(n, part):
          ['Conación', 'Inhibición del impulso, el apetito y el deseo', 'Exceso de impulso, energía y conación'],
          ['Tiempo', 'Enlentecimiento hasta la detención; el pasado domina', 'Aceleración; ahoras aislados, el futuro se asalta'],
          ['Relación con otros', 'Caída fuera del tiempo compartido; en el delirio, volver a él es inimaginable', 'Contacto fugaz, sin interés específico por el otro']],
-        [dict(title='Tiempo implícito y explícito', pill='E6 · L21', body=[
+        [dict(title='Tiempo implícito y explícito', pill='H · L21', body=[
             'Fuchs (2013) distingue un tiempo implícito, vivido sin reflexión y apoyado en la dinámica conativo-afectiva, y un tiempo '
             'explícito, que surge cuando el implícito se interrumpe. Sus casos eran la melancolía y la esquizofrenia; en 2019 aplica el '
             'mismo marco a la manía (L22).']),
@@ -224,7 +224,7 @@ def fenother(n, part):
     return _lamina(
         n, part, 'El otro, el yo y el delirio: desincronización, identidad y estructura (2001–2026)',
         'FENOMENOLOGÍA · INTERSUBJETIVIDAD',
-        'E6 · P64 (2001), L22 (2019), L24 (2019), P914 (2026) | E5 · P913 (2008) | I · P776 (2011) | I · estado asignado por el atlas | '
+        'H · P64 (2001), L22 (2019), L24 (2019), P914 (2026) | E · P913 (2008) | I · P776 (2011) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(24), pg_old(26)),
         'La depresión cae fuera del tiempo compartido y la manía lo adelanta; tras los episodios, lo que se resiente es la continuidad del sentido de sí.',
         'El tiempo compartido y el sentido de sí',
@@ -257,10 +257,10 @@ def fenother(n, part):
          ['Vivencia (P776)',
           'En el delirio depresivo, una posibilidad se vive como ya ocurrida (Doerr-Zegers, 2011; p. %d).' % pg_old(26),
           'Interpretación']],
-        [dict(title='Melancolía, delirio y tiempo', pill='E6 · L22', body=[
+        [dict(title='Melancolía, delirio y tiempo', pill='H · L22', body=[
             'Para Fuchs, el delirio melancólico es la manifestación extrema del desacoplamiento del tiempo común: culpa, pérdidas y '
             'fracasos se cosifican y dominan el futuro (pág. 628).']),
-         dict(title='Delirio y personalidad', pill='E6 · L24', body=[
+         dict(title='Delirio y personalidad', pill='H · L24', body=[
             'En los estudios de Wolfersdorf que resume Doerr-Zegers, quienes tenían delirio en el episodio actual lo habían tenido en el '
             '80 % de los episodios previos, frente al 12 % del grupo sin delirio, y no respondían a antidepresivos solos (págs. 756–757).']),
          dict(title='Cautela de lectura', pill='I', body=[
@@ -274,7 +274,7 @@ def fentypus(n, part):
     _sync()
     return _lamina(
         n, part, 'Typus melancholicus: de Tellenbach a los criterios operativos (1961–2007)', 'FENOMENOLOGÍA · PERSONALIDAD',
-        'H · Tellenbach (1961) y Kraus (1977–1987), según L23 y L24 | E4 · P922 (2006), P919 (2007), P920 (1997) | '
+        'H · Tellenbach (1961) y Kraus (1977–1987), según L23 y L24 | E · P922 (2006), P919 (2007), P920 (1997) | '
         'H · P915 (1967), P916 (1974) | I · estado asignado por el atlas | relación con p. %d' % pg_old(28),
         'Tellenbach describió una personalidad ordenada y escrupulosa, vulnerable a la melancolía; en Italia se ha ligado al temperamento hipertímico.',
         'El tipo y su situación premelancólica (L23)',
@@ -307,10 +307,10 @@ def fentypus(n, part):
          ['Tellenbach 1967 y Glatzel 1974 (P915, P916)',
           'Artículos en alemán: la endogeneidad como causa de la melancolía y del tipo, y una crítica del concepto.',
           'Histórico']],
-        [dict(title='El tipo y el delirio de culpa', pill='E6 · L24', body=[
+        [dict(title='El tipo y el delirio de culpa', pill='H · L24', body=[
             'La autoexigencia del tipo explicaría su inclinación a la culpa. Doerr-Zegers relaciona así la culpa delirante con la '
             'melancolía del typus melancholicus, apoyándose en el estudio florentino (págs. 754 y 757–758).']),
-         dict(title='Puente con los temperamentos', pill='E4 · P919', body=[
+         dict(title='Puente con los temperamentos', pill='E · P919', body=[
             'El resultado de 2007 une dos tradiciones que se habían leído por separado: la fenomenológica del tipo y la neokraepeliniana '
             'de los temperamentos afectivos (p. %d). Falta confirmarlo en población general y fuera de Italia, como dicen los autores.'
             % pg_old(28)]),
@@ -325,7 +325,7 @@ def fenmixed(n, part):
     _sync()
     return _lamina(
         n, part, 'Estados mixtos y transiciones en la tradición fenomenológica (1960–2019)', 'FENOMENOLOGÍA · MIXTOS',
-        'H · L20 vía P909 | E6 · L22 (2019), L25 (2014), P910 | E4 · P921 (2007) | I · estado asignado por el atlas | '
+        'H · L20 vía P909 | H · L22 (2019), L25 (2014), P910 | E · P921 (2007) | I · estado asignado por el atlas | '
         'relación con pp. %d, %d y %d' % (pg_new('kraepmixed'), pg_old(31), pg_old(41)),
         'Para la fenomenología lo mixto no es una suma de síntomas opuestos: o bien el impulso choca con un mundo que resiste, o bien la intensidad del ánimo cambia en bloque.',
         'Lo que dice la tradición',
@@ -377,7 +377,7 @@ def fenmatrix(n, part):
     _sync()
     return _lamina(
         n, part, 'Matriz de estatuto: qué afirma la fenomenología del espectro y con qué respaldo', 'FENOMENOLOGÍA · SÍNTESIS',
-        'H · L18–L20, L23 | E2–E6 · P909–P922, L21, L22, L24, L25 | I · estado asignado por el atlas | relación con pp. %d–%d'
+        'H · L18–L20, L23 | E · H · P909–P922, L21, L22, L24, L25 | I · estado asignado por el atlas | relación con pp. %d–%d'
         % (pg_new('fenminkow'), pg_new('fenmixed')),
         'El tiempo vivido en la manía es el eje mejor documentado; el cuerpo y el otro descansan en marcos de experto, y lo mixto, en propuestas que se contradicen.',
         'Cómo leer la matriz',

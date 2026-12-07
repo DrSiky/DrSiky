@@ -2394,7 +2394,7 @@ def add_adher(items, n):
         ('Concordancia con P141', 'La cifra agregada para el trastorno bipolar (44 %) coincide con la «cerca de la mitad» de '
          'la base de datos estadounidense que cita la revisión de arriba.'),
         ('Factores asociados', 'Conducta individual, falta de apoyo social, factores clínicos, del tratamiento y de la '
-         'enfermedad, y del sistema sanitario. Los autores piden intervenciones a varios niveles. El resumen no da intervalos '
+         'enfermedad, y del sistema sanitario. Los autores piden intervenciones a varios niveles. El resumen publicado no da intervalos '
          'para las prevalencias por diagnóstico.'),
     ), 'add_adher')
 
@@ -2536,7 +2536,7 @@ def wpadep(n, part):
     from layout31 import new_page
     from pages41 import subtitle
     it = new_page('WPA 2002: depresión, dimensiones y bipolaridad blanda', 'PARTE %s  ·  ESPECTRO · OPINIÓN FECHADA' % part,
-                  'E (experto) · L16 (2002), comentarios 1.2, 1.6, 1.7 y 1.9, págs. 54–75 | I · opiniones de 2002 contrastadas con '
+                  'H · L16 (2002), comentarios 1.2, 1.6, 1.7 y 1.9, págs. 54–75 | I · opiniones de 2002 contrastadas con '
                   'datos posteriores del atlas', n)
     subtitle(it, 'Cuatro comentarios al capítulo de diagnóstico del volumen de depresión de la WPA (2002): cómo medir, qué hay '
                  'debajo de una depresión y dónde empieza la bipolaridad.')

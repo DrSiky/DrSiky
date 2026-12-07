@@ -354,7 +354,7 @@ def convmark(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Conversión de unipolar a bipolar (Kessing y cols., 2017): 31 estudios hasta octubre de 2016, '
+        b = para(tmp, x, t0 + 56, 'Conversión de unipolar a bipolar (Kessing y colaboradores, 2017): 31 estudios hasta octubre de 2016, '
                  '11 con análisis de supervivencia. Tasa anual:', w, size=11.2, lead=15.4, color=INK)
         b = bars(tmp, x, b + 24, [('Primer año', 3.9, BLUE, '3,9 %'), ('Años 1–2', 3.1, BLUE, '3,1 %'),
                                   ('Años 2–5', 1.0, BLUE, '1,0 %'), ('Años 5–10', 0.8, BLUE, '0,8 %')], 4.5, w, 120,
@@ -363,14 +363,14 @@ def convmark(n, part):
                  'antidepresivos, historia familiar, depresión psicótica, crónica y gravedad), ninguno se confirmó de forma '
                  'constante (P568).', w, size=11.0, lead=15.0, color=INK)
         tmp.append(line_top(x, b + 10, x + w, b + 10, stroke=LINE, lw=0.6))
-        return para(tmp, x, b + 32, 'Suicidio consumado, bipolar II frente a I (Dev y cols., 2024): ocho estudios hasta junio '
+        return para(tmp, x, b + 32, 'Suicidio consumado, bipolar II frente a I (Dev y colaboradores, 2024): ocho estudios hasta junio '
                     'de 2023; OR agrupada 1,00 (0,75–1,34). Pocos estudios y heterogéneos (P570).', w, size=11.0, lead=15.0,
                     color=INK)
     tl = _boxed(it, L[0], t0, L[1], 'Conversión y suicidio (P568, P570)', BLUE, left)
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'Cribado (Carvalho y cols., 2015): 53 estudios, 21.542 personas. Sensibilidad y especificidad '
+        b = para(tmp, x, t0 + 56, 'Cribado (Carvalho y colaboradores, 2015): 53 estudios, 21.542 personas. Sensibilidad y especificidad '
                  'en servicios de salud mental, con el punto de corte recomendado:', w, size=11.2, lead=15.4, color=INK)
         b += 16
         for name, s, e in [('HCL-32', '81 %', '67 %'), ('MDQ', '66 %', '79 %'), ('BSDS', '69 %', '86 %')]:
@@ -382,7 +382,7 @@ def convmark(n, part):
                  'general, el MDQ con corte 7 tuvo sensibilidad del 43 % y especificidad del 95 % (P569).', w, size=9.4,
                  lead=12.4, color=INK)
         tmp.append(line_top(x, b + 10, x + w, b + 10, stroke=LINE, lw=0.6))
-        return para(tmp, x, b + 32, 'Cognición en eutimia (Bora y cols., 2009): 45 estudios de pacientes (1.423) y 17 de '
+        return para(tmp, x, b + 32, 'Cognición en eutimia (Bora y colaboradores, 2009): 45 estudios de pacientes (1.423) y 17 de '
                     'familiares de primer grado (443). Inhibición de respuesta, cambio de set, función ejecutiva, memoria verbal y '
                     'atención sostenida alteradas en ambos grupos; velocidad de procesamiento, memoria visual y fluidez verbal, '
                     'solo en pacientes. La medicación contribuyó al enlentecimiento; el inicio precoz se asoció a peor memoria '

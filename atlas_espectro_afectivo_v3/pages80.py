@@ -76,10 +76,10 @@ def jaddx(n, part):
          'Con migraña, más temperamentos afectivos (46 frente a 16 %), irritabilidad y estacionalidad; se parecen a los 51 TB II.'],
         ['Akiskal (P777)', 'Más de 1000 historias de tres décadas',
          'Tríadas biográficas («regla de tres») y «signo rojo» de la indumentaria: muy específicas, con sensibilidad del 5–30 %.'],
-        ['Rybakowski y cols. (P782)', '880 ambulatorios polacos',
+        ['Rybakowski y colaboradores (P782)', '880 ambulatorios polacos',
          'Frente al TDM: más historia familiar, temperamento hipertímico o ciclotímico, inicio precoz, hipersomnia, '
          'hiperfagia, psicosis, posparto y resistencia.'],
-        ['Smith y cols. (P781)', '73 con TDM recurrente',
+        ['Smith y colaboradores (P781)', '73 con TDM recurrente',
          'Hipomanía farmacológica en 12 (16,4 %), todos incluibles en el espectro.'],
     ]
     y = _tab(it, 622, t0 + 50, [118, 132, 255], ['Estudio', 'Muestra', 'Hallazgo'], trows, size=8.9, lead=11.0, hsize=9.0,

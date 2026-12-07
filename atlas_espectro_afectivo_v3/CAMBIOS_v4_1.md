@@ -1252,3 +1252,11 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - «y colaboradores» (pp. 408, 415, 423); NND (p. 407); millares (pp. 411, 418); «Koukopoulos» en todo el libro.
 - Portada: idea 3 sobre Li+plus aclarada. Nota de la p. 415 que desbordaba la caja, acortada.
 - Síntesis ampliada: siete entradas con cifras (405, 406, 407, 412, 415, 416, 424).
+
+## v4.22 (7-dic-2026) · revisión del apéndice (pp. 427–436) y barrido final
+- p. 430 reconvertida en «Cifras que circulan y lo que dicen las fuentes» (pages38.p112 regenerada con REGEN de pages102, que ahora admite «módulo.función»); sin filas ni recuadros de proceso.
+- Portada y síntesis del apéndice sin lenguaje de «partida»; síntesis ampliada con entradas propias.
+- Glosario: remisiones del periparto (p. 114) y del viraje (pp. 180–182); fila 13 de la matriz; «≥ 4».
+- Método: corte 7-dic-2026, 919 artículos, NICE sin el error 403, CDDR citado y enlazado en la OMS.
+- p. 428 años en la cabecera; p. 433 H; p. 432 «metaanálisis» y «y colaboradores».
+- Barrido global: niveles E como pastillas retirados en pp. 26–32 y 48–49; «y cols.»/«et al.» sustituidos en el cuerpo del libro; p. 43 H · L16; p. 136 «1.417».
