@@ -1153,12 +1153,16 @@ EST13 = [
         '2–3 % de la población general, y retrasos del desarrollo temprano hasta en el 30–40 % (D02).'),
     (6, 'En una revisión de 25 estudios de 1976 a 2003, la mediana de falta de adherencia al litio fue del 42 % (Perlick 2004, '
         'según L13).'),
+    (2, 'En la depresión bipolar, el aumento de peso frente a placebo en 6–8 semanas fue de 2,88 kg con olanzapina, 1,17 con '
+        'quetiapina y 0,65 con cariprazina; con lurasidona y aripiprazol, el intervalo incluye el cero (P85, 2021).'),
+    (2, 'Los bipolares, sobre todo en depresión, son más vulnerables que los pacientes con esquizofrenia a los trastornos del '
+        'movimiento agudos: con haloperidol, NND de acatisia de 4 frente a 7 (P677, 2008).'),
 ]
 PROP13 = [
     (6, 'El efecto «antidepresivo» de los antipsicóticos sería sobre todo antimixto, porque la mayoría de las depresiones bipolares '
         'serían mixtas. Ningún ensayo lo ha contrastado (L03, 2019).'),
     (6, 'La olanzapina sola aportaría unos 2 puntos de MADRS, por sueño y apetito, y la sedación de la quetiapina pudo romper el '
-        'ciego y sobrestimar su efecto (L03, 2019). El resumen indexado da 3,1 puntos de diferencia para la olanzapina (P255, 2003).'),
+        'ciego y sobrestimar su efecto (L03, 2019). En el ensayo, la diferencia de la olanzapina fue de 3,1 puntos (P255, 2003).'),
     (6, 'En la depresión bipolar aguda, por el riesgo metabólico de quetiapina y olanzapina-fluoxetina, Ghaemi recomienda '
         'lurasidona, aripiprazol o ziprasidona (L03, 2019, cap. 19); los ensayos de aripiprazol y ziprasidona no separaron del placebo (D09; D12).'),
     (6, 'Modelo de Kato: el litio actuaría sobre el calcio intracelular, los antiepilépticos sobre la excitabilidad y los antipsicóticos antidepresivos sobre 5-HT2 y 5-HT7 en circuitos emocionales. Es una hipótesis integradora sin prueba clínica directa (P856, 2022).'),
@@ -1186,7 +1190,7 @@ def chap13cover(n, part):
 
 def chap13synth(n, part):
     return _synthpage(n, part, '13', 'exposición y seguridad',
-                      'Lo establecido son la monitorización, las interacciones y las alertas; lo propuesto, la lectura de experto de los ensayos; lo abierto, lo que aún no tiene datos.',
+                      'Lo establecido son la monitorización, las interacciones y las alertas; lo propuesto, la lectura de experto de los ensayos; lo abierto, los fármacos y las poblaciones sin datos suficientes.',
                       EST13, PROP13, OPEN13,
                       ['En la seguridad prevalecen la ficha técnica vigente y las decisiones de las agencias (PRAC, 2026, en el valproato) '
                        'sobre las cifras de ensayo, que describen frecuencias en poblaciones seleccionadas. En el peso, la red P85 (E2) '

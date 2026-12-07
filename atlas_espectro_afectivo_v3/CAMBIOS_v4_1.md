@@ -1218,3 +1218,9 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Opinión de experto con pastilla H (pp. 279 y 282); años en las cabeceras de las pp. 264, 265, 268, 274, 275 y 276; «Popovic y colaboradores».
 - Separador de millares (8.331, 6.142, 5.089), «mEq/L» y «y colaboradores» (p. 271).
 - Síntesis: tres ítems E2 en el Establecido (P559, P84, P88); síntesis ampliada con 19 entradas.
+
+## v4.17 (7-dic-2026) · revisión del capítulo 13 (exposición y seguridad)
+- Pastilla H en lugar de E6 (p. 287) y de «E (experto)» (p. 294); años en las cabeceras de las pp. 293–295; remisión a la p. 188.
+- Alusiones al proceso retiradas («resumen indexado», «afiliaciones en PubMed»).
+- Etiquetas de rangos de la p. 288 sin restos de flechas; NND en lugar de NNH (p. 296); DME en lugar de SMD (p. 301 y fichas); «post hoc» en todo el libro; separador de millares (también 6.221 y 3.340 en el cap. 14); espacios indivisibles ante «%».
+- Síntesis: P85 y P677 en el Establecido; subtítulo; síntesis ampliada con 17 entradas.

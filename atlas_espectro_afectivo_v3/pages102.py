@@ -853,3 +853,63 @@ PARA += [
      'Red bayesiana de 16 ensayos con 7.234 pacientes (Li y colaboradores, 2024). Respuesta: mejora de al menos '
      'el 50 % en la MADRS; remisión: MADRS de 12 o menos (o de 10 o menos).', 2),
 ]
+
+# Cap. 13 (v4.17) · exposición y seguridad
+SUB += [
+    ('E6 · P856 (comentario «Insights», 2022) | H · modelo neurobiológico del autor',
+     'H · P856 (comentario «Insights», 2022), modelo neurobiológico del autor', 1),
+    ('F · P91 (tabla 24 y sección 8.3)', 'F · P91 (2018; tabla 24 y sección 8.3)', 1),
+    ('P251, P265 (2019)', 'P251 (2014), P265 (2019)', 1),
+    ('E (experto) · L03 (2019)', 'H · experto, L03 (2019)', 1),
+    ('E · red de Kadakia (P85)', 'E · red de Kadakia (P85, 2021)', 1),
+    ('Resumen indexado (P255, 2003):', 'En el ensayo (P255, 2003):', 1),
+    ('(afiliaciones en PubMed)', '(según las afiliaciones del artículo)', 1),
+    ('(lámina de duración del ensayo, cap. 8)', '(p. 188)', 1),
+    ('6221 pacientes', '6.221 pacientes', 2),
+    ('6983 pacientes', '6.983 pacientes', 1),
+    ('18 060 personas', '18.060 personas', 1),
+    ('3340 participantes', '3.340 participantes', 2),
+    ('(p=0,805)', '(p = 0,805)', 1),
+    ('pos hoc', 'post hoc', 5),
+]
+SUBP += [
+    (287, 'E6 · P856', 'H · P856'),
+    (288, 'Asenapina 15 h a 3–4 h', 'Asenapina, a 15 h y a 3–4 h'),
+    (288, 'Ziprasidona 23 h a 5 h', 'Ziprasidona, a 23 h y a 5 h'),
+    (288, 'Quetiapina valle a pico', 'Quetiapina, valle y pico'),
+    (288, 'Carbamazepina (inducida a única)', 'Carbamazepina (repetida y única)'),
+    (288, 'Lamotrigina (inductores a VPA)', 'Lamotrigina (con inductores y con VPA)'),
+    (288, 'Cariprazina total a DDCAR', 'Cariprazina total y DDCAR'),
+    (288, 'Fluoxetina a norfluoxetina', 'Fluoxetina y norfluoxetina'),
+    (296, '4,09 · NNH 17', '4,09 · NND 17'),
+    (296, '3,13 · NNH 11', '3,13 · NND 11'),
+    (296, '2,17 · NNH 20', '2,17 · NND 20'),
+    (296, 'Revisión sistemática de De Hert y cols. (búsqueda 1966–marzo de 2012): 56 ensayos con',
+          'Revisión sistemática de De Hert y colaboradores (búsqueda 1966–marzo de 2012): 56 ensayos con'),
+    (296, '21 691 pacientes, 49 en esquizofrenia (19 299) y 7 en trastorno bipolar (2392); el 64,3 %',
+          '21.691 pacientes, 49 en esquizofrenia (19.299) y 7 en trastorno bipolar (2.392); el 64,3 %'),
+    (297, 'Van Putten 1975 · 20–30', 'Van Putten 1975'),
+]
+PARA += [
+    (['Lamotrigina: erupción no grave en torno al 10 %, grave en 0,3–1 % y',
+      'en torno al 0,02 % con titulación lenta. Litio: poliuria hasta en el 70',
+      '% del uso crónico y diabetes insípida nefrogénica en el 20–40 %.'],
+     'Lamotrigina: erupción no grave en torno al 10 %, grave en 0,3–1 % y en torno al 0,02 % con titulación lenta. '
+     'Litio: poliuria hasta en el 70 % del uso crónico y diabetes insípida nefrogénica en el 20–40 %.', 3),
+    (['Sedación en el 30–50 % con antipsicóticos atípicos frente al 8–13',
+      '% con placebo. El aumento de peso explica hasta el 60 % del',
+      'abandono relacionado con el tratamiento; clozapina y olanzapina',
+      'encabezan el riesgo metabólico.'],
+     'Sedación en el 30–50 % con antipsicóticos atípicos frente al 8–13 % con placebo. El aumento de peso explica hasta '
+     'el 60 % del abandono relacionado con el tratamiento; clozapina y olanzapina encabezan el riesgo metabólico.', 4),
+    (['El 37 % de los mayores de 70 años tiene un filtrado glomerular <',
+      '60. Casi el 60 % de los mayores en mantenimiento con litio',
+      'presenta alteraciones del ECG. Monitorización detallada en la p.',
+      '291.'],
+     'El 37 % de los mayores de 70 años tiene un filtrado glomerular < 60. Casi el 60 % de los mayores en mantenimiento '
+     'con litio presenta alteraciones del ECG. Monitorización detallada en la p. 291.', 4),
+    (['Respuesta 56,1 % frente a 30,4 %; SMD 0,41 frente a placebo (P84); manía emergente 6,4 % frente a 6,7',
+      '%.'],
+     'Respuesta 56,1 % frente a 30,4 %; DME 0,41 frente a placebo (P84); manía emergente 6,4 % frente a 6,7 %.', 2),
+]
+SUB += [('Mayor SMD de la red', 'Mayor DME de la red', 1)]
