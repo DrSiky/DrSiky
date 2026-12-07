@@ -1172,3 +1172,10 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Sin alusiones al proceso («texto completo», «resumen del artículo», «cotejo»); la guía RANZCP (P136) nombrada.
 - Síntesis: Establecido con P697, P578, P666 y P536; Abierto con el viraje por privación de sueño (P185 frente a P701).
 - Síntesis ampliada: 30 entradas redactadas en leads95 (pp. 133–163).
+
+## v4.11 (7 dic 2026) · revisión del capítulo 7
+
+- Pastillas: sin niveles E2/E4/E6 como pastilla (pp. 170, 174); consensos con H (p. 175).
+- Años en las cabeceras de las pp. 168, 169 y 171; comorbilidad remitida a las pp. 193–195 (p. 171).
+- Sin alusiones al proceso (P154 «sin resumen», «manuscrito»); millares; «y colaboradores».
+- Síntesis: Establecido con los metaanálisis P703 y P704; síntesis ampliada con ocho entradas redactadas.

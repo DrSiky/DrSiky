@@ -188,6 +188,15 @@ SUB = [
     ('(cifras de P193).', '(P198, 2023, según P193).', 1),
     ('Tabla 1 del artículo:', 'Tabla 1 de P185:', 1),
     ('Metaanálisis de Depp y cols. (2012)', 'Metaanálisis de Depp y colaboradores (2012)', 1),
+    # Cap. 7 (v4.11)
+    ('3863 hijos de padres', '3.863 hijos de padres', 1),
+    ('y 3158 hijos de controles', 'y 3.158 hijos de controles', 1),
+    ('(n = 1078) y 0,5–1,3', '(n = 1.078) y 0,5–1,3', 1),
+    ('recurrencia (n = 1000).', 'recurrencia (n = 1.000).', 1),
+    ('pp. 25, 107–108 y 191.', 'pp. 25, 107–108 y 193–195.', 1),
+    ('(Tohen y cols., 2009)', '(Tohen y colaboradores, 2009)', 1),
+    ('(Swann y cols., 2013)', '(Swann y colaboradores, 2013)', 1),
+    ('(Faedda y cols., 2019)', '(Faedda y colaboradores, 2019)', 1),
 ]
 
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
@@ -307,6 +316,19 @@ PARA = [
      'En la cohorte NIMH (CDS), 146 pacientes con TB I y hasta 20 años de seguimiento (media 12,8) estuvieron sintomáticos el '
      '47\u00a0% del tiempo: el 32\u00a0% del total en depresión, el 9\u00a0% en manía o hipomanía y el 6\u00a0% en estados mixtos. La '
      'depresión subsindrómica fue casi tres veces más frecuente que la mayor (pág. 145, tras Judd 2002).', 6),
+    # Cap. 7 (v4.11)
+    (['123 personas en estadios 0–4: la densidad de conexiones bajó', 'del estadio 0 al 3 y subió en el 4. Hallazgo de grupo, sin prueba',
+      'individual. Los estadios clásicos de la manía (P154) carecen de', 'resumen en PubMed.'],
+     '123 personas en estadios 0–4: la densidad de conexiones bajó del estadio 0 al 3 y subió en el 4. Hallazgo de grupo, sin prueba '
+     'individual. Los estadios de Carlson y Goodwin (P154, 1973) describen el episodio maníaco, no el curso.', 4),
+    (['Más de la mitad de los jóvenes con el perfil alto no convirtió.', 'Visitas cada dos años; pocos casos de bipolar I o II; edad',
+      'media inicial inferior a 12 años. Los tamaños muestrales', 'difieren entre el manuscrito y el resumen publicado.'],
+     'Más de la mitad de los jóvenes con el perfil alto no convirtió. Visitas cada dos años; pocos casos de bipolar I o II; edad media '
+     'inicial inferior a 12 años. Los tamaños muestrales del resumen y del cuerpo del artículo no coinciden.', 4),
+    (['Los tres documentos son consensos: ordenan la evidencia', 'y proponen términos, pero ninguno valida por sí mismo un',
+      'predictor ni un criterio. El estadiaje de la ISBD está en la p.', '171.'],
+     'Los tres documentos son consensos: ordenan la evidencia y proponen términos, pero ninguno valida por sí mismo un predictor ni '
+     'un criterio. El estadiaje de la ISBD está en la p.\u00a0171.', 4),
 ]
 
 # Cap. 3 (v4.7) · sustituciones exactas en una página concreta (texto idéntico en otras páginas)
@@ -415,6 +437,22 @@ SUBP = [
     (162, 'Cotejo del riesgo de suicidio con dos fuentes primarias (véase la p. 376)', 'Riesgo de suicidio: dos fuentes primarias frente a tres revisiones (véase la p. 417)'),
     (162, 'P136, sin cita', 'Guía RANZCP (P136)'),
     (162, 'Resultado del cotejo', 'Qué cifra se sostiene'),
+    # Cap. 7 (v4.11)
+    (168, 'E · P121, P122, P154, P164, P172, P173 | E · P703 (2014) | H · el estadiaje sigue siendo un constructo | relación con pp. 57 y 151',
+          'F/H · P121 (2021) | E · P122 (2020), P154 (1973), P164 (2026), P172 (2015), P173 (2019) | E · P703 (2014) | H · el estadiaje sigue siendo un constructo | relación con pp. 57 y 151'),
+    (169, 'E · P181 (cohorte BIOS, tablas 2–3 y modelo de rutas) | E · P704 (2016) | H · solo riesgo familiar | relación con pp. 151 y 168',
+          'E · P181 (2016; cohorte BIOS, tablas 2–3 y modelo de rutas) | E · P704 (2016) | H · solo riesgo familiar | relación con pp. 151 y 168'),
+    (170, 'E4 · P866 (auditoría de historias, 2010) | E4 · P867 (cohorte de 30 años, 2025) | I · estado asignado por el atlas | relación con pp. 168 y 169',
+          'E · P866 (auditoría de historias, 2010) | E · P867 (cohorte de 30 años, 2025) | I · estado asignado por el atlas | relación con pp. 168 y 169'),
+    (170, 'E4 · P867', 'E · P867'),
+    (171, 'F/H · consenso de expertos (P182, tabla 1) | H · sin validar | continúa P121 (p. 168) y la p. 57',
+          'F/H · consenso de expertos (P182, 2026, tabla 1) | H · sin validar | continúa P121 (p. 168) y la p. 57'),
+    (174, 'E6 · P865 (revisión de expertos, 2017) | E2 · P893 (RS, 2024) · P894 (RS, 2015) | H · neuroprogresión | I · estado del atlas | relación con pp. 171 y 65',
+          'H · P865 (revisión de expertos, 2017) | E · P893 (RS, 2024), P894 (RS, 2015) | H · neuroprogresión | I · estado del atlas | relación con pp. 171 y 65'),
+    (174, 'E6 · P865', 'H · P865'),
+    (175, 'E · consenso P566 (2009) | E · P565 (2013), P567 (2019) | relación con pp. 171, 78 y 168',
+          'H · consenso P566 (2009) | E · P565 (2013) | E/H · P567 (2019) | relación con pp. 171, 78 y 168'),
+    (175, 'E · P566', 'H · P566'),
 ]
 
 

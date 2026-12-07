@@ -370,4 +370,20 @@ LEADS = {
         'La RME de suicidio es 14,4 (P666, 2015) y el «30–60 veces» no se sostiene; en Dinamarca se suicidó el 7,77 % de los varones con TB (P667, 2011).',
     'Carga social: empleo, estudios e ingresos a lo largo de la vida':
         'A los 30 años está fuera del mercado laboral el 62 % de quienes ingresaron por TB antes de los 25, frente al 19 % de la población (P536, 2019).',
+    'Descendencia de alto riesgo y estadios':
+        'Solo la manía subumbral predijo el primer episodio (HR 7,57; P172, 2015); el curso va de antecedentes inespecíficos a la depresión y a la manía (P173, 2019); 32 % de trastorno grave a los 20 años (P703, 2014).',
+    'Pródromo dimensional en descendencia de riesgo':
+        'Labilidad, ansiedad-depresión y manía subumbral predicen el inicio: 49 % frente a 2 % según el perfil (P181, 2016); el pródromo dura 27,1 meses de media (P704, 2016).',
+    'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento':
+        'Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % (P866, 2010); a 30 años, el 2,5 % desarrolló un TB, predicho por la persistencia de los síntomas (P867, 2025).',
+    'Estadiaje tridimensional MNF del consenso ISBD':
+        'Notación de la ISBD en tres dimensiones (ánimo, psicopatología no afectiva y función), cinco estadios cada una y posible retroceso; sin validar (P182, 2026).',
+    'Estadificación: cinco modelos alineados por fase':
+        'Berk, Kapczinski, Cosci y Fava, Post y Frank coinciden en el riesgo y la fase tardía y difieren en el pródromo y la recurrencia (L14, 2015).',
+    'Estadificación: qué cambia en cada fase y qué la sostiene':
+        'Al principio, buena respuesta y sin discapacidad; al final, refractariedad. La olanzapina respondió en el 52–69 % con 1–5 episodios y en el 29–59 % con más (L14, 2015).',
+    'Estadiaje: del marco teórico a la utilidad clínica (Berk, 2017)':
+        'Ruta predecible y tratamiento por estadio (P865, 2017); dos revisiones sistemáticas hallan una validez aún escasa (P893, 2024; P894, 2015).',
+    'Consensos de la ISBD: curso, estados mixtos y precursores':
+        'Tres consensos de la ISBD: nueve términos de curso (P566, 2009), lo mixto como dimensión (P565, 2013) y siete precursores de valor predictivo desconocido (P567, 2019).',
 }

@@ -587,6 +587,10 @@ IDEAS7 = [
 ]
 
 EST7 = [
+    (2, 'En 33 estudios de familias de alto riesgo, el 32 % de los hijos de padres con un trastorno grave lo había desarrollado '
+        'pasados los 20 años; los hijos de bipolares, también más esquizofrenia (RR 6,42) (P703, 2014).'),
+    (2, 'El periodo sintomático previo duró 27,1 meses de media antes del primer episodio y un mes antes de una recurrencia '
+        '(21 estudios; P704, 2016).'),
     (4, 'En los hijos de alto riesgo, solo la manía o hipomanía subumbral predijo el primer episodio (HR 7,57) (P172, 2015).'),
     (4, 'En la cohorte canadiense de dos décadas, el curso progresó desde antecedentes infantiles inespecíficos a la depresión '
         'adolescente y de ahí al primer episodio maníaco o hipomaníaco; la depresión predominó al inicio (P173, 2019).'),
@@ -595,7 +599,7 @@ EST7 = [
     (4, 'En un modelo empírico de cinco estadios, de 224 pacientes completaron tres años 129; al progresar aumentaron el '
         'deterioro funcional y el número de fármacos (P122, 2020).'),
     (4, 'En EMBLEM (3.115 pacientes), el primer episodio logró más recuperación completa, y la respuesta antimaníaca a la olanzapina fue del 52–69 % '
-        'con uno a cinco episodios previos frente al 29–59 % con más de cinco (L14, 2015).'),
+        'con uno a cinco episodios previos frente al 29–59\u00a0% con más de cinco (L14, 2015).'),
 ]
 PROP7 = [
     (6, 'Nomenclatura común de los modelos de estadiaje, del riesgo a los estadios clínicos. El propio grupo advierte que en '
