@@ -811,3 +811,45 @@ PARA += [
      'A los seis meses de una manía, solo el 43 % trabajaba y el 21 % funcionaba al nivel esperado (Dion y colaboradores, '
      'citado en la misma página).', 2),
 ]
+
+# Cap. 12 (v4.16) · eficacia por fase
+SUB += [
+    ('red de Cipriani (P83) y ensayos', 'red de Cipriani (P83, 2011) y ensayos', 1),
+    ('y NNT de P85 |', 'y NNT de P85 (2021) |', 1),
+    ('E · redes P84–P86 y ensayos', 'E · redes P84 (2023), P85 (2021) y P86 (2020) y ensayos', 1),
+    ('E · red de Kishi (P87), Severus (P88) y ensayos', 'E · red de Kishi (P87, 2021), Severus (P88, 2014) y ensayos', 1),
+    ('E · Popovic et al. (P89) | E · validación naturalista negativa (P90)',
+     'E · Popovic y colaboradores (P89, 2012) | E · validación naturalista negativa (P90, 2021)', 1),
+    ('D11 y P88 |', 'D11 y P88 (2014) |', 1),
+    ('G · respuestas leídas del gráfico', 'G · respuestas aproximadas, medidas sobre la figura', 1),
+    ('E · experto, 2007; P725 (2016)', 'H · experto, 2007 | E · P725 (2016)', 1),
+    ('E · opinión P486', 'H · opinión P486', 1),
+    ('mania aguda', 'manía aguda', 1),
+    ('Sin datos en monoterapia sin ningún dato en la tabla original, omitidos aquí:',
+     'Fármacos sin ningún dato en la tabla original, omitidos aquí:', 1),
+    ('mEq/l', 'mEq/L', 1),
+    ('8331 adultos', '8.331 adultos', 1),
+    ('6142 pacientes', '6.142 pacientes', 1),
+    ('benzodiacepina. 5089', 'benzodiacepina. 5.089', 1),
+]
+SUBP += [
+    (273, '5-HT1A. Es el orden que el resumen de P322 da', '5-HT1A. Es el orden que P322 presentó'),
+]
+PARA += [
+    (['La tabla es de 2007 y no recoge ensayos posteriores. Las cifras',
+      'de eficacia por polo y los NNT de los dosieres están en p. 274 y',
+      '99; aquí solo se ve cuántos ensayos y cuántos pacientes',
+      'sostienen cada afirmación. Opinión de expertos, no',
+      'recomendación de tratamiento.'],
+     'La tabla es de 2007 y no recoge ensayos posteriores. Las cifras de eficacia por polo y los NNT de los dosieres '
+     'están en las pp. 274 y 278; aquí solo se ve cuántos ensayos y cuántos pacientes sostienen cada afirmación. '
+     'Opinión de expertos, no recomendación de tratamiento.', 5),
+    (['72 ensayos doble ciego, 23 fármacos y 16.442 pacientes; duración media 3,96 semanas (Kishi y',
+      'cols., 2022). Superaron al placebo en la tasa de respuesta:'],
+     '72 ensayos doble ciego, 23 fármacos y 16.442 pacientes; duración media 3,96 semanas (Kishi y colaboradores, '
+     '2022). Superaron al placebo en la tasa de respuesta:', 2),
+    (['Red bayesiana de 16 ensayos con 7.234 pacientes (Li y cols., 2024). Respuesta: mejora de al menos',
+      'el 50 % en la MADRS; remisión: MADRS de 12 o menos (o de 10 o menos).'],
+     'Red bayesiana de 16 ensayos con 7.234 pacientes (Li y colaboradores, 2024). Respuesta: mejora de al menos '
+     'el 50 % en la MADRS; remisión: MADRS de 12 o menos (o de 10 o menos).', 2),
+]

@@ -1058,6 +1058,12 @@ EST12 = [
     (3, 'En EMBOLDEN I, el litio no superó al placebo en la depresión bipolar: MADRS −13,60 frente a −11,81, p = 0,123 (D01).'),
     (3, 'Ninguno de los cinco ensayos de lamotrigina en depresión bipolar superó al placebo en su objetivo primario, aunque los '
         'datos individuales dan un RR de respuesta de 1,22–1,27 (D04).'),
+    (2, 'En la manía, 13 fármacos superaron al placebo en 72 ensayos con 16.442 pacientes; aripiprazol, olanzapina, quetiapina '
+        'y risperidona tuvieron menos abandonos (P559, 2022).'),
+    (2, 'En la depresión bipolar, con confianza moderada, siete opciones superaron al placebo, de olanzapina-fluoxetina '
+        '(DME 0,41) a lamotrigina (0,16) (P84, 2023).'),
+    (2, 'El litio previene la manía frente a placebo (RR 0,52) y frente a los anticonvulsivos (RR 0,66), sin diferencias en la '
+        'depresión frente a estos (P88, 2014).'),
 ]
 PROP12 = [
     (2, 'Índice de polaridad: cociente entre el NNT para prevenir la depresión y el NNT para prevenir la manía. Va de 12,09 con '

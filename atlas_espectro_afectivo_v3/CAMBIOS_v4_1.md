@@ -1212,3 +1212,9 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Remisiones: Curso 17 (pp. 260 y 302), p. 255 (pp. 257 y 258), caps. 11–14 (p. 260); 2008 en la p. 247.
 - Millares, «y colaboradores» y «%» con espacio indivisible (pp. 243, 244 y 253).
 - Síntesis: P903 en el Establecido, Phelps en la Propuesta, Ghaemi nombrado; subtítulo ampliado. Síntesis ampliada redactada lámina a lámina (cinco entradas abreviadas para caber en una página).
+
+## v4.16 (7-dic-2026) · revisión del capítulo 12 (eficacia por fase)
+- Remisión de la p. 279 corregida (pp. 274 y 278); nota de la p. 277 sin redundancia; «manía» con tilde (p. 266); alusión al proceso retirada (p. 273).
+- Opinión de experto con pastilla H (pp. 279 y 282); años en las cabeceras de las pp. 264, 265, 268, 274, 275 y 276; «Popovic y colaboradores».
+- Separador de millares (8.331, 6.142, 5.089), «mEq/L» y «y colaboradores» (p. 271).
+- Síntesis: tres ítems E2 en el Establecido (P559, P84, P88); síntesis ampliada con 19 entradas.
