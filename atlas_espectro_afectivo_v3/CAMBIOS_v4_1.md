@@ -1124,3 +1124,17 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_6.pdf`. Inf
 - **Síntesis (pages46):** EST2 con NCS-R + P688, Zúrich, Múnich, semanas del BP-II, historia familiar (P518), viraje (P686), ciclación rápida (P675), Weissman y Kyaga 2013; hipomanía de Angst pasa a Propuesta; Abierto con preguntas.
 - **Síntesis ampliada (leads95):** 15 entradas del cap. 2.
 - **Pendiente:** P13 y P892 son el mismo artículo (Judd 2003, Arch Gen Psychiatry 60:261); se unificarán en la revisión de la bibliografía.
+
+## v4.7 · revisión del capítulo 3 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_7.pdf`. Informe: REVISION_cap03_v4_6.md.
+
+- **Pastillas:** Koukopoulos como H (pp. 62 y 67); P264 como H; «H · I» en la fila «Una, dos o un sistema».
+- **Fechas:** cabeceras de pp. 56–58 y 60, etiquetas del mapa de la p. 59, Berk 2007 y Duffy 2014 (p. 65, verificados en PubMed: PMID 17988356 y 25702367), Cipriani 2011 en la p. 66 (PMID 21851976; con quetiapina y aripiprazol).
+- **Nombres:** Angst y Sellaro 2000; Zúrich.
+- **Autorreferencias retiradas:** «los resúmenes no sitúan…» (p. 56) y «PubMed fecha el artículo…» (p. 60). La frase sin fuente de la p. 60 se reformula sobre P239–P241.
+- **Remisiones:** cabecera de la p. 59 limitada a las páginas que cita el cuerpo.
+- **Portada:** «seis hipótesis, con pruebas parciales o sin prueba directa».
+- **Síntesis (pages46):** Establecido con los datos longitudinales (Kessing 2004, Kessing y Andersen 1999, Kendler 1997, Baldessarini 1999, Slater, Jones 2005/Nurnberger 2000, Frank 2005, Cipriani 2011); P79 y P82 pasan a Propuesta; Abierto en forma de preguntas; «Qué prevalece» incluye la IPSRT.
+- **Síntesis ampliada (leads95):** 12 entradas del cap. 3.
+- **SUBP (nuevo en pages102):** sustitución exacta en una página concreta cuando el mismo texto aparece en otras.
+- El año de la monografía de Weygandt no se añade: P74 no lo da en su resumen.

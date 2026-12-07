@@ -179,4 +179,46 @@ LEADS = {
         'Los registros suecos confirmaron el exceso de trastorno bipolar en los creativos y lo restringieron después a los '
         'escritores (Kyaga 2011, 2013). El 82 % de los pacientes se sentía creativo en hipomanía (McCraw 2013); la relación es con '
         'las formas leves, no con las graves (L14, 2015).',
+    # Cap. 3 (v4.7)
+    'Modelos jerárquicos: HiTOP y el factor p':
+        'En Dunedin, a 20 años, un factor general de psicopatología (p) explicó la estructura mejor que tres espectros y se asoció '
+        'a más deterioro (P80, 2014). HiTOP propone una jerarquía dimensional construida por covariación (P79, 2017). Explica la '
+        'comorbilidad, no el curso ni la polaridad.',
+    'RDoC y estadificación clínica':
+        'RDoC, iniciado por el NIMH en 2009, es un marco de investigación por dimensiones, no un sistema diagnóstico (P81, 2013). '
+        'La estadificación ordena el trastorno bipolar del estadio latente al IV y pone el acento en el intervalo (P82, 2009).',
+    'El modelo ACE: actividad, cognición y emoción':
+        'ACE describe cada trastorno del ánimo en tres dominios que cambian por separado hacia la excitación o la inhibición '
+        '(P75, 2018; P76, 2019). Weygandt ya había descrito estados mixtos de ánimo, conducta y pensamiento en la clínica de '
+        'Kraepelin (P74, 2002).',
+    'Mapa de los modelos y lugar del atlas':
+        'Lectura editorial que sitúa los modelos en dos ejes, categorial o dimensional y estado o curso. El atlas se coloca entre los '
+        'dimensionales y los longitudinales, con los criterios formales como líneas de decisión (P72, 2003).',
+    'Modelos del eje maníaco-depresivo: una, dos o un sistema':
+        'Dos enfermedades (P240, 1999), un espectro unido por la recurrencia (P241, 2007) o un sistema de dimensiones latentes cuya '
+        'predicción se degrada en pocos días (P239, 2025). Ninguna fuente lo contrasta con datos propios; el DSM-III siguió a '
+        'Leonhard (P262, P263, 2013).',
+    'Kindling y sensibilización: cuatro predicciones, pruebas parciales':
+        'De cuatro predicciones, dos apoyadas: más recurrencia por episodio (+15 % unipolar, +9 % bipolar; Zúrich, 1,52 con 4 '
+        'episodios y 2,19 con 10) y menos peso del estrés, solo en unipolares. Sin corregir por el número de episodios aparece la '
+        'falacia de Slater (L13, 2007).',
+    'Primacía de la manía: una hipótesis de Koukopoulos sin prueba directa':
+        'La manía sería primaria y la depresión su consecuencia (Koukopoulos 2006). Los síntomas maníacos en la depresión, sobre '
+        'todo la agitación (70 % de 441 bipolares, Bauer 2005), miden activación, no prueban la hipótesis (L13, 2007).',
+    'Ritmos sociales y circadianos: de la hipótesis a un ensayo aleatorizado':
+        'Los bipolares eutímicos tienen ritmos menos estables (Jones 2005). La IPSRT regulariza los ritmos y alarga la eutimia, '
+        'pero en 175 pacientes a dos años no alargó el tiempo hasta la recaída (Frank 2005; L13, 2007).',
+    'Activación conductual y recompensa: un modelo de rasgo con apoyo preliminar':
+        'Un sistema de aproximación a la recompensa predeciría la manía y el neuroticismo, la depresión. En 39 pacientes a seis '
+        'meses predijo la tendencia al logro, no la extraversión (Lozano y Johnson 2001); es el modelo menos contrastado (L13, 2007).',
+    'Neuroprogresión y estadios: del curso clínico a los biomarcadores':
+        'De Fava y Kellner (1993) a Berk (2007), Kapczinski (2009) y Duffy (2014), la estadificación integra biomarcadores '
+        '(P843, 2018), pero estos proceden de comparaciones transversales por duración. El envejecimiento acelerado es un marco '
+        'teórico (P844, 2014).',
+    'Hipótesis dopaminérgica: de la anfetamina a la neuroimagen':
+        'La hiperdopaminergia de la manía tiene apoyo farmacológico y de imagen; en la depresión los datos son inconsistentes y el '
+        'modelo homeostático es especulativo (P845, 2017). Todos los antimaníacos superan al placebo, de −0,56 a −0,20 (Cipriani 2011).',
+    'Matriz de modelos: tipo, pruebas y estado':
+        'Once modelos: cinco parciales, tres propuestas, un marco y dos sin probar. Solo el factor p, el kindling y el ensayo de '
+        'IPSRT descansan en datos longitudinales (P79–P82, P239–P242, P843–P845, L13).',
 }

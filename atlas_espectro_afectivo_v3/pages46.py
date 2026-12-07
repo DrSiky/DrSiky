@@ -1767,44 +1767,38 @@ IDEAS3 = [
 ]
 
 EST3 = [
-    (4, 'En Dunedin, puntuaciones más altas en el factor p se asociaron con más deterioro a lo largo de 20 años de seguimiento '
-        '(P80, 2014).'),
-    (6, 'Las taxonomías tradicionales tienen cinco problemas: fronteras arbitrarias con la normalidad, fronteras poco claras entre '
-        'trastornos, coocurrencia, heterogeneidad interna e inestabilidad diagnóstica (P79, 2017).'),
-    (6, 'El NIMH inició RDoC en 2009 y lo presenta como marco para la investigación, no como sistema diagnóstico clínico '
-        '(P81, 2013).'),
-    (6, 'Weygandt describió en la clínica de Kraepelin estados mixtos de ánimo, conducta y pensamiento (P74, 2002).'),
-    (4, 'En el registro danés, el riesgo de recurrencia aumentó un 15 % por episodio en unipolares y un 9 % en bipolares (Kessing y Andersen 1999, según L13).'),
-    (3, 'En un ensayo aleatorizado de 175 pacientes agudos con dos años de seguimiento, la terapia interpersonal y de ritmos sociales no alargó el tiempo hasta la recaída frente a otras estrategias, '
-        'pero los tratados con ella en la fase aguda pasaron más tiempo sin episodio (Frank 2005, según L13).'),
+    (4, 'En Dunedin, el factor p se asoció con más deterioro a lo largo de 20 años (P80, 2014).'),
+    (4, 'Recurrencia: cociente de riesgos 1,52 con 4 episodios y 2,19 con 10 en Zúrich (Kessing 2004); +15 % por episodio en '
+        'unipolares y +9 % en bipolares en Dinamarca (Kessing y Andersen 1999; ambos según L13).'),
+    (4, 'En 2.395 pares de gemelas, el estrés pesó cada vez menos en la depresión recurrente (Kendler 1997, según L13).'),
+    (4, 'En 360 pacientes, la respuesta al litio no varió con los episodios previos (Baldessarini 1999, según L13).'),
+    (6, 'Sin corregir por el número de episodios, el ciclo parece acortarse aunque no lo haga (falacia de Slater, 1938, según L13).'),
+    (4, 'En eutimia, ritmos de actividad menos estables (Jones 2005); sin supersensibilidad a la luz (Nurnberger 2000; según L13).'),
+    (3, 'En 175 pacientes a dos años, la IPSRT no alargó el tiempo hasta la recaída frente a otras estrategias (Frank 2005, según L13).'),
+    (2, 'Todos los antimaníacos superan al placebo, de −0,56 (haloperidol) a −0,20 (valproato) (Cipriani 2011, en P845).'),
+    (6, 'RDoC (NIMH, 2009) es un marco de investigación, no diagnóstico (P81, 2013).'),
 ]
 PROP3 = [
-    (6, 'HiTOP agrupa los síntomas que covarían en componentes, síndromes y espectros, descritos de forma dimensional '
-        '(P79, 2017).'),
-    (6, 'La estadificación de Kapczinski va del estadio latente al IV, con deterioro y biomarcadores alterados en los estadios '
-        'avanzados (P82, 2009).'),
-    (6, 'ACE describe cada trastorno del ánimo como combinación de actividad, cognición y emoción, que cambian por separado hacia la '
-        'excitación o la inhibición (P75, 2018; P76, 2019).'),
-    (6, 'El DSM-III no fue neokraepeliniano: al separar bipolar y unipolar por la polaridad siguió a Leonhard (P262; P263, 2013).'),
-    (6, 'El kindling propone que cada episodio sensibiliza al siguiente; de sus cuatro predicciones, el libro de 2007 da dos por apoyadas y dos por parciales (Post 1986 y 1990, según L13).'),
-    (6, 'Para Koukopoulos, la manía es primaria y la depresión su consecuencia; es una hipótesis contrastable sin prueba directa (Koukopoulos 2006, según L13).'),
+    (6, 'Las taxonomías tienen cinco problemas (fronteras, coocurrencia, heterogeneidad, inestabilidad); HiTOP los aborda con una '
+        'jerarquía dimensional (P79, 2017).'),
+    (6, 'La estadificación va del estadio latente al IV, con biomarcadores en los avanzados (P82, 2009).'),
+    (6, 'ACE: actividad, cognición y emoción cambian por separado hacia la excitación o la inhibición (P75, 2018; P76, 2019).'),
+    (6, 'El DSM-III siguió a Leonhard, no a Kraepelin, al separar bipolar y unipolar (P262; P263, 2013).'),
+    (6, 'Kindling: cada episodio sensibiliza al siguiente; dos predicciones apoyadas y dos parciales (Post 1986 y 1990, según L13).'),
+    (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),
 ]
 OPEN3 = [
-    (6, 'Dos enfermedades o un espectro. La primera posición es un artículo teórico sin datos (P240, 1999); la segunda, un ensayo de '
-        'opinión (P241, 2007).'),
-    (6, 'Modelos matemáticos. Manía y depresión serían regiones de límites difusos, y la predicción se degrada en pocos días '
-        '(P239, 2025).'),
-    (6, 'Qué cuenta como categoría. Categoría frente a continuo es una de seis dimensiones conceptuales para clasificar '
-        '(P242, 2007).'),
-    (2, 'Dopamina en la depresión bipolar. La hiperdopaminergia de la manía tiene apoyo convergente; en la depresión los datos son inconsistentes y el modelo homeostático es especulativo (P845, 2017).'),
-    (6, 'Neuroprogresión. Los biomarcadores por estadio proceden de comparaciones transversales por duración de la enfermedad; faltan cohortes longitudinales (P843, 2018).'),
-    (6, 'Si el temperamento de aproximación a la recompensa predice la manía. Un estudio de 39 pacientes a seis meses apoyó la tendencia al logro y no la extraversión (Lozano y Johnson 2001, según L13).'),
+    (6, '¿Una enfermedad, dos o un sistema? Un artículo teórico (P240, 1999), un ensayo (P241, 2007) y una revisión de modelos '
+        'matemáticos (P239, 2025), sin datos que decidan.'),
+    (6, '¿Categoría o continuo? Es una de seis dimensiones conceptuales para clasificar (P242, 2007).'),
+    (2, '¿Dopamina en la depresión bipolar? Apoyo convergente en la manía; datos inconsistentes en la depresión (P845, 2017).'),
+    (6, '¿Biomarcadores por estadio o por duración? Proceden de comparaciones transversales; faltan cohortes longitudinales (P843, 2018).'),
+    (6, '¿Predice la manía el temperamento de recompensa? 39 pacientes: sí la tendencia al logro, no la extraversión (Lozano y Johnson 2001, según L13).'),
 ]
-
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Doce láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y seis hipótesis con pruebas parciales.',
+                  'Doce láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y seis hipótesis, con pruebas parciales o sin prueba directa.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')
@@ -1812,11 +1806,11 @@ def chap3cover(n, part):
 
 def chap3synth(n, part):
     return _synthpage(n, part, '3', 'modelos de la enfermedad',
-                      'Lo establecido es poco y está fechado, y en parte son hechos documentales, no hallazgos empíricos; lo propuesto, los marcos de cada modelo; lo abierto, qué une manía y depresión.',
+                      'Lo establecido son los datos longitudinales de Dunedin, de los registros y del ensayo de ritmos; lo propuesto, los marcos de cada modelo; lo abierto, qué une manía y depresión.',
                       EST3, PROP3, OPEN3,
                       ['Ningún modelo prevalece: los criterios formales (N1, N3) siguen siendo el lenguaje común. Entre las propuestas, '
-                       'solo el factor p (P80) y, parcialmente, el kindling (registros y cohortes recogidos en L13) descansan en datos longitudinales; HiTOP, RDoC, la estadificación y ACE son marcos, y '
-                       'el mapa de modelos es una lectura editorial.'])
+                       'solo el factor p (P80), parcialmente el kindling (registros y cohortes de L13) y el ensayo de IPSRT, que regulariza los ritmos sin reducir las recaídas, descansan en datos '
+                       'longitudinales; HiTOP, RDoC, la estadificación y ACE son marcos, y el mapa de modelos es una lectura editorial.'])
 
 
 for _f in (chap1cover, chap1synth, chap2cover, chap2synth, chap3cover, chap3synth):

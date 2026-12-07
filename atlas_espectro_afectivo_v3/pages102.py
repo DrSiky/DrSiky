@@ -87,6 +87,25 @@ SUB = [
     ('Sin traducción oficial certificada (p. 7; fila 09).', 'Especificador DSM (p. 7; fila 09).', 1),
     # p. 23 · la cabecera remitía al pródromo maníaco (p. 152) en lugar del diferencial con el límite
     ('relación con pp. 22, 108 y 152', 'relación con pp. 22, 108 y 110', 1),
+    # Cap. 3 (v4.7)
+    ('E · H · P79, P80 | G · árbol esquemático | I · los resúmenes no sitúan los trastornos del ánimo',
+     'E · H · P79 (2017), P80 (2014) | G · árbol esquemático | I · el árbol no coloca los trastornos del ánimo', 1),
+    ('E · H · P81 (marco de investigación) | H · P82 (modelo de estadios)',
+     'E · H · P81 (2013, marco de investigación) | H · P82 (2009, modelo de estadios)', 1),
+    ('H · modelo de Malhi et al. (P75, P76) | E · antecedente histórico (P74)',
+     'H · modelo de Malhi y cols. (P75, 2018; P76, 2019) | E · antecedente histórico (P74, 2002)', 1),
+    ('remite a pp. 6, 9–10, 39, 56–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56–58 y 75', 1),
+    ('estadios ordinales (P82)', 'estadios ordinales (P82, 2009)', 1),
+    ('tres dominios en el tiempo (P75)', 'tres dominios en el tiempo (P75, 2018)', 1),
+    ('estructura de covariación (P79, P80)', 'estructura de covariación (P79, 2017; P80, 2014)', 1),
+    ('mecanismos (P81)', 'mecanismos (P81, 2013)', 1),
+    ('P262–P264 |', 'P262 y P263 (2013), P264 (2008) |', 1),
+    ('E · P264', 'H · P264', 1),
+    ('Angst y Selloro', 'Angst y Sellaro', 1),
+    ('Zurich', 'Zúrich', 2),
+    ('Hipótesis de experto (E)', 'Hipótesis de experto (H)', 1),
+    ('E · hipótesis', 'H · hipótesis', 1),
+    ('H · E · artículo,', 'H · I · artículo,', 1),
 ]
 
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
@@ -136,6 +155,34 @@ PARA = [
      'El intervalo de dos meses interviene en tres reglas distintas: la separación entre episodios depresivos, la remisión '
      'completa y la continuidad de la ciclotimia. Las CDDR admiten episodios más breves en la ciclación rápida (N3, pág. 235), '
      'de modo que su regla no coincide con la del DSM. Ninguna se deduce de un cruce de curvas.', 5),
+    # Cap. 3 (v4.7)
+    (['genéricos (G). Los resúmenes de P79 y P80 no sitúan la depresión ni la manía:', 'el atlas no las coloca en el árbol.'],
+     'genéricos (G). El árbol no sitúa la depresión ni la manía en un espectro concreto.', 2),
+    (['Joffe, Young y MacQueen proponen que manía y depresión serían dos', 'procesos con mecanismos propios; la depresión bipolar no se',
+      'distinguiría de la unipolar. PubMed fecha el artículo en 1999 (vol. 1).'],
+     'Joffe, Young y MacQueen (1999) proponen que manía y depresión serían dos procesos con mecanismos propios; la depresión '
+     'bipolar no se distinguiría de la unipolar.', 3),
+    (['Las guías diagnósticas de la ISBD (2008, Ghaemi y cols.)', 'describen el espectro bipolar con criterios operativos.',
+      'Ninguna de las tres geometrías se ha contrastado como', 'predictor del tratamiento.'],
+     'Las guías diagnósticas de la ISBD (Ghaemi y cols., 2008) describen el espectro bipolar con criterios operativos. Ninguna '
+     'de las tres fuentes contrasta su geometría como predictor del tratamiento (P239–P241).', 4),
+    (['En el metaanálisis en red de 68 ensayos y 16.073 pacientes que', 'cita la revisión, las diferencias medias estandarizadas fueron',
+      '−0,56 con haloperidol, −0,50 con risperidona, −0,43 con', 'olanzapina, −0,37 con litio, −0,36 con carbamazepina y −0,20', 'con valproato.'],
+     'En el metaanálisis en red de Cipriani y cols. (2011; 68 ensayos, 16.073 pacientes), citado en P845, la diferencia media '
+     'estandarizada frente a placebo fue −0,56 con haloperidol, −0,50 con risperidona, −0,43 con olanzapina, −0,37 con litio, '
+     'quetiapina o aripiprazol, −0,36 con carbamazepina y −0,20 con valproato.', 6),
+    (['El atlas dibuja la clínica afectiva como un espacio continuo, con la', 'polaridad y el curso como ejes, y conserva los criterios formales como',
+      'líneas de decisión. Por eso se sitúa entre los modelos dimensionales y', 'longitudinales, pero sin renunciar a la utilidad de las categorías (P72).'],
+     'El atlas dibuja la clínica afectiva como un espacio continuo, con la polaridad y el curso como ejes, y conserva los criterios '
+     'formales como líneas de decisión. Por eso se sitúa entre los modelos dimensionales y longitudinales, sin renunciar a la '
+     'utilidad de las categorías (P72, 2003).', 4),
+]
+
+# Cap. 3 (v4.7) · sustituciones exactas en una página concreta (texto idéntico en otras páginas)
+SUBP = [
+    (59, 'P77, P78', 'P77, 1999; P78, 2003'),
+    (65, 'Berk', 'Berk 2007'),
+    (65, 'Duffy', 'Duffy 2014'),
 ]
 
 
@@ -197,6 +244,11 @@ def apply(pages, log):
             x['text'] = new
             x['x'] = c - sw(new, x['font'], x['size']) / 2
             log.append((n, old, new))
+    for pg, old, new in SUBP:
+        hits = [x for x in _texts(pages[pg]) if x['text'] == old]
+        assert len(hits) == 1, ('pages102 SUBP', pg, old, len(hits))
+        hits[0]['text'] = new
+        log.append((pg, old, new))
     for entry in PARA:
         olds, new, maxl = entry[:3]
         up = entry[3] if len(entry) > 3 else 0.0
