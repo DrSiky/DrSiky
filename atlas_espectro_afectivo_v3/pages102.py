@@ -679,3 +679,56 @@ def apply(pages, log):
             z['y'] = run[0]['y'] + up - j * lead
             items.append(z)
         log.append((n, ' / '.join(olds), ' / '.join(lines)))
+
+
+# Cap. 10 (v4.14) · biología y marcadores; flechas que Roboto no imprime (pp. 113, 231, 282)
+SUB += [
+    ('12 semanas, 1→2 mg.', '12 semanas, de 1 a 2 mg.', 1),
+    ('1710 bipolares y 2594 controles', '1.710 bipolares y 2.594 controles', 1),
+    ('En 2586 pacientes de ConLiGen', 'En 2.586 pacientes de ConLiGen', 1),
+    ('amplía la lámina de microbiota del cap. 10.', 'amplía la lámina de microbiota (p. 229).', 1),
+]
+SUBP += [
+    (282, 'favorece a la lamotrigina ←   DME   → favorece al comparador',
+          'favorece a la lamotrigina  ·  DME  ·  favorece al comparador'),
+    (231, 'relaciones causales imagen→bipolar y bipolar→imagen por',
+          'relaciones causales imagen-bipolar en ambos sentidos'),
+    (231, 'aleatorización mendeliana', 'por aleatorización mendeliana'),
+    (228, 'continua. Enlaza con la lámina de bipolaridad y trastorno límite:',
+          'continua. Enlaza con la frontera bipolar II-límite (p. 109):'),
+    (226, 'Muestra única y pequeña; sin validación externa en el resumen.',
+          'Muestra única y pequeña; no se informa validación externa.'),
+    (226, 'El resumen publica d = −0,260 para unos ventrículos descritos como agrandados; se representa el valor absoluto. Sin',
+          'Se publicó d = −0,260 para unos ventrículos descritos como agrandados; se representa el valor absoluto. Sin'),
+    (230, 'y cols., 2019).', 'y colaboradores, 2019).'),
+    (224, 'E4 · P852 (asociación genómica, 53.555 casos y 54.065 controles, 2018) | I · estado asignado por el atlas | relación con pp. 223 y 48',
+          'E · P852 (asociación genómica, 53.555 casos y 54.065 controles, 2018) | I · estado asignado por el atlas | relación con pp. 223 y 48'),
+    (224, 'E4 · P852 | I', 'E · P852 | I', 2),
+    (221, 'E · P104 (familias), P105 (SNP), P106 (GWAS), P714 (gemelos, 2019) | I · la heredabilidad no es un riesgo individual',
+          'E · P104 (familias, 2015), P105 (SNP, 2013), P106 (GWAS, 2021), P714 (gemelos, 2019) | I · la heredabilidad no es un riesgo individual'),
+    (223, 'E · Cross-Disorder Group del PGC (P105) | G · mapa de calor | I · relación con HiTOP y factor p (p. 56)',
+          'E · Cross-Disorder Group del PGC (P105, 2013) | G · mapa de calor | I · relación con HiTOP y factor p (p. 56)'),
+    (225, 'E · P183 (158.036 casos, 2,8 millones de controles) | G · panel inferior medido sobre la figura 2, precisión de 0,01, sin errores típicos | relación con pp. 221, 223, 226 y 232',
+          'E · P183 (2025; 158.036 casos, 2,8 millones de controles) | G · panel inferior medido sobre la figura 2, precisión de 0,01, sin errores típicos | relación con pp. 221, 223, 226 y 232'),
+    (226, 'E · P112–P115, P159, P164–P170 | E · P716 (2016) | H · ningún hallazgo es prueba diagnóstica individual | relación con pp. 221, 223 y 232',
+          'E · P112–P115 (2021–2025), P159 (2026), P164–P170 (2014–2026) | E · P716 (2016) | H · ningún hallazgo es prueba diagnóstica individual | relación con pp. 221, 223 y 232'),
+    (229, 'E · P205 (109 pacientes y 40 controles, transversal) | H · rutas neuroactivas | I · asociación, no causalidad | relación con pp. 225–226 y 232',
+          'E · P205 (2022; 109 pacientes y 40 controles, transversal) | H · rutas neuroactivas | I · asociación, no causalidad | relación con pp. 225–226 y 232'),
+    (232, 'E · ConLiGen (P107), actigrafía (P108) | E · P663–P665 (2002–2018) | G · ideograma y actograma esquemáticos | H · uso clínico no establecido',
+          'E · ConLiGen (P107, 2016), actigrafía (P108, 2017) | E · P663–P665 (2002–2018) | G · ideograma y actograma esquemáticos | H · uso clínico no establecido'),
+]
+PARA += [
+    (['Feng y cols. (P546): cohorte china de 3.920 bipolares, estadísticos del PGC',
+      '(16.915) y neuroimagen de CHIMGEN (7.058), en población de Asia oriental.'],
+     'Feng y colaboradores (P546): cohorte china de 3.920 bipolares, estadísticos del PGC (16.915) y neuroimagen de '
+     'CHIMGEN (7.058), en población de Asia oriental.', 3),
+    (['Halaris y cols. (P545): depresión bipolar resistente tratada con escitalopram',
+      'más celecoxib o placebo. Análisis de dos polimorfismos del gen de la PCR', '(rs3093059 y rs3093077).'],
+     'Halaris y colaboradores (P545): depresión bipolar resistente tratada con escitalopram más celecoxib o placebo. '
+     'Análisis de dos polimorfismos del gen de la PCR (rs3093059 y rs3093077).', 4),
+    (['Scheffer y cols. (P543, teoría; P186, aplicaciones): el estado sano tiene una',
+      'cuenca de atracción que representa su resiliencia; los trastornos serían',
+      'atractores alternativos en los que el sistema puede quedar atrapado.'],
+     'Scheffer y colaboradores (P543, teoría; P186, aplicaciones): el estado sano tiene una cuenca de atracción que '
+     'representa su resiliencia; los trastornos serían atractores alternativos en los que el sistema puede quedar atrapado.', 4),
+]

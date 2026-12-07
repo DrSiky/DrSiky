@@ -1197,3 +1197,10 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Años en las cabeceras de las pp. 206, 211, 214 y 215; millares; «y colaboradores»; «k = 3» sin partir.
 - Texto publicable en las pp. 215 (P713) y 216 (P861).
 - Síntesis: P96 y P713 en el Establecido (nueve entradas, más breves); subtítulo nuevo. Síntesis ampliada redactada (12 entradas).
+
+## v4.14 (7-dic-2026) · revisión del capítulo 10
+
+- Flechas «→/←» que Roboto no imprime sustituidas en las pp. 113, 231 y 282.
+- Remisiones con página (pp. 228 y 230); E4 retirado como pastilla en la p. 224; años en las cabeceras de las pp. 221, 223, 225, 226, 229 y 232.
+- Sin alusiones al proceso en la p. 226; separador de millares; «y colaboradores» en las pp. 230–231.
+- Síntesis: heredabilidad del 58 % (P104) y del 60,4 % (P714); P183 con 298 loci, 9,0 % de varianza y AUC 0,70. Síntesis ampliada redactada lámina a lámina.

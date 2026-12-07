@@ -857,12 +857,12 @@ IDEAS10 = [
 ]
 
 EST10 = [
-    (4, 'El riesgo relativo en familiares de primer grado fue de 5,8 a 7,9, en 54.723 personas con trastorno bipolar entre 8,1 '
-        'millones de hijos (P104, 2015).'),
+    (4, 'Heredabilidad del 58 % en familias suecas, con un riesgo relativo de 5,8 a 7,9 en familiares de primer grado (P104, '
+        '2015), y del 60,4 % en gemelos (P714, 2019).'),
     (4, 'Con 41.917 casos se hallaron 64 loci, concentrados en genes de señalización sináptica; la heredabilidad por SNP fue de '
         '0,35 en el bipolar I y de 0,25 en el II (P106, 2021).'),
-    (4, 'En el estudio multiancestral, la heredabilidad se concentró en interneuronas GABAérgicas y neuronas espinosas medianas, '
-        'sin señal en células no neuronales (P183, 2025).'),
+    (4, 'El estudio multiancestral halló 298 loci; la puntuación poligénica explicó el 9,0 % de la varianza (AUC 0,70) y los '
+        'autores la consideran aún sin utilidad clínica (P183, 2025).'),
     (2, 'La actividad media es menor y el sueño está alterado en manía, depresión y eutimia (P108, 2017; 13 estudios, 821 '
         'participantes).'),
     (4, 'En los estudios de gemelos con trastorno bipolar, la concordancia media fue del 79 % en monocigóticos y del 17 % en '
