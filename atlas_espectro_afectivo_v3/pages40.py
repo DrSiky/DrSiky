@@ -123,7 +123,7 @@ def p126():
                                     '3. Dificultad para concentrarse por la preocupación', '4. Temor a que ocurra algo terrible',
                                     '5. Sensación de poder perder el control'], size=10.4, lead=15, color=INK)
     lines_block(it, 340, top + 56, ['La CIE-11 usa «con síntomas ansiosos', 'prominentes» y un calificador aparte', 'de crisis de angustia.',
-                                     '', 'La ansiedad en la manía alarga', 'la recuperación y se asocia a', 'suicidalidad. Sin ensayos.'],
+                                     '', 'En la manía, la ansiedad alarga', 'la recuperación y se asocia a la', 'suicidalidad (P193); no hay', 'ensayos de su tratamiento.'],
                 size=10, lead=14, color=INK)
     card(it, 612, top, 1141, t1=c1, title='Depresión: descriptores psicomotores', pill='E · P193', body=[
         'Inhibición con anergia («dificultad física para levantarse») y componente psíquico de embotamiento. Agitación: deambulación, '

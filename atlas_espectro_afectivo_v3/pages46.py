@@ -312,14 +312,17 @@ def _synth_geom(cols, lim=696):
         for w in widths:
             xs.append((x, x + w)); x += w + 14
         for size, lead in _SIZES:
-            ok = all(_items_draw([], x0 + 18, x1 - 16, 184, rows, size, lead) <= lim for (x0, x1), (_, _, rows) in zip(xs, cols))
+            bot = max(_items_draw([], x0 + 18, x1 - 16, 184, rows, size, lead) for (x0, x1), (_, _, rows) in zip(xs, cols))
+            ok = bot <= lim
             if ok:
                 break
-        if best is None or size > best[1]:
-            best = (xs, size, lead)
-        if size >= 10.2:
+        # v4.5: si ningún tamaño cabe, gana el reparto que menos se desborda
+        key = (ok, size, 0 if ok else -bot)
+        if best is None or key > best[3]:
+            best = (xs, size, lead, key)
+        if ok and size >= 10.2:
             break
-    return best
+    return best[:3]
 
 
 def _synth(it, cols, note_lines, where):
@@ -1580,55 +1583,52 @@ IDEAS1 = [
      'sindrómica sitúa el episodio en la manía, no en la hipomanía (N1; N4).', 4),
     ('2 · Validez y utilidad no son lo mismo',
      'La mayoría de los trastornos no muestra fronteras naturales, pero muchas categorías son útiles porque informan sobre curso, '
-     'respuesta y etiología (P72, 2003). Controlados los sesgos, solo un 14 % de los hallazgos taxométricos sería taxónico (P73, 2012).', 7),
+     'respuesta y etiología (P72, 2003). Controlados los sesgos, solo un 14 % de los hallazgos taxométricos sería taxónico, y '
+     'ninguno convincente en los trastornos del ánimo (P73, 2012).', 7),
     ('3 · La fenomenología desborda los criterios',
      'En la manía, los rasgos mixtos van del 20 al 80 % según la definición, y la catatonía afectó a 19 de 61 ingresados (P193, '
      '2022; P200, 1998), frente al 9 % en 74 estudios, más alta cuanto menor la muestra (P680, 2018). De 100 personas con depresión mayor, 96 refirieron alguna experiencia temporal anómala (P65, 2017).', 24),
 ]
 
 EST1 = [
-    (1, 'El bipolar II exige al menos un episodio hipomaníaco y uno depresivo mayor, y ningún episodio maníaco (N1).'),
-    (1, 'La ciclación rápida es un modificador de curso en el bipolar I o II: cuatro o más episodios en 12 meses. Los cambios '
-        'horarios no equivalen a episodios (N1; N3).'),
-    (1, 'En la depresión con características mixtas, el recuento DSM usa síntomas contrapolares seleccionados; la irritabilidad, '
-        'la distraibilidad y la agitación no bastan (N4).'),
-    (2, 'En 177 artículos taxométricos (533.377 participantes), el 38,9 % de los hallazgos publicados era taxónico, proporción que '
-        'caía en los estudios más recientes y sólidos (P73, 2012).'),
-    (5, 'En las series clínicas de 1965 a 2005, la irritabilidad (71 %) fue más frecuente que la euforia (63 %), y el 61 % de los '
-        'pacientes maníacos tenía o había tenido psicosis (L13, 2007, tablas 2–1 y 2–7).'),
-    (4, 'En la manía aguda el tiempo se vive acelerado y los intervalos largos se acortan al reproducirlos; en la depresión el '
-        'flujo se enlentece y los intervalos cortos se alargan (P917, 2004; P918, 2008).'),
+    (1, 'El bipolar II exige al menos un episodio hipomaníaco y uno depresivo mayor, y ningún episodio maníaco. La ciclotimia '
+        'del DSM-5-TR exige dos años de síntomas subumbrales; la CIE-11 admite periodos hipomaníacos umbral (N1; N3).'),
+    (1, 'La ciclación rápida es un modificador de curso: cuatro o más episodios en 12 meses, sin contar los cambios horarios. '
+        'En la depresión con características mixtas, la irritabilidad, la distraibilidad y la agitación no cuentan (N1; N3; N4).'),
+    (2, 'Casi ningún trastorno tiene fronteras naturales, pero muchas categorías son útiles por lo que informan del curso y la '
+        'respuesta (P72, 2003). Corregidos los sesgos, el 14 % de los hallazgos taxométricos es taxónico, y ninguno en los '
+        'trastornos del ánimo (P73, 2012).'),
+    (2, 'La catatonía aparece en el 9,0 % de las muestras clínicas (74 estudios), más en las pequeñas (P680, 2018).'),
+    (5, 'En las series de 1965 a 2005, la irritabilidad (71 %) superó a la euforia (63 %), y el 61 % de los maníacos tenía o había '
+        'tenido psicosis (L13, 2007).'),
+    (4, 'La psicosis en la depresión se asoció al bipolar I (OR 4,61; 4.724 sujetos), no al II (OR 1,05) (P234, 2007); la psicosis '
+        'y la variación diurna orientan hacia la bipolaridad (P683, 2008; P684, 2011).'),
+    (2, 'Ciclotímico e irritable puntúan menos en sanos que en unipolares, y menos en estos que en bipolares; el hipertímico es '
+        'mayor en los sanos (P687, 2016; 26 estudios).'),
+    (2, 'En la depresión, el tiempo se vive más lento (g = 0,66) sin peor juicio de duraciones (P685, 2015); en la manía, '
+        'acelerado (P917, 2004; P918, 2008).'),
 ]
 PROP1 = [
-    (6, 'La melancolía como desacoplamiento temporal entre organismo y entorno, con una «terapia resincronizadora» esbozada '
-        '(P64, 2001).'),
-    (6, 'La depresión implicaría una pérdida de la capacidad interpersonal de la que depende la empatía mutua. Es un análisis '
-        'filosófico, no un estudio empírico (P66, 2014).'),
-    (6, 'Cada síntoma depresivo tendría un opuesto maníaco, y casi cualquier combinación sería posible en la clínica (P206, 2008).'),
-    (6, 'Cada temperamento tendría una naturaleza dual: atributos con sentido evolutivo y vulnerabilidad a los cambios del ánimo '
-        '(P28, 2005).'),
-    (5, 'La manía tendría una anticipación global positiva no templada por la retención, que explicaría un insight asimétrico: '
-        'se reconocen los episodios pasados y se niegan el actual y los futuros (P909, 2019; 12 entrevistas).'),
-    (6, 'En la manía, el cuerpo vivido se expande y pierde resistencia, la euforia nace del exceso de impulso y el tiempo interno '
-        'se adelanta al del mundo (L22, 2019).'),
+    (6, 'La melancolía sería un desacoplamiento temporal entre organismo y entorno (P64, 2001).'),
+    (6, 'La depresión perdería la capacidad interpersonal de la que depende la empatía mutua; análisis filosófico (P66, 2014).'),
+    (6, 'Cada síntoma depresivo tendría un opuesto maníaco, y casi cualquier combinación sería posible (P206, 2008).'),
+    (6, 'Cada temperamento uniría atributos con sentido evolutivo y vulnerabilidad afectiva (P28, 2005).'),
+    (5, 'Una anticipación sin retención explicaría el insight asimétrico de la manía: se reconocen los episodios pasados y se '
+        'niega el actual (P909, 2019; 12 entrevistas).'),
+    (6, 'En la manía, el cuerpo vivido se expande y pierde resistencia, y el tiempo interno se adelanta al del mundo (L22, 2019).'),
 ]
 OPEN1 = [
-    (1, 'Ciclotimia. El DSM exige síntomas subumbrales y la CIE-11 admite periodos hipomaníacos umbral; sus reglas no son '
-        'intercambiables (N1; N3).'),
-    (5, 'Dimensiones. En 141 pacientes de un ensayo abierto, activación e inhibición forman un eje y la emoción un componente '
-        'aparte, lo que no basta para probar que depresión y activación sean independientes (P05, 2013).'),
-    (6, 'Mixticidad amplia. La depresión mixta de Koukopoulos es una propuesta con validación limitada, no intercambiable con el '
-        'especificador DSM (P09, 2005; P10, 2015).'),
-    (5, 'Entrevistas fenomenológicas. La EAWE tiene 75 ítems, y su resumen no da datos psicométricos ni su valor frente a la '
-        'psicosis bipolar (P133, 2017).'),
-    (4, 'Comorbilidad límite. Se estabilizaron 3 de 12 pacientes con bipolar I y trastorno límite (25 %), frente a 43 de 58 sin '
-        'él (74 %); la muestra con comorbilidad es mínima (P117, 2005).'),
-    (4, 'Typus melancholicus. Se asoció al temperamento hipertímico en 116 pacientes italianos (P919, 2007), pero un estudio '
-        'japonés con 140 pacientes no lo halló en la depresión unipolar (P920, 1997).'),
-    (6, 'Estados mixtos vividos. Para Fuchs, exceso de impulso frente a un mundo que resiste (L22, 2019); para Fernandez, un '
-        'cambio global de la intensidad del ánimo (L25, 2014). No hay estudios cualitativos de fases mixtas.'),
+    (5, 'Dimensiones. En 141 pacientes, activación e inhibición forman un eje y la emoción otro, sin probar su independencia '
+        '(P05, 2013).'),
+    (6, 'Mixticidad amplia. La depresión mixta de Koukopoulos tiene validación limitada y no equivale al especificador DSM '
+        '(P09, 2005; P10, 2015).'),
+    (4, 'Comorbilidad límite. Se estabilizaron 3 de 12 pacientes con bipolar I y trastorno límite, frente a 43 de 58 sin él; la '
+        'muestra comórbida es mínima (P117, 2005).'),
+    (4, 'Typus melancholicus. Se asoció al temperamento hipertímico en 116 pacientes italianos (P919, 2007), no en 140 '
+        'japoneses con depresión unipolar (P920, 1997).'),
+    (6, 'Estados mixtos vividos. Exceso de impulso ante un mundo que resiste (L22, 2019) o cambio global de la intensidad del '
+        'ánimo (L25, 2014); no hay estudios cualitativos de fases mixtas.'),
 ]
-
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',

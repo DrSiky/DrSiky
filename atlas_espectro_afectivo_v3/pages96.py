@@ -168,7 +168,7 @@ def back_cover(cover, last, ax0, axend, bib0, grand):
             y -= 21.0
         y -= 14.0
     it.append(AX.text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, AX.WHITE))
-    it.append(AX.text(82.0, 157.0, 'Modelo del atlas · edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026',
+    it.append(AX.text(82.0, 157.0, 'Modelo del atlas · edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA),
                       'Roboto-Regular', 13.0, AX.PALE))
     it.append(AX.text(82.0, 125.0, 'Edición revisada · evidencia atribuida · geometría conceptual sin calibración individual.', 'Roboto-Regular', 12.0, AX.SOFT))
     return it

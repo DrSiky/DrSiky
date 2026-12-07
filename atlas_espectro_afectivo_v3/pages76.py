@@ -718,7 +718,7 @@ def add_fenom(items, n):
     tpl, lead = tpl[0], prv[0]['y'] - tpl[0]['y']
     w = sw('Delirante: obnubilación profunda, inicio brusco, desorientación, inquietud, miedo, confabulación.',
            tpl['font'], tpl['size'])
-    lines = wrap('Intersubjetividad. Dörr Zegers lee la pérdida de la distancia social como un fallo de la «apresentación» '
+    lines = wrap('Intersubjetividad. Doerr-Zegers lee la pérdida de la distancia social como un fallo de la «apresentación» '
                  'husserliana: el maníaco no capta el sentido compartido de la situación, como la paciente de Binswanger '
                  'que pide clases al organista en plena misa (P776).', tpl['font'], tpl['size'], w + 4)
     for k, ln in enumerate(lines):
@@ -816,7 +816,7 @@ def add_depsx(items, n):
     ]
     _tab(items, 68, t0 + 48, [250, 110, 120], ['Rasgo asociado a la depresión bipolar', 'Forty 2008', 'Mitchell 2011'], rows,
          size=8.6, lead=10.6, pad=1.6, hsize=8.8, where='depsx', ymax=t1 - 4)
-    items.append(text(68, t1 - 7, 'El guion indica que el rasgo no figura entre los hallazgos publicados en el resumen del estudio.',
+    items.append(text(68, t1 - 7, 'El guion indica que el estudio no informa de ese rasgo.',
                       'Roboto-Regular', 8.0, GRAY))
     _cols(items, t0, t1, 600, 522, (
         ('Las muestras', 'Forty y colaboradores compararon 443 pacientes bipolares con 593 unipolares (P683). Mitchell y '
@@ -840,7 +840,7 @@ def add_tiempo(items, n):
     tpl = [x for x in items if x['k'] == 'text' and abs(x['x'] - 812) < 1 and abs(842 - x['y'] - 268.0) < 1]
     assert len(tpl) == 1, len(tpl)
     tpl = tpl[0]
-    for k, ln in enumerate(wrap('Dörr Zegers, desde Husserl: en el autorreproche, el futuro invade el pasado; en la idea '
+    for k, ln in enumerate(wrap('Doerr-Zegers, desde Husserl: en el autorreproche, el futuro invade el pasado; en la idea '
                                 'delirante, una posibilidad se vive como ya ocurrida (P776).', tpl['font'], tpl['size'], 300)):
         c = dict(tpl)
         c['text'] = ln

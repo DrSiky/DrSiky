@@ -16,6 +16,7 @@ from layout31 import new_page, text, sw, wrap, line_top, NAVY, GRAY, INK, TEAL, 
 PER_PAGE = 22            # láminas por página para reservar sitio; fill avisa si no caben
 REG = []                 # (n, num, idx, total, items)
 H = 842.0
+from leads95 import LEADS
 SUB = ('Cada lámina del capítulo en una entrada: su página, su título, su idea principal y sus claves. '
        'Se lee de corrido.')
 
@@ -60,6 +61,8 @@ def _entry(items):
     lead = ' '.join(x['text'] for x in _get(items, 'Roboto-Regular', 12.5, 119, tol=4)).strip()
     if not (len(lead) >= 40 and lead[-1] in '.)»'):
         lead = ''
+    if title in LEADS:                       # v4.5: idea principal redactada (claves dentro del texto)
+        return title, LEADS[title], []
     tag = ' '.join(x['text'] for x in _get(items, 'Roboto-Medium', 9, 47.5)).strip()
     keys = []
     for k in KEY.findall(tag):

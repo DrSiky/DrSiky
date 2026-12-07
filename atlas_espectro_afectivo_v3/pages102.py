@@ -1,0 +1,166 @@
+"""Atlas v4.5 · revisión del capítulo 1: correcciones sobre el texto ya compuesto.
+
+Se aplican cuando todas las láminas existen y sus remisiones ya están en la numeración final (antes de la síntesis
+ampliada). Cada corrección busca un texto exacto y exige encontrarlo el número de veces previsto; así, si una lámina
+cambia, el build se detiene en lugar de corregir a ciegas.
+
+  SUB  · sustitución dentro de una línea: (texto viejo, texto nuevo, apariciones esperadas en todo el libro).
+  PARA · reescritura de un párrafo de líneas consecutivas de una lámina replayada: (primeras líneas viejas, texto nuevo,
+         máximo de líneas[, desplazamiento hacia arriba en pt]). El texto se reparte con el mismo tipo, cuerpo e interlineado, sin rebasar el ancho original
+         más un margen pequeño.
+"""
+from layout31 import wrap, sw
+from build_v3 import H, bbox
+
+# Láminas replayadas de la v3.11 que se regeneran desde su función nativa (pages31) dentro de una franja vertical
+# (coordenadas «top»): se sustituye todo lo que cae entre t0 y t1 y se conserva lo demás (cabecera, pie y nota final,
+# cuyas remisiones ya están en la numeración definitiva). La cabecera (etiqueta de fuentes) se corrige aparte con SUB.
+REGEN = [
+    ('Línea histórica del concepto', 'p40', 100.0, 655.0),
+]
+
+SUB = [
+    # p. 7 · páginas de las CDDR de la OMS, no del atlas
+    ('aplica reglas propias (N3, p. 240).', 'aplica reglas propias (N3, pág. 240).', 1),
+    ('Fuentes y alcance en p. 436. Resumen clínico propio: el CDDR y los criterios DSM se cotejan por separado; la reproducción '
+     'gubernamental no sustituye la edición española oficial.',
+     'Fuentes y alcance en p. 436. Resumen clínico propio: los criterios del DSM-5-TR (N1) y las CDDR de la CIE-11 (N3) se cotejan por '
+     'separado; para el texto literal, véase la edición española de cada manual.', 1),
+    # matriz, fila 09 (pp. 11–13)
+    ('Depresión + anxious distress', 'Depresión con ansiedad', 3),
+    # p. 22 · remisión a una página posterior redactada como anterior
+    ('Lo que la p. 114 dejó como capa descriptiva: el tiempo, el cuerpo y la relación con los otros, con bibliografía propia.',
+     'La p. 114 recoge la vivencia como capa descriptiva; esta lámina la desarrolla con bibliografía propia: el tiempo, el cuerpo y '
+     'la relación con los otros.', 1),
+    ('responde a la p. 114', 'desarrolla la p. 114', 1),
+    # p. 9 · cabecera de la línea histórica (P923, Akiskal y Mallya 1987)
+    ('E · cada hito con su fuente (P06–P11, P17, P33; N2)', 'E · cada hito con su fuente (P06–P11, P17, P33, P923; N2)', 1),
+    # p. 23 · nota al pie de la EAWE/EASE
+    ('F · Instrumentos descriptivos; su valor discriminativo frente a la psicosis bipolar no consta en estos resúmenes.',
+     'F · Instrumentos descriptivos, no diagnósticos: no tienen puntos de corte para separar la psicosis bipolar de la esquizofrénica.', 1),
+    # p. 25 · escala ansiosa del TEMPS-A: la correlación también procede de P28
+    ('autotrascendencia.', 'autotrascendencia (P28).', 1),
+    ('junto con la vivencia (p. 114); no es un diagnóstico, no es un eje de la matriz y no se confunde con la ciclotimia DSM (fila 15, p. 124).',
+     'junto con la vivencia (p. 114). No es un diagnóstico ni un eje de la matriz, ni se confunde con la ciclotimia DSM (fila 15; curso, p. 124).', 1),
+    # especificador «con ansiedad» (anxious distress), unificado en todo el libro
+    ('Ansiedad comórbida y malestar ansioso', 'Ansiedad comórbida y especificador «con ansiedad»', 1),
+    ('La fila 09 recoge el malestar ansioso como especificador (p. 7).', 'La fila 09 recoge el especificador «con ansiedad» (p. 7).', 1),
+    ('malestar ansioso (término inglés conservado)', 'con ansiedad', 1),
+    ('Sin traducción oficial certificada (p. 7; fila 09).', 'Especificador DSM (p. 7; fila 09).', 1),
+    # p. 23 · la cabecera remitía al pródromo maníaco (p. 152) en lugar del diferencial con el límite
+    ('relación con pp. 22, 108 y 152', 'relación con pp. 22, 108 y 110', 1),
+]
+
+PARA = [
+    # p. 17 · ansiedad en la manía (Solé/Vieta, P193)
+    (['La ansiedad en la manía alarga', 'la recuperación y se asocia a', 'suicidalidad. Sin ensayos.'],
+     'En la manía, la ansiedad alarga la recuperación y se asocia a suicidalidad (P193); no hay ensayos de su tratamiento.', 4, 14.0),
+    # p. 23 · EAWE y EASE, sin aludir a resúmenes
+    (['Entrevista semiestructurada con 75 ítems. Se diseñó para experiencias frecuentes, y a veces distintivas,',
+      'del espectro esquizofrénico, aunque puede usarse en otras poblaciones. El resumen no da datos psicométricos.',
+      'La EASE (P132) explora las anomalías de la experiencia de sí; PubMed no ofrece resumen de ese artículo.'],
+     'Entrevista semiestructurada con 75 ítems. Se diseñó para experiencias frecuentes, y a veces distintivas, del espectro '
+     'esquizofrénico, aunque puede usarse en otras poblaciones. La EASE (P132) explora, con el mismo método, las anomalías '
+     'de la experiencia de sí.', 3),
+    # p. 94 · HAM-D
+    (['PubMed no ofrece resumen del artículo original, por lo que aquí no se atribuyen datos', 'psicométricos.'],
+     'Aquí no se le atribuyen datos psicométricos: el artículo original no los informa en el sentido actual.', 2),
+    # p. 6 · condición del diagnóstico de depresión mayor
+    (['Episodio depresivo mayor; el trastorno se clasifica como único o recurrente si no hay', 'historia de manía o hipomanía.'],
+     'Al menos un episodio depresivo mayor y nunca manía ni hipomanía; el trastorno se clasifica después como episodio único '
+     'o recurrente.', 2),
+    # p. 7 · nombre del especificador
+    (['Fila 22: DSM = manía con características mixtas; ICD-11 = episodio mixto. “Anxious distress”',
+      'se conserva en inglés con traducción descriptiva: malestar ansioso; no se certifica una', 'traducción oficial española.'],
+     'Fila 22: DSM = manía con características mixtas; ICD-11 = episodio mixto. Fila 09: «con ansiedad» (anxious distress), '
+     'como en la p. 17; la CIE-11 usa «con síntomas ansiosos prominentes».', 3),
+    # p. 7 · tres reglas de dos meses
+    (['Separación depresiva, remisión y continuidad ciclotímica son reglas distintas. CDDR (p. 235)',
+      'admite episodios breves en ciclación rápida; no equivale sin más al criterio DSM. No inferirlo', 'de un cruce gráfico.'],
+     'El intervalo de dos meses interviene en tres reglas distintas: la separación entre episodios depresivos, la remisión '
+     'completa y la continuidad de la ciclotimia. Las CDDR admiten episodios más breves en la ciclación rápida (N3, pág. 235), '
+     'de modo que su regla no coincide con la del DSM. Ninguna se deduce de un cruce de curvas.', 5),
+]
+
+
+def _texts(items):
+    return [x for x in items if x['k'] == 'text']
+
+
+def _top(x):
+    if x['k'] == 'text':
+        return H - x['y']
+    bb = bbox(x.get('ops') or [])
+    return None if bb is None else H - bb[3]
+
+
+def _regen(pages, log):
+    import pages31 as P31
+    for title, fn, t0, t1 in REGEN:
+        hit = [n for n, items in pages.items()
+               if any(x['k'] == 'text' and x['text'] == title and x['font'] == 'Roboto-Bold' and abs(x['size'] - 30) < .1
+                      for x in items)]
+        assert len(hit) == 1, ('pages102 REGEN', title, hit)
+        n = hit[0]
+        def inband(x):
+            t = _top(x)
+            if t is None:
+                return False
+            if x['k'] != 'text':
+                bb = bbox(x['ops'])
+                return t >= t0 and H - bb[1] <= t1
+            return t0 <= t <= t1
+        new = [x for x in getattr(P31, fn)() if inband(x)]
+        old = [x for x in pages[n] if inband(x)]
+        assert new and old, ('pages102 REGEN vacía', title)
+        keep = [x for x in pages[n] if not inband(x)]
+        pages[n][:] = keep[:1] + new + keep[1:]
+        log.append((n, 'REGEN %s: %d elementos' % (title, len(old)), '%d elementos' % len(new)))
+
+
+def apply(pages, log):
+    import os
+    if os.environ.get('P102_DUMP'):
+        with open(os.environ['P102_DUMP'], 'w') as f:
+            for n in sorted(pages):
+                for x in _texts(pages[n]):
+                    f.write('%d\t%.1f\t%.1f\t%s\t%.1f\t%s\n' % (n, x['x'], H - x['y'], x['font'], x['size'], x['text']))
+    _regen(pages, log)
+    for old, new, want in SUB:
+        hits = [(n, x) for n, items in pages.items() for x in _texts(items) if old in x['text']]
+        assert len(hits) == want, ('pages102 SUB', old[:70], len(hits))
+        for n, x in hits:
+            t = x['text'].replace(old, new)
+            log.append((n, x['text'], t))
+            x['text'] = t
+    for entry in PARA:
+        olds, new, maxl = entry[:3]
+        up = entry[3] if len(entry) > 3 else 0.0
+        hits = []
+        for n, items in pages.items():
+            ts = _texts(items)
+            for k, x in enumerate(ts):
+                if x['text'] == olds[0]:
+                    hits.append((n, ts, k))
+        assert len(hits) == 1, ('pages102 PARA', olds[0][:70], len(hits))
+        n, ts, k = hits[0]
+        x0 = ts[k]
+        run = [x0]
+        for o in olds[1:]:
+            nx = [y for y in ts if y['text'] == o and abs(y['x'] - x0['x']) < 0.6 and y['font'] == x0['font']]
+            assert len(nx) == 1, ('pages102 PARA línea', o[:60])
+            run.append(nx[0])
+        run.sort(key=lambda y: -y['y'])
+        lead = (run[0]['y'] - run[1]['y']) if len(run) > 1 else x0['size'] * 1.45
+        width = max(sw(y['text'], y['font'], y['size']) for y in run) + 6
+        lines = wrap(new, x0['font'], x0['size'], width)
+        assert len(lines) <= maxl, ('pages102 PARA: no cabe', olds[0][:50], len(lines))
+        items = pages[n]
+        for y in run:
+            items.remove(y)
+        for j, ln in enumerate(lines):
+            z = dict(x0)
+            z['text'] = ln
+            z['y'] = run[0]['y'] + up - j * lead
+            items.append(z)
+        log.append((n, ' / '.join(olds), ' / '.join(lines)))

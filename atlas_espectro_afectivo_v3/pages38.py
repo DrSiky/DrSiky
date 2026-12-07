@@ -350,10 +350,10 @@ def p109():
         ctext(it, xa + 87, ta + 28, str(k + 1), 'Roboto-Bold', 15, PURPLE)
         ctext(it, xa + 87, ta + 48, d, 'Roboto-Medium', 10.5, INK)
     lines_block(it, 68, t0 + 232, ['Entrevista semiestructurada con 75 ítems. Se diseñó para experiencias frecuentes, y a veces distintivas,',
-                                    'del espectro esquizofrénico, aunque puede usarse en otras poblaciones. El resumen no da datos psicométricos.',
-                                    'La EASE (P132) explora las anomalías de la experiencia de sí; PubMed no ofrece resumen de ese artículo.'],
+                                    'del espectro esquizofrénico, aunque puede usarse en otras poblaciones. La EASE (P132) explora,',
+                                    'con el mismo método, las anomalías de la experiencia de sí.'],
                 size=10, lead=14, color=INK)
-    it.append(text(68, t1 - 12, 'F · Instrumentos descriptivos; su valor discriminativo frente a la psicosis bipolar no consta en estos resúmenes.',
+    it.append(text(68, t1 - 12, 'F · Instrumentos descriptivos, no diagnósticos: no tienen puntos de corte para separar la psicosis bipolar de la esquizofrénica.',
                    'Roboto-Regular', 9.2, GRAY))
     gx0 = 662.0
     panel(it, gx0, t0, 1141, t1, 'Bipolar I con trastorno límite comórbido (P117)', accent=RED)

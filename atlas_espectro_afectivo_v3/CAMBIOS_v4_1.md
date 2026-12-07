@@ -1103,3 +1103,14 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - Cap. 16, tras el Curso 27 (pp. 413–414): Curso 33 · TEC en la depresión bipolar resistente (P870–P877, P98); Curso 34 · ketamina intravenosa añadida, en escala diaria (P868, P869).
 - Todas las cifras proceden de láminas ya presentes en el atlas, con clave y año; lo esquemático va rotulado como tal. Portadas de los caps. 15 y 16, síntesis del cap. 15 y síntesis ampliadas al día. pages101: `_native` + PLACE con anclas encadenadas; SHIFT_AT cinco 358 y dos 369.
 - El atlas pasa a 865 páginas más la contraportada (bibliografía, pp. 661–865). Breviario v1.4 (ilustrado, 126 pp.; de texto, 128 pp.), con una figura nueva del Curso 29 en el cap. 15; volumen fusionado v4.4 (950 pp.); compendio de las 37 cartas (40 pp.).
+
+## v4.5 · revisión del capítulo 1 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_5.pdf` (866 pp. + contraportada). Portada, pie, metadatos, portada del anexo y de la bibliografía con `AX.VERSION`/`AX.FECHA` (v4.5 · 7 diciembre 2026).
+
+- **pages102.py (nuevo):** correcciones sobre el texto compuesto, con número de apariciones exigido (SUB), reescritura de párrafos replayados (PARA) y regeneración de una franja de lámina desde su función nativa (REGEN; p. 9, línea histórica, desde `pages31.p40`). Las láminas de los módulos pages31–pages44 llegan replayadas desde la v3.11: editar esos módulos no basta; la corrección va en pages102.
+- **Línea histórica (p. 9):** hito «1992–1994» (CIE-10 y DSM-IV; episodio mixto del DSM-IV) y espectro blando de Akiskal fechado en 1987 (P923, Akiskal y Mallya, PMID 3602332).
+- **Precisión:** p. 6 (depresión mayor: nunca manía ni hipomanía); p. 7 (páginas de las CDDR como «pág.», pie de fuentes, tres reglas de dos meses); p. 8 (F31.8, F20.2 y F06.1; tarjeta del bipolar II); p. 17 (ansiedad en la manía con su clave); p. 21 (Goes 2007: 4.724 sujetos, OR 4,61; bipolar II, OR 1,05); p. 23 (EAWE y EASE sin aludir a resúmenes; nota al pie); p. 25 (clave P28; remisión a la matriz).
+- **Terminología:** especificador «con ansiedad» (anxious distress) unificado en la matriz (fila 09), la p. 7, la p. 108 y el glosario bilingüe.
+- **Remisiones:** p. 22 (relación con la p. 114 redactada como desarrollo) y p. 23 (p. 110, no 152).
+- **Síntesis del capítulo (p. 34):** Establecido añade P72, la estimación corregida de P73 (14 %, sin taxones en el ánimo), la catatonía (P680), la psicosis depresiva (P234, P683, P684), los temperamentos (P687) y el tiempo vivido (P685); la ciclotimia pasa de «Abierto» a «Establecido»; se retira el elemento de la EAWE. `_synth_geom` elige, si nada cabe, el reparto de columnas que menos se desborda.
+- **Síntesis ampliada (pp. 35–36):** leads95.py redacta la idea principal de las 28 láminas (conclusión, cifra, año y clave) en lugar del subtítulo.

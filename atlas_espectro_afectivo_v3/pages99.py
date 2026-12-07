@@ -255,7 +255,7 @@ def fenother(n, part):
           'subjetividad; la distinción entre delirio primario y secundario separa psicosis afectivas, esquizofrenia y trastorno delirante.',
           'Propuesta'],
          ['Vivencia (P776)',
-          'En el delirio depresivo, una posibilidad se vive como ya ocurrida (Dörr Zegers, 2011; p. %d).' % pg_old(26),
+          'En el delirio depresivo, una posibilidad se vive como ya ocurrida (Doerr-Zegers, 2011; p. %d).' % pg_old(26),
           'Interpretación']],
         [dict(title='Melancolía, delirio y tiempo', pill='E6 · L22', body=[
             'Para Fuchs, el delirio melancólico es la manifestación extrema del desacoplamiento del tiempo común: culpa, pérdidas y '
@@ -303,9 +303,9 @@ def fentypus(n, part):
          ['Stanghellini y Raballo 2007 (P919)',
           'Los mismos 116, eutímicos, con la entrevista TEMPS-I: el tipo se asoció específicamente al temperamento hipertímico. Los '
           'autores sitúan la personalidad hipertímico-melancólica en los márgenes del espectro bipolar.',
-          'Parcial · voluntarios'],
+          'Parcial · misma muestra'],
          ['Tellenbach 1967 y Glatzel 1974 (P915, P916)',
-          'Artículos en alemán sin resumen: la endogeneidad como causa de la melancolía y del tipo, y una crítica del concepto.',
+          'Artículos en alemán: la endogeneidad como causa de la melancolía y del tipo, y una crítica del concepto.',
           'Histórico']],
         [dict(title='El tipo y el delirio de culpa', pill='E6 · L24', body=[
             'La autoexigencia del tipo explicaría su inclinación a la culpa. Doerr-Zegers relaciona así la culpa delirante con la '
