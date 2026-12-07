@@ -1204,3 +1204,11 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Remisiones con página (pp. 228 y 230); E4 retirado como pastilla en la p. 224; años en las cabeceras de las pp. 221, 223, 225, 226, 229 y 232.
 - Sin alusiones al proceso en la p. 226; separador de millares; «y colaboradores» en las pp. 230–231.
 - Síntesis: heredabilidad del 58 % (P104) y del 60,4 % (P714); P183 con 298 loci, 9,0 % de varianza y AUC 0,70. Síntesis ampliada redactada lámina a lámina.
+
+## v4.15 (7-dic-2026) · revisión del capítulo 11
+
+- Portada: «Veinticinco láminas»; el mapa incorpora las pp. 240 y 241.
+- Fuera las alusiones al proceso (pp. 243, 246, 251, 252, 255, 256 y 258); E2–E6 retirados como pastilla (pp. 240, 241 y 243); opinión de experto con H (pp. 247, 248, 250 y 257); años en las cabeceras.
+- Remisiones: Curso 17 (pp. 260 y 302), p. 255 (pp. 257 y 258), caps. 11–14 (p. 260); 2008 en la p. 247.
+- Millares, «y colaboradores» y «%» con espacio indivisible (pp. 243, 244 y 253).
+- Síntesis: P903 en el Establecido, Phelps en la Propuesta, Ghaemi nombrado; subtítulo ampliado. Síntesis ampliada redactada lámina a lámina (cinco entradas abreviadas para caber en una página).

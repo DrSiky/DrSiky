@@ -732,3 +732,82 @@ PARA += [
      'Scheffer y colaboradores (P543, teoría; P186, aplicaciones): el estado sano tiene una cuenca de atracción que '
      'representa su resiliencia; los trastornos serían atractores alternativos en los que el sistema puede quedar atrapado.', 4),
 ]
+
+
+# Cap. 11 (v4.15) · leer la evidencia y las guías
+SUB += [
+    ('41 ECA, 3119 adultos', '41 ECA, 3.119 adultos', 1),
+    ('3812 pacientes con placebo y 6988 con fármaco.', '3.812 pacientes con placebo y 6.988 con fármaco.', 1),
+    ('Park y cols. (2024)', 'Park y colaboradores (2024)', 1),
+    ('Las filas de 2001, 2007, 2017, 2019 y 2022', 'Las filas de 2001, 2008, 2017, 2019 y 2022', 1),
+    ('Serie WFSBP (Grunze y cols.), 2002–2018', 'Serie WFSBP (Grunze y colaboradores), 2002–2018', 1),
+    ('(Fountoulakis y cols., 2017)', '(Fountoulakis y colaboradores, 2017)', 1),
+    ('Sexo y edad (Shulman y cols., cap. 5', 'Sexo y edad (Shulman y colaboradores, cap. 5', 1),
+    ('(lámina 17, p. 280)', '(Curso 17, p. 280)', 2),
+    ('y la farmacología (caps. 11–13)', 'y las guías y la farmacología (caps. 11–14)', 1),
+]
+SUBP += [
+    (240, 'E3 · P897 (1997), P899 (2020) | E4 · P900 (2024, muestreo de conveniencia) | E6 · P898 (revisión narrativa, 2016) | I · estado asignado por el atlas | relación con pp. 239 y 63',
+          'E · P897 (1997), P899 (2020), P900 (2024, muestreo de conveniencia) | H · P898 (revisión narrativa, 2016) | I · estado asignado por el atlas | relación con pp. 239 y 63'),
+    (240, 'E3 · P897', 'E · P897'),
+    (240, 'E3 · P899', 'E · P899'),
+    (241, 'E6 · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E2 · P903 (metaanálisis en red, 2017) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240',
+          'H · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E · P903 (metaanálisis en red, 2017) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240'),
+    (241, 'E2 · P903', 'E · P903', 2),
+    (243, 'E2 · P853 (revisión sistemática del grupo de trabajo de la ISBD, 2019) | I · estado asignado por el atlas | relación con p. 242',
+          'E · P853 (revisión sistemática del grupo de trabajo de la ISBD, 2019) | I · estado asignado por el atlas | relación con p. 242'),
+    (243, 'E2 · P853 | I', 'E · P853 | I'),
+    (243, 'y no en este resumen (I).', 'y no en esta lámina (I).'),
+    (246, 'I · regla editorial del atlas (plan, sección 6) | E · P86, P348, P349, P324–P327, L03, L13, L14 | F · P91, P300, N7 | relación con pp. 245, 339 y 307',
+          'I · regla editorial del atlas, descrita en esta lámina | E · P86, P348, P349, P324–P327, L03, L13, L14 | F · P91, P300, N7 | relación con pp. 245, 339 y 307'),
+    (247, 'E (experto) · L04, L01, L05, L03, P246 | E · P279 (2002) | I · P248 (2024) | relación con pp. 236, 244, 249 y 254',
+          'H · L04 (2001), L01 (2008), L05 (2017), L03 (2019), P246 (2022) | E · P279 (2002) | I · P248 (2024) | relación con pp. 236, 244, 249 y 254'),
+    (248, 'E (experto) · L17 (2016), caps. 7, 8, 10 y 12 | E · P417 (2013) | I · extrapolación desde el bipolar I y II y desde la depresión unipolar',
+          'H · L17 (2016), caps. 7, 8, 10 y 12 | H · P417 (consenso de la ISBD, 2013) | I · extrapolación desde el bipolar I y II y desde la depresión unipolar'),
+    (250, 'E · L14 (2015), tabla 18.1 (pág. 645) y §18.2–18.4 (págs. 644–653) | E · opinión de experto, 2014 | I · ediciones citadas por el libro | relación con pp. 251, 254 y 255',
+          'E · L14 (2015), tabla 18.1 (pág. 645) y §18.2–18.4 (págs. 644–653) | H · opinión de experto, 2014 | I · ediciones citadas por el libro | relación con pp. 251, 254 y 255'),
+    (251, 'El resumen (pág. 651) dice que las tres guías ponen olanzapina,',
+          'La síntesis (pág. 651) dice que las tres guías ponen olanzapina,'),
+    (252, 'también menos en rigor. El resumen no da la puntuación de cada guía.', 'también menos en rigor.'),
+    (254, 'F/I · CANMAT/ISBD 2023 y NICE CG185 según los dosieres D01–D13 (edición completa 2018: P91) | G · mapa de calor',
+          'F/I · CANMAT/ISBD 2023 y NICE CG185 (2014) según los dosieres D01–D13 (edición completa 2018: P91) | G · mapa de calor'),
+    (255, 'F · P91 (tablas 14 y 17, iconos leídos de la imagen a 400 ppp) | I · orden, no algoritmo | relación con pp. 254, 268 y 274',
+          'F · P91 (2018; tablas 14 y 17) | I · orden, no algoritmo | relación con pp. 254, 268 y 274'),
+    (256, 'F · P91, P142, P201 | I · resumen literal de listas; el orden dentro de cada celda es el de la guía | relación con pp. 84, 206, 211 y 254',
+          'F · P91 (2018), P142 (2021), P201 (2023) | I · resumen literal de listas; el orden dentro de cada celda es el de la guía | relación con pp. 84, 206, 211 y 254'),
+    (256, 'Límites del resumen', 'Límites de la tabla'),
+    (257, 'F · P300 (BAP, 3.ª ed. revisada, 2016, GRADE) frente a NICE CG185 (2014) | E · seminario P301 (2016) | relación con p. 254',
+          'F · P300 (BAP, 3.ª ed. revisada, 2016, GRADE) frente a NICE CG185 (2014) | H · seminario P301 (2016) | relación con p. 254'),
+    (257, 'E · P301', 'H · P301'),
+    (257, 'actualización de 2023 están en la lámina de jerarquías. Las', 'actualización de 2023 están en la p. 255. Las'),
+    (258, 'F · P136 (texto completo; figuras 27, 28, 30 y 32 leídas como imagen) | H · consenso, sin grados en los algoritmos | relación con p. 254',
+          'F · P136 (2020; figuras 27, 28, 30 y 32) | H · consenso, sin grados en los algoritmos | relación con p. 254'),
+    (258, 'I · P142 · p. 254', 'I · P91, P142 · p. 255'),
+    (258, 'primera línea de la depresión bipolar I (p. 254); la RANZCP los ordena',
+          'primera línea de la depresión bipolar I (p. 255); la RANZCP los ordena'),
+]
+PARA += [
+    (['Respuesta antidepresiva rápida del 43,9 % en ocho series de casos, del 59,3',
+      '% en 11 estudios no controlados y del 59,4 % en un ensayo aleatorizado.'],
+     'Respuesta antidepresiva rápida: 43,9 % en ocho series de casos, 59,3 % en 11 estudios no controlados '
+     'y 59,4 % en un ensayo aleatorizado.', 2),
+    (['La afinidad in vitro no predice la ocupación cerebral, que depende de la exposición, la',
+      'fracción libre y el momento de la medida. En la PET de asenapina la ocupación D2 cae del 79',
+      '% a las 3–4 h al 38 % a las 15 h [D11 · P2]; la de quetiapina IR pasa del 50 % en el pico al 7 %',
+      'en el valle [D05 · P3], y la de ziprasidona, del 65,6 % a las 5 h al 2 % a las 23 h [D12 · P2].',
+      'Ninguna de esas cifras define un umbral de eficacia en manía.'],
+     'La afinidad in vitro no predice la ocupación cerebral, que depende de la exposición, la fracción libre y el momento de '
+     'la medida. En la PET de asenapina la ocupación D2 cae del 79 % a las 3–4 h al 38 % a las 15 h [D11 · P2]; '
+     'la de quetiapina IR pasa del 50 % en el pico al 7 % en el valle [D05 · P3], y la de ziprasidona, del 65,6 % a '
+     'las 5 h al 2 % a las 23 h [D12 · P2]. Ninguna de esas cifras define un umbral de eficacia en manía.', 5),
+    (['La estimación citada por la WPA atribuía a los costes directos el 17 % del total. En 2015 la asistencia sanitaria directa supone el 21',
+      '% del coste en exceso, y el cuidado y el desempleo pesan más. Las dos cifras no son equivalentes: aquí se mide el exceso frente a',
+      'personas sin trastorno bipolar.'],
+     'La estimación citada por la WPA atribuía a los costes directos el 17 % del total. En 2015 la asistencia sanitaria directa '
+     'supone el 21 % del coste en exceso, y el cuidado y el desempleo pesan más. Las dos cifras no son equivalentes: aquí se mide '
+     'el exceso frente a personas sin trastorno bipolar.', 3),
+    (['A los seis meses de una manía, solo el 43 % trabajaba y el 21 % funcionaba al nivel esperado (Dion y cols., citado',
+      'en la misma página).'],
+     'A los seis meses de una manía, solo el 43 % trabajaba y el 21 % funcionaba al nivel esperado (Dion y colaboradores, '
+     'citado en la misma página).', 2),
+]

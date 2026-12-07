@@ -914,6 +914,8 @@ MAP11 = [
                                   (114, 'Intervenciones psicosociales: línea y evidencia', 'F · E · I'),
                                   ('psytrials1', 'Ensayos de psicoeducación y TCC', 'E · I'),
                                   ('psytrials2', 'Ensayos de IPSRT y terapia familiar', 'E · I'),
+                                  ('srtpract', 'Ritmos sociales en la práctica, 1997–2024', 'E · I'),
+                                  ('nicepsy', 'La polémica NICE y la red de 2017', 'E · H · I'),
                                   ('chrono', 'Cronoterapia: sueño, fase y luz', 'E · F'),
                                   ('chronoisbd', 'Cronoterapia: revisión de la ISBD, 2019', 'E · I'),
                                   (115, 'Cómo leer la evidencia farmacológica', 'I · E · G'),
@@ -958,16 +960,21 @@ EST11 = [
     (1, 'NICE (2014) y la BAP (2016) coinciden en el litio como primera línea a largo plazo (P300, 2016).'),
     (1, 'La RANZCP sitúa el litio en primera posición y deja la olanzapina fuera de las elecciones por su riesgo metabólico, pese '
         'a su eficacia (P136, 2020).'),
-    (3, 'En los ensayos controlados reunidos hasta 2006, la psicoeducación de grupo (Colom 2003), la TCC individual (Lam 2003) y la terapia focalizada en la familia (Miklowitz 2003) redujeron las recaídas; el ensayo más grande de TCC (Scott 2006, 253 pacientes) fue negativo (L13, 2007).'),
+    (3, 'Psicoeducación de grupo, TCC individual y terapia familiar redujeron las recaídas; el ensayo mayor de TCC, con 253 '
+        'pacientes, fue negativo (L13, 2007).'),
+    (2, 'En 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61); ninguna psicoterapia redujo '
+        'los síntomas depresivos (P903, 2017).'),
     (2, 'Cronoterapia (ISBD): la luz brillante y la IPSRT reúnen más ensayos; la privación de sueño responde rápido; la terapia de oscuridad y la TCC del insomnio dependen de un ensayo cada una; todas se usan como complemento (P853, 2019).'),
 ]
 PROP11 = [
-    (6, 'Estabilizador es lo que previene episodios (definición simple, la que prefiere): litio, valproato, carbamazepina y '
-        'lamotrigina, no los antipsicóticos por su indicación (L01, 2008, cap. 7). En 2019 retira la preferencia por la lamotrigina (L03).'),
+    (6, 'Para Ghaemi, estabilizador es lo que previene episodios: litio, valproato, carbamazepina y lamotrigina, no los '
+        'antipsicóticos por su indicación (L01, 2008); en 2019 retira la preferencia por la lamotrigina (L03).'),
     (6, 'Distinguir el efecto sintomático del modificador de la enfermedad; los ensayos de retirada aleatorizada darían falsos '
         'positivos de mantenimiento (P246, 2022).'),
     (6, 'Dos familias de estabilizadores, por segundos mensajeros (litio y anticonvulsivos) o por monoaminas (antipsicóticos '
         'atípicos), sin una terapia ideal única (P279, 2002).'),
+    (6, 'Phelps propone en el espectro medio lamotrigina primero y litio a dosis bajas, con litemias de 0,7 mEq/L o menos '
+        '(L17, 2016).'),
 ]
 OPEN11 = [
     (1, 'Incoherencias de la propia guía. La psicoeducación es nivel 2 en la tabla y nivel 1 en el texto; la terapia de ritmos '
@@ -983,7 +990,7 @@ OPEN11 = [
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veintitrés láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veinticinco láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -991,7 +998,7 @@ def chap11cover(n, part):
 
 def chap11synth(n, part):
     return _synthpage(n, part, '11', 'cómo leer evidencia y guías',
-                      'Lo establecido son las recomendaciones con grado; lo propuesto, qué cuenta como estabilizador; lo abierto, por qué difieren.',
+                      'Lo establecido son las recomendaciones con grado y los metaanálisis; lo propuesto, qué cuenta como estabilizador; lo abierto, por qué difieren las guías.',
                       EST11, PROP11, OPEN11,
                       ['Para la línea de un fármaco prevalece la guía más reciente con grados explícitos (E1: CANMAT/ISBD 2018 y sus '
                        'actualizaciones de 2021 y 2023), leída por fase y población. Las discrepancias con NICE 2014, la BAP 2016 y la RANZCP '
