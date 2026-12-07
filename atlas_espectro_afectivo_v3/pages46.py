@@ -35,7 +35,7 @@ MAP4 = [
                        ('kraepmixed', 'Las seis formas mixtas de Kraepelin', 'H · G'),
                        (31, 'Estados mixtos en ACE: dominios fuera de sincronía', 'H · G')]),
     ('Medir', GREEN, [('mixedrates', 'Frecuencia y síntomas, 1969–2003', 'E · I'),
-                      (33, 'Correlatos clínicos', 'E'),
+                      (33, 'Correlatos clínicos', 'E · I'),
                       ('mixgen', 'Lo mixto: definiciones y curso, de Kraepelin a 2008', 'E · H'),
                       (34, 'Síntomas maníacos subumbrales en la depresión bipolar', 'E · H'),
                       (35, 'El umbral cambia el diagnóstico', 'E · I'),
@@ -119,43 +119,37 @@ def chap4cover(n, part):
 
 # ================================================================== síntesis del capítulo 4
 EST4 = [
-    (4, 'La frecuencia de lo mixto depende de la definición: 7,5 % con el DSM-5 y 29,1 % con criterios de investigación, en la '
-        'misma muestra (P35, 2015).'),
-    (4, 'Con el DSM-5 estricto, el 21,9 % de 3.099 ambulatorios con trastorno del ánimo tenía rasgos mixtos: el 35,8 % en el '
-        'bipolar II, el 23,2 % en el bipolar I y el 16,8 % en el depresivo mayor (P224, 2018).'),
-    (4, 'En STEP-BD, dos tercios de 1.380 pacientes en depresión bipolar tenían a la vez síntomas maníacos (P689, 2009); en una '
-        'serie de 142 episodios, el 76 %, con más intentos de suicidio (P179, 2012; análisis exploratorio).'),
-    (1, 'CANMAT/ISBD 2021 no sitúa ningún fármaco en primera línea para los rasgos mixtos DSM-5, y deja el mantenimiento tras '
-        'una presentación mixta DSM-5 en tercera línea, por opinión de expertos (P142).'),
-    (2, 'Las revisiones de 2012 a 2020 coinciden en no usar antidepresivos en monoterapia ante rasgos mixtos y en preferir '
-        'antipsicóticos o valproato (P227, P230, P231).'),
-    (4, 'En 160 episodios depresivos mayores, la definición de Benazzi halló estado mixto en el 48,8 % y el especificador DSM-5 en el 1,9 % (P859, 2025). La diferencia la explican los síntomas solapados que el DSM-5 excluye.'),
+    (4, 'La regla decide: 7,5 % con el DSM-5 y 29,1 % con criterios de investigación en la misma muestra (P35, 2015).'),
+    (2, 'DSM-5: 11,6 % de las depresiones y 26,8 % de las manías (P674, 2021); criterio amplio: 35,2 % de las depresiones '
+        'bipolares (P693, 2018).'),
+    (4, 'DSM-5 estricto: 21,9 % de 3.099 ambulatorios, 35,8 % en el bipolar II (P224, 2018).'),
+    (4, 'Síntomas maníacos en dos tercios de 1.380 depresiones bipolares (P689, 2009).'),
+    (4, 'Más episodios mixtos con cada episodio en las mujeres (P503, 2008).'),
+    (4, 'Seis de cada diez mixtos graves no son maníacos ni depresivos (P293, 2014).'),
+    (3, 'Lurasidona en la depresión unipolar mixta: MADRS −20,5 frente a −13,0 (P692, 2016).'),
+    (1, 'CANMAT/ISBD 2021: ningún fármaco en primera línea para los rasgos mixtos (P142).'),
+    (2, 'Sin antidepresivos en monoterapia ante rasgos mixtos (P227, P230, P231).'),
 ]
 PROP4 = [
-    (6, 'Depresión mixta de Koukopoulos: depresión con agitación psíquica o motora, pensamiento acelerado y tensión interna. '
-        'Es un constructo amplio con validación limitada, y sus autores sostienen que el DSM-5 lleva a más errores (P10, P33).'),
-    (6, 'Modelo ACE: lo mixto como dominios de actividad, cognición y emoción que se mueven fuera de sincronía. La guía RANZCP '
-        'lo adopta, pero reconoce que no se ha validado en estudios de resultados (P76, P136).'),
-    (6, 'Ghaemi estima mixtos la mitad de los episodios depresivos mayores con definiciones amplias, y en torno al 10 % con el '
-        'DSM-5 (L05, 2015 y 2017; L03, 2019). Una revisión con definición amplia da el 35,2 % en la depresión bipolar (P693, 2018).'),
-    (4, 'En los mixtos graves hospitalizados, seis de cada diez pacientes tienen un factor dominante distinto de la manía o la '
-        'depresión: psicosis, ansiedad, síntomas negativos o desorientación (P293, 2014; 202 pacientes).'),
-    (6, 'En la graduación de Fountoulakis, con datos hasta 2014 y el episodio mixto del DSM-IV, solo el aripiprazol y la carbamazepina constan como '
-        'eficaces sobre los componentes maníaco y depresivo (L14).'),
+    (6, 'Depresión mixta de Koukopoulos: agitación psíquica o motora, pensamiento acelerado y tensión interna; validación '
+        'limitada (P10, P33).'),
+    (6, 'ACE: dominios de actividad, cognición y emoción fuera de sincronía; la RANZCP lo adopta sin validación de resultados '
+        '(P76, P136).'),
+    (6, 'Ghaemi estima mixtos la mitad de los episodios depresivos mayores con definiciones amplias y el 10 % con el DSM-5 '
+        '(L05, 2015 y 2017; L03, 2019).'),
+    (6, 'En la graduación de Fountoulakis (datos hasta 2014, episodio mixto DSM-IV), solo el aripiprazol y la carbamazepina '
+        'son eficaces en ambos componentes (L14).'),
 ]
 OPEN4 = [
-    (4, 'Qué umbral es válido. Con tres síntomas hipomaníacos, la especificidad para el bipolar II fue del 92,1 % y la '
-        'sensibilidad del 46,3 %; con dos, gana sensibilidad y pierde especificidad (P213, 2001). Falta un patrón externo que decida.'),
-    (2, 'Ensayos dirigidos. En el TB, solo el de la lumateperona tenía los rasgos mixtos como objetivo primario preespecificado '
-        '(P232, 2025); en la depresión unipolar mixta hay un ECA con lurasidona (P692, 2016). El resto son subgrupos post hoc.'),
-    (4, 'Vía de entrada. En registros dos veces al día, el 88,6 % de las entradas en un estado mixto procedía de estados con '
-        'depresión; es un estudio único, sin replicar (P184, 2026).'),
-    (5, 'Antidepresivos en la depresión mixta. Las series romanas describen empeoramiento de la agitación y del insomnio, sin '
-        'ensayos que lo cuantifiquen (P139, P176).'),
-    (4, 'Correlatos. El antecedente familiar de manía, el trauma infantil y la ansiedad se asocian a lo mixto en muestras '
-        'transversales (P119, P160), pero ninguno predice el caso individual.'),
+    (4, '¿Qué umbral es válido? Con tres síntomas, especificidad del 92,1 % y sensibilidad del 46,3 % para el bipolar II; con '
+        'dos, al revés (P213, 2001). Falta un patrón externo.'),
+    (4, '¿Lo mixto nace de la depresión? El 88,6 % de las entradas vino de estados depresivos, en un estudio único (P184, 2026).'),
+    (2, '¿Qué fármaco para los rasgos mixtos? Solo la lumateperona tuvo un ensayo con ellos como objetivo primario en el TB '
+        '(P232, 2025); el resto son subgrupos post hoc.'),
+    (5, '¿Empeoran los antidepresivos la agitación? Lo describen series romanas, sin ensayos (P139, P176).'),
+    (4, '¿Predicen los correlatos el caso? El antecedente de manía, el trauma y la ansiedad se asocian en muestras '
+        'transversales (P119, P160), sin valor individual.'),
 ]
-
 
 FIT = {}   # lote 73: altura final de cada columna de síntesis (diagnóstico)
 _SIZES = ((10.6, 14.4), (10.2, 13.8), (9.8, 13.2), (9.6, 12.9), (9.4, 12.6), (9.2, 12.3), (9.0, 12.1))
@@ -190,7 +184,7 @@ def _items_draw(it, x0, x1, t, rows, size, lead):
 def chap4synth(n, part):
     it = new_page('Capítulo 4 · Síntesis: qué se sabe de lo mixto', 'PARTE %s  ·  SÍNTESIS DE CAPÍTULO' % part,
                   'I · síntesis del capítulo; no añade datos | cada afirmación con su nivel de evidencia (E1–E7, véase la p. METODO) y su clave', n)
-    subtitle(it, 'Lo establecido se refiere a cómo se mide lo mixto y a lo que dicen las guías; lo propuesto, a qué es lo mixto.')
+    subtitle(it, 'Lo establecido es cuánto mixto hay según la regla y qué dicen las guías y el único ensayo dedicado; lo propuesto, qué es lo mixto.')
     cols = [(48, 404, 'Establecido', GREEN, EST4), (418, 774, 'Propuesta', PURPLE, PROP4), (788, 1143, 'Abierto', OCHRE, OPEN4)]
     bottoms = []
     for x0, x1, ttl, col, rows in cols:

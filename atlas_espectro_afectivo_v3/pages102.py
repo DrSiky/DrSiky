@@ -106,6 +106,44 @@ SUB = [
     ('Hipótesis de experto (E)', 'Hipótesis de experto (H)', 1),
     ('E · hipótesis', 'H · hipótesis', 1),
     ('H · E · artículo,', 'H · I · artículo,', 1),
+    # Cap. 4 (v4.8)
+    ('istractibilidad', 'istraibilidad', 7),
+    ('gitación psicomotriz', 'gitación psicomotora', 3),
+    ('modelo ACE (P05,', 'modelo ACE (P75,', 1),
+    ('2013; p. 58), que lee lo mixto', '2018; p. 58), que lee lo mixto', 1),
+    ('criterios de investigación el 29,1 % (p. 29).', 'criterios de investigación el 29,1 % (p. 71).', 1),
+    ('episodios depresivos mayores (lámina siguiente).', 'episodios depresivos mayores (p. 87).', 1),
+    ('con la lámina 13 (p. 185).', 'con la carta del curso 13 (p. 185).', 1),
+    ('depresión mixta (p. 258).', 'depresión mixta (pág. 258).', 1),
+    ('2811 episodios', '2.811 episodios', 1),
+    ('De 4107 participantes del programa STEP-BD del NIMH, 1380 estaban', 'De 4.107 participantes del programa STEP-BD del NIMH, 1.380 estaban', 1),
+    ('pregunta en 1380 pacientes', 'pregunta en 1.380 pacientes', 1),
+    ('19 198 pacientes', '19.198 pacientes', 1),
+    ('Gonzalez-Pinto', 'González-Pinto', 2),
+    ('tabla 2–13; el texto completo cita a Kraepelin (1921).', 'tabla 2–13; el artículo cita a Kraepelin (1921).', 1),
+    ('El atlas usa las cifras del resumen indexado (73,1 / 42,1 y 46,3 / 7,8 %).',
+     'El atlas usa las cifras del artículo original (P213, 2001): 73,1 y 42,1 %; 46,3 y 7,8 %.', 1),
+    ('no figura en el resumen', 'sin recomendación en la guía', 1),
+    ('E4 · P859', 'E · P859', 2),
+    ('angustia ansiosa', 'ansiedad', 4),
+    ('Ravenna-San Diego:', 'Rávena-San Diego:', 1),
+    ('Sin datos sin ningún dato en la tabla original, omitidos aquí:', 'Sin ningún dato en la tabla original, y omitidos aquí:', 1),
+    ('E · L05 (feb. 2015, feb. 2017), L03 (2019, cap. 19), L01 (2007), P254, P260 | E · P693 (2018)',
+     'H · L05 (feb. 2015, feb. 2017), L03 (2019, cap. 19), L01 (2007) | E · P254 (2012), P260 (2000), P693 (2018)', 1),
+    ('E · L05', 'H · L05', 1),
+    ('E · L03, 2019', 'H · L03, 2019', 1),
+    ('E · P35, P36 |', 'E · P35 (2015), P36 (2020) |', 1),
+    ('Koukopoulos (P10, P33) |', 'Koukopoulos (P10, 2015; P33, 2013) |', 1),
+    ('P154, P160, P176 |', 'P154, P160, P176 (1926–2026) |', 1),
+    ('H · P76 |', 'H · P76 (2019) |', 1),
+    ('relación con pp. 73, 75 y 58', 'relación con pp. 58, 73 y 75', 1),
+    ('E · P119, P120, P137, P145, P160, P174 |', 'E · P119 (2026), P120 (2003), P137 (2007), P145 (2007), P160 (2026), P174 (2014) |', 1),
+    ('opinión P540 (2003) |', 'opinión P540 (2003); P482 (2004) |', 1),
+    ('E · P179 (tablas', 'E · P179 (2012; tablas', 1),
+    ('E · P213 (161 pacientes), P142 (199 pacientes)', 'E · P213 (2001; 161 pacientes), P142 (2021; 199 pacientes)', 1),
+    ('E · P184 (evaluación', 'E · P184 (2026; evaluación', 1),
+    ('E · P123, P124, P161 |', 'E · P123 (2016), P124 (2023), P161 (2026) |', 1),
+    ('E · P225–P232 |', 'E · P225–P232 (2012–2025) |', 1),
 ]
 
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
@@ -176,6 +214,29 @@ PARA = [
      'El atlas dibuja la clínica afectiva como un espacio continuo, con la polaridad y el curso como ejes, y conserva los criterios '
      'formales como líneas de decisión. Por eso se sitúa entre los modelos dimensionales y longitudinales, sin renunciar a la '
      'utilidad de las categorías (P72, 2003).', 4),
+    # Cap. 4 (v4.8)
+    (['Solo se dibujan los extremos publicados en el resumen (6,7 % y 18,2 % en las mujeres); en los varones, la proporción «se',
+      'mantuvo baja» y la línea es esquemática [δ]. Un episodio mixto actual aumentó mucho el riesgo de que el siguiente también',
+      'lo fuera. Diagnósticos clínicos, no de investigación.'],
+     'Solo se dibujan los dos extremos que da P503 (6,7 % y 18,2 % en las mujeres); en los varones, la proporción «se mantuvo '
+     'baja» y la línea es esquemática [δ]. Un episodio mixto actual aumentó mucho el riesgo de que el siguiente también lo fuera. '
+     'Diagnósticos clínicos, no de investigación.', 3),
+    (['Menos del 5 % de los primeros episodios fue mixto en 2001. En el', 'registro danés, la proporción creció con los episodios en las',
+      'mujeres: lo mixto sería sobre todo un fenómeno del curso avanzado.'],
+     'En la serie de 2001 (P501), menos del 5 % de los primeros episodios fue mixto. En el registro danés, la proporción creció '
+     'con los episodios en las mujeres: lo mixto sería sobre todo un fenómeno del curso avanzado.', 4),
+    (['Proporción parecida en los episodios depresivos (30,6 %) y en los (hipo)maníacos (29,3 %). En el TDM con rasgos',
+      'mixtos hubo más antecedente familiar de TB (18,1 % frente a 10,8 %). Cifras por diagnóstico tomadas del texto', 'completo.'],
+     'Proporción parecida en los episodios depresivos (30,6 %) y en los (hipo)maníacos (29,3 %). En el TDM con rasgos mixtos '
+     'hubo más antecedente familiar de TB (18,1 % frente a 10,8 %).', 3),
+    (['agitación; aceptarlas multiplica la prevalencia (lámina del', 'umbral, cap. 4). Las cifras de esta lámina usan la regla', 'estricta.'],
+     'agitación; aceptarlas multiplica la prevalencia (p. 80). Las cifras de esta lámina usan la regla estricta.', 3),
+    (['En 2015 cita a Angst y cols. (> 5.000 pacientes): el 47 % de los episodios depresivos mayores con ≥ 3 síntomas',
+      'maníacos, también en el TDM (L05, feb. 2015). Ya en 2007 estimaba «about one-half» (L01, pág. 209). Cifras de',
+      'experto, redondeadas; el estudio empírico de N3 da 21,9 % con DSM-5.'],
+     'En 2015 cita a Angst y cols. (> 5.000 pacientes): el 47 % de los episodios depresivos mayores con ≥ 3 síntomas '
+     'maníacos, también en el TDM (L05, feb. 2015). Ya en 2007 estimaba «aproximadamente la mitad» (L01, pág. 209). '
+     'Son cifras de experto, redondeadas; P224 (2018) da el 21,9 % con el DSM-5 (p. 82).', 3),
 ]
 
 # Cap. 3 (v4.7) · sustituciones exactas en una página concreta (texto idéntico en otras páginas)
@@ -183,6 +244,8 @@ SUBP = [
     (59, 'P77, P78', 'P77, 1999; P78, 2003'),
     (65, 'Berk', 'Berk 2007'),
     (65, 'Duffy', 'Duffy 2014'),
+    (73, '(sin resumen en PubMed)', ''),
+    (87, 'E · L03, L05', 'H · L03, L05'),
 ]
 
 

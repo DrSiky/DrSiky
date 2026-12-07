@@ -1138,3 +1138,15 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_7.pdf`. Inf
 - **Síntesis ampliada (leads95):** 12 entradas del cap. 3.
 - **SUBP (nuevo en pages102):** sustitución exacta en una página concreta cuando el mismo texto aparece en otras.
 - El año de la monografía de Weygandt no se añade: P74 no lo da en su resumen.
+
+## v4.8 · revisión del capítulo 4 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_8.pdf`. Informe: REVISION_cap04_v4_7.md.
+
+- **Atribución:** modelo ACE a P75 (2018), no a P05 (p. 74); el 21,9 % con el DSM-5 es de P224 (2018), no de N3 (p. 87).
+- **Remisiones:** p. 72 → p. 71; p. 82 → pp. 80 y 87; p. 75 «carta del curso 13 (p. 185)»; «pág. 258» de la guía RANZCP; mapa de la portada con «E · I» en la entrada 77.
+- **Fechas:** cabeceras de pp. 71, 73, 75, 77, 79, 80, 81, 84 y 85; P482 (2004) en la cabecera de la p. 78; miles con punto (2.811, 4.107, 1.380, 19.198).
+- **Autorreferencias retiradas:** «sin resumen en PubMed» (p. 73), «publicados en el resumen» (p. 78), «resumen indexado» (p. 80), «tomadas del texto completo» (p. 82), «no figura en el resumen» (p. 84), «el texto completo cita» (p. 74).
+- **Pastillas:** P859 como «E» (p. 83); opiniones de Ghaemi como H (pp. 82 y 87).
+- **Términos en todo el libro:** «distraibilidad» y «agitación psicomotora» (forma mayoritaria del libro); «ansiedad» por «angustia ansiosa»; González-Pinto; Rávena-San Diego; cita de L01 en español.
+- **Síntesis (pages46):** Establecido con los metaanálisis de prevalencia (P674, P693), P224, P689, P503, P293, el ECA de la lurasidona (P692), CANMAT/ISBD (P142) y las revisiones (P227, P230, P231); Abierto en preguntas.
+- **Síntesis ampliada (leads95):** 18 entradas del cap. 4.

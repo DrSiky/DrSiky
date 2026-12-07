@@ -221,4 +221,41 @@ LEADS = {
     'Matriz de modelos: tipo, pruebas y estado':
         'Once modelos: cinco parciales, tres propuestas, un marco y dos sin probar. Solo el factor p, el kindling y el ensayo de '
         'IPSRT descansan en datos longitudinales (P79–P82, P239–P242, P843–P845, L13).',
+    # Cap. 4 (v4.8)
+    'Mixticidad: cuatro definiciones, cuatro conjuntos de casos':
+        'En los mismos 2.811 episodios depresivos de BRIDGE-II-MIX, el DSM-5 halló un 7,5 % de mixtos y los criterios de investigación un 29,1 % (P35, 2015). Los síntomas más frecuentes, irritabilidad (32,6 %), labilidad, distraibilidad y agitación, son los que el DSM-5 no cuenta.',
+    'Tres maneras de definir lo mixto y la cronología ACE':
+        'Del DSM-5 (tres síntomas no solapados) a la lista de Stahl (P195, 2017) y a la RANZCP (un solo síntoma puede bastar; P136, 2020): cuanto más laxa la regla, más casos y más heterogéneos. La RANZCP distingue cuatro tipos de estado mixto.',
+    'Estados mixtos: genealogía y definiciones':
+        'De Kraepelin al índice cuantitativo, la proporción «mixta» va del 4,6 % (P160, 2026) al 62,5 % (P148, 2004) según la regla y la muestra. Con el DSM-5, el metaanálisis de 2021 da el 11,6 % de las depresiones y el 26,8 % de las manías (P674).',
+    'Las seis formas mixtas de Kraepelin':
+        'Tres dominios (ánimo, actividad y pensamiento) con dos polos dan ocho combinaciones: dos concordantes, la manía y la depresión, y seis formas mixtas (L13, 2007, tabla 2–13, según Kraepelin 1921).',
+    'Estados mixtos en ACE: dominios fuera de sincronía':
+        'Para ACE, lo mixto es el producto de dominios que varían fuera de sincronía; sus causas conocidas son las transiciones, la ciclación ultradiana y los virajes con el tratamiento, y la mayoría son idiopáticos (P76, 2019).',
+    'Estados mixtos: frecuencia y síntomas, 1969–2003':
+        'En 18 estudios anteriores al DSM-5, la media ponderada de manías mixtas fue del 28 % (2.497 pacientes), con un rango del 10 al 67 % según la definición (L13, 2007). En la serie de Winokur, el 57 % de los mixtos terminó en depresión.',
+    'Estados mixtos: correlatos clínicos':
+        'En 3.000 mujeres con TDM recurrente, el antecedente familiar de manía (OR 3,36) y el trauma infantil se asociaron a rasgos mixtos (P160, 2026). Hubo depresión mixta en el 70,8 % de 89 tentativas con depresión (P690, 2006). Son asociaciones de grupo.',
+    'Lo mixto: definiciones de Kraepelin a 2008 y su curso':
+        'Según la regla, son mixtas del 14 al 22 % de las manías (P501, 2001) y del 26 al 44 % de las depresiones (P510, 2004; P539, 2002). En el registro danés, la proporción crece con cada episodio en las mujeres (P503, 2008).',
+    'Síntomas maníacos subumbrales en la depresión bipolar':
+        'El 76,1 % de 142 episodios depresivos bipolares tuvo algún síntoma maníaco, sobre todo irritabilidad (57 %), con más intentos de suicidio (P179, 2012). En STEP-BD, dos tercios de 1.380 depresiones bipolares (P689, 2009).',
+    'Depresión mixta: el umbral cambia el diagnóstico':
+        'Con dos síntomas hipomaníacos, el 42,1 % de las depresiones unipolares serían mixtas; con tres, el 7,8 %; para el bipolar II, sensibilidad del 46,3 % y especificidad del 92,1 % (P213, 2001). Aceptar los síntomas solapados cuadruplica la cifra (P142, 2021).',
+    'Dinámica momentánea de las configuraciones mixtas':
+        'En 50 personas con dos registros al día, el 88,6 % de las entradas en lo mixto vino de estados depresivos y ninguna persona llegó a 14 días seguidos de estado mixto (P184, 2026). Es un estudio único.',
+    'Rasgos mixtos: prevalencia por diagnóstico, 2017–2018':
+        'Con el DSM-5 estricto, el 21,9 % de 3.099 ambulatorios tenía rasgos mixtos: 35,8 % en el bipolar II, 23,2 % en el I y 16,8 % en el TDM (P224, 2018). A lo largo del curso, en torno al 40 % (P225, 2017).',
+    'Depresión mixta: la definición de Benazzi frente a la del DSM-5 (2025)':
+        'En 160 episodios depresivos mayores, la definición de Benazzi halló un 48,8 % de mixtos, asociados al TB (OR 3,70) y a la ansiedad (OR 6,14); el DSM-5, un 1,9 % (P859, 2025).',
+    'Estados mixtos: tratamiento':
+        'CANMAT/ISBD 2021 no sitúa ningún fármaco en primera línea para los rasgos mixtos DSM-5 (P142). El único ECA dedicado, en la depresión unipolar mixta, favoreció a la lurasidona (MADRS −20,5 frente a −13,0; P692, 2016).',
+    'Tratamiento de lo mixto: cronología de la evidencia, 2012–2025':
+        'De 2012 a 2025, casi toda la evidencia procede de subgrupos post hoc; las revisiones coinciden en retirar el antidepresivo en monoterapia (P227, P230, P231). Solo la lumateperona tuvo los rasgos mixtos como objetivo primario (P232, 2025).',
+    'Episodios mixtos y ciclación rápida según Fountoulakis, 2014':
+        'De 27 fármacos, 10 tienen datos en el episodio mixto DSM-IV; solo el aripiprazol y la carbamazepina constan como eficaces en los componentes maníaco y depresivo (L14, 2015, datos hasta 2014).',
+    'Estados mixtos según Ghaemi, 2015–2019':
+        'Ghaemi estima mixtos la mitad de los episodios depresivos mayores con definiciones amplias (L05, 2015 y 2017). La síntesis de 19.198 pacientes da el 35,2 % en la depresión bipolar y el 23,8 % en la unipolar (P693, 2018).',
+    'Estados mixtos graves: seis subtipos fenomenológicos (2014)':
+        'En 202 mixtos graves ingresados, seis factores; el 61,9 % no era predominantemente maníaco ni depresivo (P293, 2014). Con TEC remitió el 30,5 % de 197 pacientes (P694, 2015).',
 }
