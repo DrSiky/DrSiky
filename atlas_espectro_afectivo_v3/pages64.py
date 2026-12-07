@@ -59,13 +59,13 @@ REG = [
 DISC = [
     (1990.0, 'Haykal y Akiskal: posible «mérito especial» en el TB con ciclación rápida y predominio depresivo, con litio '
              'y vigilancia.', 'P420'),
-    (1993.0, 'Fogelson y cols.: el bupropión puede tener los mismos riesgos de viraje que los demás antidepresivos.', 'P421'),
+    (1993.0, 'Fogelson y colaboradores: el bupropión puede tener los mismos riesgos de viraje que los demás antidepresivos.', 'P421'),
     (2007.0, 'Goodwin y Jamison: muchos expertos lo creen tan eficaz como ISRS y tricíclicos, con mejor perfil; dos '
-             'ensayos sugieren menos viraje que tricíclicos o venlafaxina.', 'L13, p. 768'),
+             'ensayos sugieren menos viraje que tricíclicos o venlafaxina.', 'L13, pág. 768'),
     (2013.8, 'ISBD: ISRS y bupropión, menos viraje que tricíclicos e IRSN; cita el 1 de 9 frente a 5 de 10 de 1994.',
      'P417'),
-    (2015.4, 'Fountoulakis: añadir paroxetina o bupropión al eutimizante no mejora el resultado.', 'L14, p. 550'),
-    (2016.7, 'Li y cols.: el viraje no es tan bajo como se pensaba, pese a lo que sugieren las guías.', 'P427'),
+    (2015.4, 'Fountoulakis: añadir paroxetina o bupropión al eutimizante no mejora el resultado.', 'L14, pág. 550'),
+    (2016.7, 'Li y colaboradores: el viraje no es tan bajo como se pensaba, pese a lo que sugieren las guías.', 'P427'),
     (2018.2, 'CANMAT/ISBD: ISRS o bupropión añadidos, segunda línea en la depresión del TB I.', 'P91'),
 ]
 
@@ -118,7 +118,7 @@ def bupfile(n, part):
          'Solo la ficha española sugiere una ventaja.'],
         ['Dosis', 'De 150 a 300 mg; el apartado 5.3 dice no superar 300 mg, los destacados hablan de limitarla a 450 mg.',
          'De 150 a 300 mg una vez al día.', 'La ficha de la FDA se contradice.'],
-        ['Convulsiones', 'Alrededor del 0,1 %; 0,4 % (13 de 3200) con 300–450 mg de liberación inmediata.',
+        ['Convulsiones', 'Alrededor del 0,1 %; 0,4 % (13 de 3.200) con 300–450 mg de liberación inmediata.',
          'Alrededor del 0,1 % (1 de 1000); contraindicado con antecedentes.', 'Dependientes de la dosis en ambas.'],
         ['Psicosis', 'Delirios, alucinaciones y paranoia; algunos pacientes tenían diagnóstico de TB.',
          'Síntomas psicóticos y maníacos, sobre todo con antecedentes psiquiátricos.', 'Coinciden.'],
@@ -156,7 +156,7 @@ def bupfile(n, part):
         it.append(rect_top(lx, ly - 8, lx + 10, ly + 1, 1.5, fill=COL[kind]))
         it.append(text(lx + 15, ly, lab, 'Roboto-Regular', 8.6, INK))
         lx += 30 + sw(lab, 'Roboto-Regular', 8.6)
-    yy = para(it, 66, ly + 20, 'Fuentes: P421, P422, P424, P425, P211 (cifras de L14, p. 549), P256. En STEP-BD el viraje se da '
+    yy = para(it, 66, ly + 20, 'Fuentes: P421, P422, P424, P425, P211 (cifras de L14, pág. 549), P256. En STEP-BD el viraje se da '
               'para bupropión y paroxetina juntos. Las series abiertas no tienen grupo control.', 620, size=8.7, lead=11.2,
               color=GRAY)
     if yy > t3 - 6:

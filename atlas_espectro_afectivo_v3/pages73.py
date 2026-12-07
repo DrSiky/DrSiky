@@ -37,7 +37,7 @@ EVID = [
     (2011.0, 'PET en 15 con TB II: baja el metabolismo orbitofrontal y prefrontal ventrolateral.', 'P613'),
     (2012.0, 'Cognición, 50 estables, 8 semanas: sin beneficio global; mejor en los estrictamente eutímicos (p = 0,03).',
      'P614'),
-    (2017.4, 'Metaanálisis de agentes dopaminérgicos, 9 ECA (1716): respuesta RR 1,25; viraje RR 0,96.', 'P616'),
+    (2017.4, 'Metaanálisis de agentes dopaminérgicos, 9 ECA (1.716): respuesta RR 1,25; viraje RR 0,96.', 'P616'),
     (2019.5, 'Metaanálisis, 5 ECA y 8 no aleatorizados (504, unipolares y bipolares): respuesta frente a placebo RR 1,77.',
      'P617'),
     (2021.5, 'Cognición, 60 con déficit, hasta 4,5 mg: la MCCB mejora más con placebo (4,12 frente a 1,15).', 'P618'),
@@ -45,7 +45,7 @@ EVID = [
     (2025.1, 'PAX-BD, 39 de 290 previstos, hasta 2,5 mg de sal: QIDS-SR −4,4 frente a −2,1 a las 12 semanas (p = 0,087); '
              'respuesta final 46 frente a 6 %.', 'P620 · P621'),
     (2025.5, 'Coste-efectividad de PAX-BD: dominante para el NHS a 48 semanas (93 %).', 'P622'),
-    (2026.6, 'Registro sueco, 3105 tratados: exposición acumulada alta y trastorno por sustancias, HRa 2,54 en el TB.', 'P623'),
+    (2026.6, 'Registro sueco, 3.105 tratados: exposición acumulada alta y trastorno por sustancias, HRa 2,54 en el TB.', 'P623'),
 ]
 REG = [
     (1998.15, 'EMA: autoriza Mirapexin (23-feb-1998) en el Parkinson; después, en las piernas inquietas.', 'N51'),
@@ -55,13 +55,13 @@ REG = [
              'poscomercialización.', 'N50'),
 ]
 DISC = [
-    (2007.0, 'Goodwin y Jamison: más ECA que ningún antidepresivo salvo la paroxetina.', 'L13, p. 784'),
-    (2007.3, 'Algoritmo del TB I: alternativa, como IMAO o estimulante.', 'L13, p. 752'),
-    (2007.6, 'Tabla: 2 estudios, 43 pacientes, «añadido al litio».', 'L13, p. 760'),
+    (2007.0, 'Goodwin y Jamison: más ECA que ningún antidepresivo salvo la paroxetina.', 'L13, pág. 784'),
+    (2007.3, 'Algoritmo del TB I: alternativa, como IMAO o estimulante.', 'L13, pág. 752'),
+    (2007.6, 'Tabla: 2 estudios, 43 pacientes, «añadido al litio».', 'L13, pág. 760'),
     (2013.8, 'Dell\'Osso y Ketter: a largo plazo, más dudas de tolerancia.', 'P615'),
     (2015.4, 'Fountoulakis: solo cita el ensayo del TB II y el de cognición.', 'L14, pp. 544, 587'),
     (2018.2, 'CANMAT/ISBD: tercera línea añadido, nivel 3, en la depresión del TB I y del TB II.', 'P91'),
-    (2021.7, 'Bartoli y cols.: supera al placebo en la depresión bipolar con certeza baja.', 'P602'),
+    (2021.7, 'Bartoli y colaboradores: supera al placebo en la depresión bipolar con certeza baja.', 'P602'),
     (2025.3, 'PAX-BD: «no puede recomendarse ningún cambio en la práctica».', 'P621'),
 ]
 
@@ -157,8 +157,8 @@ def pramfile(n, part):
         ('Un antidepresivo que avisa de la manía', 'Las fichas piden vigilar la manía y evitar los antipsicóticos (N50, N51); '
          'en PAX-BD la hipomanía parecía menor precisamente con antipsicótico (P621). El metaanálisis de agentes '
          'dopaminérgicos no vio más viraje, pero mezcla modafinilo y estimulantes (P616).'),
-        ('Discrepancias de fuente', 'Goodwin y Jamison resumen el ensayo de Goldberg como añadido al litio (L13, p. 760); se '
-         'añadió a varios eutimizantes (P610; L13, p. 486). En Van Meter, la MCCB mejoró más con placebo que con pramipexol '
+        ('Discrepancias de fuente', 'Goodwin y Jamison resumen el ensayo de Goldberg como añadido al litio (L13, pág. 760); se '
+         'añadió a varios eutimizantes (P610; L13, pág. 486). En Van Meter, la MCCB mejoró más con placebo que con pramipexol '
          '(4,12 frente a 1,15; d = 0,56; p = 0,049), sin asociación en los modelos mixtos (P618).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')

@@ -38,7 +38,7 @@ EVID = [
              '32,4 % (p = 0,0104).', 'P382'),
     (2010.3, 'Manía, 12 semanas, 438, con haloperidol de referencia: respuesta en la semana 3 del 36,9, 54,7 y 20,5 % '
              '(ziprasidona, haloperidol, placebo).', 'P381'),
-    (2011.1, 'ZODIAC, esquizofrenia, 18 154 aleatorizados en abierto: mortalidad no suicida 0,91 frente a 0,90 % con '
+    (2011.1, 'ZODIAC, esquizofrenia, 18.154 aleatorizados en abierto: mortalidad no suicida 0,91 frente a 0,90 % con '
              'olanzapina; RR 1,02 (0,76–1,39).', 'P384'),
     (2011.3, 'El ensayo de 12 semanas por países: más respuesta al placebo en Estados Unidos que en Rusia y la India.', 'P383'),
     (2011.6, 'Metaanálisis en red de la manía: DME −0,20 (−0,37 a −0,03), la última de los fármacos eficaces.', 'P83'),
@@ -127,7 +127,7 @@ def zipfile(n, part):
         ('Contraindicación', 'QT largo, infarto reciente, insuficiencia cardiaca descompensada, otros fármacos que alargan el QT '
                              'y, desde 2025, IMAO.'),
         ('QTc', 'Unos 10 ms más que el placebo con 160 mg/día; de 9 a 14 ms más que otros antipsicóticos. QTc > 500 ms: '
-                '2 de 2988 frente a 1 de 440.'),
+                '2 de 2.988 frente a 1 de 440.'),
         ('Efectos (TB)', 'Somnolencia 31 frente a 12 %; extrapiramidales 31 frente a 12 %; acatisia 10 frente a 5 %; abandono '
                          '6,5 frente a 3,7 %.'),
         ('Peso', 'Aumento ≥ 7 %: 4,4 % (60–80 mg cada 12 h), 2,4 % (20–40 mg) y 1,8 % con placebo.'),
@@ -174,7 +174,7 @@ def zipfile(n, part):
         ['Serotonina', 'Síndrome serotoninérgico (5.4) y contraindicación con IMAO desde 1/2025.',
          'Solo «casos aislados», en interacciones (4.5).', 'El texto español es de 2022.'],
         ['QTc y cinética', 'QTc > 500 ms en el 0,06 %; semivida de 7 h; Vd 1,5 L/kg.',
-         'QTc > 500 ms en el 0,1 % (3 de 3266); semivida de 6,6 h; Vd 1,1 L/kg.', 'Bases de datos distintas.'],
+         'QTc > 500 ms en el 0,1 % (3 de 3.266); semivida de 6,6 h; Vd 1,1 L/kg.', 'Bases de datos distintas.'],
     ]
     _tab(it, 68, t2 + 50, [126, 312, 344, 268], ['Aspecto', 'FDA · N25, 1/2025', 'AEMPS · N24, 10/2022', 'Lectura (I)'], rows2,
          size=9.1, lead=11.3, pad=3.9, where='zipfile-fichas', ymax=608)

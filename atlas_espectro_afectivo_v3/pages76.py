@@ -6,7 +6,7 @@ con hueco grande y 52 con hueco medio. Este lote rellena tres de las grandes, en
 · «Espectro: epidemiología y carga depresiva» (cap. 2): cuánto mide el espectro según cómo se defina, con las cifras de Goodwin y
   Jamison (L13, pp. 174–175) frente a las de Merikangas (P155), y la discrepancia entre las dos lecturas de la NCS-R.
 · «Funcionamiento, cognición y síntomas residuales en la eutimia» (cap. 6): lo que cuantifica la revisión de Gitlin y Miklowitz
-  (P294, texto completo en PMC7213058), con la diferencia frente a la tabla 4-5 de Goodwin y Jamison (L13, p. 142).
+  (P294, texto completo en PMC7213058), con la diferencia frente a la tabla 4-5 de Goodwin y Jamison (L13, pág. 142).
 · «Cuando los ensayos discrepan: cómo razona una guía» (cap. 11): las tablas 1 y 2 de CANMAT/ISBD 2018 (P91, texto completo en
   PMC5947163), nivel de evidencia y línea de tratamiento.
 
@@ -68,7 +68,7 @@ def add_spec(items, n):
          where='spec-def', ymax=t1 - 6)
     x, w = 806, 318
     y = para(items, x, t0 + 48, 'Goodwin y Jamison recogen prevalencias vitales de 3,0 a 8,3 % para distintos tramos del '
-             'espectro y advierten que, cuanto más se extiende, menor es la fiabilidad diagnóstica (L13, p. 175).', w,
+             'espectro y advierten que, cuanto más se extiende, menor es la fiabilidad diagnóstica (L13, pág. 175).', w,
              size=9.0, lead=11.6, color=INK)
     y = para(items, x, y + 8, 'Discrepancia de fuente: la misma muestra de la NCS-R da 1,4 % de bipolar I y 1,4 % de '
              'subumbral en la lectura de Kessler (citada por Goodwin y Jamison) y 1,0 % y 2,4 % en la de Merikangas, porque '
@@ -85,7 +85,7 @@ T_FUNC = 'Funcionamiento, cognición y síntomas residuales en la eutimia'
 def add_func(items, n):
     t0, t1 = 542.0, 778.0
     _free(items, t0, n)
-    _retag(items, 'E · RN P294 (93 artículos, 2017)', '| relación con', '| L13, p. 142 | relación con')
+    _retag(items, 'E · RN P294 (93 artículos, 2017)', '| relación con', '| L13, pág. 142 | relación con')
     panel(items, 50, t0, 1141, t1, 'La función va por detrás: lo que cuantifica la revisión de 2017 (P294, texto completo)',
           accent=TEAL)
     xl, xb0, xb1 = 68, 250, 560
@@ -112,7 +112,7 @@ def add_func(items, n):
         items.append(text(X(v) - sw(s, 'Roboto-Regular', 8.2) / 2, base + 13, s, 'Roboto-Regular', 8.2, GRAY))
     y = para(items, xl, base + 30, 'Recuperación sindrómica frente a vuelta al funcionamiento premórbido, según la revisión. '
              'Goodwin y Jamison dan para la misma cohorte, con seguimiento de hasta 4 años, 98 % sindrómica, 72 % sintomática y '
-             '43 % funcional (L13, p. 142): el periodo y la definición no coinciden.', 500, size=8.6, lead=11.0, color=GRAY)
+             '43 % funcional (L13, pág. 142): el periodo y la definición no coinciden.', 500, size=8.6, lead=11.0, color=GRAY)
     if y > t1 - 6:
         L.WARN.append('add_func: gráfico hasta %.0f' % y)
     x, w = 600, 522

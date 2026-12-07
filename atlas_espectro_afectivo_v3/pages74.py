@@ -55,14 +55,14 @@ REG = [
 ]
 DISC = [
     (2007.0, 'Goodwin y Jamison: efectos cardiovasculares y falta de apoyo industrial frenaron la investigación.',
-     'L13, p. 518'),
+     'L13, pág. 518'),
     (2007.3, 'T3 en la depresión aguda, de bajo riesgo y pronto; T4 en el mantenimiento.', 'L13, pp. 757, 786'),
-    (2007.6, 'En ciclación rápida, solo estudios abiertos; faltan dobles ciegos.', 'L13, p. 951'),
+    (2007.6, 'En ciclación rápida, solo estudios abiertos; faltan dobles ciegos.', 'L13, pág. 951'),
     (2014.6, 'Kelly: el temor a la osteoporosis sería un «mito».', 'P631'),
-    (2015.4, 'Fountoulakis: solo la PET de 2005, en neurobiología.', 'L14, p. 402'),
+    (2015.4, 'Fountoulakis: solo la PET de 2005, en neurobiología.', 'L14, pág. 402'),
     (2018.2, 'CANMAT/ISBD: levotiroxina añadida, tercera línea, nivel 3, en la depresión del TB I; T3/T4, nivel 4, en el '
              'TB II.', 'P91'),
-    (2022.9, 'Seshadri y cols.: lo abierto no se replicó en ECA; reservar para la resistencia alta y la ciclación rápida.',
+    (2022.9, 'Seshadri y colaboradores: lo abierto no se replicó en ECA; reservar para la resistencia alta y la ciclación rápida.',
      'P637'),
 ]
 
@@ -70,8 +70,8 @@ DISC = [
 def thytime(n, part):
     it = new_page('Hormona tiroidea: la evidencia, de Stancer a Walshaw', 'PARTE %s  ·  MONOGRAFÍA · TIROIDES I' % part,
                   tag_ok(f'E · P624–P638, con año de publicación | I · un solo carril | relación con pp. {pg_new("thyguides")} y {pg_new("thyfile")}'), n)
-    subtitle(it, 'Levotiroxina a dosis suprafisiológicas y T3: series abiertas muy favorables, un ECA fallido en depresión y uno '
-                 'en ciclación rápida.')
+    subtitle(it, 'Levotiroxina a dosis suprafisiológicas y T3: series abiertas muy favorables, un ECA fallido en la depresión y otro, '
+                 'en la ciclación rápida, favorable a la levotiroxina y no a la T3.')
     axis(it, 140)
     lane(it, 158, 790, 'Evidencia', 'Series, ensayos, PET y revisiones por año; cifras tal como las da cada fuente.', RED,
          EVID, width=196, size=9.0, lead=11.0)
@@ -116,7 +116,7 @@ def thyfile(n, part):
          'Kelly lo llama mito (P631); responden mejor las mujeres (P630).'],
         ['Corazón', 'Fibrilación auricular en ancianos y cardiópatas; empezar por debajo.',
          'Evitar incluso el hipertiroidismo leve en coronariopatía, insuficiencia cardiaca o arritmias.',
-         'Goodwin y Jamison: frenó la investigación (L13, p. 518).'],
+         'Goodwin y Jamison: frenó la investigación (L13, pág. 518).'],
     ]
     _tab(it, 68, t0 + 50, [130, 330, 310, 285],
          ['Aspecto', 'FDA · Synthroid (N52, 02/2024)', 'AEMPS · Eutirox (N54, 07/2024)', 'Lectura'],
@@ -162,7 +162,7 @@ def thyfile(n, part):
          'osteoporosis (N54); Kelly discute ese riesgo (P631).'),
         ('Discrepancias de fuente', 'Seshadri dice que el ensayo de Walshaw solo benefició a mujeres (P637); el artículo '
          'declara que no pudo analizar por sexo (P634). Goodwin y Jamison apoyan la T3 en la depresión aguda con ensayos de '
-         'unipolares (L13, p. 786); en el TB, el único ensayo aleatorizado con T3 fue negativo (P633, P634).'),
+         'unipolares (L13, pág. 786); en el TB, el único ensayo aleatorizado con T3 fue negativo (P633, P634).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')
         y = para(it, 729, y + 2, body, 396, size=9.0, lead=11.6, color=INK) + 12

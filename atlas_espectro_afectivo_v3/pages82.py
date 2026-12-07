@@ -272,11 +272,11 @@ def arifile(n, part):
             'Ninguno de los cuatro ensayos redujo las recaídas depresivas (P807, P808, P818). CANMAT 2023 lo pone en primera '
             'línea de mantenimiento; la AEMPS y la IPS lo limitan a prevenir la manía (D09).']),
         dict(title='Un ensayo, muchas citas', pill='E · H · I', body=[
-            'La indicación de 2005 descansa en un ensayo y su extensión, con 7 y 5 pacientes a las 100 semanas (L14, p. 562). '
+            'La indicación de 2005 descansa en un ensayo y su extensión, con 7 y 5 pacientes a las 100 semanas (L14, pág. 562). '
             'Tsai (P814) halló que solo el 5 % de los artículos que lo citan mencionan sus limitaciones.']),
         dict(title='Depresión: ¿negativo o mal diseñado?', pill='E · H · I', body=[
             'Los dos ensayos de 8 semanas fueron negativos (P250). Fountoulakis lo atribuye a que el placebo alcanza al fármaco '
-            'tras la semana 6 (L14, p. 538); la red de 2021 tampoco le ve efecto (P85).'])],
+            'tras la semana 6 (L14, pág. 538); la red de 2021 tampoco le ve efecto (P85).'])],
         t3, X3, where='arifile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('arifile: tarjetas hasta %.0f' % tq)

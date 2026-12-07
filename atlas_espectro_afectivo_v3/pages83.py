@@ -272,14 +272,14 @@ def rspfile(n, part):
     t3 = 640.0
     tq = card_row(it, [
         dict(title='El placebo en la India', pill='E · H · I', body=[
-            'El ensayo de Khanna (P824) dio el mayor efecto con pacientes muy graves (L13, p. 740) y abrió un debate sobre la '
+            'El ensayo de Khanna (P824) dio el mayor efecto con pacientes muy graves (L13, pág. 740) y abrió un debate sobre la '
             'ética del placebo en la manía (L14, pp. 495–496). Su efecto no es trasladable a manías menos graves.']),
         dict(title='Un mantenimiento prometido en 2003', pill='F · E · I', body=[
             'La FDA pidió en 2003 un estudio a largo plazo en respondedores (N71); en 2006 Cochrane no halló ninguno (P827). '
             'El mantenimiento llegó en 2009 con el inyectable (P829, P830); el oral nunca lo obtuvo.']),
         dict(title='Previene la manía, no la depresión', pill='E · H · I', body=[
             'Quiroz (P830, p = 0,805) y Vieta (P772, p = 0,655) no separan en la recaída depresiva; en Vieta, solo la olanzapina '
-            'la redujo (L14, p. 564). La protección es de polaridad maníaca.'])],
+            'la redujo (L14, pág. 564). La protección es de polaridad maníaca.'])],
         t3, X3, where='rspfile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('rspfile: tarjetas hasta %.0f' % tq)

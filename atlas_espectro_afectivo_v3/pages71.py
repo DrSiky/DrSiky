@@ -315,24 +315,24 @@ def cari(n, part):
                                   ('Fase III · cariprazina', 58.9, MAN, '58,9 %'), ('Fase III · placebo', 44.1, GRAY, '44,1 %')],
                  70, w, 170, pitch=25, lsize=10.2, h=11)
         return _bul(tmp, x, b + 4, w, [
-            'Fase II (Durgam y cols.): 118 por brazo, dosis media de 8,8 mg/día; diferencia en la YMRS de −6,1 puntos. Acatisia '
+            'Fase II (Durgam y colaboradores): 118 por brazo, dosis media de 8,8 mg/día; diferencia en la YMRS de −6,1 puntos. Acatisia '
             'del 22 % frente al 6 % y síntomas extrapiramidales del 16 % frente al 1 %; la glucosa en ayunas subió más que con '
             'placebo.',
-            'Fase III (Sachs y cols.): 158 frente a 154; la separación se vio ya el día 4. Remisión del 51,9 % frente al 34,9 %; '
+            'Fase III (Sachs y colaboradores): 158 frente a 154; la separación se vio ya el día 4. Remisión del 51,9 % frente al 34,9 %; '
             'efectos más frecuentes: acatisia, extrapiramidalismo, temblor, dispepsia y vómitos; cambios metabólicos pequeños.'],
             MAN)
     tl = _boxed(it, L[0], t0, L[1], 'Manía aguda, 2015 (P580, P581)', MAN, left)
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'Metaanálisis de Pinto y cols. (2020), 7 ensayos aleatorizados', w, size=S, lead=LD, color=NAVY,
+        b = para(tmp, x, t0 + 56, 'Metaanálisis de Pinto y colaboradores (2020), 7 ensayos aleatorizados', w, size=S, lead=LD, color=NAVY,
                  font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'Manía: DME −0,52 (−0,82 a −0,21) en la YMRS; remisión OR 2,05 (1,61–2,61) y respuesta OR 2,31 '
                  '(1,35–3,95). Depresión: DME −0,26 con 1,5 mg y −0,21 con 3 mg en la MADRS, efectos pequeños. Más efectos '
                  'adversos que con placebo, pero no más abandonos por ellos. Los autores pedían ensayos de profilaxis.', w, size=S,
                  lead=LD, color=INK)
         tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
-        b = para(tmp, x, b + 30, 'Mantenimiento: retirada aleatorizada de fase 3b (McIntyre y cols., 2024)', w, size=S, lead=LD,
+        b = para(tmp, x, b + 30, 'Mantenimiento: retirada aleatorizada de fase 3b (McIntyre y colaboradores, 2024)', w, size=S, lead=LD,
                  color=NAVY, font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'De 896 pacientes tratados 16 semanas con 3 mg/día en abierto, 440 estables pasaron a doble ciego '
                  'hasta 39 semanas. Recaída de cualquier episodio:', w, size=S, lead=LD, color=INK)

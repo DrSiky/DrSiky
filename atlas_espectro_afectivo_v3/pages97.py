@@ -121,7 +121,7 @@ def caribd(n, part):
     _sync()
     return _lamina(
         n, part, 'Cariprazina en la depresión del bipolar I (2016–2020)', 'MONOGRAFÍAS · CARIPRAZINA',
-        'E3 · P884 (2016), P885 (2019), P886 (2020), P887 (2020) | E4 · P888 (post hoc, 2020) | N74 (FDA, 2019) | I · estado asignado por el '
+        'E · P884 (2016), P885 (2019), P886 (2020), P887 (2020) | E · P888 (post hoc, 2020) | F · N74 (FDA, 2019) | I · estado asignado por el '
         'atlas | relación con p. %d' % pg_new('cari'),
         'Tres de cuatro ensayos separaron del placebo con 1,5 mg/día, con diferencias de 2,5 a 4,0 puntos en la MADRS; la FDA aprobó la '
         'indicación en la depresión del bipolar I el 24 de mayo de 2019.',
@@ -153,10 +153,10 @@ def caribd(n, part):
          ['CGI-S, gravedad global',
           'P884: −0,4 con 1,5 mg y −0,3 con 3 mg. P885: −0,2 y −0,3, no significativas tras ajuste. P886: −0,3 con 1,5 mg (p ajustada = 0,0417).',
           'Parcial · inconstante']],
-        [dict(title='Con síntomas maníacos', pill='E4 · P888', body=[
-            'En 1383 pacientes de tres ensayos, el 58,4 % tenía síntomas maníacos (YMRS ≥ 4). Con ellos, ambas dosis separaron (−2,5 y −2,9); sin '
+        [dict(title='Con síntomas maníacos', pill='E · P888', body=[
+            'En 1.383 pacientes de tres ensayos, el 58,4 % tenía síntomas maníacos (YMRS ≥ 4). Con ellos, ambas dosis separaron (−2,5 y −2,9); sin '
             'ellos, solo 1,5 mg (−3,3). Los autores sugieren dosis más altas con síntomas maníacos.']),
-         dict(title='Efectos adversos', pill='E3 · P884–P886', body=[
+         dict(title='Efectos adversos', pill='E · P884–P886', body=[
             'Acatisia, inquietud, náuseas, insomnio y fatiga fueron los más frecuentes. Los cambios metabólicos fueron pequeños y parecidos al '
             'placebo.']),
          dict(title='Tamaño del efecto', pill='I', body=[
@@ -170,7 +170,7 @@ def lumabd(n, part):
     _sync()
     return _lamina(
         n, part, 'Lumateperona en la depresión bipolar I y II (2021–2025)', 'MONOGRAFÍAS · LUMATEPERONA',
-        'E3 · P266 (2021), P889 (2023), P891 (2025) | E4 · P890 (post hoc, 2023) | N75 (FDA, 2021 y 2023) | I · estado asignado por el atlas | '
+        'E · P266 (2021), P889 (2023), P891 (2025) | E · P890 (post hoc, 2023) | F · N75 (FDA, 2021 y 2023) | I · estado asignado por el atlas | '
         'relación con p. %d' % pg_new('caribd'),
         'Con 42 mg/día separó del placebo sola (−4,6 en la MADRS) y con litio o valproato (−2,4), en el TB I y II; la FDA la aprobó en diciembre de 2021.',
         'Ficha de la aprobación (N75)',
@@ -200,7 +200,7 @@ def lumabd(n, part):
         [dict(title='Bipolar II incluido', pill='I', body=[
             'La ficha de la FDA nombra expresamente el bipolar I y el II. La cariprazina (p. %d) solo tiene ensayos positivos en el bipolar I; su '
             'único ensayo con bipolar II fracasó.' % pg_new('caribd')]),
-         dict(title='Rasgos mixtos', pill='E3 · P891', body=[
+         dict(title='Rasgos mixtos', pill='E · P891', body=[
             'El ensayo se diseñó para la depresión con rasgos mixtos según el DSM-5 y separó del placebo en los dos polos: −5,9 en la unipolar y '
             '−5,7 en la bipolar. También mejoró la YMRS.']),
          dict(title='Efecto de la adición', pill='I', body=[

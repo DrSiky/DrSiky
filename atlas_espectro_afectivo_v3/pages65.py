@@ -60,18 +60,18 @@ REG = [
     (2023.9, 'FDA, clonidina de liberación prolongada (versión de 12/2023): TDAH, sola o con estimulantes.', 'N45'),
 ]
 DISC = [
-    (1980.3, 'Jimerson y cols.: el balance de efectos pre- y postsinápticos limita la interpretación.', 'P441'),
-    (1986.8, 'Hardy y cols.: tolerancia «excelente» y mucha menos sedación que con neurolépticos.', 'P432'),
+    (1980.3, 'Jimerson y colaboradores: el balance de efectos pre- y postsinápticos limita la interpretación.', 'P441'),
+    (1986.8, 'Hardy y colaboradores: tolerancia «excelente» y mucha menos sedación que con neurolépticos.', 'P432'),
     (1987.4, 'Maguire y Singh: apoya la hiperactividad noradrenérgica; posible alternativa a los antimaníacos.', 'P444'),
     (1988.4, 'Alary y Andersson: profilaxis en ciclación rápida, «concluyente» en 4 de 7; proponen acción α2 dependiente '
              'de la dosis.', 'P445'),
-    (1989.4, 'Bakchine y cols.: manía secundaria por hiperactividad noradrenérgica tras lesión frontoorbitaria.', 'P436'),
+    (1989.4, 'Bakchine y colaboradores: manía secundaria por hiperactividad noradrenérgica tras lesión frontoorbitaria.', 'P436'),
     (2007.0, 'Goodwin y Jamison: eficaz en la manía «en estudios pequeños»; la respuesta de la GH está embotada en la manía, '
              'pero no es específica.', 'L13, pp. 479–484'),
-    (2015.4, 'Fountoulakis: solo «estudios tempranos con muestras muy pequeñas», en la depresión bipolar.', 'L14, p. 539'),
+    (2015.4, 'Fountoulakis: solo «estudios tempranos con muestras muy pequeñas», en la depresión bipolar.', 'L14, pág. 539'),
     (2018.2, 'CANMAT/ISBD no la evalúa en la manía: no figura en tercera línea ni entre los no recomendados.', 'P91'),
-    (2022.0, 'Ahmadpanah y cols.: el efecto visto hace 40 años no volvió a investigarse.', 'P439'),
-    (2023.3, 'Singal y cols.: quizá solo funciona a dosis altas; hacen falta ensayos.', 'P440'),
+    (2022.0, 'Ahmadpanah y colaboradores: el efecto visto hace 40 años no volvió a investigarse.', 'P439'),
+    (2023.3, 'Singal y colaboradores: quizá solo funciona a dosis altas; hacen falta ensayos.', 'P440'),
 ]
 
 
@@ -186,9 +186,9 @@ def clonfile(n, part):
         ('Del antihipertensivo al agonista α2A', 'La hipótesis noradrenérgica llegó a una ficha con la dexmedetomidina '
          'sublingual, para la agitación y no para la manía (N46). La manía tras la retirada (P441, P446) concuerda con el '
          'cuadro de retirada de las fichas (N44, N47).'),
-        ('Discrepancias de fuente', 'El resumen de Singal dice «litio y valproato», pero su texto y el ensayo citado son de '
+        ('Discrepancias de fuente', 'El resumen publicado de Singal dice «litio y valproato», pero su texto y el ensayo citado son de '
          'verapamilo (P440, P431); su texto fecha en 1999 el estudio rumano de 1991 (P438). Goodwin y Jamison citan como '
-         'prueba de eficacia solo casos y estudios abiertos, sin los dos ensayos negativos de 1989 (L13, p. 484).'),
+         'prueba de eficacia solo casos y estudios abiertos, sin los dos ensayos negativos de 1989 (L13, pág. 484).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')
         y = para(it, 729, y + 2, body, 396, size=9.0, lead=11.6, color=INK) + 12

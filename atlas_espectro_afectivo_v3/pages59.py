@@ -121,7 +121,7 @@ EVID = [
     (2011.9, 'Cochrane, episodios agudos: 7 estudios, 368 pacientes, calidad baja; ningún ensayo con placebo en adultos.', 'P374'),
     (2012.3, 'Índice de polaridad: no puede calcularse con fiabilidad porque su ensayo de mantenimiento fracasó.', 'P89'),
     (2022.3, 'Manía, 6 semanas, doble ciego frente a valproato: sin diferencia en la YMRS ni en los efectos adversos.', 'P375'),
-    (2025.1, 'Metaanálisis en red de la manía juvenil, 18 ensayos, 2844 pacientes: ningún eutimizante superó al placebo; la '
+    (2025.1, 'Metaanálisis en red de la manía juvenil, 18 ensayos, 2.844 pacientes: ningún eutimizante superó al placebo; la '
              'oxcarbazepina, más abandonos por efectos adversos.', 'P376'),
 ]
 REG = [
@@ -174,9 +174,9 @@ def oxcguides(n, part):
 
 # ------------------------------------------------------------------ lámina III
 SAFE = [  # etiqueta, valor (%), valor de comparación o None, fuente
-    ('Sodio < 125 mmol/L, ensayos de epilepsia', 2.5, None, 'N23 · 38/1524'),
+    ('Sodio < 125 mmol/L, ensayos de epilepsia', 2.5, None, 'N23 · 38/1.524'),
     ('Sodio < 125 mmol/L, «hasta»', 2.7, None, 'N22'),
-    ('Abandono por efectos adversos, epilepsia', 23, None, 'N23 · 1537 adultos'),
+    ('Abandono por efectos adversos, epilepsia', 23, None, 'N23 · 1.537 adultos'),
     ('Abandono por efectos adversos, TB juvenil', 19, 4, 'P367 · comparador, placebo'),
     ('Hipersensibilidad cruzada con carbamazepina', 30, None, 'N23, L13 · 25–30'),
     ('Pequeño para la edad gestacional', 15.2, 10.9, 'N22 · comparador, epilepsia sin fármaco'),
@@ -194,7 +194,7 @@ def oxcfile(n, part):
     rows = [
         ('Indicación', 'Crisis de inicio parcial: monoterapia o añadida en adultos; monoterapia desde 4 años y añadida desde 2. '
                        'Ninguna indicación psiquiátrica.'),
-        ('Dosis', 'Añadida, 600 mg/día en dos tomas, máximo recomendado 1200; con 2400 mg/día la mayoría no toleró los efectos '
+        ('Dosis', 'Añadida, 600 mg/día en dos tomas, máximo recomendado 1.200; con 2.400 mg/día la mayoría no toleró los efectos '
                   'centrales.'),
         ('Avisos', 'Hiponatremia; anafilaxia y angioedema; hipersensibilidad cruzada con carbamazepina (25–30 %); SJS/NET y '
                    'HLA-B*1502; suicidalidad de los antiepilépticos (RR 1,8); DRESS; hematológicos.'),
@@ -242,12 +242,12 @@ def oxcfile(n, part):
     rows2 = [
         ['Indicación', 'Crisis parciales; monoterapia desde 4 años, añadida desde 2.',
          'Crisis parciales; monoterapia o combinada en adultos y desde 6 años.', 'Ninguna incluye el trastorno bipolar.'],
-        ['Hiponatremia', '2,5 % (38/1524) con sodio < 125 en 14 ensayos; considerar medirlo en el mantenimiento.',
+        ['Hiponatremia', '2,5 % (38/1.524) con sodio < 125 en 14 ensayos; considerar medirlo en el mantenimiento.',
          'Hasta 2,7 %; en riesgo, sodio basal, a las 2 semanas y mensual los 3 primeros meses.',
          'La AEMPS fija un calendario; la FDA, no.'],
         ['Genética HLA', 'B*1502: considerar el genotipado en ascendencias de riesgo; evitar si es positivo, salvo beneficio claro.',
          'B*1502 y, además, A*3101, con datos insuficientes para pedirlo de rutina.', 'La AEMPS añade un alelo.'],
-        ['Embarazo', 'Cohorte nórdica: malformaciones mayores, RR ajustado 1,09 frente a lamotrigina (1313 embarazos).',
+        ['Embarazo', 'Cohorte nórdica: malformaciones mayores, RR ajustado 1,09 frente a lamotrigina (1.313 embarazos).',
          'Sin aumento global (300–1000 embarazos); pequeño para la edad gestacional 15,2 frente a 10,9 %.',
          'Mismo origen nórdico, desenlaces distintos.'],
     ]

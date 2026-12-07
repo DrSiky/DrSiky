@@ -1231,3 +1231,10 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Texto publicable: «cada artículo», «resumen publicado», «publicación sin resumen».
 - Remisiones de la p. 314 (pp. 419 y 422; p. 382). «y colaboradores», «Goodwin y Jamison» en tarjetas, separador de millares, «p» minúscula, DME.
 - Síntesis ampliada: 38 entradas nuevas (leads95) para pp. 306–343.
+
+## v4.19 (7 dic 2026) · revisión del cap. 14, segunda mitad (pp. 344–386)
+- Tiroides (p. 375 y síntesis): el ensayo de 2018 en ciclación rápida favoreció a la levotiroxina y no a la T3 (P634).
+- Pastillas de las pp. 357–359 sin niveles E1–E7; N74 y N75 con F; P908 con H.
+- Brexpiprazol «sin publicar»; «resumen publicado» (Singal, Ahmad); síntesis remite a las pp. 419–423.
+- 23 «y colaboradores»; separador de millares; «L13/L14, pág.» en todo el libro (se retiran dos SUB ya innecesarios de pages102).
+- Síntesis ampliada: 38 entradas nuevas para pp. 344–381.

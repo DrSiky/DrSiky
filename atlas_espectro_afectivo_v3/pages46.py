@@ -1268,7 +1268,7 @@ PROP14 = [
     (5, 'Clozapina: sin ensayos con placebo; estudios abiertos en la manía resistente y cohortes que la sitúan junto al litio '
         '(P390–P400; P99).'),
     (5, 'Hormona tiroidea: series abiertas de levotiroxina a dosis suprafisiológicas muy favorables, frente a un ECA fallido en '
-        'depresión y otro en ciclación rápida (P624–P638).'),
+        'la depresión; en la ciclación rápida, un ensayo de 32 pacientes favoreció a la levotiroxina y no a la T3 (P634, 2018).'),
 ]
 OPEN14 = [
     (3, 'Asenapina en la depresión bipolar: el único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes y se '
@@ -1276,7 +1276,7 @@ OPEN14 = [
     (2, 'Litio y suicidio. En 48 ECA del ánimo, unipolares y bipolares, OR 0,13 (0,03–0,66), con pocos eventos (P100, 2013); el '
         'único ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
     (3, 'Oxcarbazepina: cuarenta años de uso; el único ensayo con placebo, en la manía juvenil, fue negativo (P365–P377).'),
-    (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol, sin artículo (P401–P409); el '
+    (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol, sin publicar (P401–P409); el '
         'mantenimiento con cariprazina no separó del placebo (P583, 2024).'),
     (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
         'P607–P623).'),
@@ -1299,7 +1299,7 @@ def chap14synth(n, part):
                       EST14, PROP14, OPEN14,
                       ['Prevalecen los ensayos (E2–E3) sobre las series y el discurso de los manuales. De las monografías, solo la quetiapina '
                        'tiene ensayos positivos en las tres fases. El efecto antidepresivo de la asenapina es opinión (L03, L07, L11); la señal '
-                       'antisuicida del litio se trata en el capítulo 16 (P100, P102, P862). En la prevención depresiva del litio prevalece '
+                       'antisuicida del litio se trata en las pp. 419–423 (P100, P102, P862). En la prevención depresiva del litio prevalece '
                        'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).'])
 
 

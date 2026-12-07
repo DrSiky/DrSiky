@@ -173,8 +173,8 @@ def venlguides(n, part):
     rows = [
         ['CANMAT/ISBD 2018 (P91)', 'No la recoge.', 'Segunda línea en monoterapia (nivel 2), sobre todo en la depresión no '
          'mixta.', 'TB II: segunda línea en monoterapia (nivel 2).'],
-        ['CANMAT/ISBD 2013 (L14, p. 646)', 'Añadida a litio o valproato: tercera línea.', '—', '—'],
-        ['WFSBP (L14, p. 651)', 'Añadida a litio o valproato: segunda línea.', '—', '—'],
+        ['CANMAT/ISBD 2013 (L14, pág. 646)', 'Añadida a litio o valproato: tercera línea.', '—', '—'],
+        ['WFSBP (L14, pág. 651)', 'Añadida a litio o valproato: segunda línea.', '—', '—'],
         ['ISBD 2013 (P417)', 'Evitar la monoterapia; los IRSN viran más que ISRS y bupropión.', '—', '—'],
         ['FDA y AEMPS (N72, N73)', 'Sin indicación; cribar (FDA) o usar con precaución (AEMPS) si hay antecedentes de TB.',
          'Sin indicación.', 'Sin indicación; la AEMPS autoriza la prevención de la depresión mayor recurrente.'],
@@ -218,7 +218,7 @@ def venlfile(n, part):
         ('Vieta 2002 · abandono por viraje', 'P411 · 6 semanas', [(13, 'venlafaxina', PURPLE), (3, 'paroxetina', GRAY)]),
         ('Post 2006 · fase aguda', 'P211 · 10 semanas', [(29, 'venlafaxina', PURPLE), (9, 'sertralina', GRAY),
                                                          (10, 'bupropión', GRAY)]),
-        ('Leverich 2006 · al año', 'L14, p. 591', [(21.8, 'venlafaxina', PURPLE), (14.9, 'bupropión', GRAY)]),
+        ('Leverich 2006 · al año', 'L14, pág. 591', [(21.8, 'venlafaxina', PURPLE), (14.9, 'bupropión', GRAY)]),
         ('TB II, cicladores · continuación', 'P473 · 6 meses', [(17.6, 'venlafaxina', PURPLE), (42.9, 'litio', GRAY)]),
         ('Ficha FDA · depresión mayor', 'N72 · Effexor', [(0.5, 'venlafaxina', PURPLE), (0.0, 'placebo', GRAY)]),
     ]
@@ -254,7 +254,7 @@ def venlfile(n, part):
         ['Viraje en ficha', '0,3 frente a 0,0 % con la forma retardada en la depresión mayor (N72).',
          'Manía e hipomanía, «poco frecuentes» (N73).', 'Cifras de ensayos no bipolares.'],
         ['Guías', 'CANMAT/ISBD 2018: segunda línea en el TB II, agudo y mantenimiento (P91).',
-         'WFSBP: segunda línea añadida en la depresión bipolar (L14, p. 651).',
+         'WFSBP: segunda línea añadida en la depresión bipolar (L14, pág. 651).',
          'El uso en el TB descansa en las guías, no en la ficha.'],
     ]
     _tab(it, 68, t2 + 50, [110, 345, 330, 265], ['Aspecto', 'Norteamérica · N72, P91', 'España y Europa · N73, L14',
@@ -268,7 +268,7 @@ def venlfile(n, part):
             'le da nivel 2 (P91).']),
         dict(title='Vira añadida, no sola en el TB II', pill='E · H · I', body=[
             'Con eutimizante, en muestras de TB I y II, viró más que la paroxetina, la sertralina o el bupropión (P411, P211; '
-            'L14, p. 591). Sola en el TB II no subió la hipomanía frente al litio (P837). Población y definición difieren.']),
+            'L14, pág. 591). Sola en el TB II no subió la hipomanía frente al litio (P837). Población y definición difieren.']),
         dict(title='Mejor HAM-D, misma calidad de vida', pill='E · G · I', body=[
             'Frente al litio dobló la respuesta (P837), pero la calidad de vida no difirió (P839). CANMAT atribuye la '
             'desventaja preventiva del litio a niveles medios de 0,7 mEq/L; para el TB II propone 0,8–1,2 (P91).'])],

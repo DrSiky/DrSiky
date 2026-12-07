@@ -36,7 +36,7 @@ EVID = [
     (2003.8, 'Depresión del TB I: olanzapina con fluoxetina supera a la olanzapina sola y al placebo.', 'P255'),
     (2004.3, 'Olanzapina añadida, 18 meses: sin diferencia en la recaída sindrómica (p = 0,742); sí en la sintomática '
              '(163 frente a 42 días).', 'P643'),
-    (2007.0, 'Metaanálisis, 8 ECA y 1124 pacientes: añadir un antipsicótico, RR de respuesta 1,53; más peso.', 'P645'),
+    (2007.0, 'Metaanálisis, 8 ECA y 1.124 pacientes: añadir un antipsicótico, RR de respuesta 1,53; más peso.', 'P645'),
     (2007.3, 'STEP-BD: antidepresivo añadido, recuperación duradera 23,5 frente a 27,3 % (p = 0,40); viraje igual.', 'P256'),
     (2008.5, 'Ensayo 126, quetiapina añadida, muestra enriquecida: episodios 18,5 frente a 49,0 % (HR 0,28).', 'P358'),
     (2009.3, 'Ensayo 127, el mismo diseño: 20,3 frente a 52,1 % (HR 0,32); más sedación, peso e hipotiroidismo.', 'P359'),
@@ -62,10 +62,10 @@ REG = [
 REAL = [
     (2014.3, 'Ingreso por TB I, 230: 3,31 psicofármacos de media; cuatro o más en 36 %, más en mujeres y en depresión.',
      'P651'),
-    (2017.6, '2712 ingresados: cuatro o más en 21 %, más en la depresión del TB I; el litio no se asocia a ello.', 'P652'),
-    (2018.2, 'Finlandia, 18 018 pacientes: el litio, el que menos reingresos (HR 0,67); la quetiapina, efecto modesto.',
+    (2017.6, '2.712 ingresados: cuatro o más en 21 %, más en la depresión del TB I; el litio no se asocia a ello.', 'P652'),
+    (2018.2, 'Finlandia, 18.018 pacientes: el litio, el que menos reingresos (HR 0,67); la quetiapina, efecto modesto.',
      'P653'),
-    (2019.4, 'Suecia, 5713 altas por manía: fracaso en 85 %; litio, valproato y quetiapina, HR 0,40 frente a litio solo.',
+    (2019.4, 'Suecia, 5.713 altas por manía: fracaso en 85 %; litio, valproato y quetiapina, HR 0,40 frente a litio solo.',
      'P654'),
     (2019.7, 'Bipolar CHOICE, 482: tres o más fármacos en 43 %; más incumplimiento (OR 2,51); remite el 16 %.', 'P655'),
 ]
@@ -73,11 +73,11 @@ DISC = [
     (2006.1, 'Lin, Mok y Yatham: en la manía, cerca de un 20 % más responde con la combinación.', 'P644'),
     (2007.0, 'Goodwin y Jamison: las combinaciones predominan y son casi la norma, pero los grandes ECA son de '
              'monoterapia.', 'L13, pp. 723, 844'),
-    (2007.6, 'Con Freeman y Stoll: litio y valproato, quizá el mejor perfil de las combinaciones.', 'L13, p. 839'),
-    (2012.8, 'Geoffroy y cols.: las guías piden empezar en monoterapia; casi todos acaban combinados.', 'P647'),
-    (2014.5, 'Buoli y cols., mantenimiento: más eficacia, menos tolerancia; la mejor apoyada, la quetiapina.', 'P650'),
+    (2007.6, 'Con Freeman y Stoll: litio y valproato, quizá el mejor perfil de las combinaciones.', 'L13, pág. 839'),
+    (2012.8, 'Geoffroy y colaboradores: las guías piden empezar en monoterapia; casi todos acaban combinados.', 'P647'),
+    (2014.5, 'Buoli y colaboradores, mantenimiento: más eficacia, menos tolerancia; la mejor apoyada, la quetiapina.', 'P650'),
     (2015.4, 'Fountoulakis: en el mantenimiento, sin datos convincentes a favor de combinar; no retirar a quien se '
-             'estabilizó combinado.', 'L14, p. 573'),
+             'estabilizó combinado.', 'L14, pág. 573'),
     (2018.2, 'CANMAT/ISBD: en la manía, antipsicótico con litio o divalproato en primera línea; litio con divalproato, en '
              'segunda (nivel 3).', 'P91'),
     (2026.8, 'ASCP, 60 expertos, Delphi: reservar la combinación para lo complejo o resistente; no dos antipsicóticos salvo '
@@ -130,7 +130,7 @@ def combfile(n, part):
     rows = [
         ['Litio + valproato', 'BALANCE: recaen 54, 59 y 69 % (combinación, litio, valproato); frente al litio, sin diferencia '
          'fiable (P335).', 'Sin ficha conjunta. CANMAT: segunda línea en la manía, nivel 3, por ensayos no controlados.',
-         'Goodwin y Jamison: quizá el mejor perfil (L13, p. 839).'],
+         'Goodwin y Jamison: quizá el mejor perfil (L13, pág. 839).'],
         ['Antipsicótico añadido, manía', 'Cuatro ECA de 2000–2003 (P639–P642); metaanálisis: RR 1,53 y DME −0,26 (P645, P649).',
          'FDA: quetiapina, aripiprazol, risperidona, olanzapina y asenapina. CANMAT: primera línea; la olanzapina, segunda.',
          'Ogawa: sin datos como inicio en quien no tomaba nada (P649).'],
@@ -139,10 +139,10 @@ def combfile(n, part):
          'quetiapina, primera línea; reevaluar a los 6 meses.', 'Muestras enriquecidas: ya respondían a la combinación.'],
         ['Antidepresivo añadido', 'STEP-BD: 23,5 frente a 27,3 % de recuperación duradera; viraje igual (P256).',
          'Sin ficha. CANMAT: ISRS o bupropión añadidos, segunda línea en la depresión del TB I.',
-         'Fountoulakis: paroxetina o bupropión añadidos no mejoran (L14, p. 550).'],
+         'Fountoulakis: paroxetina o bupropión añadidos no mejoran (L14, pág. 550).'],
         ['Olanzapina + fluoxetina', 'Supera a la olanzapina sola y al placebo en la depresión del TB I (P255).',
          'FDA: cápsula única desde 2003 (N40). CANMAT: segunda línea, nivel 2.',
-         'Fountoulakis: la única con apoyo sólido en la depresión aguda (L14, p. 550).'],
+         'Fountoulakis: la única con apoyo sólido en la depresión aguda (L14, pág. 550).'],
         ['Lurasidona o lamotrigina añadidas', 'Lurasidona: MADRS −17,1 frente a −13,5 (P648). Lamotrigina con quetiapina, a '
          '52 semanas (P352).', 'FDA: lurasidona añadida (N59). CANMAT: ambas, primera línea como añadido en el TB I.',
          'En CEQUEL, el ácido fólico anuló el efecto de la lamotrigina (P352).'],
@@ -188,11 +188,11 @@ def combfile(n, part):
          '(P649). El consenso de la ASCP de 2026 pide, ante una mejoría mínima, cambiar antes que añadir, y reservar la '
          'combinación para los casos complejos o resistentes (P656).'),
         ('Lo que el clínico hace y lo que se ensaya', 'Goodwin y Jamison señalan la paradoja: combinar es casi la norma y los '
-         'grandes ECA son de monoterapia (L13, p. 844). La combinación más usada, litio con valproato, solo tiene un ensayo '
+         'grandes ECA son de monoterapia (L13, pág. 844). La combinación más usada, litio con valproato, solo tiene un ensayo '
          'abierto (P335), y la carga de fármacos se asocia al incumplimiento (P655).'),
         ('Discrepancias de fuente', 'La ficha de la olanzapina dice que su uso añadido prolongado no se ha evaluado en ensayos '
          'controlados (N56), pero hay un ECA de 18 meses que solo fue positivo en la recaída sintomática (P643). CANMAT pone '
-         'litio con divalproato en segunda línea (P91); Goodwin y Jamison, en lo más alto (L13, p. 839).'),
+         'litio con divalproato en segunda línea (P91); Goodwin y Jamison, en lo más alto (L13, pág. 839).'),
     ):
         y = para(it, 729, y, head, 396, size=10.0, lead=12.6, color=NAVY, font='Roboto-Bold')
         y = para(it, 729, y + 2, body, 396, size=8.8, lead=11.2, color=INK) + 10
