@@ -52,8 +52,6 @@ REFS76 = [
     ('P675', 'Rapid and non-rapid cycling bipolar disorder: a meta-analysis of clinical studies.',
      'R W Kupka, D A Luckenbaugh, R M Post, G S Leverich, W A Nolen', 'J Clin Psychiatry. 2003;64(12):1483-94.',
      '10.4088/jcp.v64n1213', '14728111'),
-    ('P676', 'Rapid cycling in bipolar disorder: a systematic review.', 'A F Carvalho, D Dimellis, X Gonda et al.',
-     'J Clin Psychiatry. 2014;75(6):e578-86.', '10.4088/JCP.13r08905', '25004199'),
     ('P677', 'Antipsychotic-induced extrapyramidal side effects in bipolar disorder and schizophrenia: a systematic review.',
      'K Gao, D E Kemp, S J Ganocy et al.', 'J Clin Psychopharmacol. 2008;28(2):203-9.', '10.1097/JCP.0b013e318166c4d5',
      '18344731'),

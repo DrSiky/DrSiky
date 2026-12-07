@@ -44,7 +44,7 @@ MAP4 = [
                       ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
-                       ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis, 2014', 'E · I'),
+                       ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'E · I'),
                        (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I')]),
     ('Formas graves', PURPLE, [(41, 'Seis subtipos fenomenológicos de los mixtos graves (2014)', 'E · I')]),
 ]
@@ -529,7 +529,7 @@ PROP5 = [
     (6, 'La manía como síndrome de causas múltiples, que obliga a buscar causas secundarias (P42, 1978).'),
     (6, 'Guía de la ISBD: hipomanía de 2 días, polaridad predominante y supresión del esquizoafectivo (P264, 2008).'),
     (6, 'Índice de bipolaridad de Sachs según Phelps: con 50 puntos, sensibilidad 0,91 y especificidad 0,90 en una consulta (L17, 2016; P924, 2015).'),
-    (6, 'El espectro bipolar como proceso de enfermedad y el límite como cuadro de rasgos (P262, 2013; L03, 2019).'),
+    (6, 'El espectro bipolar como proceso de enfermedad y el límite como cuadro de rasgos (P07, 2013; L03, 2019).'),
     (4, 'Psicosis cicloide de Leonhard: el 10,3 % de 660 ingresados psicóticos, con escasa concordancia con los sistemas actuales (P71, 2003).'),
 ]
 OPEN5 = [
@@ -1015,10 +1015,10 @@ MAP12 = [
     [('Fase aguda', BLUE, [(125, 'Manía aguda: magnitud comparada', 'E · I'),
                            (128, 'Fase aguda: número necesario a tratar', 'E · G · I'),
                            ('maniatrials', 'Manía aguda: ensayos frente a placebo y respuesta', 'E · G'),
-                           ('fk_mania', 'Manía aguda: grados según Fountoulakis, 2014', 'E · I'),
+                           ('fk_mania', 'Manía aguda: grados según Fountoulakis (2015)', 'E · I'),
                            (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I'),
                            ('depresstrials', 'Depresión bipolar: ensayos frente a placebo y litio', 'E · G'),
-                           ('fk_dep', 'Depresión bipolar: grados según Fountoulakis, 2014', 'E · I'),
+                           ('fk_dep', 'Depresión bipolar: grados según Fountoulakis (2015)', 'E · I'),
                            ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I')]),
      ('Cursos ilustrativos', OCHRE, [(134, 'Curso 17 · Mantenimiento con litio: antes y después', 'G · E · I'),
                                      (135, 'Curso 18 · Lamotrigina: titulación y prevención depresiva', 'G · E · I'),
@@ -1028,7 +1028,7 @@ MAP12 = [
                               (132, 'Brújula preventiva: manía frente a depresión', 'E · G · I'),
                               (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I'),
                               ('maintain', 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia', 'E · G'),
-                              ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis, 2014', 'E · I')]),
+                              ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis (2015)', 'E · I')]),
      ('Mecanismo antidepresivo', PURPLE, [('fkcircles', 'Depresión bipolar: el modelo de círculos de Fountoulakis', 'H · E'),
                                           ('fkreceptors', 'Perfil de receptores con y sin eficacia', 'E · I')])],
 ]
@@ -1682,7 +1682,7 @@ IDEAS2 = [
     ('2 · Lo subumbral es lo más frecuente si se define con amplitud',
      'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 1,4 al 2,4 % según '
      'cómo se defina (P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
-     'las semanas y los hipomaníacos el 1,3 %, unos 39 a 1 (P892, 2003; P118, 2025); en otra muestra, comparada con el bipolar I, '
+     'las semanas y los hipomaníacos el 1,3 %, unos 39 a 1 (P13, 2003; P118, 2025); en otra muestra, comparada con el bipolar I, '
      '37 a 1 (P01, 2003).', 10),
     ('3 · Una propuesta operativa que su autor declara no validada',
      'El trastorno del espectro bipolar exige un episodio depresivo mayor sin hipomanía espontánea, y combina dos criterios '
@@ -1695,7 +1695,7 @@ EST2 = [
     (4, 'En Zúrich, a 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 % (P78, 2003).'),
     (4, 'En Múnich, el 41,4 % de 488 jóvenes con depresión mayor tenía síntomas maníacos subumbrales y más conversión '
         '(P144, 2009).'),
-    (4, 'En el bipolar II, los síntomas depresivos ocupan el 50,3 % de las semanas y los hipomaníacos el 1,3 % (P892, 2003); '
+    (4, 'En el bipolar II, los síntomas depresivos ocupan el 50,3 % de las semanas y los hipomaníacos el 1,3 % (P13, 2003); '
         'los episodios depresivos duran más que los maníacos (P157, 2017).'),
     (4, 'Un familiar de primer grado bipolar: 27–32 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
     (2, 'El viraje con antidepresivos en la depresión unipolar fue del 3,42 % al año en 51 estudios (P686, 2013).'),
@@ -1790,7 +1790,7 @@ PROP3 = [
         'jerarquía dimensional (P79, 2017).'),
     (6, 'La estadificación va del estadio latente al IV, con biomarcadores en los avanzados (P82, 2009).'),
     (6, 'ACE: actividad, cognición y emoción cambian por separado hacia la excitación o la inhibición (P75, 2018; P76, 2019).'),
-    (6, 'El DSM-III siguió a Leonhard, no a Kraepelin, al separar bipolar y unipolar (P262; P263, 2013).'),
+    (6, 'El DSM-III siguió a Leonhard, no a Kraepelin, al separar bipolar y unipolar (P07; P263, 2013).'),
     (6, 'Kindling: cada episodio sensibiliza al siguiente; dos predicciones apoyadas y dos parciales (Post 1986 y 1990, según L13).'),
     (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),
 ]

@@ -992,7 +992,7 @@ def curso18(n, part=None):
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='sin lamotrigina: nueva depresión mayor (ilustrativo)',
         phases=[(0, 52, 'Predominio depresivo'), (52, 58, 'Titulación'), (58, 104, 'Mantenimiento con lamotrigina')],
         events=[(52, 'inicio'), (58, '200 mg/d')],
-        lanes=[dict(kind='ribbon', label='DOSIS', sub='mg/día', color=TEAL,
+        lanes=[dict(kind='ribbon', label='DOSIS', sub='mg/d', color=TEAL,
                     segs=[(52, 54, '', (0.55, 0.75, 0.72)), (54, 56, '', (0.40, 0.66, 0.63)), (56, 58, '', (0.26, 0.56, 0.53)),
                           (58, 104, 'lamotrigina 200 mg/d')]),
                func_lane(w)],
@@ -1223,7 +1223,7 @@ def curso23(n, part=None):
         right_tab=('Mantenimiento, ficha y tolerancia', [
             ('Mantenimiento (P583, 2024)', '3 mg 17,9 % (HR 0,89 [0,5–1,5]); 1,5 mg 16,8 % (HR 0,83); placebo 19,7 %, recaída baja.'),
             ('FDA (N74)', 'depresión del TB I desde el 24-may-2019; en España, fuera de ficha.'),
-            ('CANMAT 2023 (P201)', 'la sube a primera línea en la depresión del TB I.'),
+            ('CANMAT/ISBD 2023 (P201)', 'la sube a primera línea en la depresión del TB I.'),
             ('Acatisia (P580)', '22 % frente a 6 % en la fase II de manía; aparece en todos los ensayos.'),
             ('Peso (P85, 2021)', '+0,65 kg frente a placebo en 6–8 semanas.'),
         ]),
@@ -1423,7 +1423,7 @@ def curso28(n, part=None):
     alt = alt_from(w, 3, 14, flat('ele', 'may', 4) + flat('ele', 'men', 4) + flat('ele', 'sub', 3))
     S = dict(
         title='Curso 28 · Cariprazina: manía aguda sin prevención demostrada', right=CAP15,
-        tag='E · P580 (2015), P581 (2015), P582 (2020), P583 (2024) | H · Fountoulakis 2014 (p. %d) | G · secuencia ilustrativa' % p(264),
+        tag='E · P580 (2015), P581 (2015), P582 (2020), P583 (2024) | H · L14 (2015; p. %d) | G · secuencia ilustrativa' % p(264),
         sub='Manía: respuesta del 58,9 % frente al 44,1 %, con separación desde el día 4 (P581); mantenimiento: recaída del 17,9 % frente al 19,7 %.',
         ptitle='Carta vital: 61 semanas, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='placebo en la fase aguda (ilustrativo)',
@@ -1440,7 +1440,7 @@ def curso28(n, part=None):
             ('Fase II (P580, 2015)', '118 por brazo, 3 semanas, dosis media de 8,8 mg/d: YMRS −6,1 frente a placebo; respuesta 48 % frente a 25 %.'),
             ('Fase III (P581, 2015)', '158 frente a 154: separación desde el día 4; respuesta 58,9 % frente a 44,1 %; remisión 51,9 % frente a 34,9 %.'),
             ('Pinto 2020 (P582)', '7 ECA. Manía: DME −0,52 (−0,82 a −0,21); remisión OR 2,05 (1,61–2,61); respuesta OR 2,31 (1,35–3,95).'),
-            ('Fountoulakis 2014', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
+            ('Fountoulakis (L14, 2015)', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
             ('Abandonos (P580)', 'completaron el 63,6 % frente al 61,9 %; por efectos adversos, 14 % frente a 10 %.'),
         ]),
         right_tab=('Mantenimiento y tolerancia (P583, P580)', [
@@ -1482,8 +1482,8 @@ def curso29(n, part=None):
             ('Monoterapia (P354, 2005)', '302 pacientes: YMRS −14,6 frente a −6,7 el día 21; respuesta 53,3 % frente a 27,4 %; el litio, similar.'),
             ('Frente a haloperidol (P355)', 'YMRS −12,29 frente a −8,32; extrapiramidales 12,7 %, con haloperidol 59,6 % y con placebo 15,8 %.'),
             ('Añadida (P353, 2004)', '191 pacientes, 3 semanas: YMRS −13,76 frente a −9,93; respuesta 54,3 % frente a 32,6 %.'),
-            ('Fountoulakis 2014', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
-            ('Dosis (N19, N20)', 'manía y mantenimiento, 400–800 mg/día; manía de 10 a 17 años, 400–600 mg/día.'),
+            ('Fountoulakis (L14, 2015)', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
+            ('Dosis (N19, N20)', 'manía y mantenimiento, 400–800 mg/d; manía de 10 a 17 años, 400–600 mg/d.'),
         ]),
         right_tab=('Mantenimiento (P358, P359, P362)', [
             ('Ensayo 126 (P358, 2008)', 'añadida a litio o valproato: episodios 18,5 % frente a 49,0 %; HR 0,28 (manía 0,30; depresión 0,26).'),

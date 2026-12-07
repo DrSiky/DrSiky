@@ -208,7 +208,7 @@ def arifile(n, part):
     rows = [
         ('Indicación', 'FDA: manía o episodio mixto del TB I, solo o añadido, y mantenimiento (N58). AEMPS: manía moderada a '
                        'grave y prevención de nuevos episodios maníacos en adultos que respondieron (D09).'),
-        ('Dosis', 'Inicio con 15 mg/día y máximo de 30 mg (D09).'),
+        ('Dosis', 'Inicio con 15 mg/d y máximo de 30 mg (D09).'),
         ('Semivida', '75 h; 146 h en metabolizadores lentos del CYP2D6 (D09).'),
         ('Impulsos', 'FDA, 2016: juego, compras, atracones y sexualidad patológicos (N70); la ficha española pide preguntar '
                      'por ellos (D09).'),
@@ -269,7 +269,7 @@ def arifile(n, part):
     t3 = 640.0
     tq = card_row(it, [
         dict(title='Prevenir la manía no es prevenir el TB', pill='E · G · I', body=[
-            'Ninguno de los cuatro ensayos redujo las recaídas depresivas (P807, P808, P818). CANMAT 2023 lo pone en primera '
+            'Ninguno de los cuatro ensayos redujo las recaídas depresivas (P807, P808, P818). CANMAT/ISBD 2023 lo pone en primera '
             'línea de mantenimiento; la AEMPS y la IPS lo limitan a prevenir la manía (D09).']),
         dict(title='Un ensayo, muchas citas', pill='E · H · I', body=[
             'La indicación de 2005 descansa en un ensayo y su extensión, con 7 y 5 pacientes a las 100 semanas (L14, pág. 562). '

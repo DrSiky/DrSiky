@@ -123,7 +123,7 @@ def caribd(n, part):
         n, part, 'Cariprazina en la depresión del bipolar I (2016–2020)', 'MONOGRAFÍAS · CARIPRAZINA',
         'E · P884 (2016), P885 (2019), P886 (2020), P887 (2020) | E · P888 (post hoc, 2020) | F · N74 (FDA, 2019) | I · estado asignado por el '
         'atlas | relación con p. %d' % pg_new('cari'),
-        'Tres de cuatro ensayos separaron del placebo con 1,5 mg/día, con diferencias de 2,5 a 4,0 puntos en la MADRS; la FDA aprobó la '
+        'Tres de cuatro ensayos separaron del placebo con 1,5 mg/d, con diferencias de 2,5 a 4,0 puntos en la MADRS; la FDA aprobó la '
         'indicación en la depresión del bipolar I el 24 de mayo de 2019.',
         'Ficha de los ensayos y de la aprobación (N74)',
         [('Mecanismo', 'Agonista parcial D3/D2 y 5-HT1A, con unión preferente a D3.'),
@@ -172,7 +172,7 @@ def lumabd(n, part):
         n, part, 'Lumateperona en la depresión bipolar I y II (2021–2025)', 'MONOGRAFÍAS · LUMATEPERONA',
         'E · P266 (2021), P889 (2023), P891 (2025) | E · P890 (post hoc, 2023) | F · N75 (FDA, 2021 y 2023) | I · estado asignado por el atlas | '
         'relación con p. %d' % pg_new('caribd'),
-        'Con 42 mg/día separó del placebo sola (−4,6 en la MADRS) y con litio o valproato (−2,4), en el TB I y II; la FDA la aprobó en diciembre de 2021.',
+        'Con 42 mg/d separó del placebo sola (−4,6 en la MADRS) y con litio o valproato (−2,4), en el TB I y II; la FDA la aprobó en diciembre de 2021.',
         'Ficha de la aprobación (N75)',
         [('Indicación', 'Episodios depresivos del bipolar I o II en adultos, en monoterapia y como adición a litio o valproato. Aprobada el '
                         '17-dic-2021 (suplementos S-005 y S-006 de Caplyta).'),

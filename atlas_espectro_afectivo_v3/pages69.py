@@ -87,7 +87,7 @@ def guide69(n, part):
         b = para(tmp, x, b + 8, 'Parte 2 (P548): 57 guías y 531 artículos hasta el 25 de marzo de 2016, con tablas de eficacia '
                  'por fase y un algoritmo preciso. Algunas recomendaciones se apoyan en resultados secundarios de análisis post '
                  'hoc.', w, size=11.0, lead=15.0, color=INK)
-        b = para(tmp, x, b + 8, 'Parte 3 (P549): algoritmo de cinco pasos por fase, con prioridad de la monoterapia sobre la '
+        b = para(tmp, x, b + 8, 'Parte 3 (P15): algoritmo de cinco pasos por fase, con prioridad de la monoterapia sobre la '
                  'combinación; considera la polaridad predominante, los rasgos mixtos y la ciclación rápida.', w, size=9.4,
                  lead=12.4, color=INK)
         b = para(tmp, x, b + 8, 'Parte 4 (P550): necesidades no cubiertas. El diagnóstico de la depresión bipolar es poco fiable; '

@@ -210,7 +210,7 @@ def rspfile(n, part):
     rows = [
         ('Indicación', 'FDA: esquizofrenia (1993) y manía o episodio mixto del TB I, sola o con litio o valproato, en adultos '
                        'y de 10 a 17 años (N57, N71). AEMPS: episodios maníacos moderados a graves (D08).'),
-        ('Dosis', 'CIMA: inicio con 2 mg/día y ajustes de 1 mg cada ≥ 24 h, entre 1 y 6 mg; más de 6 mg no se ha estudiado '
+        ('Dosis', 'CIMA: inicio con 2 mg/d y ajustes de 1 mg cada ≥ 24 h, entre 1 y 6 mg; más de 6 mg no se ha estudiado '
                   'en la manía (D08).'),
         ('Cinética', 'Semivida de 3 h del fármaco y de unas 24 h de la fracción activa; el CYP2D6 cambia su proporción. En '
                      'insuficiencia renal o hepática, mitad de dosis (D08).'),

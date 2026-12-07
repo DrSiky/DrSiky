@@ -190,8 +190,8 @@ def lamofile(n, part):
                        'manía o el episodio mixto agudos; eficacia aguda no establecida.'),
         ('Recuadro', 'Exantema grave, incluido el Stevens-Johnson: 0,08–0,3 % en adultos y 0,3–0,8 % de 2 a 17 años. Riesgo mayor '
                      'con valproato, dosis inicial o escalada excesivas y HLA-B*1502.'),
-        ('Dosis', 'Objetivo 200 mg/día (100 con valproato; hasta 400 con inductores). 400 mg no añadió beneficio; más de 200 no se recomienda.'),
-        ('Escalada', '25 mg/día 2 semanas, 50 mg 2 semanas, 100 mg en la quinta y 200 mg en la sexta (sin valproato ni inductores).'),
+        ('Dosis', 'Objetivo 200 mg/d (100 con valproato; hasta 400 con inductores). 400 mg no añadió beneficio; más de 200 no se recomienda.'),
+        ('Escalada', '25 mg/d 2 semanas, 50 mg 2 semanas, 100 mg en la quinta y 200 mg en la sexta (sin valproato ni inductores).'),
         ('Niveles', 'No hay rango plasmático terapéutico; la dosis se ajusta a la respuesta.'),
         ('Retirada', 'Al menos 2 semanas (50 % por semana): 2 crisis tras la retirada brusca en el programa de TB.'),
         ('Avisos', 'Meningitis aséptica (5.7), arritmias y conducción (5.4), discrasias, conducta suicida; anticonceptivos estrogénicos.'),

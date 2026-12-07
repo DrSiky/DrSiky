@@ -214,7 +214,7 @@ def cogmeds(n, part):
     _ficha(it, 632, t0 + 52, 490, [
         ('Antipsicóticos', 'Peor rendimiento en todas las pruebas ejecutivas, en la fluidez semántica y en la memoria de reconocimiento; el déficit ejecutivo '
                            'se correlacionó con los años de exposición. No se sabe si es efecto del fármaco o de la psicosis que motivó su uso (pág. 125).', NAVY),
-        ('Topiramato', 'Afecta a la atención, la memoria verbal, la velocidad y la evocación de palabras incluso a 25–50 mg/día; revierte al retirarlo. Se '
+        ('Topiramato', 'Afecta a la atención, la memoria verbal, la velocidad y la evocación de palabras incluso a 25–50 mg/d; revierte al retirarlo. Se '
                        'usa en el TB para perder peso o tratar el consumo de sustancias (págs. 124–125).', RED),
         ('Benzodiacepinas y combinaciones', 'Interfieren con la memoria; el efecto de las combinaciones de litio, antipsicóticos, antiepilépticos, '
                                             'antidepresivos y benzodiacepinas no se ha estudiado (pág. 125).', NAVY),

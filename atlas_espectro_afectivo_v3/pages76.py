@@ -565,7 +565,7 @@ T_WPA = 'WPA 2002: límites del espectro y pronóstico'
 def add_wpa(items, n):
     t0, t1 = 566.0, 782.0
     _free(items, t0, n)
-    _retag(items, 'E · L15 (2002), cap. 1', '| relación con', '| E · P675–P676 (2003, 2014) | relación con')
+    _retag(items, 'E · L15 (2002), cap. 1', '| relación con', '| E · P675 (2003), P676 (2014) | relación con')
     panel(items, 50, t0, 1141, t1, 'Una afirmación de 2002 puesta a prueba: la ciclación rápida en dos revisiones posteriores',
           accent=TEAL)
     xl, xb0, xb1 = 68, 330, 520
@@ -2508,7 +2508,7 @@ T_POLV = 'Polaridad predominante: cohortes, definiciones y contradicciones'
 def add_bruj(items, n):
     old = '| I · relación con pp. %d y %d–%d' % (_sh(113), _sh(225), _sh(226))
     _retag(items, 'E · HR/RR por polo', old,
-           '| I · relación con pp. %d–%d (polaridad predominante) y %d–%d; Fountoulakis 2014, p. %d' % (_sh(113), _sh(117), _sh(225), _sh(226), _pg('fk_maint')))
+           '| I · relación con pp. %d–%d (polaridad predominante) y %d–%d; L14 (2015), p. %d' % (_sh(113), _sh(117), _sh(225), _sh(226), _pg('fk_maint')))
 
 
 def add_polv(items, n):

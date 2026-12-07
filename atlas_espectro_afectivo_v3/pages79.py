@@ -199,7 +199,7 @@ def offile(n, part):
         ('Añadida', 'A litio o valproato, por dos ensayos de 6 semanas; el mantenimiento combinado no se evaluó de forma '
                     'sistemática.'),
         ('Depresión', 'La olanzapina sola no está indicada; sí la combinación con fluoxetina (N40).'),
-        ('Dosis', 'Inicio de 10–15 mg; 5–20 mg/día. OFC: 6/25 mg por la noche; eficaz con 6–12 mg y 25–50 mg.'),
+        ('Dosis', 'Inicio de 10–15 mg; 5–20 mg/d. OFC: 6/25 mg por la noche; eficaz con 6–12 mg y 25–50 mg.'),
         ('Lípidos', 'Triglicéridos en ayunas +50 mg/dL o más en el 39,6 % hasta 12 semanas (placebo 26,1 %) y en el 61,4 % '
                     'a 48 semanas o más.'),
         ('Glucosa', 'De normal a ≥ 126 mg/dL: 2,2 % hasta 12 semanas (placebo 3,4 %) y 12,8 % a 48 semanas o más.'),

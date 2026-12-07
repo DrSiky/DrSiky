@@ -4,7 +4,7 @@ PRAMIPEXOL I (pramtime): carril de la evidencia, escala 1980–2026 de pages59 (
 PRAMIPEXOL II (pramguides): fichas fechadas (EMA, FDA) y discurso fechado de manuales, guías y revisiones.
 PRAMIPEXOL III (pramfile): las dos fichas frente a frente, respuesta por brazo en tres ensayos y tres lecturas.
 
-Fuentes en refs73 (P607–P623, N50–N51) y en P91, P602, L13 y L14. Verificadas el 2-dic-2026 en PubMed, PMC (CANMAT 2018), DailyMed y
+Fuentes en refs73 (P607–P623, N50–N51) y en P91, P563, L13 y L14. Verificadas el 2-dic-2026 en PubMed, PMC (CANMAT 2018), DailyMed y
 CIMA. Ninguna agencia autoriza el pramipexol en la depresión. No prescriptivo.
 """
 from pages43 import tag_ok, X3  # noqa: F401
@@ -25,7 +25,7 @@ def pg_new(name):
 
 EVID = [
     (1999.4, 'Carta: pramipexol en la depresión bipolar refractaria.', 'P607'),
-    (2000.7, 'Retrospectivo, 0,70 mg/día de media: eficaz en 6 de 12 bipolares y 8 de 20 unipolares; una hipomanía transitoria.',
+    (2000.7, 'Retrospectivo, 0,70 mg/d de media: eficaz en 6 de 12 bipolares y 8 de 20 unipolares; una hipomanía transitoria.',
      'P608'),
     (2002.8, 'Abierto, 16 semanas, 37 resistentes (21 bipolares), 0,375–1,0 mg añadidos al antidepresivo: responden 21 de 31; '
              '10 abandonos por efectos adversos.', 'P609'),
@@ -41,9 +41,9 @@ EVID = [
     (2019.5, 'Metaanálisis, 5 ECA y 8 no aleatorizados (504, unipolares y bipolares): respuesta frente a placebo RR 1,77.',
      'P617'),
     (2021.5, 'Cognición, 60 con déficit, hasta 4,5 mg: la MCCB mejora más con placebo (4,12 frente a 1,15).', 'P618'),
-    (2023.3, 'Metaanálisis observacional, 8 estudios (281): respuesta 62,5 %, igual en unipolares y bipolares.', 'P619'),
+    (2023.3, 'Metaanálisis observacional, 8 estudios (281): respuesta 62,5 %, igual en unipolares y bipolares.', 'P564'),
     (2025.1, 'PAX-BD, 39 de 290 previstos, hasta 2,5 mg de sal: QIDS-SR −4,4 frente a −2,1 a las 12 semanas (p = 0,087); '
-             'respuesta final 46 frente a 6 %.', 'P620 · P621'),
+             'respuesta final 46 frente a 6 %.', 'P243 · P621'),
     (2025.5, 'Coste-efectividad de PAX-BD: dominante para el NHS a 48 semanas (93 %).', 'P622'),
     (2026.6, 'Registro sueco, 3.105 tratados: exposición acumulada alta y trastorno por sustancias, HRa 2,54 en el TB.', 'P623'),
 ]
@@ -61,7 +61,7 @@ DISC = [
     (2013.8, 'Dell\'Osso y Ketter: a largo plazo, más dudas de tolerancia.', 'P615'),
     (2015.4, 'Fountoulakis: solo cita el ensayo del TB II y el de cognición.', 'L14, pp. 544, 587'),
     (2018.2, 'CANMAT/ISBD: tercera línea añadido, nivel 3, en la depresión del TB I y del TB II.', 'P91'),
-    (2021.7, 'Bartoli y colaboradores: supera al placebo en la depresión bipolar con certeza baja.', 'P602'),
+    (2021.7, 'Bartoli y colaboradores: supera al placebo en la depresión bipolar con certeza baja.', 'P563'),
     (2025.3, 'PAX-BD: «no puede recomendarse ningún cambio en la práctica».', 'P621'),
 ]
 
@@ -79,7 +79,7 @@ def pramtime(n, part):
 
 def pramguides(n, part):
     it = new_page('Pramipexol: fichas y discurso (1998–2026)', 'PARTE %s  ·  MONOGRAFÍA · PRAMIPEXOL II' % part,
-                  tag_ok(f'F · N50–N51 | E · P602, P615, P621, L13, L14 | G · P91 | I · cada carril por separado | relación con pp. {pg_new("pramtime")} y {pg_new("pramfile")}'), n)
+                  tag_ok(f'F · N50–N51 | E · P563, P615, P621, L13, L14 | G · P91 | I · cada carril por separado | relación con pp. {pg_new("pramtime")} y {pg_new("pramfile")}'), n)
     subtitle(it, 'Autorizado en el Parkinson y las piernas inquietas, nunca en la depresión; CANMAT lo deja en tercera línea.')
     axis(it, 140)
     lane(it, 158, 420, 'Fichas', 'EMA y FDA, por fecha.', TEAL, REG, width=196, size=9.0, lead=11.0)
@@ -104,7 +104,7 @@ def pramfile(n, part):
     rows = [
         ['Indicación', 'Parkinson; piernas inquietas primarias moderadas a graves.',
          'Parkinson idiopático; piernas inquietas idiopáticas moderadas a graves.', 'Ninguna menciona la depresión.'],
-        ['Dosis', 'En sal: Parkinson desde 0,375 hasta 4,5 mg/día, en tres tomas.',
+        ['Dosis', 'En sal: Parkinson desde 0,375 hasta 4,5 mg/d, en tres tomas.',
          'En base y en sal: hasta 3,3 mg de base (4,5 de sal); piernas inquietas, hasta 0,54 mg de base.',
          'PAX-BD da 2,5 mg de sal (unos 1,8 de base); los ensayos de 2004 no lo aclaran.'],
         ['Manía y psicosis', 'Síntomas de manía entre los efectos poscomercialización; no tratar a pacientes con psicosis '
@@ -142,7 +142,7 @@ def pramfile(n, part):
         it.append(line_top(X(v), base - 3, X(v), base + 3, stroke=INK, lw=0.7))
         s = '%d' % v
         it.append(text(X(v) - sw(s, 'Roboto-Regular', 8.4) / 2, base + 14, s, 'Roboto-Regular', 8.4, GRAY))
-    yy = para(it, 66, base + 36, 'Fuentes: P610, P611 y P620. Goldberg y Zarate miden la respuesta con la HAM-D y la MADRS a las 6 '
+    yy = para(it, 66, base + 36, 'Fuentes: P610, P611 y P243. Goldberg y Zarate miden la respuesta con la HAM-D y la MADRS a las 6 '
               'semanas; PAX-BD, con la QIDS-SR al salir del ensayo (48 semanas o la última visita tras la semana 16), con '
               'remisión 31 frente a 0 %. A las 12 semanas, su objetivo primario, la diferencia no fue significativa.', 620,
               size=8.7, lead=11.2, color=GRAY)
@@ -152,7 +152,7 @@ def pramfile(n, part):
     y = t2 + 56
     for head, body in (
         ('Tres ensayos pequeños', 'Los positivos de 2004 tienen 22 y 21 pacientes (P610, P611). PAX-BD aleatorizó 39 de 290 '
-         'y no alcanzó su objetivo primario (d = −0,72; p = 0,087); sus ventajas a 36 y 48 semanas son secundarias (P620). En '
+         'y no alcanzó su objetivo primario (d = −0,72; p = 0,087); sus ventajas a 36 y 48 semanas son secundarias (P243). En '
          'cognición, dos ensayos negativos (P614, P618).'),
         ('Un antidepresivo que avisa de la manía', 'Las fichas piden vigilar la manía y evitar los antipsicóticos (N50, N51); '
          'en PAX-BD la hipomanía parecía menor precisamente con antipsicótico (P621). El metaanálisis de agentes '

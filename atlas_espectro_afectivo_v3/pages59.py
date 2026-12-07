@@ -134,7 +134,7 @@ REG = [
     (2025.8, 'AEMPS, texto de octubre: crisis parciales en adultos y desde los 6 años. Sin indicación psiquiátrica.', 'N22'),
 ]
 DISC = [
-    (2007.0, 'Goodwin y Jamison: ensayos abiertos alemanes de 2 semanas en los años ochenta; equivalente a haloperidol a 42 mg/día; '
+    (2007.0, 'Goodwin y Jamison: ensayos abiertos alemanes de 2 semanas en los años ochenta; equivalente a haloperidol a 42 mg/d; '
              'sin placebo, conclusiones «tentativas».', 'L13 · págs. 734–735'),
     (2007.2, 'Goodwin y Jamison: falta aún un ensayo con placebo de potencia suficiente en la manía.', 'L13 · pág. 735'),
     (2007.4, 'Goodwin y Jamison: sin ensayos aleatorizados en la depresión bipolar; dos estudios abiertos.', 'L13 · pág. 763'),
@@ -194,7 +194,7 @@ def oxcfile(n, part):
     rows = [
         ('Indicación', 'Crisis de inicio parcial: monoterapia o añadida en adultos; monoterapia desde 4 años y añadida desde 2. '
                        'Ninguna indicación psiquiátrica.'),
-        ('Dosis', 'Añadida, 600 mg/día en dos tomas, máximo recomendado 1.200; con 2.400 mg/día la mayoría no toleró los efectos '
+        ('Dosis', 'Añadida, 600 mg/d en dos tomas, máximo recomendado 1.200; con 2.400 mg/d la mayoría no toleró los efectos '
                   'centrales.'),
         ('Avisos', 'Hiponatremia; anafilaxia y angioedema; hipersensibilidad cruzada con carbamazepina (25–30 %); SJS/NET y '
                    'HLA-B*1502; suicidalidad de los antiepilépticos (RR 1,8); DRESS; hematológicos.'),

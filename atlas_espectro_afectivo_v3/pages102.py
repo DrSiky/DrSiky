@@ -129,7 +129,7 @@ SUB = [
     ('Ravenna-San Diego:', 'Rávena-San Diego:', 1),
     ('Sin datos sin ningún dato en la tabla original, omitidos aquí:', 'Sin ningún dato en la tabla original, y omitidos aquí:', 1),
     ('E · L05 (feb. 2015, feb. 2017), L03 (2019, cap. 19), L01 (2007), P254, P260 | E · P693 (2018)',
-     'H · L05 (feb. 2015, feb. 2017), L03 (2019, cap. 19), L01 (2007) | E · P254 (2012), P260 (2000), P693 (2018)', 1),
+     'H · L05 (feb. 2015, feb. 2017), L03 (2019, cap. 19), L01 (2008) | E · P254 (2012), P260 (2000), P693 (2018)', 1),
     ('E · L05', 'H · L05', 1),
     ('E · L03, 2019', 'H · L03, 2019', 1),
     ('E · P35, P36 |', 'E · P35 (2015), P36 (2020) |', 1),
@@ -232,7 +232,7 @@ SUB = [
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
 SUBC = [
     ('episodios depresivos por hipomaníaco', 'semanas depresivas por cada hipomaníaca', 1),
-    ('en el bipolar II (P118)', 'en el bipolar II (P892, 2003)', 1),
+    ('en el bipolar II (P118)', 'en el bipolar II (P13, 2003)', 1),
 ]
 
 PARA = [
@@ -537,7 +537,7 @@ SUBP = [
     (187, 'E · P256 (2007), P257 (2011), P258 (2008), P212 | E (experto) · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182',
           'E · P256 (2007), P257 (2011), P258 (2008), P212 (2004) | H · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182'),
     (188, 'E · P250 (2008), P251–P254, P707 (2015) | E (experto) · L01 (2007), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto',
-          'E · P250 (2008), P251–P254 (2011–2014), P707 (2015) | H · L01 (2007), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto'),
+          'E · P250 (2008), P251–P254 (2011–2014), P707 (2015) | H · L01 (2008), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto'),
     (189, 'F · ventana según el sistema (N1, N3) | E · P40, P41 | E · P660–P662 (2006–2013) | I · qué registra el atlas; no es una pauta de manejo',
           'F · ventana según el sistema (N1, N3) | E · P40 (2014), P41 (2016) | E · P660–P662 (2006–2013) | I · qué registra el atlas; no es una pauta de manejo'),
     (191, 'E · P45–P51 | F · atribución por cronología (p. 183) | I · no prescriptivo: fenómenos descritos para ordenar la entrevista',
@@ -635,6 +635,16 @@ SUB += [
     ('E · Angst et al. (P18):', 'E · Angst y colaboradores (P18):', 1),
     ('533 frente a 1417', '533 frente a 1.417', 1),
 ]
+
+
+# Bibliografía (v4.23): CANMAT/ISBD 2023 = resumen y actualización de la evidencia de 2023 (P201) sobre la guía de 2018 (P91)
+SUB += [
+    ('CANMAT/ISBD 2023 por fase y presencia en NICE CG185', 'CANMAT/ISBD (actualización de 2023, P201) por fase y presencia en NICE CG185', 1),
+    ('F/I · CANMAT/ISBD 2023 según los dosieres (edición completa 2018: P91)', 'F/I · CANMAT/ISBD 2023 (P201) según los dosieres (edición de 2018: P91)', 2),
+]
+
+
+KEYMAP = {'P262': 'P07', 'P549': 'P15', 'P676': 'P16', 'P892': 'P13', 'P602': 'P563', 'P619': 'P564', 'P620': 'P243'}
 
 
 def _texts(items):
@@ -735,6 +745,16 @@ def apply(pages, log):
             z['y'] = run[0]['y'] + up - j * lead
             items.append(z)
         log.append((n, ' / '.join(olds), ' / '.join(lines)))
+    # Bibliografía (v4.23): claves duplicadas (mismo PMID) unificadas en la clave más antigua
+    import re as _re
+    for old, new in KEYMAP.items():
+        pat = _re.compile(r'\b%s\b' % old)
+        for n, items in pages.items():
+            for x in _texts(items):
+                if pat.search(x['text']):
+                    t = pat.sub(new, x['text'])
+                    log.append((n, x['text'], t))
+                    x['text'] = t
 
 
 # Cap. 10 (v4.14) · biología y marcadores; flechas que Roboto no imprime (pp. 113, 231, 282)
@@ -826,7 +846,7 @@ SUBP += [
           'La síntesis (pág. 651) dice que las tres guías ponen olanzapina,'),
     (252, 'también menos en rigor. El resumen no da la puntuación de cada guía.', 'también menos en rigor.'),
     (254, 'F/I · CANMAT/ISBD 2023 y NICE CG185 según los dosieres D01–D13 (edición completa 2018: P91) | G · mapa de calor',
-          'F/I · CANMAT/ISBD 2023 y NICE CG185 (2014) según los dosieres D01–D13 (edición completa 2018: P91) | G · mapa de calor'),
+          'F/I · CANMAT/ISBD 2023 (P201) y NICE CG185 (2014) según los dosieres D01–D13 (edición de 2018: P91) | G · mapa de calor'),
     (255, 'F · P91 (tablas 14 y 17, iconos leídos de la imagen a 400 ppp) | I · orden, no algoritmo | relación con pp. 254, 268 y 274',
           'F · P91 (2018; tablas 14 y 17) | I · orden, no algoritmo | relación con pp. 254, 268 y 274'),
     (256, 'F · P91, P142, P201 | I · resumen literal de listas; el orden dentro de cada celda es el de la guía | relación con pp. 84, 206, 211 y 254',

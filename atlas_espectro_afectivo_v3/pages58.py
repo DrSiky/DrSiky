@@ -125,8 +125,8 @@ def quetfile(n, part):
         ('Indicación', 'Manía del TB-I, sola o añadida; depresión bipolar en monoterapia; mantenimiento del TB-I solo añadido a '
                        'litio o valproato. La XR, además, coadyuvante en la depresión mayor.'),
         ('Recuadro', 'Mortalidad en la psicosis de la demencia; pensamientos y conductas suicidas. No aprobada antes de los 10 años.'),
-        ('Dosis', 'Manía y mantenimiento, 400–800 mg/día; depresión bipolar, 300 mg al acostarse, que es también el máximo.'),
-        ('Pediatría', 'Manía de 10 a 17 años, 400–600 mg/día. En la depresión bipolar menor de 18 años, eficacia no establecida.'),
+        ('Dosis', 'Manía y mantenimiento, 400–800 mg/d; depresión bipolar, 300 mg al acostarse, que es también el máximo.'),
+        ('Pediatría', 'Manía de 10 a 17 años, 400–600 mg/d. En la depresión bipolar menor de 18 años, eficacia no establecida.'),
         ('Metabolismo', 'Mantenimiento: glucemia ≥ 126 mg/dL en el 10,7 % frente al 4,6 %. Depresión: peso ≥ 7 % en el 8 frente al 2 %.'),
         ('Interacción', 'CYP3A4: un sexto de la dosis con inhibidores potentes; hasta 5 veces con inductores.'),
         ('Mecanismo', 'Desconocido; podría mediarlo el antagonismo D2 y 5-HT2 (12.1). Semivida de unas 6 horas.'),
@@ -167,7 +167,7 @@ def quetfile(n, part):
     t2 = 416.0
     panel(it, 50, t2, 1141, 616, 'Las dos fichas frente a frente', accent=TEAL)
     rows2 = [
-        ['Depresión bipolar', '300 mg/día, que es también el máximo.',
+        ['Depresión bipolar', '300 mg/d, que es también el máximo.',
          '300 mg; 600 mg no añadió beneficio, aunque «algunos pacientes» pueden beneficiarse.', 'Mismo dato, techo distinto.'],
         ['Mantenimiento', 'Solo añadida a litio o valproato; la monoterapia «no se ha evaluado sistemáticamente».',
          'Prevención de recurrencias en quien respondió a la quetiapina; describe el ensayo 144 (22,5 frente a 51,5 %).',

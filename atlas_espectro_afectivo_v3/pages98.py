@@ -203,7 +203,7 @@ def dxmbd(n, part):
           'Completó la fase doble ciego el 50,4 % (136 de 270).',
           'Parcial · pérdidas altas']],
         [dict(title='Dosis lejos de Auvelity', pill='I', body=[
-            'El ensayo usó 30 mg/día de dextrometorfano sin inhibidor del CYP2D6; Auvelity da 45 mg, una vez al día y luego dos, potenciados por '
+            'El ensayo usó 30 mg/d de dextrometorfano sin inhibidor del CYP2D6; Auvelity da 45 mg, una vez al día y luego dos, potenciados por '
             'el bupropión. Los resultados de uno no se trasladan al otro.']),
          dict(title='Un caso de 1996', pill='E · P907', body=[
             'Bostwick publicó el caso de una paciente bipolar en tratamiento con litio que presentó síntomas maníacos con dextrometorfano, '

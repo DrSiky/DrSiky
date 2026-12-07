@@ -129,7 +129,7 @@ LEADS = {
         'los subtipos I a IV con casos prototípicos (P77, 1999).',
     'Espectro: epidemiología y carga depresiva':
         'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I, del 1,1 % para el II y del 2,4 % para el subumbral (P155, '
-        '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P892, 2003), y los '
+        '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P13, 2003), y los '
         'episodios depresivos duran más que los maníacos (P157, 2017).',
     'Espectro y bipolaridad subumbral: historia familiar y propuestas':
         'En 305 historias, el 27–32 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
@@ -197,7 +197,7 @@ LEADS = {
     'Modelos del eje maníaco-depresivo: una, dos o un sistema':
         'Dos enfermedades (P240, 1999), un espectro unido por la recurrencia (P241, 2007) o un sistema de dimensiones latentes cuya '
         'predicción se degrada en pocos días (P239, 2025). Ninguna fuente lo contrasta con datos propios; el DSM-III siguió a '
-        'Leonhard (P262, P263, 2013).',
+        'Leonhard (P07, P263, 2013).',
     'Kindling y sensibilización: cuatro predicciones, pruebas parciales':
         'De cuatro predicciones, dos apoyadas: más recurrencia por episodio (+15 % unipolar, +9 % bipolar; Zúrich, 1,52 con 4 '
         'episodios y 2,19 con 10) y menos peso del estrés, solo en unipolares. Sin corregir por el número de episodios aparece la '
@@ -252,7 +252,7 @@ LEADS = {
         'CANMAT/ISBD 2021 no sitúa ningún fármaco en primera línea para los rasgos mixtos DSM-5 (P142). El único ECA dedicado, en la depresión unipolar mixta, favoreció a la lurasidona (MADRS −20,5 frente a −13,0; P692, 2016).',
     'Tratamiento de lo mixto: cronología de la evidencia, 2012–2025':
         'De 2012 a 2025, casi toda la evidencia procede de subgrupos post hoc; las revisiones coinciden en retirar el antidepresivo en monoterapia (P227, P230, P231). Solo la lumateperona tuvo los rasgos mixtos como objetivo primario (P232, 2025).',
-    'Episodios mixtos y ciclación rápida según Fountoulakis, 2014':
+    'Episodios mixtos y ciclación rápida según Fountoulakis (2015)':
         'De 27 fármacos, 10 tienen datos en el episodio mixto DSM-IV; solo el aripiprazol y la carbamazepina constan como eficaces en los componentes maníaco y depresivo (L14, 2015, datos hasta 2014).',
     'Estados mixtos según Ghaemi, 2015–2019':
         'Ghaemi estima mixtos la mitad de los episodios depresivos mayores con definiciones amplias (L05, 2015 y 2017). La síntesis de 19.198 pacientes da el 35,2 % en la depresión bipolar y el 23,8 % en la unipolar (P693, 2018).',
@@ -293,7 +293,7 @@ LEADS = {
     'Diagnóstico diferencial y comorbilidad: preguntas clave':
         'Límite, TDAH, sustancias y ansiedad son diferencial y comorbilidad a la vez (P29, P30, P35, P37); se atribuye por cronología e historia.',
     'Bipolar II frente a trastorno límite: qué discrimina':
-        'Discriminan la familia, el curso y la fenomenología del ánimo; no la impulsividad ni la respuesta al tratamiento (P247, 2019; P262, 2013).',
+        'Discriminan la familia, el curso y la fenomenología del ánimo; no la impulsividad ni la respuesta al tratamiento (P247, 2019; P07, 2013).',
     'Límite frente a bipolar: los criterios DSM uno por uno':
         'El abandono y la identidad clasifican bien al 85 %; la inestabilidad afectiva, presente en el 60 % de los bipolares, es la que peor discrimina (P450, 2020).',
     'Bipolar y límite: solapamiento, orden de aparición y coste':
@@ -463,17 +463,17 @@ LEADS = {
     'Manía aguda: magnitud comparada': 'En la red de Cipriani, todos los antimaníacos superaron al placebo, del haloperidol (−0,56) al valproato (−0,20); lamotrigina, gabapentina y topiramato, no (P83, 2011).',
     'Fase aguda: número necesario a tratar': 'NNT brutos de 3,8 a 7,1 en la manía y de 3,4 a 25 en la depresión; en la red de P85, 5 con lurasidona y 12 con cariprazina (P85, 2021).',
     'Manía aguda: ensayos frente a placebo y respuesta': 'En 2007, nueve fármacos con ensayos frente a placebo en manía aguda; respondió el 49\xa0% con litio y el 25\xa0% con placebo; en 21 ensayos, placebo del 31,2\xa0% (P722, 2007).',
-    'Manía aguda: grados de evidencia por fármaco según Fountoulakis, 2014': 'En 2014, trece fármacos con grado A en la manía; el grado global no informa de los dominios: el litio es A global y «No» en síntomas psicóticos (L14, 2015).',
+    'Manía aguda: grados de evidencia por fármaco según Fountoulakis (2015)': 'En 2014, trece fármacos con grado A en la manía; el grado global no informa de los dominios: el litio es A global y «No» en síntomas psicóticos (L14, 2015).',
     'Depresión bipolar: qué separa del placebo': 'Siete opciones superan al placebo en la depresión bipolar, de olanzapina-fluoxetina (0,41) a lamotrigina (0,16) (P84, 2023); aripiprazol y ziprasidona, negativos.',
     'Depresión bipolar: ensayos frente a placebo y litio': 'Hasta 2005, 31 ensayos con placebo (3.005 pacientes) en nueve fármacos (L13, 2007); en 2014, olanzapina-fluoxetina encabezó el efecto en 29 ECA (P723, 2014).',
-    'Depresión bipolar aguda: grados de evidencia según Fountoulakis, 2014': 'En 2014, grado A en la depresión solo para fluoxetina, lurasidona, olanzapina-fluoxetina y quetiapina; litio en monoterapia aguda, «Neg» (L14, 2015).',
+    'Depresión bipolar aguda: grados de evidencia según Fountoulakis (2015)': 'En 2014, grado A en la depresión solo para fluoxetina, lurasidona, olanzapina-fluoxetina y quetiapina; litio en monoterapia aguda, «Neg» (L14, 2015).',
     'Metaanálisis en red: manía (2022) y depresión bipolar (2024)': 'Trece fármacos superaron al placebo en la manía (P559, 2022) y los cinco antipsicóticos aprobados por la FDA en la depresión; la lumateperona, no en remisión (P560, 2024).',
     'Depresión bipolar: el modelo de círculos de Fountoulakis': 'Hipótesis inductiva: recaptación de noradrenalina y 5-HT1A en el centro; la recaptación de serotonina no explica el efecto (P322, 2012; P328, 2015).',
     'Perfil de receptores de los tratamientos con y sin eficacia en la depresión bipolar': 'Las dianas más frecuentes en los tratamientos eficaces fueron α1, D1 y H1 (71 puntos de diferencia), con solo dos tratamientos eficaces en el cálculo (P328, 2015).',
     'Mantenimiento: prevención por polaridad': 'En 41 ECA de mantenimiento, la superioridad se estima por polo (P87, 2021); el litio supera a los anticonvulsivos en la manía (RR 0,66; P88, 2014).',
     'Índice de polaridad de los tratamientos de mantenimiento': 'Índice de polaridad de 12,09 con risperidona a 0,40 con lamotrigina (P89, 2012); en 653 pacientes, la prescripción no lo siguió (P90, 2021).',
     'Brújula preventiva: manía frente a depresión': 'Quetiapina sobre la diagonal (HR 0,29 y 0,30); aripiprazol y asenapina, hacia la manía; quetiapina tras depresión, hacia la depresión (D05, D09, D11).',
-    'Mantenimiento: polaridad prevenida y viraje según Fountoulakis, 2014': 'En 2014, solo litio, lamotrigina, olanzapina y quetiapina prevenían las dos polaridades en monoterapia, casi siempre con muestras enriquecidas (L14, 2015).',
+    'Mantenimiento: polaridad prevenida y viraje según Fountoulakis (2015)': 'En 2014, solo litio, lamotrigina, olanzapina y quetiapina prevenían las dos polaridades en monoterapia, casi siempre con muestras enriquecidas (L14, 2015).',
     'Mantenimiento: tiempo hasta la recaída y NNT': 'Con retirada enriquecida, la recaída con placebo es alta (80,1\xa0% en Tohen 2006) y abarata el NNT; añadida, solo la quetiapina redujo ambos polos (P724, 2017).',
     'Profilaxis: ensayos frente a placebo y fuerza de la evidencia': 'Hasta 2006, 26 ensayos con placebo (3.720 pacientes), 17 de litio (L13, 2007); en la práctica británica, el litio fue la monoterapia más duradera (P725, 2016).',
     'Curso 17 · Mantenimiento con litio: antes y después': 'Con litio desaparecen las manías y queda una depresión subumbral (RR 0,52 y 0,78; P88, 2014); prevenir la depresión exige más litemia (P561, 2022).',
@@ -549,7 +549,7 @@ LEADS = {
     'Brexpiprazol: autorizaciones y discurso (2015–2026)': 'La FDA lo autoriza en tres indicaciones y la EMA en una, ninguna bipolar; el discurso procede de revisiones posteriores a los manuales.',
     'Brexpiprazol: la ficha, el receptorama y tres lecturas': 'La afinidad más alta es la 5-HT1A, por delante de la D2; ninguna ficha trata el TB ni advierte del viraje.',
     'Cariprazina: de la manía aguda al mantenimiento, 2015–2024': 'Antimaníaca en dos ensayos de 3 semanas (2015); el mantenimiento de 2024 no separó del placebo: recaída del 17,9 frente al 19,7\xa0%.',
-    'Cariprazina en la depresión del bipolar I (2016–2020)': 'Tres de cuatro ensayos separaron con 1,5 mg/día (2,5 a 4,0 puntos de MADRS) en el TB I; aprobada por la FDA el 24 de mayo de 2019.',
+    'Cariprazina en la depresión del bipolar I (2016–2020)': 'Tres de cuatro ensayos separaron con 1,5 mg/d (2,5 a 4,0 puntos de MADRS) en el TB I; aprobada por la FDA el 24 de mayo de 2019.',
     'Lumateperona en la depresión bipolar I y II (2021–2025)': 'Con 42 mg, MADRS −4,6 sola y −2,4 añadida a litio o valproato, en el TB I y II; aprobada en diciembre de 2021.',
     'Dextrometorfano en el TB: memantina (2020) y Auvelity (2022–2026)': 'Un ECA con dextrometorfano y memantina sobre valproato (HDRS, p = 0,03); Auvelity, indicado en el TDM, obliga a cribar el TB.',
     'ISRS: la evidencia en el trastorno bipolar, fármaco por fármaco': 'Casi todos los ensayos son de paroxetina, fluoxetina y sertralina; en el TB II, la fluoxetina sola viró en el 3,8\xa0%.',

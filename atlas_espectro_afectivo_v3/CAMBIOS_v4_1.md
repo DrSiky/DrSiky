@@ -1260,3 +1260,10 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Método: corte 7-dic-2026, 919 artículos, NICE sin el error 403, CDDR citado y enlazado en la OMS.
 - p. 428 años en la cabecera; p. 433 H; p. 432 «metaanálisis» y «y colaboradores».
 - Barrido global: niveles E como pastillas retirados en pp. 26–32 y 48–49; «y cols.»/«et al.» sustituidos en el cuerpo del libro; p. 43 H · L16; p. 136 «1.417».
+
+## v4.23 (7-dic-2026) · revisión de la bibliografía
+- Siete pares de claves duplicadas (mismo PMID) unificados en la clave más antigua: P262 → P07 (Ghaemi 2013), P549 → P15 (CINP-BD-2017, parte 3), P676 → P16 (Carvalho 2014), P892 → P13 (Judd 2003), P602 → P563 (Bartoli 2021), P619 → P564, P620 → P243. Se retiran las fichas repetidas (pages102.KEYMAP corrige las láminas replayadas; las nativas, en su fuente).
+- L01 (Ghaemi, Mood Disorders, 2.ª ed.) fechado 2008 en todo el libro; títulos «según Fountoulakis, 2014» → «según Fountoulakis (2015)», en línea con L14 (2015; datos hasta agosto de 2014).
+- «CANMAT/ISBD 2023» explicado como resumen y actualización de la evidencia de 2023 (P201) de la guía de 2018 (P91): glosario (p. 4), mapa de la p. 254 y fichas de fármacos; «CANMAT 2023» → «CANMAT/ISBD 2023».
+- «mg/día» → «mg/d» (forma mayoritaria y símbolo SI) en todas las láminas del atlas. El anexo de dosieres se reproduce tal como lo maquetó el autor y conserva su grafía («et al.», «mg/día», «G1 CANMAT 2023»).
+- Atlas 864 pp. + contraportada (la bibliografía pierde dos pliegos).

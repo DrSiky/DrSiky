@@ -39,12 +39,6 @@ REFS73 = [
     ('P618', 'Pramipexole to improve cognition in bipolar disorder: a randomized controlled trial.', 'A R Van Meter, '
      'M M Perez-Rodriguez, R J Braga et al.', 'J Clin Psychopharmacol. 2021;41(4):421-427.', '10.1097/JCP.0000000000001407',
      '33956703'),
-    ('P619', 'Pramipexole augmentation for treatment-resistant unipolar and bipolar depression in the real world: a systematic '
-     'review and meta-analysis.', 'A Tundo, S Betro\', R de Filippis et al.', 'Life (Basel). 2023;13(4):1043.',
-     '10.3390/life13041043', '37109571'),
-    ('P620', 'A randomised double-blind, placebo-controlled trial of pramipexole in addition to mood stabilisers for patients '
-     'with treatment-resistant bipolar depression (the PAX-BD study).', 'R H McAllister-Williams, N Goudie, L Azim et al.',
-     'J Psychopharmacol. 2025;39(2):106-120.', '10.1177/02698811241309622', '39829389'),
     ('P621', 'Pramipexole in addition to mood stabilisers for treatment-resistant bipolar depression: the PAX-BD randomised '
      'double-blind placebo-controlled trial.', 'H McAllister-Williams, N Goudie, L Azim et al.', 'Health Technol Assess. '
      '2025;29(21):1-216.', '10.3310/HBFC1953', '40455248'),

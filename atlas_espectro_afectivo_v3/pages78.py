@@ -70,9 +70,9 @@ def lane(*a, **k):
 EVID = [
     (1973.5, 'Okuma, informe preliminar japonés: efecto antimaníaco y profiláctico (publicación sin resumen).', 'P746'),
     (1980.5, 'Doble ciego con placebo intercalado: respuesta parcial o marcada en 7 de 9 maníacos y mejoría en 5 de 13 '
-             'deprimidos, con 600–1.600 mg/día y niveles de 8–12 µg/mL; recaídas al sustituirla por placebo.', 'P745'),
+             'deprimidos, con 600–1.600 mg/d y niveles de 8–12 µg/mL; recaídas al sustituirla por placebo.', 'P745'),
     (1981.2, 'Profilaxis de 1 año, 22 pacientes con placebo inerte: eficaz en el 60 frente al 22,2 % (p < 0,10).', 'P747'),
-    (1987.5, 'Diseño ABAB, 19 maníacos, 1.240 mg/día: mejoría rápida en 12; mejor con disforia y ciclación rápida.',
+    (1987.5, 'Diseño ABAB, 19 maníacos, 1.240 mg/d: mejoría rápida en 12; mejor con disforia y ciclación rápida.',
      'citado en L14'),
     (2004.3, 'Forma ER, 204 maníacos o mixtos, 3 semanas: respuesta del 41,5 frente al 22,4 %; completó el 47,1 %; 756 mg y '
              '8,9 µg/mL al final.', 'P752'),
@@ -99,7 +99,7 @@ COMP = [
     (2004.25, 'HLA-B*1502 y síndrome de Stevens-Johnson por carbamazepina en población han.', 'P759', 0),
     (2014.8, 'Red de mantenimiento, 33 ECA: recurrencia RR 0,68 (0,44–1,06) frente a placebo; peor tolerada que la '
              'lamotrigina.', 'P757', 0),
-    (2026.3, 'Red por dosis, 44 ECA: 400 y 650 mg/día superan al placebo en el análisis de bajo riesgo de sesgo.', 'P758', 0),
+    (2026.3, 'Red por dosis, 44 ECA: 400 y 650 mg/d superan al placebo en el análisis de bajo riesgo de sesgo.', 'P758', 0),
 ]
 
 
@@ -180,11 +180,11 @@ def cbzfile(n, part):
     panel(it, 50, t0, 560, t1, 'Ficha de fuente única · FDA, Equetro (N65; 10/2022)', accent=NAVY)
     rows = [
         ('Indicación', 'Episodios maníacos o mixtos agudos del TB I, por dos ensayos de 3 semanas. Solo la forma ER.'),
-        ('Dosis', '200 mg dos veces al día, subiendo 200 mg/día; por encima de 1.600 mg no se estudió en la manía.'),
+        ('Dosis', '200 mg dos veces al día, subiendo 200 mg/d; por encima de 1.600 mg no se estudió en la manía.'),
         ('Recuadro', 'SSJ/NET (1–6 por 10.000 en caucásicos, unas 10 veces más en Asia); anemia aplásica y agranulocitosis, '
                      '5–8 veces la población general.'),
         ('Ensayos', 'YMRS −7,8 frente a −4,8 (diferencia −3,5; p = 0,033) y −14,8 frente a −7,0 (−8,0; p < 0,0001); dosis '
-                    'medias de 952 y 726 mg/día.'),
+                    'medias de 952 y 726 mg/d.'),
         ('Efectos', 'Mareo 44 frente a 12 %; somnolencia 32/13; náuseas 29/10; vómitos 18/3; ataxia 15/0,4; exantema 7/4.'),
         ('Interacciones', 'Valproato y quetiapina inhiben la epóxido hidrolasa; el aripiprazol requiere doblar la dosis; '
                           'reduce los anticonceptivos hormonales.'),
@@ -248,7 +248,7 @@ def cbzfile(n, part):
     rows2 = [
         ['Indicación en el TB', 'Episodios maníacos o mixtos agudos del TB I (solo Equetro).',
          'Manía y tratamiento profiláctico de la enfermedad maníaco-depresiva.', 'España autoriza la profilaxis; EE. UU., no.'],
-        ['Dosis', '200 mg/12 h, +200 mg/día; hasta 1.600 mg.', '400–1.600 mg/día, por lo general 400–600 en 2–3 tomas; subida '
+        ['Dosis', '200 mg/12 h, +200 mg/d; hasta 1.600 mg.', '400–1.600 mg/d, por lo general 400–600 en 2–3 tomas; subida '
          'rápida en la manía.', 'Rangos iguales; la AEMPS da una dosis habitual.'],
         ['HLA', 'Genotipar HLA-B*1502 en ascendencias de riesgo (recuadro); cita HLA-A*3101.', 'HLA-B*1502 en población han y '
          'tailandesa.', 'Misma alerta, distinta población nombrada.'],

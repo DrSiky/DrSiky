@@ -26,7 +26,7 @@ def pg_new(name):
 EVID = [
     (2000.0, 'NIMH, estudio preliminar con un inhibidor de la PKC; según Zarate, los síntomas maníacos bajan en 3–7 días.',
      'P588 · P589'),
-    (2007.7, 'Doble ciego, 16 pacientes, 20–140 mg/día, 3 semanas: YMRS −18,3 frente a +4,7 (d = 1,08); respuesta 63 '
+    (2007.7, 'Doble ciego, 16 pacientes, 20–140 mg/d, 3 semanas: YMRS −18,3 frente a +4,7 (d = 1,08); respuesta 63 '
              'frente a 13 % (p = 0,12).', 'P589 · L14, pág. 501'),
     (2008.2, 'Doble ciego, 66 pacientes, 3 semanas, lorazepam hasta 5 mg: la YMRS baja 5,84 puntos por semana y sube 1,50 '
              'con placebo (p < 0,001).', 'P590'),
@@ -60,7 +60,7 @@ DISC = [
     (2015.4, 'Fountoulakis: «probablemente» eficaz; apoya combinarlo con litio o valproato.', 'L14, pp. 502, 521'),
     (2018.2, 'CANMAT/ISBD: tercera línea, nivel 2; rebajado por el cáncer uterino y la poca '
              'experiencia.', 'P91, tabla 13'),
-    (2021.7, 'Bartoli y colaboradores: certeza muy baja en la manía.', 'P602'),
+    (2021.7, 'Bartoli y colaboradores: certeza muy baja en la manía.', 'P563'),
     (2023.0, 'Gupta y Singh: ¿decisión prematura o pragmática?', 'P603'),
     (2024.3, 'Joseph y colaboradores: comparador quizá subterapéutico; suben los lípidos.', 'P604'),
 ]
@@ -106,7 +106,7 @@ def tamfile(n, part):
     rows = [
         ['Indicación', 'Cáncer de mama, carcinoma ductal in situ y reducción del riesgo en mujeres de alto riesgo.',
          'Solo cáncer de mama.', 'Ninguna menciona el TB ni la manía.'],
-        ['Dosis', '20–40 mg/día.', '20–40 mg/día, durante al menos 5 años.',
+        ['Dosis', '20–40 mg/d.', '20–40 mg/d, durante al menos 5 años.',
          'Los ensayos de la manía usaron 20–140 mg (P589) y 40–160 mg (L14, pág. 501).'],
         ['Psiquiátricos', 'Depresión, «infrecuente».', 'El apartado 4.8 no tiene categoría psiquiátrica.',
          'El riesgo depresivo de las cohortes oncológicas (P601) no llega a las fichas.'],
@@ -153,7 +153,7 @@ def tamfile(n, part):
     y = t2 + 56
     for head, body in (
         ('Mucho efecto, poca certeza', 'Cinco ensayos pequeños, de 3 a 6 semanas, dan un efecto grande (DME −2,14; P599), '
-         'pero la certeza es muy baja (P602). Se permitía lorazepam (P590, P591) y no hay ensayos en depresión ni en '
+         'pero la certeza es muy baja (P563). Se permitía lorazepam (P590, P591) y no hay ensayos en depresión ni en '
          'prevención (P599).'),
         ('Del antiestrógeno al endoxifeno', 'El endoxifeno, metabolito activo que forma el CYP2D6, llegó a autorizarse en '
          'India (P603). La revisión de 2024 juzga quizá subterapéutico el divalproato de 1.000 mg con que se comparó y señala '

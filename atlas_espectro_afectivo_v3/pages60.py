@@ -29,7 +29,7 @@ def pg_new(name):
 
 # ------------------------------------------------------------------ carriles
 EVID = [
-    (2003.3, 'Manía, 210 aleatorizados 2:1, 3 semanas, 80–160 mg/día: separa del placebo en la escala de manía del SADS-C '
+    (2003.3, 'Manía, 210 aleatorizados 2:1, 3 semanas, 80–160 mg/d: separa del placebo en la escala de manía del SADS-C '
              'desde el día 2.', 'P378'),
     (2005.5, 'Réplica de 21 días, 137 frente a 65: escala de manía −11,1 frente a −5,6; abandono por efectos adversos 5,8 '
              'frente a 1,5 %.', 'P379'),
@@ -126,7 +126,7 @@ def zipfile(n, part):
         ('Dosis', 'Manía: 40 mg cada 12 h con comida; de 60 a 80 mg cada 12 h desde el día 2.'),
         ('Contraindicación', 'QT largo, infarto reciente, insuficiencia cardiaca descompensada, otros fármacos que alargan el QT '
                              'y, desde 2025, IMAO.'),
-        ('QTc', 'Unos 10 ms más que el placebo con 160 mg/día; de 9 a 14 ms más que otros antipsicóticos. QTc > 500 ms: '
+        ('QTc', 'Unos 10 ms más que el placebo con 160 mg/d; de 9 a 14 ms más que otros antipsicóticos. QTc > 500 ms: '
                 '2 de 2.988 frente a 1 de 440.'),
         ('Efectos (TB)', 'Somnolencia 31 frente a 12 %; extrapiramidales 31 frente a 12 %; acatisia 10 frente a 5 %; abandono '
                          '6,5 frente a 3,7 %.'),

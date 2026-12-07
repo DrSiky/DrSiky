@@ -209,7 +209,7 @@ def lurafile(n, part):
     rows = [
         ('Indicación', 'Esquizofrenia (adultos y 13 a 17 años). Depresión del TB I del adulto, sola o añadida a litio o '
                        'valproato, y de 10 a 17 años sola. La eficacia en la manía no está establecida.'),
-        ('Dosis', '20–120 mg/día en una toma, con alimento (≥ 350 kcal). En monoterapia, 80–120 mg no añadieron eficacia a '
+        ('Dosis', '20–120 mg/d en una toma, con alimento (≥ 350 kcal). En monoterapia, 80–120 mg no añadieron eficacia a '
                   '20–60 mg. De 10 a 17 años, 20–80 mg.'),
         ('Absorción', 'Con comida, el AUC se duplica y la Cmáx se triplica; semivida media de 18 h tras 40 mg (D06).'),
         ('Interacciones', 'Contraindicada con inhibidores e inductores potentes del CYP3A4; ajuste con los moderados (D06).'),
@@ -268,7 +268,7 @@ def lurafile(n, part):
          'Latuda 18,5, 37 y 74 mg, que CIMA declara equivalentes a 18,6, 37,2 y 74,5 mg de lurasidona (D06).',
          'Mismos comprimidos con otro rótulo: sal frente a base.'],
         ['Manía y prevención', 'Eficacia en la manía no establecida; sin indicación de mantenimiento (N59).',
-         'Sin indicación (D06). CANMAT 2023 la acepta en segunda línea con litio o divalproato (D06).',
+         'Sin indicación (D06). CANMAT/ISBD 2023 la acepta en segunda línea con litio o divalproato (D06).',
          'El único ensayo de mantenimiento falló (P796).'],
         ['Pediatría', 'De 10 a 17 años, por un ensayo de 6 semanas (P795) y una extensión de 2 años (P800).',
          'Solo esquizofrenia, desde los 13 años (D06).', 'Datos pediátricos sin traducción en España.'],
@@ -285,7 +285,7 @@ def lurafile(n, part):
             'no fue significativo (P798) y Lin 2024 sitúa el óptimo en 40–60 mg (P803).']),
         dict(title='Un mantenimiento no demostrado', pill='E · G · I', body=[
             'En Calabrese 2017 (P796) la reducción del 29 % del riesgo de recurrencia no fue significativa; solo tras un '
-            'episodio depresivo (HR 0,57). Aun así, CANMAT 2023 y VA/DoD 2023 la aceptan para prevenir (D06).'])],
+            'episodio depresivo (HR 0,57). Aun así, CANMAT/ISBD 2023 y VA/DoD 2023 la aceptan para prevenir (D06).'])],
         t3, X3, where='lurafile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('lurafile: tarjetas hasta %.0f' % tq)

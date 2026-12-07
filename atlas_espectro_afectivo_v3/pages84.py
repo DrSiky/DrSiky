@@ -197,7 +197,7 @@ def venlfile(n, part):
     rows = [
         ('Indicación', 'FDA: depresión mayor, ansiedad generalizada, ansiedad social y pánico. AEMPS: además, prevención de '
                        'las recurrencias de la depresión mayor. Ninguna en el TB.'),
-        ('Dosis', 'CIMA: 75 mg/día de liberación prolongada; en la depresión, hasta 375 mg, con aumentos cada 2 semanas o '
+        ('Dosis', 'CIMA: 75 mg/d de liberación prolongada; en la depresión, hasta 375 mg, con aumentos cada 2 semanas o '
                   'más (N73).'),
         ('Cinética', 'Semivida de 5 ± 2 h de la venlafaxina y de 11 ± 2 h de la O-desmetilvenlafaxina, activa, formada por '
                      'el CYP2D6 (N72, 1999).'),

@@ -172,7 +172,7 @@ def valfile(n, part):
     rows = [
         ('Indicación', 'Episodios maníacos del TB, por ensayos de 3 semanas. Más allá de 3 semanas, eficacia y seguridad no '
                        'demostradas: reevaluar.'),
-        ('Dosis', '750 mg/día repartidos, subiendo lo antes posible; en los ensayos, valle de 50–125 µg/mL en unos 14 días. '
+        ('Dosis', '750 mg/d repartidos, subiendo lo antes posible; en los ensayos, valle de 50–125 µg/mL en unos 14 días. '
                   'Máximo, 60 mg/kg/día.'),
         ('Recuadro', 'Hepatotoxicidad (sobre todo los 6 primeros meses; contraindicado con POLG), riesgo fetal y pancreatitis.'),
         ('Manía', 'Náuseas 22 frente a 15 %; somnolencia 19 frente a 12; vómitos 12 frente a 3, la única diferencia significativa. '
@@ -181,7 +181,7 @@ def valfile(n, part):
                          'normal, también con topiramato.'),
         ('Interacciones', 'Los carbapenémicos lo hunden; la semivida de la lamotrigina pasa de 26 a 70 h; los inductores '
                           'duplican su aclaramiento.'),
-        ('Embarazo', 'Espina bífida en el 1–2 % frente al 0,06–0,07 %; malformación mayor en el 9–11 % con unos 1.000 mg/día.'),
+        ('Embarazo', 'Espina bífida en el 1–2 % frente al 0,06–0,07 %; malformación mayor en el 9–11 % con unos 1.000 mg/d.'),
     ]
     _tab(it, 68, t0 + 52, [86, 388], ['Apartado', 'Contenido'], [list(r) for r in rows], size=9.0, lead=11.1, pad=3.4,
          where='valfile-ficha', ymax=t1 - 8)

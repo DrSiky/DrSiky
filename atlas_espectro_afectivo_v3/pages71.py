@@ -309,13 +309,13 @@ def cari(n, part):
     def left(tmp):
         x, w = 68, 504
         b = para(tmp, x, t0 + 56, 'Agonista parcial D3/D2 con unión preferente a D3. Dos ensayos aleatorizados de tres semanas, '
-                 'con dosis flexible de 3 a 12 mg/día, en episodios maníacos o mixtos del bipolar I. Respuesta en la YMRS (mejoría '
+                 'con dosis flexible de 3 a 12 mg/d, en episodios maníacos o mixtos del bipolar I. Respuesta en la YMRS (mejoría '
                  'del 50 % o más):', w, size=S, lead=LD, color=INK)
         b = bars(tmp, x, b + 22, [('Fase II · cariprazina', 48, MAN, '48 %'), ('Fase II · placebo', 25, GRAY, '25 %'),
                                   ('Fase III · cariprazina', 58.9, MAN, '58,9 %'), ('Fase III · placebo', 44.1, GRAY, '44,1 %')],
                  70, w, 170, pitch=25, lsize=10.2, h=11)
         return _bul(tmp, x, b + 4, w, [
-            'Fase II (Durgam y colaboradores): 118 por brazo, dosis media de 8,8 mg/día; diferencia en la YMRS de −6,1 puntos. Acatisia '
+            'Fase II (Durgam y colaboradores): 118 por brazo, dosis media de 8,8 mg/d; diferencia en la YMRS de −6,1 puntos. Acatisia '
             'del 22 % frente al 6 % y síntomas extrapiramidales del 16 % frente al 1 %; la glucosa en ayunas subió más que con '
             'placebo.',
             'Fase III (Sachs y colaboradores): 158 frente a 154; la separación se vio ya el día 4. Remisión del 51,9 % frente al 34,9 %; '
@@ -334,10 +334,10 @@ def cari(n, part):
         tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
         b = para(tmp, x, b + 30, 'Mantenimiento: retirada aleatorizada de fase 3b (McIntyre y colaboradores, 2024)', w, size=S, lead=LD,
                  color=NAVY, font='Roboto-Medium') + 4
-        b = para(tmp, x, b, 'De 896 pacientes tratados 16 semanas con 3 mg/día en abierto, 440 estables pasaron a doble ciego '
+        b = para(tmp, x, b, 'De 896 pacientes tratados 16 semanas con 3 mg/d en abierto, 440 estables pasaron a doble ciego '
                  'hasta 39 semanas. Recaída de cualquier episodio:', w, size=S, lead=LD, color=INK)
-        b = bars(tmp, x, b + 22, [('3 mg/día · n = 148', 17.9, MAN, '17,9 % · HR 0,89 (0,5–1,5)'),
-                                  ('1,5 mg/día · n = 147', 16.8, MAN, '16,8 % · HR 0,83 (0,5–1,4)'),
+        b = bars(tmp, x, b + 22, [('3 mg/d · n = 148', 17.9, MAN, '17,9 % · HR 0,89 (0,5–1,5)'),
+                                  ('1,5 mg/d · n = 147', 16.8, MAN, '16,8 % · HR 0,83 (0,5–1,4)'),
                                   ('Placebo · n = 145', 19.7, GRAY, '19,7 %')], 40, w, 150, pitch=25, lsize=10.2, h=11)
         return para(tmp, x, b + 2, 'Abandonos por efectos adversos: 7,5 % en la fase abierta y 1,6 % en la doble ciego.', w,
                     size=SS, lead=LS, color=GRAY)

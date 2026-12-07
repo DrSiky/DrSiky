@@ -143,7 +143,7 @@ COMB_COLS = [('con\nestab.', 41), ('con\nCBZ', 41), ('con\nLTG', 41), ('con\nlit
 
 
 def fk_mania(n, part):
-    it = new_page('Manía aguda: grados de evidencia por fármaco según Fountoulakis, 2014', 'PARTE %s  ·  EFICACIA · MANÍA' % part,
+    it = new_page('Manía aguda: grados de evidencia por fármaco según Fountoulakis (2015)', 'PARTE %s  ·  EFICACIA · MANÍA' % part,
                   tag_ok('E · L14, tablas 16.1–16.3 (págs. 471–472), datos hasta agosto de 2014 | I · transcripción; no es una recomendación | relación con pp. %d y %d'
                          % (pg_old(125), pg_old(128))), n)
     subtitle(it, 'Trece fármacos alcanzan el grado A en monoterapia y seis tienen datos negativos; el autor separa la eficacia global de la de cada dominio sintomático.')
@@ -203,7 +203,7 @@ DEP_COMB = [  # con estabilizador, carbamazepina, lamotrigina, litio, valproato
 
 
 def fk_dep(n, part):
-    it = new_page('Depresión bipolar aguda: grados de evidencia según Fountoulakis, 2014', 'PARTE %s  ·  EFICACIA · DEPRESIÓN' % part,
+    it = new_page('Depresión bipolar aguda: grados de evidencia según Fountoulakis (2015)', 'PARTE %s  ·  EFICACIA · DEPRESIÓN' % part,
                   tag_ok('E · L14, tablas 16.4, 16.5 y 16.9 (págs. 473, 474 y 478), datos hasta agosto de 2014 | I · transcripción; no es una recomendación | relación con pp. %d y %d'
                          % (pg_old(129), pg_old(88))), n)
     subtitle(it, 'Grado A en monoterapia solo para fluoxetina, lurasidona, olanzapina-fluoxetina y quetiapina; la mayoría de los cruces no tiene datos.')
@@ -279,7 +279,7 @@ MAINT_COMB = [  # con tratamiento habitual, carbamazepina, lamotrigina, litio, v
 
 
 def fk_maint(n, part):
-    it = new_page('Mantenimiento: polaridad prevenida y viraje según Fountoulakis, 2014', 'PARTE %s  ·  EFICACIA · MANTENIMIENTO' % part,
+    it = new_page('Mantenimiento: polaridad prevenida y viraje según Fountoulakis (2015)', 'PARTE %s  ·  EFICACIA · MANTENIMIENTO' % part,
                   tag_ok('E · L14, tablas 16.6 y 16.7 (págs. 475–476), datos hasta agosto de 2014 | I · transcripción; no es una recomendación | relación con pp. %d y %d'
                          % (pg_old(130), pg_old(132))), n)
     subtitle(it, 'Solo litio, lamotrigina, olanzapina y quetiapina previenen las dos polaridades en monoterapia; en la mayoría de los fármacos con datos, la muestra del ensayo era enriquecida.')
@@ -319,7 +319,7 @@ MIXED_EMPTY = ['amisulprida', 'cariprazina', 'clorpromazina', 'clozapina', 'TEC'
 
 
 def fk_mixed(n, part):
-    it = new_page('Episodios mixtos y ciclación rápida según Fountoulakis, 2014', 'PARTE %s  ·  MIXTICIDAD · TRATAMIENTO' % part,
+    it = new_page('Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'PARTE %s  ·  MIXTICIDAD · TRATAMIENTO' % part,
                   tag_ok('E · L14, tablas 16.8 y 16.9 (págs. 477–478), datos hasta agosto de 2014; episodio mixto del DSM-IV | I · transcripción | relación con pp. %d y %d'
                          % (pg_old(38), pg_old(39))), n)
     subtitle(it, 'Diez de veintisiete fármacos tienen datos en el episodio mixto; solo aripiprazol y carbamazepina constan como eficaces en los dos componentes.')
