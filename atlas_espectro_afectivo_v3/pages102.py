@@ -197,6 +197,28 @@ SUB = [
     ('(Tohen y cols., 2009)', '(Tohen y colaboradores, 2009)', 1),
     ('(Swann y cols., 2013)', '(Swann y colaboradores, 2013)', 1),
     ('(Faedda y cols., 2019)', '(Faedda y colaboradores, 2019)', 1),
+    # Cap. 8 (v4.12)
+    ('% de 85 pacientes no seleccionados (P210, 2000); muestras terciarias', '23\u00a0% de 85 pacientes no seleccionados (P210, 2000); muestras terciarias', 1),
+    ('no bastan (N4; p.', 'no bastan (N4;', 1),
+    ('183). La lámina 13 (p. 185) ilustra', 'p.\u00a0183). El curso 13 (p. 185) ilustra', 1),
+    ('no atribuible a otra causa (pp.', 'no atribuible a otra causa (N4;', 1),
+    ('133–183).', 'p.\u00a0183).', 1),
+    ('bajó del 60 al 45', 'bajó del 60 al', 1),
+    ('% (submuestras pequeñas; en L02)', '45\u00a0% (submuestras pequeñas; en L02)', 1),
+    ('Posición de Ghaemi y cols. (2003, P244)', 'Posición de Ghaemi y colaboradores (2003, P244)', 1),
+    ('la lámina 14 (p. 190) lo ilustra', 'el curso 14 (p. 190) lo ilustra', 1),
+    ('La lámina 14 (p. 190) muestra', 'El curso 14 (p. 190) muestra', 1),
+    ('1785 mujeres con 3017 nacidos vivos', '1.785 mujeres con 3.017 nacidos vivos', 1),
+    ('Revisión clínica de Solmi y cols. (2017)', 'Revisión clínica de Solmi y colaboradores (2017)', 1),
+    ('la ansiedad comórbida fue del 56,5', 'la ansiedad comórbida fue del', 1),
+    ('% en TB II, 52,5 % en depresión mayor', '56,5\u00a0% en TB II, 52,5 % en depresión mayor', 1),
+    ('9 encuestas, 218 397 personas', '9 encuestas, 218.397 personas', 1),
+    ('40 estudios, 14 914 personas', '40 estudios, 14.914 personas', 1),
+    ('y la obesidad (15,0', 'y la obesidad', 1),
+    ('%) superan a la población', '15,0\u00a0%) superan a la población', 1),
+    ('(28 estudios; n = 5273)', '(28 estudios; n = 5.273)', 1),
+    ('(14 estudios; n = 1814)', '(14 estudios; n = 1.814)', 1),
+    ('7466 adolescentes estadounidenses', '7.466 adolescentes estadounidenses', 1),
 ]
 
 # Cap. 2 (v4.6) · sustituciones en líneas centradas: se recalcula x para conservar el centro
@@ -329,6 +351,33 @@ PARA = [
       'predictor ni un criterio. El estadiaje de la ISBD está en la p.', '171.'],
      'Los tres documentos son consensos: ordenan la evidencia y proponen términos, pero ninguno valida por sí mismo un predictor ni '
      'un criterio. El estadiaje de la ISBD está en la p.\u00a0171.', 4),
+    # Cap. 8 (v4.12)
+    (['Continuar el antidepresivo se asoció con una tendencia a menos síntomas depresivos (diferencia de −1,84 criterios DSM-IV) y con',
+      'una recaída depresiva algo más tardía (HR 2,13 [1,00–4,56]), sin más síntomas maníacos. No mejoró los episodios nuevos ni el',
+      'tiempo en remisión. El intervalo publicado de la diferencia (−0,08 a 3,77) no contiene la estimación puntual; se reproduce tal como',
+      'figura en el resumen.'],
+     'Continuar el antidepresivo se asoció con una tendencia a menos síntomas depresivos (diferencia de −1,84 criterios DSM-IV) y con '
+     'una recaída depresiva algo más tardía (HR 2,13 [1,00–4,56]), sin más síntomas maníacos. No mejoró los episodios nuevos ni el '
+     'tiempo en remisión. El intervalo publicado de la diferencia (−0,08 a 3,77) no contiene la estimación puntual; se reproduce tal como '
+     'se publicó.', 4),
+    (['Un análisis agregado muestra que la duración se asocia con la respuesta al placebo y con la separación fármaco-placebo, que es el',
+      'supuesto de la lámina. El resumen no da el sentido de la relación, y el atlas no lo deduce.'],
+     'Un análisis agregado muestra que la duración se asocia con la respuesta al placebo y con la separación fármaco-placebo, que es el '
+     'supuesto de la lámina. El sentido de esa relación no se precisa, y el atlas no lo deduce.', 2),
+    (['Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer',
+      'patología. Enlaza con el riesgo suicida (p. 415) y con el chemsex (p. 191). No se localizaron',
+      'datos específicos de trastorno bipolar en personas LGTB que cumplieran los criterios de', 'selección del atlas.'],
+     'Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer patología. Enlaza con el riesgo '
+     'suicida (p.\u00a0415) y con el chemsex (p.\u00a0191). Faltan datos de trastorno bipolar diagnosticado en personas LGTB; '
+     'P709 (abajo) mide síntomas maníacos, no diagnósticos.', 4),
+    (['Es un dato prospectivo sobre el polo maníaco, que faltaba en la lámina: la discriminación por orientación sexual precedió a más',
+      'síntomas maníacos, ajustando por síntomas maníacos, ansiosos y depresivos previos, consumo, ingresos y otras covariables.'],
+     'Es un dato prospectivo sobre el polo maníaco: la discriminación por orientación sexual precedió a más síntomas maníacos, '
+     'ajustando por síntomas maníacos, ansiosos y depresivos previos, consumo, ingresos y otras covariables.', 2),
+    (['Mide síntomas en una escala, no diagnósticos de trastorno bipolar, por lo que la nota de la derecha sigue vigente. La discriminación',
+      'es percibida y autoinformada, y la orientación sexual de los participantes no se analiza por separado en el resumen.'],
+     'Mide síntomas en una escala, no diagnósticos de trastorno bipolar, por lo que la nota de la derecha sigue vigente. La discriminación '
+     'es percibida y autoinformada, y la orientación sexual de los participantes no se informa por separado.', 2),
 ]
 
 # Cap. 3 (v4.7) · sustituciones exactas en una página concreta (texto idéntico en otras páginas)
@@ -453,6 +502,41 @@ SUBP = [
     (175, 'E · consenso P566 (2009) | E · P565 (2013), P567 (2019) | relación con pp. 171, 78 y 168',
           'H · consenso P566 (2009) | E · P565 (2013) | E/H · P567 (2019) | relación con pp. 171, 78 y 168'),
     (175, 'E · P566', 'H · P566'),
+    # Cap. 8 (v4.12)
+    (179, 'Atribuida al antidepresivo en el 26–35 % de tres series de los noventa (P202, 2000) y en el 23',
+          'Atribuida al antidepresivo en el 26–35 % de tres series de los noventa (P202, 2000) y en el'),
+    (179, 'E (experto) · P206 (2008), págs. 763 y 771–772 | E · P38, P39, P202, P210, P212, P214, P256 | I · cada afirmación remite a la lámina que la contrasta',
+          'H · P206 (2008), págs. 763 y 771–772 | E · P38 (2014), P39 (2010), P202 (2000), P210 (2000), P212 (2004), P214 (2001), P256 (2007) | I · cada afirmación remite a la lámina que la contrasta'),
+    (180, 'E · P212, P211, P214–P216, P39, P206, L02 | I · definiciones y seguimientos distintos | relación con pp. 153 y 182',
+          'E · P212 (2004), P211 (2006), P214–P216 (2001–2006), P39 (2010), P206 (2008), L02 (2006) | I · definiciones y seguimientos distintos | relación con pp. 153 y 182'),
+    (181, 'E2 · P904 (revisión sistemática sin metaanálisis, 2026) | E6 · P905 (revisión narrativa en jóvenes, 2020) | I · estado asignado por el atlas | relación con pp. 180 y 186',
+          'E · P904 (revisión sistemática sin metaanálisis, 2026) | H · P905 (revisión narrativa en jóvenes, 2020) | I · estado asignado por el atlas | relación con pp. 180 y 186'),
+    (182, 'E · P37, P38, P39, P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas',
+          'E · P37 (2019), P38 (2014), P39 (2010), P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas'),
+    (186, 'E · P207, P210, P202, L02 (Kukopulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428',
+          'E · P207 (1988), P210 (2000), P202 (2000), L02 (2006; Kukopulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428'),
+    (187, 'E · P256 (2007), P257 (2011), P258 (2008), P212 | E (experto) · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182',
+          'E · P256 (2007), P257 (2011), P258 (2008), P212 (2004) | H · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 182'),
+    (188, 'E · P250 (2008), P251–P254, P707 (2015) | E (experto) · L01 (2007), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto',
+          'E · P250 (2008), P251–P254 (2011–2014), P707 (2015) | H · L01 (2007), L05 (feb. 2015), L03 (2019) | I · el diseño puede ocultar el efecto'),
+    (189, 'F · ventana según el sistema (N1, N3) | E · P40, P41 | E · P660–P662 (2006–2013) | I · qué registra el atlas; no es una pauta de manejo',
+          'F · ventana según el sistema (N1, N3) | E · P40 (2014), P41 (2016) | E · P660–P662 (2006–2013) | I · qué registra el atlas; no es una pauta de manejo'),
+    (191, 'E · P45–P51 | F · atribución por cronología (p. 183) | I · no prescriptivo: fenómenos descritos para ordenar la entrevista',
+          'E · P45–P51 (2001–2021) | F · atribución por cronología (p. 183) | I · no prescriptivo: fenómenos descritos para ordenar la entrevista'),
+    (193, 'E · L13 (2007; ECA 1990, estudios de 1969 a 2006) | E · P657–P659 (2015–2016) | E · opinión de expertos, 2007 | I · cifras que dependen del instrumento | relación con p. 191',
+          'E · L13 (2007; ECA 1990, estudios de 1969 a 2006) | E · P657–P659 (2015–2016) | H · opinión de expertos, 2007 | I · cifras que dependen del instrumento | relación con p. 191'),
+    (195, 'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 185',
+          'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 192'),
+    (196, 'E · P188 (520 pacientes, Corea del Sur), P187 (primer tratamiento, Noruega) | E · P708 (2016) | I · asociación, no causalidad | relación con pp. 23, 107–108 y 191',
+          'E · P188 (2027; 520 pacientes, Corea del Sur), P187 (2021; primer tratamiento, Noruega) | E · P708 (2016) | I · asociación, no causalidad | relación con pp. 23, 107–108 y 191'),
+    (200, 'E · P67–P69, P709 (2025) | H · modelo de estrés de minorías (P67) | I · el atlas sitúa el riesgo en el contexto, no en la orientación',
+          'E · P67 (2003), P68 (2008), P69 (2016), P709 (2025) | H · modelo de estrés de minorías (P67) | I · el atlas sitúa el riesgo en el contexto, no en la orientación'),
+    (181, 'E2 · P904', 'E · P904'),
+    (181, 'E6 · P905', 'H · P905', 2),
+    (187, 'E · Ghaemi, 2010', 'H · Ghaemi, 2010'),
+    (187, 'E · L03', 'H · L03'),
+    (188, 'E · L01, L05, L03', 'H · L01, L05, L03'),
+    (188, 'E · L03, L05', 'H · L03, L05'),
 ]
 
 
@@ -514,10 +598,13 @@ def apply(pages, log):
             x['text'] = new
             x['x'] = c - sw(new, x['font'], x['size']) / 2
             log.append((n, old, new))
-    for pg, old, new in SUBP:
+    for entry in SUBP:
+        pg, old, new = entry[:3]
+        want = entry[3] if len(entry) > 3 else 1
         hits = [x for x in _texts(pages[pg]) if x['text'] == old]
-        assert len(hits) == 1, ('pages102 SUBP', pg, old, len(hits))
-        hits[0]['text'] = new
+        assert len(hits) == want, ('pages102 SUBP', pg, old, len(hits))
+        for x in hits:
+            x['text'] = new
         log.append((pg, old, new))
     for entry in PARA:
         olds, new, maxl = entry[:3]

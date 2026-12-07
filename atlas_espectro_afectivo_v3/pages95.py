@@ -106,10 +106,30 @@ def fill(pages, chr_ranges):
         width = COLS[0][1] - COLS[0][0]
         lay = _layout(entries, width)
         slots = [(rec[4], c) for rec in sorted(recs, key=lambda r: r[2]) for c in COLS]
+
+        def _plan(cap):
+            si, y, out = 0, TOP, []
+            for n, h, tl, bl in lay:
+                if y + h > min(BOT, TOP + cap) and y > TOP:
+                    si += 1
+                    y = TOP
+                out.append(si)
+                y += h
+            return out
+        plan = _plan(BOT - TOP)
+        # v4.12: si sobra una página reservada entera, se reparte el texto entre todas
+        if plan and plan[-1] <= len(slots) - 3:
+            cap = sum(e[1] for e in lay) / len(slots) * 1.08
+            while True:
+                alt = _plan(cap)
+                if alt[-1] < len(slots):
+                    plan = alt
+                    break
+                cap += 10
         si, y = 0, TOP
-        for n, h, tl, bl in lay:
-            if y + h > BOT:
-                si += 1
+        for (n, h, tl, bl), sj in zip(lay, plan):
+            if sj != si:
+                si = sj
                 y = TOP
             if si >= len(slots):
                 L.WARN.append('síntesis ampliada cap. %s: no caben todas las láminas (faltan desde la p. %d)' % (num, n))

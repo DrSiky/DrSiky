@@ -1179,3 +1179,13 @@ Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Inf
 - Años en las cabeceras de las pp. 168, 169 y 171; comorbilidad remitida a las pp. 193–195 (p. 171).
 - Sin alusiones al proceso (P154 «sin resumen», «manuscrito»); millares; «y colaboradores».
 - Síntesis: Establecido con los metaanálisis P703 y P704; síntesis ampliada con ocho entradas redactadas.
+
+## v4.12 (7 dic 2026) · revisión del capítulo 8 (moduladores)
+
+- Portada: «Veintitrés láminas»; la p. 181 (viraje, revisión de 2026) entra en el mapa.
+- Pastillas: la opinión de experto pasa de E a H (pp. 179, 187, 188, 193); p. 181 sin niveles E2/E6 como pastilla.
+- Años en las cabeceras de las pp. 179, 180, 182, 186–189, 191, 196 y 200; P188 fechado en 2027 (número de enero; en línea en octubre de 2026).
+- Remisiones: p. 184 (N4; p. 183), p. 195 (pp. 194 y 192); «curso 13/14» en lugar de «lámina 13/14».
+- Texto publicable en las pp. 186, 188 y 200; millares y cifras con espacio indivisible; «y colaboradores».
+- Síntesis: P212 en el Establecido, P41 con sus cifras, entrada STEP-BD (P705, P858) y subtítulo nuevo.
+- Síntesis ampliada: 23 entradas redactadas (leads95); pages95 reparte las entradas entre las páginas reservadas cuando sobra una entera.

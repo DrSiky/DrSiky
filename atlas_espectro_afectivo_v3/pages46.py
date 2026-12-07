@@ -646,6 +646,7 @@ def chap7synth(n, part):
 MAP8 = [
     [('Antidepresivos', OCHRE, [('fkadrule', 'La regla de Fountoulakis (2008)', 'E · I'),
                                 (88, 'Viraje: lo que miden ensayos y observación', 'E · I'),
+                                ('switch26', 'Viraje: revisión de 2026 y jóvenes en riesgo', 'E · H · I'),
                                 (85, 'Antidepresivos, activación y reclasificación', 'E · F · I')]),
      ('Atribuir en el tiempo', BLUE, [(90, 'Curso 11: exposición, síntomas y reevaluación', 'G · F · E'),
                                       (91, 'Curso 12: reclasificación tras hipomanía', 'G · E · I'),
@@ -687,8 +688,9 @@ EST8 = [
     (3, 'Añadir un antidepresivo al estabilizador durante 26 semanas no mejoró la recuperación duradera (23,5 % frente a 27,3 % '
         'con placebo; p = 0,40), con viraje similar (P256, 2007).'),
     (4, 'Con estabilizador, el antidepresivo no aumentó la manía; en monoterapia, sí (HR 2,83) (P38, 2014).'),
-    (2, 'En mujeres con trastorno bipolar, los episodios graves posparto alcanzaron el 17 %; la profilaxis durante el embarazo se '
-        'asoció con mucha menos recaída (P41, 2016).'),
+    (2, 'En los ensayos aleatorizados, el viraje con antidepresivo (3,8 %) no difirió del placebo (4,7 %) (P212, 2004).'),
+    (2, 'En mujeres con trastorno bipolar, los episodios graves posparto alcanzaron el 17 %; recayó el 66 % sin medicación en el '
+        'embarazo y el 23 % con profilaxis (P41, 2016).'),
     (2, 'En personas LGB, el intento de suicidio a lo largo de la vida fue 2,47 veces más frecuente que en heterosexuales '
         '(P68, 2008; 25 estudios poblacionales).'),
     (2, 'En metaanálisis de 2015 y 2016, el 42 % de los pacientes en tratamiento tenía un trastorno por alcohol y el 45 % uno de '
@@ -719,13 +721,14 @@ OPEN8 = [
         'viraje que los antipsicóticos (P84, 2023).'),
     (6, 'Promedios de comorbilidad. Las tasas agrupadas de L14 (2015) no son un metaanálisis, y el pánico (15,4 %) supera a «cualquier '
         'ansiedad» (13,9 %). Su síndrome metabólico (29,5 %) queda bajo el 37,3 % del metaanálisis bipolar (P671, 2013).'),
-    (3, 'El único dato aleatorizado (STEP-BD, P858, 2015) confirma, en la ciclación rápida, lo que sugerían esas series (cap. 6).'),
+    (3, 'Ciclación rápida en STEP-BD. En el único ensayo aleatorizado, continuar el antidepresivo triplicó las depresiones de los '
+        'cicladores rápidos (1,29 frente a 0,42 al año; P705, 2010; P858, 2015).'),
 ]
 
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Veintidós láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
+                  'Veintitrés láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
@@ -733,7 +736,7 @@ def chap8cover(n, part):
 
 def chap8synth(n, part):
     return _synthpage(n, part, '8', 'qué modifica el curso',
-                      'Lo establecido se refiere a los antidepresivos y al posparto; lo abierto, a la ciclación, el mantenimiento y las sustancias.',
+                      'Lo establecido se refiere a los antidepresivos, el posparto, la comorbilidad y las minorías; lo abierto, a la ciclación, el mantenimiento y las sustancias.',
                       EST8, PROP8, OPEN8,
                       ['Antidepresivos: los ensayos y sus metaanálisis (E2–E3: P212, P256, P258) prevalecen sobre las series y la observación '
                        '(E5, L02); el registro de 2014 (E4: P38) concuerda en que el riesgo se concentra en la monoterapia. P39 mezcla unipolares y bipolares y no separa el fármaco de la indicación, por lo que su 12,5 % no se '
