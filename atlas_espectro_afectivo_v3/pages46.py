@@ -1208,31 +1208,31 @@ MAP14 = [
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
+                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · H · I'),
                      (('lithcirc', 'liearly'), 'Cronotipo, inicio precoz y riñón', 'E · H · I')]),
-     ('Antiepilépticos', OCHRE, [(('valtime', 'valfile'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · I'),
-                                 (('cbztime', 'cbzfile'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · I'),
-                                 (('lamotime', 'lamofile'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · I'),
-                                 (('oxctime', 'oxcfile'), 'Oxcarbazepina: de Múnich a hoy', 'E · F · G · I')]),
-     ('Otros mecanismos', PURPLE, [(('clontime', 'clonfile'), 'Clonidina y dexmedetomidina', 'E · F · G · I'),
-                                   (('tamtime', 'tamfile'), 'Tamoxifeno: del NIMH al endoxifeno', 'E · F · G · I'),
-                                   (('pramtime', 'pramfile'), 'Pramipexol: de las series a PAX-BD', 'E · F · G · I'),
-                                   (('thytime', 'thyfile'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · I')]),
+     ('Antiepilépticos', OCHRE, [(('valtime', 'valed'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · H · I'),
+                                 (('cbztime', 'cbzed'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · H · I'),
+                                 (('lamotime', 'lamoed'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · H · I'),
+                                 (('oxctime', 'oxced'), 'Oxcarbazepina: de Múnich a hoy', 'E · F · G · H · I')]),
+     ('Otros mecanismos', PURPLE, [(('clontime', 'cloned'), 'Clonidina y dexmedetomidina', 'E · F · G · H · I'),
+                                   (('tamtime', 'tamed'), 'Tamoxifeno: del NIMH al endoxifeno', 'E · F · G · H · I'),
+                                   (('pramtime', 'prammed'), 'Pramipexol: de las series a PAX-BD', 'E · F · G · H · I'),
+                                   (('thytime', 'thyed'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · H · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')]),
-     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
+     ('Combinaciones', PURPLE, [(('combtime', 'combed'), 'Fármacos añadidos; práctica real', 'E · F · G · H · I')])],
     [('Antipsicóticos', NAVY, [(('oftime', 'olzrec'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
                                (('luratime', 'lurrec'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
                                (('aritime', 'arirec'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
                                (('rsptime', 'rsprec'), 'Risperidona: manía y depósito', 'E · F · G · I'),
-                               (('quettime', 'quetfile'), 'Quetiapina: manía, ensayo 144', 'E · F · G · I'),
-                               (('ziptime', 'zipfile'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · I'),
-                               (('cloztime', 'clozfile'), 'Clozapina: resistencia y registros', 'E · F · G · I'),
-                               (('brextime', 'brexfile'), 'Brexpiprazol: depresión mayor', 'E · F · I'),
+                               (('quettime', 'queted'), 'Quetiapina: manía, ensayo 144', 'E · F · G · H · I'),
+                               (('ziptime', 'ziped'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · H · I'),
+                               (('cloztime', 'clozed'), 'Clozapina: resistencia y registros', 'E · F · G · H · I'),
+                               (('brextime', 'brexed'), 'Brexpiprazol: depresión mayor', 'E · F · H · I'),
                                (('cari', 'carifile'), 'Cariprazina: manía, depresión, ficha y discurso', 'E · F · G · H · I'),
                                ('lumabd', 'Lumateperona: depresión bipolar I y II', 'E · I')]),
-     ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
-                               (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
-                               (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I'),
+     ('Antidepresivos', TEAL, [(('ssritime', 'ssried'), 'ISRS: seis fármacos y viraje', 'E · F · G · H · I'),
+                               (('buptime', 'buped'), 'Bupropión: series y viraje', 'E · F · G · H · I'),
+                               (('venltime', 'venled'), 'Venlafaxina: TB II y viraje', 'E · F · G · H · I'),
                                ('dxmbd', 'Dextrometorfano: memantina y Auvelity', 'E · F · H · I')])],
 ]
 
@@ -1272,6 +1272,10 @@ PROP14 = [
         '(P390–P400; P99).'),
     (5, 'Hormona tiroidea: series abiertas de levotiroxina a dosis suprafisiológicas muy favorables, frente a un ECA fallido en '
         'la depresión; en la ciclación rápida, un ensayo de 32 pacientes favoreció a la levotiroxina y no a la T3 (P634, 2018).'),
+    (6, 'Antidepresivos en el TB: de «agentes habituales de primera línea» asociados a eutimizantes (L27, 2017) a «como mucho '
+        'una opción coadyuvante» (L12, 2024), el mayor cambio entre dos ediciones de un mismo manual.'),
+    (6, 'Lamotrigina en la depresión aguda: eficaz para Stahl, por la práctica más que por los ensayos (L07, 2008), ineficaz para '
+        'Ghaemi (L03, 2019) y con una «A» en la tabla de Schatzberg (L12, 2024).'),
 ]
 OPEN14 = [
     (3, 'Asenapina en la depresión bipolar: el único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes y se '
@@ -1290,7 +1294,8 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Ochenta y tres láminas: asenapina (dos), litio (nueve), cariprazina (cinco), lumateperona (una), dextrometorfano (una), veinte monografías de tres láminas, cuatro de ellas con una cuarta de receptorama y discurso por ediciones, y una de orígenes.',
+                  'Cien láminas: asenapina (dos), litio (diez), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
+                  'cuatro láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
