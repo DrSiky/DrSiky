@@ -45,7 +45,8 @@ MAP4 = [
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
                        ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'E · I'),
-                       (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I')]),
+                       (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I'),
+                       ('mixthermo', 'Termómetro: antidepresivos en la depresión mixta', 'E · G · H')]),
     ('Formas graves', PURPLE, [(41, 'Seis subtipos fenomenológicos de los mixtos graves (2014)', 'E · I')]),
 ]
 
@@ -69,7 +70,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Dieciocho láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Diecinueve láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -653,7 +654,8 @@ MAP8 = [
                                       (92, 'Curso 13: activación asociada al tratamiento', 'G · F · E')]),
      ('Ciclación, eficacia y diseño', OCHRE, [(86, 'Antidepresivos y ciclación rápida', 'E · H · I'),
                                 (89, 'Antidepresivos en el TB: cifras fechadas, 2001–2019', 'E · H'),
-                                (87, 'Duración del ensayo: 6 frente a 8 semanas', 'E · I')]),
+                                (87, 'Duración del ensayo: 6 frente a 8 semanas', 'E · I'),
+                                ('adthermo', 'Termómetro: antidepresivo añadido en el TB', 'E · G · H')]),
      ('Sustancias', GREEN, [(95, 'Sustancias emergentes, chemsex y episodios afectivos', 'E · F · I'),
                             (96, 'Patología dual: psicosis, ánimo y consumo', 'F · E · I'),
                             (97, 'Rasgos límite y trayectorias de consumo', 'E · I'),
@@ -728,7 +730,7 @@ OPEN8 = [
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Veintitrés láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
+                  'Veinticuatro láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
@@ -1028,6 +1030,7 @@ MAP12 = [
                               (132, 'Brújula preventiva: manía frente a depresión', 'E · G · I'),
                               (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I'),
                               ('maintain', 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia', 'E · G'),
+                              ('polthermo', 'Termómetro: prevención por polo', 'E · G · H'),
                               ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis (2015)', 'E · I')]),
      ('Mecanismo antidepresivo', PURPLE, [('fkcircles', 'Depresión bipolar: el modelo de círculos de Fountoulakis', 'H · E'),
                                           ('fkreceptors', 'Perfil de receptores con y sin eficacia', 'E · I')])],
@@ -1090,7 +1093,7 @@ OPEN12 = [
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Diecinueve láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
+                  'Veinte láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)
@@ -1217,15 +1220,15 @@ MAP14 = [
                                    (('thytime', 'thyfile'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')]),
      ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
-    [('Antipsicóticos', NAVY, [(('oftime', 'offile'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
-                               (('luratime', 'lurafile'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
-                               (('aritime', 'arifile'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
-                               (('rsptime', 'rspfile'), 'Risperidona: manía y depósito', 'E · F · G · I'),
+    [('Antipsicóticos', NAVY, [(('oftime', 'olzrec'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
+                               (('luratime', 'lurrec'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
+                               (('aritime', 'arirec'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
+                               (('rsptime', 'rsprec'), 'Risperidona: manía y depósito', 'E · F · G · I'),
                                (('quettime', 'quetfile'), 'Quetiapina: manía, ensayo 144', 'E · F · G · I'),
                                (('ziptime', 'zipfile'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · I'),
                                (('cloztime', 'clozfile'), 'Clozapina: resistencia y registros', 'E · F · G · I'),
                                (('brextime', 'brexfile'), 'Brexpiprazol: depresión mayor', 'E · F · I'),
-                               (('cari', 'caribd'), 'Cariprazina: manía, mantenimiento y depresión', 'E · I'),
+                               (('cari', 'carifile'), 'Cariprazina: manía, depresión, ficha y discurso', 'E · F · G · H · I'),
                                ('lumabd', 'Lumateperona: depresión bipolar I y II', 'E · I')]),
      ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
                                (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
@@ -1287,7 +1290,7 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y seis láminas: asenapina (dos), litio (nueve), cariprazina (dos), lumateperona (una), dextrometorfano (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Ochenta y tres láminas: asenapina (dos), litio (nueve), cariprazina (cinco), lumateperona (una), dextrometorfano (una), veinte monografías de tres láminas, cuatro de ellas con una cuarta de receptorama y discurso por ediciones, y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1299,8 +1302,8 @@ def chap14synth(n, part):
                       EST14, PROP14, OPEN14,
                       ['Prevalecen los ensayos (E2–E3) sobre las series y el discurso de los manuales. De las monografías, solo la quetiapina '
                        'tiene ensayos positivos en las tres fases. El efecto antidepresivo de la asenapina es opinión (L03, L07, L11); la señal '
-                       'antisuicida del litio se trata en las pp. 419–423 (P100, P102, P862). En la prevención depresiva del litio prevalece '
-                       'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).'])
+                       'antisuicida del litio se trata en las pp. %d–%d (P100, P102, P862). En la prevención depresiva del litio prevalece '
+                       'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).' % (PG('lisuic17') - 1, PG('lithiummyths'))])
 
 
 for _f in (chap12cover, chap12synth, chap13cover, chap13synth, chap14cover, chap14synth):
@@ -1386,8 +1389,8 @@ def chap15synth(n, part):
                       'Lo establecido es el ensayo que ancla cada curso; lo propuesto, las pautas y el uso fuera de ficha; lo abierto, la continuación y la prevención depresiva.',
                       EST15, PROP15, OPEN15,
                       ['Cada curso remite a un ensayo de su dosier y no permite comparar fármacos entre sí: para eso prevalecen los '
-                       'metaanálisis de las pp. 263–284. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
-                       'recogidas en las pp. 285–304.'])
+                       'metaanálisis de las pp. %d–%d. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
+                       'recogidas en las pp. %d–%d.' % (PG('chap12cover'), PG('chap13cover') - 1, PG('chap13cover'), PG('chap14cover') - 1)])
 
 
 # ───────────────────────── Capítulo 16 · Resistencia y suicidio ─────────────────────────
@@ -1758,7 +1761,8 @@ MAP3 = [
                                                 ('reward', 'Activación conductual y recompensa', 'E · H · I'),
                                                 ('neuroprog', 'Neuroprogresión y estadios', 'H · E · I'),
                                                 ('dopamine', 'Hipótesis dopaminérgica', 'H · E · I'),
-                                                ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E')])],
+                                                ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E'),
+                                                ('modeltree', 'Árbol de derivación de los modelos', 'I · E')])],
 ]
 
 IDEAS3 = [
@@ -1805,7 +1809,7 @@ OPEN3 = [
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Doce láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y seis hipótesis, con pruebas parciales o sin prueba directa.',
+                  'Trece láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo, seis hipótesis con pruebas parciales o sin prueba directa y un árbol de derivación de los modelos.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')

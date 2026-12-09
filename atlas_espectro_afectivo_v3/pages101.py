@@ -1284,7 +1284,7 @@ def curso25(n, part=None):
     assert len(w) == 26, len(w)
     S = dict(
         title='Curso 25 · Carbamazepina: autoinducción y exposición', right=CAP15,
-        tag='F · N65 (FDA, 10/2022), N66 (AEMPS, 9/2026) | E · D03 [R1, T3] | I · el carril inferior representa la exposición relativa | G · esquema',
+        tag='F · N65 (FDA, 10/2022), N66 (AEMPS, 9/2026) | E · D03 [R1, T3] | I · el carril inferior representa la exposición relativa | G · esquema | relación con pp. %d–%d' % (p(317), p(319)),
         sub='Semivida de unas 36 h tras dosis única, 16–24 h en dosis repetidas y 9–10 h con otros inductores; respuesta ERC 52 % frente a 26 %.',
         ptitle='Carta vital: 26 semanas, una barra por semana (arriba, elevación)',
         weeks=w, accent=TEAL,
@@ -1728,11 +1728,11 @@ MINI = [(17, 'Litio · mantenimiento', 277, 'RR maníaco 0,52; depresivo 0,78'),
         (24, 'Risperidona inyectable', 391, 'elevación p < 0,001; depresión p = 0,805'),
         (25, 'Carbamazepina · autoinducción', 392, 'semivida de ≈36 h a 16–24 h'),
         (26, 'Litio · interacción', 393, 'tóxica desde 1,5 mEq/L'),
-        (28, 'Cariprazina · manía', -397, 'respuesta 58,9 % frente a 44,1 %'),
-        (29, 'Quetiapina · manía', -398, 'respuesta 53,3 % frente a 27,4 %'),
-        (30, 'Valproato y litio · manía', -399, '48 % valproato, 49 % litio, 25 % placebo'),
-        (31, 'Lurasidona · depresión', -400, 'MADRS −15,4 frente a −10,7'),
-        (32, 'Lumateperona · depresión', -401, 'MADRS −4,6 con 42 mg')]
+        (28, 'Cariprazina · manía', 'nc28', 'respuesta 58,9 % frente a 44,1 %'),
+        (29, 'Quetiapina · manía', 'nc29', 'respuesta 53,3 % frente a 27,4 %'),
+        (30, 'Valproato y litio · manía', 'nc30', '48 % valproato, 49 % litio, 25 % placebo'),
+        (31, 'Lurasidona · depresión', 'nc31', 'MADRS −15,4 frente a −10,7'),
+        (32, 'Lumateperona · depresión', 'nc32', 'MADRS −4,6 con 42 mg')]
 
 
 def _spec(fn):
@@ -1759,7 +1759,8 @@ def curindex(n, part=None):
         it.append(rect_top(x0, t0, x0 + cw, t0 + ch, 8, fill=WHITE, stroke=LINE, lw=1.0))
         it.append(rect_top(x0, t0, x0 + cw, t0 + 5, 3, fill=NAVY))
         it.append(text(x0 + 12, t0 + 26, 'Curso %d' % k, 'Roboto-Bold', 12, NAVY))
-        pg = 'p. %d' % (p(cur) if cur > 0 else -cur)   # negativo: página definitiva
+        import pages46 as P46
+        pg = 'p. %d' % (P46.PG(cur) if isinstance(cur, str) else p(cur))   # cadena: lámina por nombre
         it.append(text(x0 + cw - 12 - sw(pg, 'Roboto-Medium', 9.5), t0 + 26, pg, 'Roboto-Medium', 9.5, TEAL))
         it.append(text(x0 + 12, t0 + 42, lab, 'Roboto-Medium', 10, INK))
         gx0, gx1, gt, gb = x0 + 12, x0 + cw - 12, t0 + 48, t0 + 140

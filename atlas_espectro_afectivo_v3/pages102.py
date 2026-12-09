@@ -683,6 +683,42 @@ def _regen(pages, log):
         log.append((n, 'REGEN %s: %d elementos' % (title, len(old)), '%d elementos' % len(new)))
 
 
+# v4.24 · láminas insertadas después de fijar estas correcciones. Las correcciones están escritas sobre la paginación final
+# de la v4.23; NEWPG (páginas finales de las láminas añadidas desde entonces, en orden) desplaza los números de página del
+# atlas que contienen y las páginas de SUBP. Si el texto viejo solo se encuentra sin desplazar, la cifra era de un libro.
+NEWPG = []
+_PREF = __import__('re').compile(r'\b(pp?\.\s)(\d+(?:[–-]\d+)?(?:(?:, | y | e )\d+(?:[–-]\d+)?)*)')
+
+
+def fpg(p):
+    for q in NEWPG:
+        if q <= p:
+            p += 1
+    return p
+
+
+def _remap(t, lead=False):
+    import re
+    if not NEWPG or not isinstance(t, str):
+        return t
+    num = lambda g: re.sub(r'\d+', lambda d: str(fpg(int(d.group(0)))), g)
+    t = _PREF.sub(lambda m: m.group(1) + num(m.group(2)), t)
+    if lead:   # número partido al final de la línea anterior («pp.» / «133–183).»)
+        t = re.sub(r'^\d+(?:[–-]\d+)?(?=[).,;\s]|$)', lambda m: num(m.group(0)), t)
+    return t
+
+
+def _pick(old, new, count):
+    """Devuelve (viejo, nuevo) en la paginación actual: prueba el texto desplazado y, si no aparece, el original."""
+    for lead in (False, True):
+        ro = _remap(old, lead)
+        if ro != old and count(ro):
+            return ro, _remap(new, lead)
+    # el texto viejo no estaba desplazado: sus cifras son de un libro o literales; las que el nuevo repite se conservan
+    keep = set(m.group(0) for m in _PREF.finditer(old))
+    return old, _PREF.sub(lambda m: m.group(0) if m.group(0) in keep else _remap(m.group(0)), new)
+
+
 def apply(pages, log):
     import os
     if os.environ.get('P102_DUMP'):
@@ -692,6 +728,7 @@ def apply(pages, log):
                     f.write('%d\t%.1f\t%.1f\t%s\t%.1f\t%s\n' % (n, x['x'], H - x['y'], x['font'], x['size'], x['text']))
     _regen(pages, log)
     for old, new, want in SUB:
+        old, new = _pick(old, new, lambda o: sum(1 for items in pages.values() for x in _texts(items) if o in x['text']) == want)
         hits = [(n, x) for n, items in pages.items() for x in _texts(items) if old in x['text']]
         assert len(hits) == want, ('pages102 SUB', old[:70], len(hits))
         for n, x in hits:
@@ -699,6 +736,7 @@ def apply(pages, log):
             log.append((n, x['text'], t))
             x['text'] = t
     for old, new, want in SUBC:
+        old, new = _pick(old, new, lambda o: sum(1 for items in pages.values() for x in _texts(items) if x['text'] == o) == want)
         hits = [(n, x) for n, items in pages.items() for x in _texts(items) if x['text'] == old]
         assert len(hits) == want, ('pages102 SUBC', old, len(hits))
         for n, x in hits:
@@ -709,6 +747,8 @@ def apply(pages, log):
     for entry in SUBP:
         pg, old, new = entry[:3]
         want = entry[3] if len(entry) > 3 else 1
+        pg = fpg(pg)
+        old, new = _pick(old, new, lambda o: sum(1 for x in _texts(pages[pg]) if x['text'] == o) == want)
         hits = [x for x in _texts(pages[pg]) if x['text'] == old]
         assert len(hits) == want, ('pages102 SUBP', pg, old, len(hits))
         for x in hits:
@@ -717,6 +757,14 @@ def apply(pages, log):
     for entry in PARA:
         olds, new, maxl = entry[:3]
         up = entry[3] if len(entry) > 3 else 0.0
+        if NEWPG:
+            alltx = set(x['text'] for items in pages.values() for x in _texts(items))
+            fixed = []
+            for o in olds:
+                c = [v for v in (_remap(o), _remap(o, True)) if v != o and v in alltx]
+                fixed.append(c[0] if c else o)
+            olds = fixed
+            new = _remap(new)
         hits = []
         for n, items in pages.items():
             ts = _texts(items)

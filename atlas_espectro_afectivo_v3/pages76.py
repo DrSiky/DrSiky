@@ -30,7 +30,7 @@ def _retag(items, prefix, old, new):
 
 
 # Páginas citadas con número literal (escritas sobre la paginación del lote 49): se desplazan con cada lámina insertada después.
-SHIFT_AT = [25, 25, 25, 25, 25, 25, 25, 25, 32, 36, 36, 50, 50, 65, 76, 76, 80, 80, 100, 101, 102, 121, 139, 142, 145, 155, 178, 184, 198, 198, 199, 201, 202, 212, 237, 258, 263, 342, 349, 358, 358, 358, 358, 358, 369, 369]   # v4.4: cinco 358 (cartas 28–32, cap. 15, tras el Curso 26) y dos 369 (cartas 33 y 34, cap. 16, tras el Curso 27); v4.3: 100, 101 y 102 (cartas vitales con fases mixtas tras los cursos 04, 05 y 06, cap. 6); v4.2: ocho 25 (mundo vivido del espectro, cap. 1, tras los temperamentos); lote 79: 155 (switch26, cap. 8), dos 198 (srtpract y nicepsy, cap. 11); lote 72: 65, 121, 139, 142, 178, 263, 342, 349 (addendum); lote 50: apertura de antidepresivos (cap. 8); lote 58: segundo 80 (jaddx, tras isbddx); lote 63: dos 50 (neuroprog y dopamine, cap. 3); lote 64: 212 (guidemetro, cap. 11); lote 65: 201 (thermoguide, cap. 11); lote 68: dos 36 (bp2debate y crdcbp, cap. 2); lote 69: segundo 76 (rmslara, cap. 5); lote 70: 184 (pgc18), 199 (chronoisbd), 258 (lithrev22); lote 71: 237 (kato22)
+SHIFT_AT = [25, 25, 25, 25, 25, 25, 25, 25, 32, 36, 36, 50, 50, 51, 65, 69, 76, 76, 80, 80, 100, 101, 102, 121, 139, 142, 145, 153, 155, 178, 184, 198, 198, 199, 201, 202, 212, 231, 237, 258, 263, 272, 275, 278, 281, 304, 304, 304, 342, 349, 358, 358, 358, 358, 358, 369, 369]   # v4.24: 51 (modeltree, cap. 3), 69 (mixthermo, cap. 4), 153 (adthermo, cap. 8), 231 (polthermo, cap. 12), 272, 275, 278 y 281 (receptorama y discurso de olanzapina, lurasidona, aripiprazol y risperidona, cap. 14) y tres 304 (cariprazina, cap. 14); v4.4: cinco 358 (cartas 28–32, cap. 15, tras el Curso 26) y dos 369 (cartas 33 y 34, cap. 16, tras el Curso 27); v4.3: 100, 101 y 102 (cartas vitales con fases mixtas tras los cursos 04, 05 y 06, cap. 6); v4.2: ocho 25 (mundo vivido del espectro, cap. 1, tras los temperamentos); lote 79: 155 (switch26, cap. 8), dos 198 (srtpract y nicepsy, cap. 11); lote 72: 65, 121, 139, 142, 178, 263, 342, 349 (addendum); lote 50: apertura de antidepresivos (cap. 8); lote 58: segundo 80 (jaddx, tras isbddx); lote 63: dos 50 (neuroprog y dopamine, cap. 3); lote 64: 212 (guidemetro, cap. 11); lote 65: 201 (thermoguide, cap. 11); lote 68: dos 36 (bp2debate y crdcbp, cap. 2); lote 69: segundo 76 (rmslara, cap. 5); lote 70: 184 (pgc18), 199 (chronoisbd), 258 (lithrev22); lote 71: 237 (kato22)
 
 
 def _sh(p):
@@ -2702,7 +2702,7 @@ def lithprax(n, part):
     _bkpanel(it, 48, 580, 1143, 690, 'Lectura del atlas', NAVY, [
         'Son opinión de expertos (E6) y no añaden ensayos. Discrepan en la diana: 0,5–1,0 mEq/L para el IGSLi y 0,6–0,8 '
         'para Kessing. Kessing señala que los ensayos de mantenimiento de la quetiapina están enriquecidos, como recoge '
-        'la síntesis (p. 382). El efecto antisuicida tiene su nivel propio en P100 y P101 (pp. 419 y 422).'],
+        'la síntesis (p. %d). El efecto antisuicida tiene su nivel propio en P100 y P101 (pp. %d y %d).' % (_pg('chap14synth'), _pg('lisuic17') - 1, _pg('limort'))],
         'lithprax', size=11.6, lead=15.6)
     return it
 
