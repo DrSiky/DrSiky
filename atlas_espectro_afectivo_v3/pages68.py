@@ -172,7 +172,7 @@ def spectfam(n, part):
             'espectro.']),
         dict(title='Lectura en el atlas', pill='I', body=[
             'Las propuestas subumbrales piden registrar los marcadores no maníacos. Aumentan la sensibilidad, pero el riesgo de '
-            'sobrediagnóstico es la objeción más citada.'])],
+            'sobrediagnóstico es uno de los cinco problemas señalados (P517).'])],
         616, X3, where='spectfam', bsize=10.6, lead=14.8)
     return it
 

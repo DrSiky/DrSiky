@@ -1691,8 +1691,8 @@ IDEAS2 = [
      'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave completo llegó al 23,7 % y el bipolar II de definición '
      'amplia al 10,9 %. Los autores proponen no exigir duración mínima si hay tres de siete síntomas (P78, 2003).', 9),
     ('2 · Lo subumbral es lo más frecuente si se define con amplitud',
-     'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 1,4 al 2,4 % según '
-     'cómo se defina (P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
+     'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 2,4 % '
+     '(1,4 % a 12 meses; P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
      'las semanas y los hipomaníacos el 1,3 %, unos 39 a 1 (P13, 2003; P118, 2025); en otra muestra, comparada con el bipolar I, '
      '37 a 1 (P01, 2003).', 10),
     ('3 · Una propuesta operativa que su autor declara no validada',
@@ -1720,7 +1720,7 @@ PROP2 = [
     (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV (P77, 1999).'),
     (6, 'Una hipomanía sin duración mínima si hay tres de siete síntomas, con la hiperactividad en el criterio principal '
         '(P78, 2003).'),
-    (6, 'Una escalera bipolar de 0 a VI anclada en la psicosis, el episodio, el temperamento, la sustancia o el cerebro (P206, 2008).'),
+    (6, 'Una escalera bipolar de 0 (esquizofrenia) a VI (bipolaridad en el marco de la demencia), con tipos intermedios por temperamento y sustancia (P206, 2008).'),
     (6, 'Es estabilizador lo que previene episodios (definición simple); la conservadora exige eficacia en dos de las tres fases, '
         'una de ellas la profilaxis (L01, 2008; P486).'),
     (6, 'El hipertímico acompañaría a la manía clásica, el ciclotímico al TB II y el depresivo al TB III; resumen sin magnitudes '
@@ -1729,10 +1729,10 @@ PROP2 = [
 ]
 OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
-    (6, 'Validación. El trastorno del espectro bipolar sigue sin validación propia, como reconoce su autor (P197, 2001; L01, 2008).'),
+    (6, 'Validación. El trastorno del espectro bipolar se presenta como definición heurística, sin consenso sobre sus límites (P197, 2001; L01, 2008).'),
     (6, 'Depresión mixta. El constructo de Koukopoulos tiene validación limitada (P09, 2005; P10, 2015).'),
-    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes la guió, pero es asociación, no causalidad '
-        '(P163, 2023).'),
+    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes, la neurocognición parece guiar la red '
+        'bipolar (P163, 2023); el diseño no permite hablar de causa.'),
     (4, 'Bipolar II: ¿dos síndromes o un continuo? En 1.377 pacientes, el TB II tuvo depresiones más largas y mejor '
         'funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
         '(P847, 2022, E6).'),

@@ -62,7 +62,7 @@ def add_spec(items, n):
         ['NCS-R (Kessler 2006)', 'I 1,4 + II 1,6 + subumbral 1,4: euforia o irritabilidad con dos síntomas ≥ 4 días e historia '
          'de depresión mayor', '4,4 %'],
         ['NCS-R (Merikangas 2007)', 'I 1,0 + II 1,1 + subumbral 2,4: hipomanía recurrente sin depresión mayor o con menos '
-         'síntomas de los exigidos (P155)', '4,5 %'],
+         'síntomas de los exigidos (P155)', '4,4 %'],
     ]
     _tab(items, 68, t0 + 48, [170, 470, 60], ['Estudio', 'Qué se cuenta', 'Vital'], rows, size=8.8, lead=10.8, pad=3.2,
          where='spec-def', ymax=t1 - 6)

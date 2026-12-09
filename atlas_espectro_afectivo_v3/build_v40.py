@@ -134,7 +134,7 @@ from refs95 import REFS95   # v4.5: revisión del cap. 1 (P923)
 from refs96 import REFS96   # v4.24: P925, N78, L26, L27
 from refs97 import REFS97   # v4.26: P926–P932
 import annex313 as AX
-AX.VERSION = 'v4.26'
+AX.VERSION = 'v4.27'
 AX.FECHA = '10 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 

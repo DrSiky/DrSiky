@@ -1037,3 +1037,13 @@ PARA += [
      'Respuesta 56,1 % frente a 30,4 %; DME 0,41 frente a placebo (P84); manía emergente 6,4 % frente a 6,7 %.', 2),
 ]
 SUB += [('Mayor SMD de la red', 'Mayor DME de la red', 1)]
+
+PARA += [
+    # v4.27 · cotejo del cap. 2 con los originales: P157
+    (['1.130 pacientes tratados, 16,7 años de riesgo: los episodios',
+      'depresivos fueron mucho más largos que los maníacos en todos',
+      'los subtipos, salvo el psicótico. La depresión explica la mayor',
+      'parte del tiempo enfermo y de la carga.'],
+     '1.130 pacientes tratados, 16,7 años de riesgo: el episodio depresivo duró más que el maníaco en todos los subtipos, y solo en el '
+     'psicótico la manía ocupó casi tanto tiempo como la depresión. La depresión explica la mayor parte de la carga.', 4),
+]

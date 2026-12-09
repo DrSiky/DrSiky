@@ -137,7 +137,7 @@ LEADS = {
     'Espectro y bipolaridad subumbral: historia familiar y propuestas':
         'En 305 historias, el 27–32 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
         'depresión mayor; los intentos de suicidio solo fueron más frecuentes en el bipolar I (P518, 2007). El sobrediagnóstico es '
-        'la objeción más citada a las propuestas subumbrales (P517, 2011).',
+        'uno de los cinco problemas que señala la revisión sobre la bipolaridad subumbral (P517, 2011).',
     'WPA 2002: límites del espectro y pronóstico':
         'En 2002, Akiskal daba por consistente un espectro más amplio que el DSM-IV (L15, opinión de experto) y Marneros y Brieger '
         'rebajaban el suicidio consumado del 15–20 % al 7–10 %. La ciclación rápida afectó al 16,3 % de los ingresos, y más de la '
@@ -158,15 +158,15 @@ LEADS = {
         'nueve menores (P197, 2001); su autor lo declara no validado. El viraje con antidepresivos en la depresión unipolar fue '
         'del 3,42 % al año en 51 estudios (P686, 2013).',
     'Tipos bipolares de 0 a VI; temperamento y personalidad':
-        'Una escalera de once tipos ancla la bipolaridad en la psicosis, el episodio, el temperamento, la sustancia o el cerebro; '
-        'el tipo 0 (esquizofrenia) es una extensión del autor (P206, 2008). Ningún tipo es categoría oficial ni tiene criterios '
+        'Una escalera de tipos va del 0 (esquizofrenia) al VI (bipolaridad en el marco de la demencia), con tipos intermedios por temperamento y sustancia; '
+        'el autor la presenta como propuesta de otros (P206, 2008). Ningún tipo es categoría oficial ni tiene criterios '
         'validados.',
     'Temperamento y rasgo clínico: qué temperamento acompaña a cada forma':
         'Según un resumen narrativo, el hipertímico acompaña a la manía clásica, el ciclotímico al TB II, a la ansiedad y a la '
         'suicidalidad, y el depresivo al TB III (L14, 2015). No hay magnitudes, y los datos sobre la hipertimia en familiares son '
         'opuestos entre estudios.',
     'Bipolar II: dos síndromes o un continuo (2019–2022)':
-        'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad y riesgo suicida y mejor '
+        'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad, un riesgo suicida elevado y mejor '
         'funcionamiento (P848, 2022). Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
         '(P847, 2022). El debate sigue abierto, y el TB II no equivale a «leve».',
     'CRDC-BP (2022): criterios de investigación frente al DSM':
