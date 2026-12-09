@@ -127,6 +127,9 @@ LEADS = {
         'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 %; los '
         'autores proponen una hipomanía sin duración mínima si hay tres de siete síntomas (P78, 2003). Akiskal y Pinto describen '
         'los subtipos I a IV con casos prototípicos (P77, 1999).',
+    'Espectro bipolar: del concepto a la cifra (1996–2011)':
+        'En EPIDEP, el TB II pasó del 20 al 39 % de 493 depresiones al buscar hipomanías de 2 días, y el espectro sumó el 64,5 % '
+        '(P928, 2006). Con entrevista estructurada, en población, mide el 4,4 % (P929, 2006) o el 2,4 % en 11 países (P196, 2011).',
     'Espectro: epidemiología y carga depresiva':
         'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I, del 1,1 % para el II y del 2,4 % para el subumbral (P155, '
         '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P13, 2003), y los '
@@ -147,6 +150,9 @@ LEADS = {
         'Con entrevistadores legos, la prevalencia vital del bipolar I fue del 0,3 % en Taiwán al 1,7 % en Estados Unidos, y el '
         'riesgo de intento de suicidio fue de 5,5 a 25,7 veces mayor (L13, 2007). Un metaanálisis de 25 estudios da el 1,06 % '
         'para el tipo I y el 1,57 % para el II (P688, 2015).',
+    'Cribar y entrevistar: cuánto acierta cada instrumento (2006–2015)':
+        'La CIDI 3.0 concordó con la SCID en el TB I (κ 0,88) y en el espectro (κ 0,94), no en el TB II (κ 0,50) (P929, 2006). Los '
+        'cribados breves aciertan en el 31–52 % de los positivos; el MDQ en primaria detecta el 43 % (P569, 2015).',
     'El espectro bipolar según Ghaemi: criterios, cribado y conceptos':
         'El trastorno del espectro bipolar exige depresión mayor sin hipomanía espontánea y combina dos criterios fuertes con '
         'nueve menores (P197, 2001); su autor lo declara no validado. El viraje con antidepresivos en la depresión unipolar fue '
@@ -167,6 +173,9 @@ LEADS = {
         'Proponen una hipomanía de dos días, el control cognitivo como frontera con la manía, tres tipos de depresión mixta y la '
         'manía unipolar como categoría propia (P849, 2022). Es una revisión narrativa de consenso: sirve para investigar, no para '
         'codificar.',
+    'Un espectro o varios síndromes: fronteras, herencia y diferencias (1992–2022)':
+        'En gemelos, la heredabilidad fue de 0,73 (TB I), 0,77 (con TB II) y 0,71 (con ciclotimia), sin ambiente compartido '
+        '(P930, 2008); el TB II difiere en curso (P848, 2022). Ningún validador separa los tipos (P931, 1992).',
     'Creatividad y trastorno del ánimo: escritores y artistas':
         'En las biografías de personas eminentes, la depresión, la bipolaridad y el suicidio superan las tasas de la población '
         '(Ludwig 1992). En Iowa, el 43 % de 30 escritores tuvo un trastorno bipolar, frente al 10 % de los controles (Andreasen '
@@ -575,7 +584,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 284–285) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 287–288) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
