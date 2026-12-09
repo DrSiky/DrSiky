@@ -1,0 +1,171 @@
+pag	cap	cap_titulo	parte	cabecera	titulo	funcion	pastillas	palabras	fin_pct	hueco	P	D	L	N	agrupar	densificar
+3	0	Guía de lectura	GUÍA DE LECTURA	GUÍA DE LECTURA	Guía de lectura de un caso	guía de lectura	I	382	88		0	0	0	0		
+4	1	Gramática, historia y fenomenología	PARTE I	PARTE I · CRITERIOS FORMALES	Gramática diagnóstica y límites	criterios formales	F	213	92		0	0	0	3		
+5	1	Gramática, historia y fenomenología	PARTE I	PARTE I · F · RESUMEN OPERATIVO	Precisiones temporales y terminológicas	criterios formales	(en bloques)	292	93		1	0	0	4		
+6	1	Gramática, historia y fenomenología	PARTE I	PARTE I · ESPECTRO · HISTORIA	Línea histórica del concepto	historia	EH	276	89		12	0	0	1		
+7	1	Gramática, historia y fenomenología	PARTE I	PARTE I · NOSOLOGÍA · I	Categorías y dimensiones: validez, utilidad y continuidad	desarrollo	EIG	396	90		2	0	0	0		
+8	2	El espectro bipolar	PARTE I	PARTE I · H · MODELOS / E · RESULTADOS	El espectro: cuatro propuestas y sus límites	modelos	(en bloques)	222	93		7	0	0	0	recibe la p. 11 como propuesta de experto	
+9	2	El espectro bipolar	PARTE I	PARTE I · NOSOLOGÍA · ESPECTRO	El espectro bipolar: prototipos y prevalencias	desarrollo	EIHG	409	87		2	0	0	0		
+10	2	El espectro bipolar	PARTE I	PARTE I · ESPECTRO Y CARGA	Espectro: epidemiología y carga depresiva	desarrollo	EI	317	65	grande	8	0	0	0		gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+11	2	El espectro bipolar	PARTE I	PARTE I · ESPECTRO · GHAEMI	El espectro bipolar según Ghaemi: criterios, cribado y conceptos	opinión de experto	EH	394	73	medio	2	0	1	0	propuesta de experto junto a la p. 8	gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+12	2	El espectro bipolar	PARTE I	PARTE I · ESPECTRO · TIPOS	Tipos bipolares de 0 a VI; temperamento y personalidad	desarrollo	IH	328	89		1	0	0	0		
+13	3	Modelos de la enfermedad	PARTE I	PARTE I · NOSOLOGÍA · TRANSDIAGNÓSTICO	Modelos jerárquicos: HiTOP y el factor p	modelos	EIG	375	85		2	0	0	0		
+14	3	Modelos de la enfermedad	PARTE I	PARTE I · NOSOLOGÍA · MECANISMO Y CURSO	RDoC y estadificación clínica	desarrollo	EHG	333	90		2	0	0	0		
+15	3	Modelos de la enfermedad	PARTE I	PARTE I · NOSOLOGÍA · ACE	El modelo ACE: actividad, cognición y emoción	desarrollo	EIHG	414	92		3	0	0	0		
+16	3	Modelos de la enfermedad	PARTE I	PARTE I · NOSOLOGÍA · SÍNTESIS	Mapa de los modelos y lugar del atlas	síntesis	IG	314	88		8	0	0	0		
+17	3	Modelos de la enfermedad	PARTE I	PARTE I · NOSOLOGÍA · MODELOS	Modelos del eje maníaco-depresivo: una, dos o un sistema	modelos	IHG	287	82		7	0	0	0		
+18	1	Gramática, historia y fenomenología	PARTE II	PARTE II · 24 PERFILES × 21 VARIABLES	Matriz fenomenológica · banda A	fenomenología	I	403	92		0	0	0	3		
+19	1	Gramática, historia y fenomenología	PARTE II	PARTE II · 24 PERFILES × 21 VARIABLES	Matriz fenomenológica · banda B	fenomenología	I	403	92		0	0	0	3		
+20	1	Gramática, historia y fenomenología	PARTE II	PARTE II · 24 PERFILES × 21 VARIABLES	Matriz fenomenológica · banda C	fenomenología	I	422	92		0	0	0	3		
+21	1	Gramática, historia y fenomenología	PARTE II	PARTE II · LECTURA TRANSVERSAL	Conectores entre perfiles y capas	desarrollo	I	118	94		0	0	0	3		
+22	1	Gramática, historia y fenomenología	PARTE II	PARTE II · PROYECCIÓN SINTOMÁTICA	Cartografía de dimensiones, no de gravedad	desarrollo	G	136	93		5	0	0	0		
+23	1	Gramática, historia y fenomenología	PARTE II	PARTE II · TRES PERFILES CONCEPTUALES	La identidad se conserva al cambiar de plano	fenomenología	(en bloques)	147	94		0	0	0	0		
+24	1	Gramática, historia y fenomenología	PARTE II	PARTE II · CARACTERIZACIÓN · FENOMENOLOGÍA	Fenomenología más allá de los criterios	fenomenología	FE	314	71	medio	2	0	0	0	fenomenología, con pp. 26–27	gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+25	1	Gramática, historia y fenomenología	PARTE II	PARTE II · FENOMENOLOGÍA · BIPOLOS	Bipolos de síntomas: depresión y manía en espejo	fenomenología	IG	262	94		1	0	0	0		
+26	1	Gramática, historia y fenomenología	PARTE II	PARTE II · FENOMENOLOGÍA	Vivencia y tiempo vivido en la depresión	fenomenología	EIH	378	69	medio	3	0	0	0	fenomenología, con pp. 24 y 27	gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+27	1	Gramática, historia y fenomenología	PARTE II	PARTE II · FRONTERA LÍMITE	Fenomenología diferencial y frontera con el trastorno límite	desarrollo	FEI	274	66	grande	5	0	0	0	fenomenología, con pp. 24 y 26	gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+28	1	Gramática, historia y fenomenología	PARTE II	PARTE II · ESPECTRO · TEMPERAMENTO	Temperamentos afectivos	desarrollo	EIH	265	69	medio	3	0	0	0		gráfico con las cifras ya citadas; viñeta fenomenológica; banda temporal del concepto
+29	4	Mixticidad	PARTE III	PARTE III · ESPECTRO · MIXTICIDAD	Mixticidad: cuatro definiciones, cuatro conjuntos de casos	desarrollo	FEIH	339	86		5	0	0	0		
+30	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · DEFINICIONES	Tres maneras de definir lo mixto y la cronología ACE	desarrollo	FHG	226	71	medio	2	0	0	0	definiciones, con p. 32	completar el hueco inferior
+31	4	Mixticidad	PARTE III	PARTE III · NOSOLOGÍA · ACE · MIXTICIDAD	Estados mixtos en ACE: dominios fuera de sincronía	desarrollo	IHG	313	86		1	0	0	0		
+32	4	Mixticidad	PARTE III	PARTE III · GENEALOGÍA	Estados mixtos: genealogía y definiciones	historia	EG	273	66	grande	13	0	0	0	genealogía, con p. 30	cronología de las definiciones (Kraepelin, Koukopoulos, DSM-5, ICD-11)
+33	4	Mixticidad	PARTE III	PARTE III · CORRELATOS	Estados mixtos: correlatos clínicos	desarrollo	EI	307	68	medio	6	0	0	0	correlatos, con p. 34	completar el hueco inferior
+34	4	Mixticidad	PARTE III	PARTE III · SUBUMBRAL	Síntomas maníacos subumbrales en la depresión bipolar	desarrollo	EH	284	71	medio	1	0	0	0	subumbral, con p. 33	completar el hueco inferior
+35	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · UMBRAL	Depresión mixta: el umbral cambia el diagnóstico	desarrollo	EI	287	69	medio	2	0	1	0		termómetro de discrepancia
+36	4	Mixticidad	PARTE III	PARTE III · DINÁMICA MIXTA	Dinámica momentánea de las configuraciones mixtas	desarrollo	EG	347	82		1	0	0	0		
+37	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · PREVALENCIA	Rasgos mixtos: prevalencia por diagnóstico, 2017–2018	desarrollo	EI	262	80		2	0	1	0		
+38	4	Mixticidad	PARTE III	PARTE III · TRATAMIENTO DE LO MIXTO	Estados mixtos: tratamiento	desarrollo	FEH	288	74	medio	7	0	0	0		
+39	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · EVIDENCIA	Tratamiento de lo mixto: cronología de la evidencia, 2012–2025	desarrollo	EIH	274	80		8	0	0	0		
+40	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · OPINIÓN DE EXPERTO	Estados mixtos según Ghaemi, 2015–2019	opinión de experto	EI	304	71	medio	2	0	3	1	pasa a la síntesis del cap. 4	material para la síntesis del capítulo 4
+41	4	Mixticidad	PARTE III	PARTE III · MIXTICIDAD · FENOMENOLOGÍA	Estados mixtos graves: seis subtipos fenomenológicos (2014)	fenomenología	EI	193	69	medio	1	0	0	0		completar el hueco inferior
+42	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · CARACTERIZACIÓN · MAPA	Caracterización clínica en dieciséis dominios	desarrollo	EG	266	80		1	0	0	0		
+43	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · EVALUACIÓN · I	Cribado de bipolaridad: qué detecta cada instrumento	evaluación	EI	319	81		3	0	0	0		
+44	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · EVALUACIÓN · II	Escalas de gravedad y de temperamento	evaluación	EI	360	77		6	0	0	0		
+45	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · ESPECTRO · RECLASIFICACIÓN	Marcadores de bipolaridad en el episodio depresivo	desarrollo	EI	395	79		4	0	0	0		
+46	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · PREDICTORES	Predictores de bipolaridad, marcadores y bienestar	desarrollo	EH	297	75	medio	5	0	0	0		
+47	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · EVALUACIÓN · HISTORIA	Infradiagnóstico: las cifras de 1994–2000 y su alcance	historia	EI	394	89		4	0	0	0		
+48	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · EVALUACIÓN · LATENCIAS	Latencias del diagnóstico bipolar: 2002 y 2022	evaluación	EG	209	78		2	0	0	0		
+49	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · DIFERENCIAL · MÉDICO	Causas médicas y farmacológicas de síndromes afectivos	diagnóstico diferencial	EIH	399	84		2	0	0	0		
+50	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · DIFERENCIAL	Diagnóstico diferencial y comorbilidad: preguntas clave	diagnóstico diferencial	FEI	432	83		10	0	0	0		
+51	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · DIFERENCIAL · LÍMITE	Bipolar II frente a trastorno límite: qué discrimina	diagnóstico diferencial	EI	240	78		2	0	2	0		
+52	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · CAPAS DE EVALUACIÓN	Psicosis, catatonía y contexto perinatal	evaluación	(en bloques)	245	94		1	0	0	1		
+53	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · DIFERENCIAL · PSICOSIS	Psicosis cicloide (Leonhard) en el diferencial	diagnóstico diferencial	EIG	296	78		2	0	0	0		
+54	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · ESQUIZOAFECTIVO	Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco	desarrollo	EI	300	67	medio	9	0	0	0		estabilidad diagnóstica del esquizoafectivo a lo largo del seguimiento
+55	5	Evaluación y diagnóstico diferencial	PARTE IV	PARTE IV · DIFERENCIAL · PSICOSIS AFECTIVA	Psicosis en la depresión: frecuencia, polaridad y pronóstico	diagnóstico diferencial	EI	241	78		5	0	0	0		
+56	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 01 · Episodio depresivo único	curso ilustrativo	EG	79	94		3	0	0	3		
+57	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 02 · Depresión recurrente	curso ilustrativo	EG	84	94		3	0	0	3		
+58	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 03 · Depresión persistente	curso ilustrativo	EG	77	94		3	0	0	3		
+59	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 04 · Ciclotimia DSM	curso ilustrativo	EG	109	94		3	0	0	3		
+60	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 05 · Bipolar II	curso ilustrativo	EG	104	94		3	0	0	3		
+61	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 06 · Bipolar I	curso ilustrativo	EG	96	94		3	0	0	3		
+62	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 07 · Ciclación rápida	curso ilustrativo	EG	141	94		3	0	0	3		
+63	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 08 · Mixticidad predominante	curso ilustrativo	EG	83	94		3	0	0	3		
+64	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 09 · Dimensión psicótica episódica	curso ilustrativo	EG	81	94		3	0	0	3		
+65	6	Curso, polaridad y residuo	PARTE V	PARTE V · RELACIONES POSIBLES	Transiciones y revisión diagnóstica	desarrollo	I	152	94		2	0	0	0		
+66	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · CONVERSIÓN	Conversión de depresión a bipolar: tasas y predictores, 2017–2025	desarrollo	EI	279	80		5	0	0	0		
+67	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO SEMANAL	Curso semanal a veinte años: bipolar I frente a bipolar II	desarrollo	EI	354	69	medio	2	0	0	0		curvas redibujadas de cifras publicadas; recuadro «cómo se mide»
+68	6	Curso, polaridad y residuo	PARTE V	PARTE V · DIEZ AÑOS	Episodios a diez años: fenotipo, comorbilidad y tratamiento	desarrollo	EI	311	69	medio	1	0	0	0		curvas redibujadas de cifras publicadas; recuadro «cómo se mide»
+69	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · POLARIDAD	Polaridad predominante y depresión bipolar o unipolar	desarrollo	EIH	372	76		3	0	0	0	polaridad predominante: agrupar pp. 69–73 y enlazar con pp. 130–132	
+70	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · POLARIDAD II	Polaridad predominante: reglas y continuo de cinco fenotipos	desarrollo	EIH	304	77		2	0	0	0	polaridad predominante: agrupar pp. 69–73 y enlazar con pp. 130–132	
+71	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · POLARIDAD III	El primer episodio anticipa la polaridad predominante	desarrollo	EIH	268	81		1	0	0	0	polaridad predominante: agrupar pp. 69–73 y enlazar con pp. 130–132	
+72	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · POLARIDAD IV	Polaridad de inicio y predominante a lo largo de la vida	desarrollo	EI	141	76		3	0	0	0	polaridad predominante: agrupar pp. 69–73 y enlazar con pp. 130–132	
+73	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · POLARIDAD V	Polaridad predominante: cohortes, definiciones y contradicciones	desarrollo	EI	322	88		6	0	0	0	polaridad predominante: agrupar pp. 69–73 y enlazar con pp. 130–132	
+74	6	Curso, polaridad y residuo	PARTE V	PARTE V · RECAÍDA	Riesgo de un nuevo episodio tras el episodio índice	desarrollo	EI	291	69	medio	1	0	0	0		curvas redibujadas de cifras publicadas; recuadro «cómo se mide»
+75	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · RECAÍDA	Pródromos, sueño y ritmos	desarrollo	EIH	426	83		4	0	0	0		
+76	6	Curso, polaridad y residuo	PARTE V	PARTE V · LÁMINA LONGITUDINAL	Curso 10 · Pródromo y recaída maníaca	curso ilustrativo	EIHG	134	94		4	0	0	0		
+77	6	Curso, polaridad y residuo	PARTE V	PARTE V · VIRAJE	Viraje entre estados: disparadores y modelos	desarrollo	EH	284	75	medio	2	0	0	0		
+78	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · INTERVALO	Residuo funcional y cognitivo entre episodios	desarrollo	EI	392	81		5	0	0	0		
+79	6	Curso, polaridad y residuo	PARTE V	PARTE V · CURSO · FUNCIONAMIENTO	Funcionamiento, cognición y síntomas residuales en la eutimia	desarrollo	E	219	63	grande	3	0	0	0		curvas redibujadas de cifras publicadas; recuadro «cómo se mide»
+80	6	Curso, polaridad y residuo	PARTE V	PARTE V · FUNCIÓN	Discapacidad psicosocial según el nivel de síntomas	desarrollo	EI	297	76		1	0	0	0		
+81	6	Curso, polaridad y residuo	PARTE V	PARTE V · CARACTERIZACIÓN · CARGA	Carga social, funcionamiento y factores protectores	desarrollo	E	308	70	medio	7	0	0	0		curvas redibujadas de cifras publicadas; recuadro «cómo se mide»
+82	7	Riesgo y estadificación	PARTE VI	PARTE VI · DESCENDENCIA DE RIESGO	Descendencia de alto riesgo y estadios	desarrollo	EH	301	71	medio	6	0	0	0		trayectoria ilustrativa de la descendencia de alto riesgo por estadios
+83	7	Riesgo y estadificación	PARTE VI	PARTE VI · PRÓDROMO	Pródromo dimensional en descendencia de riesgo	desarrollo	EH	304	71	medio	1	0	0	0		trayectoria ilustrativa de la descendencia de alto riesgo por estadios
+84	7	Riesgo y estadificación	PARTE VI	PARTE VI · ESTADIOS MNF	Estadiaje tridimensional MNF del consenso ISBD	desarrollo	FH	309	83		2	0	0	2		
+85	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · TRATAMIENTO	Antidepresivos, activación y reclasificación	desarrollo	FEI	311	72	medio	3	0	0	1	reordenar alrededor del modelo de Fountoulakis; enlazar p. 143	banda temporal de los antidepresivos; enlace con el modelo de Fountoulakis
+86	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · CICLACIÓN	Antidepresivos y ciclación rápida: de la sospecha a la medida	desarrollo	EI	279	69	medio	3	0	1	0	reordenar alrededor del modelo de Fountoulakis; enlazar p. 143	banda temporal de los antidepresivos; enlace con el modelo de Fountoulakis
+87	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · DISEÑO DE ENSAYOS	Duración del ensayo y depresión bipolar: 6 frente a 8 semanas	desarrollo	EI	382	72	medio	5	0	3	0	reordenar alrededor del modelo de Fountoulakis; enlazar p. 143	banda temporal de los antidepresivos; enlace con el modelo de Fountoulakis
+88	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · VIRAJE	Viraje con antidepresivos: lo que miden ensayos y observación	desarrollo	EI	317	84		7	0	1	0	reordenar alrededor del modelo de Fountoulakis; enlazar p. 143	
+89	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · ANTIDEPRESIVOS	Antidepresivos en el trastorno bipolar: cifras fechadas, 2001–2019	desarrollo	EH	339	80		6	0	2	0	reordenar alrededor del modelo de Fountoulakis; enlazar p. 143	
+90	8	Moduladores	PARTE VII	PARTE VII · G · CRONOLOGÍA DE ATRIBUCIÓN	Curso 11 · Exposición, síntomas y reevaluación	curso ilustrativo	EG	204	94		3	0	0	3		
+91	8	Moduladores	PARTE VII	PARTE VII · LÁMINA LONGITUDINAL	Curso 12 · Reclasificación tras hipomanía observada	curso ilustrativo	EIG	115	94		2	0	0	0		
+92	8	Moduladores	PARTE VII	PARTE VII · LÁMINA LONGITUDINAL	Curso 13 · Activación asociada al tratamiento	curso ilustrativo	FEG	134	94		2	0	0	1		
+93	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · PERIPARTO	Periparto: ventana, riesgo y vigilancia	desarrollo	FEI	315	66	grande	2	0	0	2		completar el hueco inferior
+94	8	Moduladores	PARTE VII	PARTE VII · LÁMINA LONGITUDINAL	Curso 14 · Periparto	curso ilustrativo	FEG	110	94		2	0	0	0		
+95	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · SUSTANCIAS	Sustancias emergentes, chemsex y episodios afectivos	desarrollo	FEI	352	79		7	0	0	0		
+96	8	Moduladores	PARTE VII	PARTE VII · MODULADORES · PATOLOGÍA DUAL	Patología dual: psicosis, ánimo y consumo de sustancias	desarrollo	FEI	349	82		5	0	0	0		
+97	8	Moduladores	PARTE VII	PARTE VII · CONSUMO	Rasgos límite elevados y trayectorias de consumo	desarrollo	EI	340	74	medio	2	0	0	0		
+98	8	Moduladores	PARTE VII	PARTE VII · CONTEXTO · MINORÍAS	Estrés de minorías: personas LGTB y salud mental	desarrollo	EIH	297	69	medio	3	0	0	0		datos de chemsex de la p. 95
+99	9	Poblaciones especiales	PARTE VIII	PARTE VIII · POBLACIONES · I	Infancia y adolescencia	desarrollo	EI	253	71	medio	2	0	0	0		tabla de ajuste de dosis y monitorización por edad, fechada
+100	9	Poblaciones especiales	PARTE VIII	PARTE VIII · LÁMINA LONGITUDINAL	Curso 15 · Inicio en la adolescencia: manía mixta y ciclación	curso ilustrativo	EIG	122	94		2	0	0	0		
+101	9	Poblaciones especiales	PARTE VIII	PARTE VIII · POBLACIONES · II	Edad avanzada: manía en mayores de 60 años	desarrollo	EI	246	69	medio	1	2	0	0		tabla de ajuste de dosis y monitorización por edad, fechada
+102	9	Poblaciones especiales	PARTE VIII	PARTE VIII · LÁMINA LONGITUDINAL	Curso 16 · Manía de inicio tardío tratada con litio	curso ilustrativo	EIG	131	94		1	0	0	0		
+103	9	Poblaciones especiales	PARTE VIII	PARTE VIII · POBLACIONES · III	Embarazo y lactancia: litio y antipsicóticos	desarrollo	E	277	72	medio	4	0	0	0		tabla de ajuste de dosis y monitorización por edad, fechada
+104	9	Poblaciones especiales	PARTE VIII	PARTE VIII · POBLACIONES · IV	Comorbilidad médica y carga metabólica	desarrollo	EG	247	68	medio	2	2	0	0		tabla de ajuste de dosis y monitorización por edad, fechada
+105	10	Biología y marcadores	PARTE IX	PARTE IX · GENÉTICA · I	Heredabilidad y arquitectura genética	desarrollo	EI	257	69	medio	4	0	0	0		esquema de mecanismo, marcado como hipótesis
+106	10	Biología y marcadores	PARTE IX	PARTE IX · GENÉTICA · II	Mapa de calor de la correlación genética entre trastornos	desarrollo	EIG	263	76		2	0	0	0		
+107	10	Biología y marcadores	PARTE IX	PARTE IX · GENÓMICA	Genómica multiancestral del trastorno bipolar	desarrollo	EG	322	93		2	0	0	0		
+108	10	Biología y marcadores	PARTE IX	PARTE IX · NEUROBIOLOGÍA	Genética compartida y neuroimagen	desarrollo	EH	312	67	medio	11	0	0	0	neuroimagen, con p. 111	esquema de mecanismo, marcado como hipótesis
+109	10	Biología y marcadores	PARTE IX	PARTE IX · BIOLOGÍA · MICROBIOTA	Eje microbiota-intestino-cerebro en la depresión bipolar	desarrollo	EIH	284	92		1	0	0	0		
+110	10	Biología y marcadores	PARTE IX	PARTE IX · BIOLOGÍA · TRANSDIAGNÓSTICO	Marco transdiagnóstico y biomarcadores candidatos, 2019–2026	modelos	EIH	232	74	medio	5	0	0	0		
+111	10	Biología y marcadores	PARTE IX	PARTE IX · NEUROBIOLOGÍA · MARCADORES	Marcadores en investigación: autorregistro diario y neuroimagen	desarrollo	EH	279	69	medio	3	0	0	0	neuroimagen, con p. 108	esquema de mecanismo, marcado como hipótesis
+112	10	Biología y marcadores	PARTE IX	PARTE IX · GENÉTICA · III	Respuesta al litio y biomarcadores digitales	desarrollo	EHG	251	66	grande	2	0	0	0		esquema de mecanismo, marcado como hipótesis
+113	11	Leer la evidencia y las guías	PARTE X	PARTE X · NO PRESCRIPTIVO	Moduladores y tratamiento: capa separada	desarrollo	I	129	94		1	0	0	1		
+114	11	Leer la evidencia y las guías	PARTE X	PARTE X · TRATAMIENTO · PSICOSOCIAL	Intervenciones psicosociales: línea y nivel de evidencia	desarrollo	FEI	315	76		2	0	0	0		
+115	11	Leer la evidencia y las guías	PARTE X	PARTE X · FARMACOLOGÍA · MÉTODO	Cómo leer la evidencia farmacológica	método	EIG	418	74	medio	2	6	2	0		
+116	11	Leer la evidencia y las guías	PARTE X	PARTE X · TRATAMIENTO · EVIDENCIA	Cuando los ensayos discrepan: cómo razona una guía	desarrollo	FI	359	58	grande	1	0	0	0		explicación del termómetro de discrepancia para todo el libro
+117	11	Leer la evidencia y las guías	PARTE X	PARTE X · TRATAMIENTO · CONCEPTO	Qué es un estabilizador: el criterio de Ghaemi, 2001–2022	desarrollo	EI	279	82		3	0	4	0		
+118	11	Leer la evidencia y las guías	PARTE X	PARTE X · FARMACOLOGÍA · I	Farmacología del TB: mapa de autorizaciones	desarrollo	FI	347	93		0	13	0	0		
+119	11	Leer la evidencia y las guías	PARTE X	PARTE X · FARMACOLOGÍA · GUÍAS	Posición en las guías por fase	guías	FG	277	93		1	2	0	0		
+120	11	Leer la evidencia y las guías	PARTE X	PARTE X · GUÍAS · JERARQUÍA	Jerarquía CANMAT/ISBD 2018: depresión bipolar I y mantenimiento	guías	FI	405	88		2	0	0	0		
+121	11	Leer la evidencia y las guías	PARTE X	PARTE X · GUÍAS · POBLACIONES	Primera línea según la población: lo que cambia y lo que no	guías	FI	306	81		3	0	0	0		
+122	11	Leer la evidencia y las guías	PARTE X	PARTE X · FARMACOLOGÍA · GUÍAS · BAP	Guía de la British Association for Psychopharmacology, 2016	guías	FE	264	80		2	0	0	0		
+123	11	Leer la evidencia y las guías	PARTE X	PARTE X · GUÍAS · RANZCP	Guía RANZCP 2020: acciones, elecciones y alternativas por fase	guías	FH	402	93		2	0	0	0		
+124	11	Leer la evidencia y las guías	PARTE X	PARTE X · FARMACOLOGÍA · SÍNTESIS	Antes de elegir: un mapa de preguntas, no un algoritmo	síntesis	I	203	88		0	0	0	0		
+125	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · MANÍA	Manía aguda: magnitud comparada	desarrollo	EI	349	80		1	11	0	0		
+126	14	Monografías farmacológicas	PARTE XI	PARTE XI · MONOGRAFÍA · ASENAPINA I	Asenapina: evidencia, autorizaciones y discurso (1990–2026)	monografía	FEIG	609	93		16	3	8	4		
+127	14	Monografías farmacológicas	PARTE XI	PARTE XI · MONOGRAFÍA · ASENAPINA II	Asenapina: origen, receptorama y depresión	monografía	FEIH	646	95		16	5	5	2		
+128	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · NNT	Fase aguda: número necesario a tratar	desarrollo	EG	326	84		1	6	0	0		
+129	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · DEPRESIÓN	Depresión bipolar: qué separa del placebo	desarrollo	EI	385	78		3	9	0	0		
+130	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · MANTENIMIENTO	Mantenimiento: prevención por polaridad	desarrollo	EI	279	85		2	6	1	0		
+131	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · POLARIDAD	Índice de polaridad de los tratamientos de mantenimiento	desarrollo	EI	251	75		2	0	0	0		
+132	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · POLARIDAD II	Brújula preventiva: manía frente a depresión	desarrollo	EIG	256	83		2	4	0	0		
+133	12	Eficacia por fase	PARTE XI	PARTE XI · FARMACOLOGÍA · MANTENIMIENTO II	Mantenimiento: tiempo hasta la recaída y NNT	desarrollo	EG	385	73	medio	0	8	2	0		
+134	12	Eficacia por fase	PARTE XI	PARTE XI · LÁMINA LONGITUDINAL	Curso 17 · Mantenimiento con litio: antes y después	curso ilustrativo	EIG	132	94		2	1	2	0		
+135	12	Eficacia por fase	PARTE XI	PARTE XI · LÁMINA LONGITUDINAL	Curso 18 · Lamotrigina: titulación y prevención depresiva	curso ilustrativo	EIG	127	94		0	1	1	0		
+136	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · MECANISMO	Perfil receptorial y mecanismos	desarrollo	EI	373	83		3	10	0	0		
+137	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · PK/PD	Ocupación D2 y exposición en el tiempo	desarrollo	EIG	338	80		3	13	0	0		
+138	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · TITULACIÓN	Titulación: cuánto se tarda en llegar a la dosis de referencia	desarrollo	FG	311	80		0	4	0	0		
+139	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · INTERACCIONES	Interacciones que cambian la exposición	desarrollo	EIG	269	92		1	13	0	0		
+140	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · SEGUIMIENTO	Monitorización: qué se controla y cuándo	desarrollo	FI	232	88		0	8	0	0		
+141	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · SEGURIDAD	Seguridad: alertas por fármaco y carga motora	desarrollo	EI	310	66	grande	0	14	0	0		completar el hueco inferior
+142	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · VIRAJE	Seguridad, tolerabilidad y viraje por fármaco	desarrollo	FI	413	85		1	0	0	0		
+143	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · DEPRESIÓN BIPOLAR	Antipsicóticos en depresión bipolar: NNT y juicio de experto	desarrollo	E	329	71	medio	5	0	1	0		completar el hueco inferior
+144	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · METABOLISMO	Carga metabólica y endocrina comparada	desarrollo	EI	258	66	grande	1	4	0	0		completar el hueco inferior
+145	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · REPRODUCCIÓN	Seguridad reproductiva, anticoncepción y periparto	desarrollo	FI	350	77		3	4	0	0		
+146	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · FICHAS	Fichas sintéticas por fármaco · 1	fichas	FE	384	77		2	7	0	0		
+147	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · FICHAS	Fichas sintéticas por fármaco · 2	fichas	FE	319	74	medio	1	6	0	0		
+148	13	Exposición y seguridad	PARTE XII	PARTE XII · FARMACOLOGÍA · REGISTRO	Hoja longitudinal farmacológica del caso	herramienta clínica	I	251	63	grande	0	2	0	0		caso rellenado como ejemplo
+149	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINAS · ÍNDICE	Láminas de curso farmacológico: índice en miniatura	índice	EG	177	84		0	0	0	0		
+150	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 19 · Quetiapina: depresión aguda y continuación	curso ilustrativo	FEIG	128	94		0	1	0	0		
+151	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 20 · Litio en depresión bipolar aguda: efecto incierto	curso ilustrativo	EIG	122	94		0	1	0	0		
+152	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 21 · Aripiprazol: manía aguda y mantenimiento antimaníaco	curso ilustrativo	FEIG	113	94		0	1	0	0		
+153	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 22 · Olanzapina-fluoxetina en depresión bipolar I	curso ilustrativo	FEIG	122	94		0	1	0	0		
+154	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 23 · Cariprazina: respuesta depresiva sin prevención demostrada	curso ilustrativo	FEIG	119	94		0	1	0	0		
+155	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 24 · Risperidona de acción prolongada: prevención por polo	curso ilustrativo	FEIG	122	94		0	1	0	0		
+156	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 25 · Carbamazepina: autoinducción y exposición	curso ilustrativo	EIG	126	94		0	1	0	0		
+157	15	Cursos farmacológicos	PARTE XIII	PARTE XIII · LÁMINA LONGITUDINAL	Curso 26 · Litio e interacción: ascenso de la litemia	curso ilustrativo	EIG	120	94		0	1	0	0		
+158	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · RESISTENCIA · I	Resistencia al tratamiento: definiciones y niveles	desarrollo	FEG	203	77		3	0	0	0		
+159	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · RESISTENCIA · II	Estrategias en resistencia: combinación y clozapina	desarrollo	EH	186	78		2	1	0	0		
+160	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · LÁMINA LONGITUDINAL	Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina	curso ilustrativo	EHG	124	94		2	1	0	0		
+161	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · CAPA TRANSVERSAL	Riesgo suicida: evaluación independiente en toda fase	desarrollo	EI	413	81		6	0	0	0		
+162	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · SUICIDIO · III	Suicidio en el trastorno bipolar: fase, momento y letalidad	desarrollo	EIG	315	87		5	0	0	0		
+163	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · SUICIDIO · I	Litio y suicidio: qué dicen ensayos y registros	desarrollo	EI	370	81		4	0	0	0		
+164	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · SUICIDIO · LITIO	Litio y suicidio: cifras fechadas, 1990–2025	desarrollo	E	282	80		4	0	1	0		
+165	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · SUICIDIO · LITIO II	Litio: siete afirmaciones contra los mitos y un Delphi, 2023–2025	desarrollo	(en bloques)	253	69	medio	3	0	0	0		completar el hueco inferior
+166	16	Resistencia y suicidio	PARTE XIV	PARTE XIV · SUICIDIO · II	Cronograma de riesgo y plan de seguridad	desarrollo	EIG	208	82		3	0	0	0		
+167	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · ADHERENCIA E INSTRUMENTOS	Adherencia, ciclación rápida histórica e instrumentos	desarrollo	FE	316	67	medio	9	0	0	0		completar el hueco inferior
+168	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · CORRECCIONES EXPLÍCITAS	Auditoría de los originales disponibles	método	(en bloques)	158	93		0	0	0	0	auditoría al anexo	
+169	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · AUDITORÍA DEL CORPUS	Cotejo del corpus aportado con PubMed	método	EI	393	90		24	0	0	0	auditoría al anexo	
+170	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · REFERENCIA	Glosario bilingüe y equivalencias de términos	referencia	FI	277	83		5	0	0	1		
+171	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · REFERENCIA · LECTURAS	Lecturas recomendadas · artículos, 2002–2025	referencia	(en bloques)	374	85		19	0	0	0		
+172	Ap.	Lecturas, glosario y método	PARTE XV	PARTE XV · REFERENCIA · LECTURAS II	Lecturas recomendadas · libros y material docente	referencia	(en bloques)	278	80		2	0	5	0		

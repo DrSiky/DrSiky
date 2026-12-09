@@ -1,0 +1,1865 @@
+[
+{
+"i": 0,
+"drug": "LITIO",
+"lab": "01",
+"title": "Litio en monoterapia",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 1,
+"drug": "LITIO",
+"lab": "02",
+"title": "Pauta y exposición",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 2,
+"drug": "LITIO",
+"lab": "03",
+"title": "Mecanismo y señalización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 3,
+"drug": "LITIO",
+"lab": "04",
+"title": "Litemia e interpretación",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 4,
+"drug": "LITIO",
+"lab": "05",
+"title": "Vectores clínicos por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 5,
+"drug": "LITIO",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 6,
+"drug": "LITIO",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 7,
+"drug": "LITIO",
+"lab": "08",
+"title": "Guías y evidencia por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 8,
+"drug": "LITIO",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 9,
+"drug": "LITIO",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 10,
+"drug": "LITIO",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 11,
+"drug": "LITIO",
+"lab": "ANEXO A",
+"title": "Hora de toma y de extracción",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 12,
+"drug": "LITIO",
+"lab": "ANEXO B",
+"title": "Recurrencia con litio y placebo",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 13,
+"drug": "LITIO",
+"lab": "ANEXO C",
+"title": "Interacciones y exposición",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 14,
+"drug": "LITIO",
+"lab": "ANEXO D",
+"title": "Cómo leer el efecto agudo",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LITIO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 15,
+"drug": "VALPROATO",
+"lab": "01",
+"title": "Valproato en monoterapia",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 16,
+"drug": "VALPROATO",
+"lab": "02",
+"title": "Formulaciones y pauta de ficha",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 17,
+"drug": "VALPROATO",
+"lab": "03",
+"title": "Mecanismos y nivel de evidencia",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 18,
+"drug": "VALPROATO",
+"lab": "04",
+"title": "Exposición total y fracción libre",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 19,
+"drug": "VALPROATO",
+"lab": "05",
+"title": "Evidencia clínica por fase",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 20,
+"drug": "VALPROATO",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 21,
+"drug": "VALPROATO",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 22,
+"drug": "VALPROATO",
+"lab": "08",
+"title": "Guías y posición por fase",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 23,
+"drug": "VALPROATO",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 24,
+"drug": "VALPROATO",
+"lab": "10",
+"title": "Continuación y transiciones",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 25,
+"drug": "VALPROATO",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 26,
+"drug": "VALPROATO",
+"lab": "ANEXO A",
+"title": "Seguridad reproductiva",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 27,
+"drug": "VALPROATO",
+"lab": "ANEXO B",
+"title": "Mantenimiento y recurrencia",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 28,
+"drug": "VALPROATO",
+"lab": "ANEXO C",
+"title": "Interacciones que cambian la pauta",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 29,
+"drug": "VALPROATO",
+"lab": "ANEXO D",
+"title": "Metaanálisis por fase",
+"date": "16 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_VALPROATO_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 30,
+"drug": "CARBAMAZEPINA",
+"lab": "01",
+"title": "Carbamazepina en monoterapia",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 31,
+"drug": "CARBAMAZEPINA",
+"lab": "02",
+"title": "Formulaciones y pauta de ficha",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 32,
+"drug": "CARBAMAZEPINA",
+"lab": "03",
+"title": "Mapa funcional y nivel de evidencia",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 33,
+"drug": "CARBAMAZEPINA",
+"lab": "04",
+"title": "Autoinducción y exposición",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 34,
+"drug": "CARBAMAZEPINA",
+"lab": "05",
+"title": "Evidencia clínica por fase",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 35,
+"drug": "CARBAMAZEPINA",
+"lab": "06",
+"title": "Curvas y resultados por fase",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 36,
+"drug": "CARBAMAZEPINA",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 37,
+"drug": "CARBAMAZEPINA",
+"lab": "08",
+"title": "Guías y posición por fase",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 38,
+"drug": "CARBAMAZEPINA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 39,
+"drug": "CARBAMAZEPINA",
+"lab": "10",
+"title": "Transiciones y seguridad reproductiva",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 40,
+"drug": "CARBAMAZEPINA",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 41,
+"drug": "CARBAMAZEPINA",
+"lab": "ANEXO A",
+"title": "Interacciones y metabolito activo",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 42,
+"drug": "CARBAMAZEPINA",
+"lab": "ANEXO B",
+"title": "Mantenimiento y límites del seguimiento",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 43,
+"drug": "CARBAMAZEPINA",
+"lab": "ANEXO C",
+"title": "Oxcarbazepina dentro del dosier",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 44,
+"drug": "CARBAMAZEPINA",
+"lab": "ANEXO D",
+"title": "Acetato de eslicarbazepina",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARBAMAZEPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 45,
+"drug": "LAMOTRIGINA",
+"lab": "01",
+"title": "Lamotrigina en monoterapia",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 46,
+"drug": "LAMOTRIGINA",
+"lab": "02",
+"title": "Titulación en monoterapia",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 47,
+"drug": "LAMOTRIGINA",
+"lab": "03",
+"title": "Canales y señalización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 48,
+"drug": "LAMOTRIGINA",
+"lab": "04",
+"title": "Exposición y glucuronidación",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 49,
+"drug": "LAMOTRIGINA",
+"lab": "05",
+"title": "Vectores clínicos por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 50,
+"drug": "LAMOTRIGINA",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 51,
+"drug": "LAMOTRIGINA",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 52,
+"drug": "LAMOTRIGINA",
+"lab": "08",
+"title": "Guías y evidencia por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 53,
+"drug": "LAMOTRIGINA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 54,
+"drug": "LAMOTRIGINA",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 55,
+"drug": "LAMOTRIGINA",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 56,
+"drug": "LAMOTRIGINA",
+"lab": "ANEXO A",
+"title": "Titulación e interacciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 57,
+"drug": "LAMOTRIGINA",
+"lab": "ANEXO B",
+"title": "Mantenimiento por polaridad",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 58,
+"drug": "LAMOTRIGINA",
+"lab": "ANEXO C",
+"title": "Estrógenos y exposición",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 59,
+"drug": "LAMOTRIGINA",
+"lab": "ANEXO D",
+"title": "Depresión aguda · síntesis de resultados",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LAMOTRIGINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 60,
+"drug": "QUETIAPINA",
+"lab": "01",
+"title": "Quetiapina y norquetiapina",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 61,
+"drug": "QUETIAPINA",
+"lab": "02",
+"title": "Pauta, formulación y metabolito",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 62,
+"drug": "QUETIAPINA",
+"lab": "03",
+"title": "Receptorama de quetiapina",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 63,
+"drug": "QUETIAPINA",
+"lab": "04",
+"title": "Ocupación humana medida por PET",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 64,
+"drug": "QUETIAPINA",
+"lab": "05",
+"title": "Modelo y presentaciones mixtas",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 65,
+"drug": "QUETIAPINA",
+"lab": "06",
+"title": "Qué recomiendan las guías",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 66,
+"drug": "QUETIAPINA",
+"lab": "07",
+"title": "Curso y prevención de recurrencias",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 67,
+"drug": "QUETIAPINA",
+"lab": "08",
+"title": "Evidencia por fase y dosis",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 68,
+"drug": "QUETIAPINA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 69,
+"drug": "QUETIAPINA",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 70,
+"drug": "QUETIAPINA",
+"lab": "11",
+"title": "Hoja de caso y reevaluación",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 71,
+"drug": "QUETIAPINA",
+"lab": "ANEXO A",
+"title": "Exposición plasmática IR y XR",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 72,
+"drug": "QUETIAPINA",
+"lab": "ANEXO B",
+"title": "Evolución de manía y depresión",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 73,
+"drug": "QUETIAPINA",
+"lab": "ANEXO C",
+"title": "Sin recurrencia tras estabilización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 74,
+"drug": "QUETIAPINA",
+"lab": "ANEXO D",
+"title": "Tolerabilidad a 300 y 600 mg",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_QUETIAPINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 75,
+"drug": "LURASIDONA",
+"lab": "01",
+"title": "Lurasidona en monoterapia",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 76,
+"drug": "LURASIDONA",
+"lab": "02",
+"title": "Pauta, exposición y comida",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 77,
+"drug": "LURASIDONA",
+"lab": "03",
+"title": "Receptorama de lurasidona",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 78,
+"drug": "LURASIDONA",
+"lab": "04",
+"title": "PET D2 estriatal",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 79,
+"drug": "LURASIDONA",
+"lab": "05",
+"title": "Vectores clínicos y mixticidad",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 80,
+"drug": "LURASIDONA",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 81,
+"drug": "LURASIDONA",
+"lab": "07",
+"title": "Historia natural por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 82,
+"drug": "LURASIDONA",
+"lab": "08",
+"title": "Guías y evidencia por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 83,
+"drug": "LURASIDONA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 84,
+"drug": "LURASIDONA",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 85,
+"drug": "LURASIDONA",
+"lab": "11",
+"title": "Hoja de caso clínico",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 86,
+"drug": "LURASIDONA",
+"lab": "ANEXO A",
+"title": "Comida y exposición sistémica",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 87,
+"drug": "LURASIDONA",
+"lab": "ANEXO B",
+"title": "Continuación y mantenimiento",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 88,
+"drug": "LURASIDONA",
+"lab": "ANEXO C",
+"title": "Tolerabilidad en monoterapia",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 89,
+"drug": "LURASIDONA",
+"lab": "ANEXO D",
+"title": "Respuesta y evidencia por dosis",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_LURASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 90,
+"drug": "OLANZAPINA",
+"lab": "01",
+"title": "Olanzapina ± fluoxetina",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 91,
+"drug": "OLANZAPINA",
+"lab": "02",
+"title": "Pautas y formulaciones",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 92,
+"drug": "OLANZAPINA",
+"lab": "03",
+"title": "Receptorama funcional comparado",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 93,
+"drug": "OLANZAPINA",
+"lab": "04",
+"title": "PET humano y exposición",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 94,
+"drug": "OLANZAPINA",
+"lab": "05",
+"title": "Lectura por fase y por pauta",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 95,
+"drug": "OLANZAPINA",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 96,
+"drug": "OLANZAPINA",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 97,
+"drug": "OLANZAPINA",
+"lab": "08",
+"title": "Guías y posición por fase",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 98,
+"drug": "OLANZAPINA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 99,
+"drug": "OLANZAPINA",
+"lab": "10",
+"title": "Transiciones y continuidad",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 100,
+"drug": "OLANZAPINA",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 101,
+"drug": "OLANZAPINA",
+"lab": "ANEXO A",
+"title": "Respuesta, remisión y síntomas maníacos",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 102,
+"drug": "OLANZAPINA",
+"lab": "ANEXO B",
+"title": "Mantenimiento y continuación",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 103,
+"drug": "OLANZAPINA",
+"lab": "ANEXO C",
+"title": "Olanzapina con otros ISRS",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 104,
+"drug": "OLANZAPINA",
+"lab": "ANEXO D",
+"title": "Depresión aguda · síntesis de evidencia",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 105,
+"drug": "OLANZAPINA",
+"lab": "ANEXO E",
+"title": "Interacciones y exposición",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 106,
+"drug": "OLANZAPINA",
+"lab": "ANEXO F",
+"title": "Olanzapina–samidorfano ± fluoxetina",
+"date": "11 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_OLANZAPINA_FLUOXETINA_17_LAMINAS_v1.pdf"
+},
+{
+"i": 107,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "01",
+"title": "Risperidona y paliperidona",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 108,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "02",
+"title": "El puente metabólico",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 109,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "03",
+"title": "Receptorama de la familia",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 110,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "04",
+"title": "Risperidona: ocupación D2 humana",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 111,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "05",
+"title": "Risperidona: evidencia por fase",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 112,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "06",
+"title": "Risperidona: curva de manía aguda",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 113,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "07",
+"title": "Risperidona: historia natural",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 114,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "08",
+"title": "Risperidona: lectura de las guías",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 115,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "09",
+"title": "Risperidona: seguridad y objetivos",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 116,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "10",
+"title": "Risperidona: pauta oral de ficha",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 117,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "11",
+"title": "Hoja longitudinal común",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 118,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "12",
+"title": "Consta: liberación y cobertura",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 119,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "13",
+"title": "Risperidona LAI: mantenimiento",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 120,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "14",
+"title": "Risperidona LAI añadida",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 121,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "15",
+"title": "Risperidona: tres depot distintos",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 122,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "16",
+"title": "Paliperidona: bloque propio",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 123,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "17",
+"title": "Paliperidona oral: pauta y riñón",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 124,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "18",
+"title": "Paliperidona: PET regional",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 125,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "19",
+"title": "Paliperidona: fases y traducción",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 126,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "20",
+"title": "Paliperidona: resultados de manía",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 127,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "21",
+"title": "Paliperidona: historia natural",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 128,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "22",
+"title": "Paliperidona: lectura de las guías",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 129,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "23",
+"title": "Paliperidona: seguridad específica",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 130,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "24",
+"title": "Palmitato mensual: pauta española",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 131,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "25",
+"title": "Prolactina, EPS y funcionamiento",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 132,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "26",
+"title": "Paliperidona: interacciones PK",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 133,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "27",
+"title": "Paliperidona oral: mantenimiento",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 134,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "28",
+"title": "Palmitato trimestral y semestral",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 135,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "29",
+"title": "Comparación operativa de la familia",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 136,
+"drug": "RISPERIDONA · PALIPERIDONA",
+"lab": "30",
+"title": "Síntesis clínica y evidencia reciente",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_RISPERIDONA_PALIPERIDONA_30_LAMINAS_v1.pdf"
+},
+{
+"i": 137,
+"drug": "ARIPIPRAZOL",
+"lab": "01",
+"title": "Aripiprazol en monoterapia",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 138,
+"drug": "ARIPIPRAZOL",
+"lab": "02",
+"title": "Formulaciones y pauta de ficha",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 139,
+"drug": "ARIPIPRAZOL",
+"lab": "03",
+"title": "Receptorama y acción intrínseca",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 140,
+"drug": "ARIPIPRAZOL",
+"lab": "04",
+"title": "Ocupación medida con PET",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 141,
+"drug": "ARIPIPRAZOL",
+"lab": "05",
+"title": "Evidencia clínica por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 142,
+"drug": "ARIPIPRAZOL",
+"lab": "06",
+"title": "Curvas y resultados por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 143,
+"drug": "ARIPIPRAZOL",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 144,
+"drug": "ARIPIPRAZOL",
+"lab": "08",
+"title": "Guías y posición por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 145,
+"drug": "ARIPIPRAZOL",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 146,
+"drug": "ARIPIPRAZOL",
+"lab": "10",
+"title": "Continuación y transiciones",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 147,
+"drug": "ARIPIPRAZOL",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 148,
+"drug": "ARIPIPRAZOL",
+"lab": "ANEXO A",
+"title": "Interacciones y exposición",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 149,
+"drug": "ARIPIPRAZOL",
+"lab": "ANEXO B",
+"title": "Mantenimiento y polaridad",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 150,
+"drug": "ARIPIPRAZOL",
+"lab": "ANEXO C",
+"title": "Aripiprazol mensual en TB-I",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 151,
+"drug": "ARIPIPRAZOL",
+"lab": "ANEXO D",
+"title": "Depresión y tolerabilidad",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ARIPIPRAZOL_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 152,
+"drug": "CARIPRAZINA",
+"lab": "01",
+"title": "Cariprazina, DCAR y DDCAR",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 153,
+"drug": "CARIPRAZINA",
+"lab": "02",
+"title": "Pauta y exposición diferida",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 154,
+"drug": "CARIPRAZINA",
+"lab": "03",
+"title": "Receptorama de cariprazina",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 155,
+"drug": "CARIPRAZINA",
+"lab": "04",
+"title": "Ocupación D3 y D2 por PET",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 156,
+"drug": "CARIPRAZINA",
+"lab": "05",
+"title": "Modelo, vectores y mixticidad",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 157,
+"drug": "CARIPRAZINA",
+"lab": "06",
+"title": "Curvas por fase clínica",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 158,
+"drug": "CARIPRAZINA",
+"lab": "07",
+"title": "Historia natural por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 159,
+"drug": "CARIPRAZINA",
+"lab": "08",
+"title": "Qué recomiendan las guías",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 160,
+"drug": "CARIPRAZINA",
+"lab": "09",
+"title": "Tolerabilidad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 161,
+"drug": "CARIPRAZINA",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 162,
+"drug": "CARIPRAZINA",
+"lab": "11",
+"title": "Hoja de caso y reevaluación",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 163,
+"drug": "CARIPRAZINA",
+"lab": "ANEXO A",
+"title": "Acumulación de los tres compuestos",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 164,
+"drug": "CARIPRAZINA",
+"lab": "ANEXO B",
+"title": "Mantenimiento tras estabilización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 165,
+"drug": "CARIPRAZINA",
+"lab": "ANEXO C",
+"title": "Tolerabilidad en depresión bipolar",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 166,
+"drug": "CARIPRAZINA",
+"lab": "ANEXO D",
+"title": "Depresión bipolar por dosis",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_CARIPRAZINA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 167,
+"drug": "ASENAPINA",
+"lab": "01",
+"title": "Asenapina sublingual",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 168,
+"drug": "ASENAPINA",
+"lab": "02",
+"title": "Régimen, absorción y exposición",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 169,
+"drug": "ASENAPINA",
+"lab": "03",
+"title": "Receptorama de asenapina",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 170,
+"drug": "ASENAPINA",
+"lab": "04",
+"title": "Ocupación humana medida por PET",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 171,
+"drug": "ASENAPINA",
+"lab": "05",
+"title": "Modelo y presentaciones mixtas",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 172,
+"drug": "ASENAPINA",
+"lab": "06",
+"title": "Qué recomiendan las guías",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 173,
+"drug": "ASENAPINA",
+"lab": "07",
+"title": "Curso y prevención de recurrencias",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 174,
+"drug": "ASENAPINA",
+"lab": "08",
+"title": "Evidencia clínica por fase",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 175,
+"drug": "ASENAPINA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 176,
+"drug": "ASENAPINA",
+"lab": "10",
+"title": "Monoterapia y transiciones",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 177,
+"drug": "ASENAPINA",
+"lab": "11",
+"title": "Hoja de caso y reevaluación",
+"date": "10 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 178,
+"drug": "ASENAPINA",
+"lab": "ANEXO A",
+"title": "Exposición tras la toma sublingual",
+"date": "10 NOV 2026",
+"ver": "v1.1",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 179,
+"drug": "ASENAPINA",
+"lab": "ANEXO B",
+"title": "Evolución de la manía en 21 días",
+"date": "10 NOV 2026",
+"ver": "v1.1",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 180,
+"drug": "ASENAPINA",
+"lab": "ANEXO C",
+"title": "Recurrencia tras estabilización",
+"date": "10 NOV 2026",
+"ver": "v1.1",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 181,
+"drug": "ASENAPINA",
+"lab": "ANEXO D",
+"title": "Tolerabilidad con dosis fijas",
+"date": "10 NOV 2026",
+"ver": "v1.1",
+"file": "DOSIER_ASENAPINA_MONOTERAPIA_15_LAMINAS_v1_1.pdf"
+},
+{
+"i": 182,
+"drug": "ZIPRASIDONA",
+"lab": "01",
+"title": "Ziprasidona en monoterapia",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 183,
+"drug": "ZIPRASIDONA",
+"lab": "02",
+"title": "Formulaciones y pauta de ficha",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 184,
+"drug": "ZIPRASIDONA",
+"lab": "03",
+"title": "Receptorama y acción intrínseca",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 185,
+"drug": "ZIPRASIDONA",
+"lab": "04",
+"title": "Ocupación medida con PET",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 186,
+"drug": "ZIPRASIDONA",
+"lab": "05",
+"title": "Evidencia clínica por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 187,
+"drug": "ZIPRASIDONA",
+"lab": "06",
+"title": "Curvas y resultados por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 188,
+"drug": "ZIPRASIDONA",
+"lab": "07",
+"title": "Historia natural antes y después",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 189,
+"drug": "ZIPRASIDONA",
+"lab": "08",
+"title": "Guías y posición por fase",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 190,
+"drug": "ZIPRASIDONA",
+"lab": "09",
+"title": "Seguridad y monitorización",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 191,
+"drug": "ZIPRASIDONA",
+"lab": "10",
+"title": "Continuación y transiciones",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 192,
+"drug": "ZIPRASIDONA",
+"lab": "11",
+"title": "Hoja longitudinal de caso",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 193,
+"drug": "ZIPRASIDONA",
+"lab": "ANEXO A",
+"title": "Comida y absorción",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 194,
+"drug": "ZIPRASIDONA",
+"lab": "ANEXO B",
+"title": "Mantenimiento y polaridad",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 195,
+"drug": "ZIPRASIDONA",
+"lab": "ANEXO C",
+"title": "QTc y decisiones de seguridad",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 196,
+"drug": "ZIPRASIDONA",
+"lab": "ANEXO D",
+"title": "Síntesis de evidencia y límites",
+"date": "17 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_ZIPRASIDONA_MONOTERAPIA_15_LAMINAS_v1.pdf"
+},
+{
+"i": 197,
+"drug": "HALOPERIDOL",
+"lab": "01",
+"title": "Haloperidol · dosier breve",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 198,
+"drug": "HALOPERIDOL",
+"lab": "02",
+"title": "Pauta y formulación en España",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 199,
+"drug": "HALOPERIDOL",
+"lab": "03",
+"title": "D2: del receptor al PET humano",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 200,
+"drug": "HALOPERIDOL",
+"lab": "04",
+"title": "Evidencia y curvas por fase",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 201,
+"drug": "HALOPERIDOL",
+"lab": "05",
+"title": "Curva de manía: ensayo controlado",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 202,
+"drug": "HALOPERIDOL",
+"lab": "06",
+"title": "Historia natural antes y después",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 203,
+"drug": "HALOPERIDOL",
+"lab": "07",
+"title": "Guías y síntesis recientes",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 204,
+"drug": "HALOPERIDOL",
+"lab": "08",
+"title": "Exposición e interacciones",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 205,
+"drug": "HALOPERIDOL",
+"lab": "09",
+"title": "Seguridad: motor, endocrino y QT",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+},
+{
+"i": 206,
+"drug": "HALOPERIDOL",
+"lab": "10",
+"title": "Después de controlar la manía",
+"date": "18 NOV 2026",
+"ver": "v1.0",
+"file": "DOSIER_HALOPERIDOL_MONOTERAPIA_10_LAMINAS_v1.pdf"
+}
+]
