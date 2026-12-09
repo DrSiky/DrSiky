@@ -44,9 +44,6 @@ REFS72 = [
     ('P601', 'Prescribing tamoxifen in patients with mood disorders: a systematic review of potential antimanic versus '
      'depressive effects.', 'C Carmassi, A Cordone, V Dell\'Oste et al.', 'J Clin Psychopharmacol. 2021;41(4):450-460.',
      '10.1097/JCP.0000000000001412', '34166298'),
-    ('P602', 'Repurposed drugs as adjunctive treatments for mania and bipolar depression: a meta-review and critical appraisal of '
-     'meta-analyses of randomized placebo-controlled trials.', 'F Bartoli, D Cavaleri, B Bachi et al.',
-     'J Psychiatr Res. 2021;143:230-238.', '10.1016/j.jpsychires.2021.09.018', '34509090'),
     ('P603', 'Endoxifen approval for bipolar disorder in India: a premature or a pragmatic decision?', 'R Gupta, S Singh',
      'J Clin Psychopharmacol. 2023;43(1):3-5.', '10.1097/JCP.0000000000001643', '36584243'),
     ('P604', 'Efficacy and safety of endoxifen in bipolar disorder: a systematic review.', 'J T Joseph, R Vishwanath, S K Praharaj',

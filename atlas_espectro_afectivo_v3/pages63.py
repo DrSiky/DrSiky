@@ -27,7 +27,7 @@ def pg_new(name):
 
 
 EVID = [
-    (1989.0, 'Fluoxetina frente a imipramina y placebo, 3–6 semanas: viraje 0, 7 y 3 % (30, 30 y 29 pacientes).', 'L13, p. 775'),
+    (1989.0, 'Fluoxetina frente a imipramina y placebo, 3–6 semanas: viraje 0, 7 y 3 % (30, 30 y 29 pacientes).', 'L13, pág. 775'),
     (1994.3, 'Fluoxetina, fluvoxamina, paroxetina y sertralina, análisis post hoc de ensayos: en bipolares, viraje 3,7 % con '
              'ISRS, 4,2 % con placebo y 11,2 % con tricíclicos.', 'P416 · P417'),
     (1998.9, 'Fluoxetina en monoterapia, 89 pacientes con TB II: viraje del 3,8 % frente al 0,3 % de los unipolares no '
@@ -47,8 +47,8 @@ EVID = [
     (2010.1, 'Paroxetina 20 mg en monoterapia (EMBOLDEN II), 8 semanas: MADRS −13,76 frente a −12,60 (p = 0,313).', 'P360'),
     (2010.5, 'Fluoxetina frente a litio y placebo en el mantenimiento del TB II, 81 pacientes: recaída a los 250, 156 y 187 '
              'días; sin más hipomanía.', 'P413'),
-    (2014.8, 'Registros suecos, 3240 pacientes: manía con antidepresivo en monoterapia, HR 2,83; con eutimizante, 0,79.', 'P38'),
-    (2016.9, 'Metaanálisis, seis ensayos añadidos, 1383 pacientes: DME 0,165; viraje agudo RR 0,93; a 52 semanas, 1,77.', 'P418'),
+    (2014.8, 'Registros suecos, 3.240 pacientes: manía con antidepresivo en monoterapia, HR 2,83; con eutimizante, 0,79.', 'P38'),
+    (2016.9, 'Metaanálisis, seis ensayos añadidos, 1.383 pacientes: DME 0,165; viraje agudo RR 0,93; a 52 semanas, 1,77.', 'P418'),
 ]
 REG = [
     (1987.4, 'AEMPS: Dumirox (fluvoxamina), autorizado en junio.', 'N41'),
@@ -62,18 +62,18 @@ REG = [
              '«bipolar».', 'N34–N39 · N41'),
 ]
 DISC = [
-    (2004.7, 'Gijsman y cols.: en 12 ensayos, viraje del 3,8 % con antidepresivos y del 4,7 % con placebo; 10 % con '
+    (2004.7, 'Gijsman y colaboradores: en 12 ensayos, viraje del 3,8 % con antidepresivos y del 4,7 % con placebo; 10 % con '
              'tricíclicos frente a 3,2 % con el resto.', 'P212'),
     (2007.0, 'Goodwin y Jamison: ISRS y bupropión han sustituido a los fármacos antiguos y viran menos que los tricíclicos, '
-             'salvo la venlafaxina.', 'L13, p. 756'),
-    (2010.6, 'Tondo y cols.: 109 ensayos y 114.521 adultos; más manía con tricíclicos que con ISRS.', 'P39'),
-    (2011.1, 'Sidor y MacQueen: 15 ensayos y 2373 pacientes; los antidepresivos no superan al placebo ni elevan el viraje.',
+             'salvo la venlafaxina.', 'L13, pág. 756'),
+    (2010.6, 'Tondo y colaboradores: 109 ensayos y 114.521 adultos; más manía con tricíclicos que con ISRS.', 'P39'),
+    (2011.1, 'Sidor y MacQueen: 15 ensayos y 2.373 pacientes; los antidepresivos no superan al placebo ni elevan el viraje.',
      'P257'),
     (2013.8, 'ISBD: 12 recomendaciones; ISRS y bupropión, menos viraje que tricíclicos e IRSN; evitar la monoterapia en el '
              'TB I.', 'P417'),
     (2014.7, 'NICE: ofrecer fluoxetina con olanzapina, o quetiapina, en la depresión bipolar.', 'N13'),
     (2015.4, 'Fountoulakis: datos negativos para la paroxetina y no concluyentes para fluoxetina y escitalopram en '
-             'monoterapia.', 'L14, p. 540'),
+             'monoterapia.', 'L14, pág. 540'),
     (2018.2, 'CANMAT/ISBD: ISRS añadidos y olanzapina-fluoxetina, segunda línea en la depresión del TB I.', 'P91'),
 ]
 
@@ -165,7 +165,7 @@ def ssrifile(n, part):
         it.append(rect_top(lx, ly - 8, lx + 10, ly + 1, 1.5, fill=COL[kind]))
         it.append(text(lx + 15, ly, lab, 'Roboto-Regular', 8.6, INK))
         lx += 30 + sw(lab, 'Roboto-Regular', 8.6)
-    yy = para(it, 66, ly + 20, 'Fuentes: P410, P411, P255, P211 (cifras de L14, p. 549), P256. Cada ensayo define el viraje a su '
+    yy = para(it, 66, ly + 20, 'Fuentes: P410, P411, P255, P211 (cifras de L14, pág. 549), P256. Cada ensayo define el viraje a su '
               'manera y usa poblaciones distintas; solo se comparan los brazos dentro de cada ensayo.', 620, size=8.7, lead=11.2,
               color=GRAY)
     if yy > t3 - 6:
@@ -179,7 +179,7 @@ def ssrifile(n, part):
          'trastornos, con el trastorno bipolar excluido; no estiman el riesgo de un paciente bipolar (N34–N39).'),
         ('Discrepancias de fuente', 'El informe ISBD presenta las cifras de 9, 10 y 29 % como de un ensayo de 12 meses; L14 y el '
          'artículo las sitúan en la fase aguda de 10 semanas (P417; P211). La ISBD cuenta 197 pacientes con placebo en STEP-BD; '
-         'el artículo, 187 (P256). Goodwin y Jamison llaman abierto al ensayo de Vieta, que fue simple ciego (L13, p. 775; '
+         'el artículo, 187 (P256). Goodwin y Jamison llaman abierto al ensayo de Vieta, que fue simple ciego (L13, pág. 775; '
          'P411). En L14, la tabla 16.4 da a la fluoxetina en monoterapia la nota A y el texto la llama no concluyente (pp. 473 '
          'y 540).'),
     ):

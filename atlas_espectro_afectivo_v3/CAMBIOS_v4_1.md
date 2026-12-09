@@ -1103,3 +1103,167 @@ La edición pasa a **v4.1** y deja de llamarse «esqueleto» (portada, metadatos
 - Cap. 16, tras el Curso 27 (pp. 413–414): Curso 33 · TEC en la depresión bipolar resistente (P870–P877, P98); Curso 34 · ketamina intravenosa añadida, en escala diaria (P868, P869).
 - Todas las cifras proceden de láminas ya presentes en el atlas, con clave y año; lo esquemático va rotulado como tal. Portadas de los caps. 15 y 16, síntesis del cap. 15 y síntesis ampliadas al día. pages101: `_native` + PLACE con anclas encadenadas; SHIFT_AT cinco 358 y dos 369.
 - El atlas pasa a 865 páginas más la contraportada (bibliografía, pp. 661–865). Breviario v1.4 (ilustrado, 126 pp.; de texto, 128 pp.), con una figura nueva del Curso 29 en el cap. 15; volumen fusionado v4.4 (950 pp.); compendio de las 37 cartas (40 pp.).
+
+## v4.5 · revisión del capítulo 1 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_5.pdf` (866 pp. + contraportada). Portada, pie, metadatos, portada del anexo y de la bibliografía con `AX.VERSION`/`AX.FECHA` (v4.5 · 7 diciembre 2026).
+
+- **pages102.py (nuevo):** correcciones sobre el texto compuesto, con número de apariciones exigido (SUB), reescritura de párrafos replayados (PARA) y regeneración de una franja de lámina desde su función nativa (REGEN; p. 9, línea histórica, desde `pages31.p40`). Las láminas de los módulos pages31–pages44 llegan replayadas desde la v3.11: editar esos módulos no basta; la corrección va en pages102.
+- **Línea histórica (p. 9):** hito «1992–1994» (CIE-10 y DSM-IV; episodio mixto del DSM-IV) y espectro blando de Akiskal fechado en 1987 (P923, Akiskal y Mallya, PMID 3602332).
+- **Precisión:** p. 6 (depresión mayor: nunca manía ni hipomanía); p. 7 (páginas de las CDDR como «pág.», pie de fuentes, tres reglas de dos meses); p. 8 (F31.8, F20.2 y F06.1; tarjeta del bipolar II); p. 17 (ansiedad en la manía con su clave); p. 21 (Goes 2007: 4.724 sujetos, OR 4,61; bipolar II, OR 1,05); p. 23 (EAWE y EASE sin aludir a resúmenes; nota al pie); p. 25 (clave P28; remisión a la matriz).
+- **Terminología:** especificador «con ansiedad» (anxious distress) unificado en la matriz (fila 09), la p. 7, la p. 108 y el glosario bilingüe.
+- **Remisiones:** p. 22 (relación con la p. 114 redactada como desarrollo) y p. 23 (p. 110, no 152).
+- **Síntesis del capítulo (p. 34):** Establecido añade P72, la estimación corregida de P73 (14 %, sin taxones en el ánimo), la catatonía (P680), la psicosis depresiva (P234, P683, P684), los temperamentos (P687) y el tiempo vivido (P685); la ciclotimia pasa de «Abierto» a «Establecido»; se retira el elemento de la EAWE. `_synth_geom` elige, si nada cabe, el reparto de columnas que menos se desborda.
+- **Síntesis ampliada (pp. 35–36):** leads95.py redacta la idea principal de las 28 láminas (conclusión, cifra, año y clave) en lugar del subtítulo.
+
+## v4.6 · revisión del capítulo 2 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_6.pdf`. Informe: REVISION_cap02_v4_5.md.
+
+- **Precisión (pages102, SUBC/SUB):** p. 40, la razón 39 : 1 son semanas, no episodios (P892, 2003; Judd 2003, PMID 12622659); portada (pages46, IDEAS2) distingue 39 : 1 (86 BP-II, P892) de 37 : 1 (otra muestra frente al BP-I, P01). Idea 2: «lo subumbral es lo más frecuente si se define con amplitud». Remisiones: p. 44 → p. 162 (P196); p. 47 → pp. 25 y 46; p. 41 «Es una posición teórica (véase la p. 60)».
+- **Fechas:** años en P06–P10, P04, P12–P13, P77, P78, P144, P147, P155–P157, P162–P163, P118, P217–P220, P21, P206; «L13, págs.»; rangos P09–P10; miles con punto (85.000, 276.221, 61.392, 95.786).
+- **Prosa (PARA/SUB):** cuatro tarjetas de la p. 38 en frases completas; viñetas «asimétricas a propósito»; recuadro E de Judd/Henry; p. 39 nota de ciclotimia; p. 52 sin la frase sobre lo que falta.
+- **Síntesis (pages46):** EST2 con NCS-R + P688, Zúrich, Múnich, semanas del BP-II, historia familiar (P518), viraje (P686), ciclación rápida (P675), Weissman y Kyaga 2013; hipomanía de Angst pasa a Propuesta; Abierto con preguntas.
+- **Síntesis ampliada (leads95):** 15 entradas del cap. 2.
+- **Pendiente:** P13 y P892 son el mismo artículo (Judd 2003, Arch Gen Psychiatry 60:261); se unificarán en la revisión de la bibliografía.
+
+## v4.7 · revisión del capítulo 3 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_7.pdf`. Informe: REVISION_cap03_v4_6.md.
+
+- **Pastillas:** Koukopoulos como H (pp. 62 y 67); P264 como H; «H · I» en la fila «Una, dos o un sistema».
+- **Fechas:** cabeceras de pp. 56–58 y 60, etiquetas del mapa de la p. 59, Berk 2007 y Duffy 2014 (p. 65, verificados en PubMed: PMID 17988356 y 25702367), Cipriani 2011 en la p. 66 (PMID 21851976; con quetiapina y aripiprazol).
+- **Nombres:** Angst y Sellaro 2000; Zúrich.
+- **Autorreferencias retiradas:** «los resúmenes no sitúan…» (p. 56) y «PubMed fecha el artículo…» (p. 60). La frase sin fuente de la p. 60 se reformula sobre P239–P241.
+- **Remisiones:** cabecera de la p. 59 limitada a las páginas que cita el cuerpo.
+- **Portada:** «seis hipótesis, con pruebas parciales o sin prueba directa».
+- **Síntesis (pages46):** Establecido con los datos longitudinales (Kessing 2004, Kessing y Andersen 1999, Kendler 1997, Baldessarini 1999, Slater, Jones 2005/Nurnberger 2000, Frank 2005, Cipriani 2011); P79 y P82 pasan a Propuesta; Abierto en forma de preguntas; «Qué prevalece» incluye la IPSRT.
+- **Síntesis ampliada (leads95):** 12 entradas del cap. 3.
+- **SUBP (nuevo en pages102):** sustitución exacta en una página concreta cuando el mismo texto aparece en otras.
+- El año de la monografía de Weygandt no se añade: P74 no lo da en su resumen.
+
+## v4.8 · revisión del capítulo 4 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_8.pdf`. Informe: REVISION_cap04_v4_7.md.
+
+- **Atribución:** modelo ACE a P75 (2018), no a P05 (p. 74); el 21,9 % con el DSM-5 es de P224 (2018), no de N3 (p. 87).
+- **Remisiones:** p. 72 → p. 71; p. 82 → pp. 80 y 87; p. 75 «carta del curso 13 (p. 185)»; «pág. 258» de la guía RANZCP; mapa de la portada con «E · I» en la entrada 77.
+- **Fechas:** cabeceras de pp. 71, 73, 75, 77, 79, 80, 81, 84 y 85; P482 (2004) en la cabecera de la p. 78; miles con punto (2.811, 4.107, 1.380, 19.198).
+- **Autorreferencias retiradas:** «sin resumen en PubMed» (p. 73), «publicados en el resumen» (p. 78), «resumen indexado» (p. 80), «tomadas del texto completo» (p. 82), «no figura en el resumen» (p. 84), «el texto completo cita» (p. 74).
+- **Pastillas:** P859 como «E» (p. 83); opiniones de Ghaemi como H (pp. 82 y 87).
+- **Términos en todo el libro:** «distraibilidad» y «agitación psicomotora» (forma mayoritaria del libro); «ansiedad» por «angustia ansiosa»; González-Pinto; Rávena-San Diego; cita de L01 en español.
+- **Síntesis (pages46):** Establecido con los metaanálisis de prevalencia (P674, P693), P224, P689, P503, P293, el ECA de la lurasidona (P692), CANMAT/ISBD (P142) y las revisiones (P227, P230, P231); Abierto en preguntas.
+- **Síntesis ampliada (leads95):** 18 entradas del cap. 4.
+
+## v4.9 · revisión del capítulo 5 (7-dic-2026)
+Construcción: `python3 -I build_v40.py ATLAS_..._v3_11.pdf ATLAS_v4_9.pdf`. Informe: REVISION_cap05_v4_8.md.
+
+- **Remisiones:** p. 99 (tabla ISBD → p. 102); pp. 105–106 (latencias en p. 106, infradiagnóstico en p. 105); p. 104 (frecuencia de mixtos → p. 76); p. 117 (conversión → p. 134); p. 108 (fila 09: pp. 7 y 11–13); p. 113 (añade p. 199); p. 114 (marco fenomenológico en pp. 26–33, sin «esta edición»; pie recolocado sin solaparse con la nota).
+- **Pastillas:** sin niveles de evidencia como pastilla (pp. 97, 102, 103); H para opiniones de experto (pp. 95, 96, 102, 103, 109, 112). La tarjeta «Un error frecuente» (p. 95) conserva «E · L14» porque comparte texto con la tarjeta contigua.
+- **Fechas:** cabeceras de pp. 92–94, 98, 104–108, 112, 115–117; P787 en el rango de la p. 103; P206 y P45–P51 en sus cabeceras; Judd 2003 con su clave (P13).
+- **Autorreferencias retiradas:** «texto completo» (pp. 104, 106, 110), «el registro indexa» (p. 107), «la comparación del resumen» (p. 115), «no se ha cotejado» y «no se transcriben aquí» (p. 96), «conflictos impresa» (p. 92).
+- **Nueva clave P924:** Aiken, Weisler y Sachs 2015, índice de bipolaridad (PMID 25745836), refs95.py.
+- **Precisión:** p. 104, pie de P189 (87 unipolares y 87 bipolares, 2022–2024; PMID 42867166); p. 99, «Análisis de respuesta al ítem»; miles (1.000, 2.161, 81.932, 3.714); «págs.» de las CDDR; comillas latinas; «%» unido a su cifra (pp. 95 y 101).
+- **Síntesis (pages46):** Establecido con P222, P34, P19, P14, P520/P521, P217/P234, P447/P450, P460, P695 y P125–P127; Propuesta añade la ISBD 2008 y el índice de bipolaridad; RMS pasa a Abierto; Abierto en preguntas (cribados, demora, marcadores, límite, TOC, esquizoafectivo).
+- **Síntesis ampliada (leads95):** 26 entradas del cap. 5.
+
+## v4.10 (7 dic 2026) · revisión del capítulo 6
+
+- Portada: 43 láminas; mapa con las pp. 140 y 161 y síntesis en la p. 164; idea 1 separa 37 a 1 (P01) y 39 a 1 (P13); idea 3 con su muestra.
+- Remisiones corregidas: pp. 137 y 139 (p. 138), 136 (p. 93), 156 (p. 157), 157 (p. 158), 162 (p. 417); «lámina 10/12» → «curso».
+- Pastillas: opiniones con H (pp. 135, 140, 148, 157, 158, 161); p. 149 sin niveles E2/E3 como pastilla.
+- Años en las cabeceras de las pp. 133, 137, 139, 141, 150, 152–154, 160 y 162; «pág.» en libros y guías.
+- Sin alusiones al proceso («texto completo», «resumen del artículo», «cotejo»); la guía RANZCP (P136) nombrada.
+- Síntesis: Establecido con P697, P578, P666 y P536; Abierto con el viraje por privación de sueño (P185 frente a P701).
+- Síntesis ampliada: 30 entradas redactadas en leads95 (pp. 133–163).
+
+## v4.11 (7 dic 2026) · revisión del capítulo 7
+
+- Pastillas: sin niveles E2/E4/E6 como pastilla (pp. 170, 174); consensos con H (p. 175).
+- Años en las cabeceras de las pp. 168, 169 y 171; comorbilidad remitida a las pp. 193–195 (p. 171).
+- Sin alusiones al proceso (P154 «sin resumen», «manuscrito»); millares; «y colaboradores».
+- Síntesis: Establecido con los metaanálisis P703 y P704; síntesis ampliada con ocho entradas redactadas.
+
+## v4.12 (7 dic 2026) · revisión del capítulo 8 (moduladores)
+
+- Portada: «Veintitrés láminas»; la p. 181 (viraje, revisión de 2026) entra en el mapa.
+- Pastillas: la opinión de experto pasa de E a H (pp. 179, 187, 188, 193); p. 181 sin niveles E2/E6 como pastilla.
+- Años en las cabeceras de las pp. 179, 180, 182, 186–189, 191, 196 y 200; P188 fechado en 2027 (número de enero; en línea en octubre de 2026).
+- Remisiones: p. 184 (N4; p. 183), p. 195 (pp. 194 y 192); «curso 13/14» en lugar de «lámina 13/14».
+- Texto publicable en las pp. 186, 188 y 200; millares y cifras con espacio indivisible; «y colaboradores».
+- Síntesis: P212 en el Establecido, P41 con sus cifras, entrada STEP-BD (P705, P858) y subtítulo nuevo.
+- Síntesis ampliada: 23 entradas redactadas (leads95); pages95 reparte las entradas entre las páginas reservadas cuando sobra una entera.
+
+## v4.13 (7 dic 2026) · revisión del capítulo 9 (poblaciones especiales)
+
+- Remisiones de mortalidad de la p. 215 corregidas a la p. 216; «Curso 15/16» en lugar de «Lámina».
+- Pastillas: P860 y P861 sin niveles E2/E6; Blazer y los documentos de la ISBD con H.
+- Años en las cabeceras de las pp. 206, 211, 214 y 215; millares; «y colaboradores»; «k = 3» sin partir.
+- Texto publicable en las pp. 215 (P713) y 216 (P861).
+- Síntesis: P96 y P713 en el Establecido (nueve entradas, más breves); subtítulo nuevo. Síntesis ampliada redactada (12 entradas).
+
+## v4.14 (7-dic-2026) · revisión del capítulo 10
+
+- Flechas «→/←» que Roboto no imprime sustituidas en las pp. 113, 231 y 282.
+- Remisiones con página (pp. 228 y 230); E4 retirado como pastilla en la p. 224; años en las cabeceras de las pp. 221, 223, 225, 226, 229 y 232.
+- Sin alusiones al proceso en la p. 226; separador de millares; «y colaboradores» en las pp. 230–231.
+- Síntesis: heredabilidad del 58 % (P104) y del 60,4 % (P714); P183 con 298 loci, 9,0 % de varianza y AUC 0,70. Síntesis ampliada redactada lámina a lámina.
+
+## v4.15 (7-dic-2026) · revisión del capítulo 11
+
+- Portada: «Veinticinco láminas»; el mapa incorpora las pp. 240 y 241.
+- Fuera las alusiones al proceso (pp. 243, 246, 251, 252, 255, 256 y 258); E2–E6 retirados como pastilla (pp. 240, 241 y 243); opinión de experto con H (pp. 247, 248, 250 y 257); años en las cabeceras.
+- Remisiones: Curso 17 (pp. 260 y 302), p. 255 (pp. 257 y 258), caps. 11–14 (p. 260); 2008 en la p. 247.
+- Millares, «y colaboradores» y «%» con espacio indivisible (pp. 243, 244 y 253).
+- Síntesis: P903 en el Establecido, Phelps en la Propuesta, Ghaemi nombrado; subtítulo ampliado. Síntesis ampliada redactada lámina a lámina (cinco entradas abreviadas para caber en una página).
+
+## v4.16 (7-dic-2026) · revisión del capítulo 12 (eficacia por fase)
+- Remisión de la p. 279 corregida (pp. 274 y 278); nota de la p. 277 sin redundancia; «manía» con tilde (p. 266); alusión al proceso retirada (p. 273).
+- Opinión de experto con pastilla H (pp. 279 y 282); años en las cabeceras de las pp. 264, 265, 268, 274, 275 y 276; «Popovic y colaboradores».
+- Separador de millares (8.331, 6.142, 5.089), «mEq/L» y «y colaboradores» (p. 271).
+- Síntesis: tres ítems E2 en el Establecido (P559, P84, P88); síntesis ampliada con 19 entradas.
+
+## v4.17 (7-dic-2026) · revisión del capítulo 13 (exposición y seguridad)
+- Pastilla H en lugar de E6 (p. 287) y de «E (experto)» (p. 294); años en las cabeceras de las pp. 293–295; remisión a la p. 188.
+- Alusiones al proceso retiradas («resumen indexado», «afiliaciones en PubMed»).
+- Etiquetas de rangos de la p. 288 sin restos de flechas; NND en lugar de NNH (p. 296); DME en lugar de SMD (p. 301 y fichas); «post hoc» en todo el libro; separador de millares (también 6.221 y 3.340 en el cap. 14); espacios indivisibles ante «%».
+- Síntesis: P85 y P677 en el Establecido; subtítulo; síntesis ampliada con 17 entradas.
+
+## v4.18 (7 dic 2026) · revisión del cap. 14, primera mitad (pp. 305–343)
+- Portada: «Setenta y seis láminas», con el dextrometorfano; MAP14 incluye dxmbd (p. 359) tras la venlafaxina.
+- Pastillas: fuera los niveles E1–E7 de las pp. 310, 314 y 316; P728 con H; opinión de experto con H en las calles de discurso (pp. 306, 312, 318, 321, 324, 339, 342 y, por coherencia, 345–354) y en las cabeceras de manuales; «E · L · I» → «E · H · I».
+- Texto publicable: «cada artículo», «resumen publicado», «publicación sin resumen».
+- Remisiones de la p. 314 (pp. 419 y 422; p. 382). «y colaboradores», «Goodwin y Jamison» en tarjetas, separador de millares, «p» minúscula, DME.
+- Síntesis ampliada: 38 entradas nuevas (leads95) para pp. 306–343.
+
+## v4.19 (7 dic 2026) · revisión del cap. 14, segunda mitad (pp. 344–386)
+- Tiroides (p. 375 y síntesis): el ensayo de 2018 en ciclación rápida favoreció a la levotiroxina y no a la T3 (P634).
+- Pastillas de las pp. 357–359 sin niveles E1–E7; N74 y N75 con F; P908 con H.
+- Brexpiprazol «sin publicar»; «resumen publicado» (Singal, Ahmad); síntesis remite a las pp. 419–423.
+- 23 «y colaboradores»; separador de millares; «L13/L14, pág.» en todo el libro (se retiran dos SUB ya innecesarios de pages102).
+- Síntesis ampliada: 38 entradas nuevas para pp. 344–381.
+
+## v4.20 (7 dic 2026) · revisión del cap. 15 (pp. 387–403)
+- Índice en miniatura (p. 388): quince cursos (17–26 y 28–32) en tres filas; los nuevos usan página definitiva (valor negativo en MINI).
+- p. 401 sin niveles E1–E7; Fountoulakis con H (p. 397); P809 (2008) y P772 (2012).
+- «p» minúscula, separador de millares e intervalos entre paréntesis (pp. 390, 391, 398, 400).
+- Síntesis: lurasidona en el Establecido; «Qué prevalece» remite a pp. 263–284 y 285–304; dos entradas nuevas de síntesis ampliada.
+
+## v4.21 (7-dic-2026) · revisión del capítulo 16 (pp. 404–426)
+- Pastillas: niveles E1–E7 sustituidos por E/H/F en las cabeceras y tarjetas de las pp. 408–411, 413, 414 y 420; N76 con F; opinión de experto con H (pp. 417, 421, 423).
+- Años en las cabeceras de las pp. 406, 415, 416, 419 y 424.
+- Remisiones a página (pp. 408, 418, 421, 423); «resumen publicado» (pp. 409, 416, 423).
+- «y colaboradores» (pp. 408, 415, 423); NND (p. 407); millares (pp. 411, 418); «Koukopoulos» en todo el libro.
+- Portada: idea 3 sobre Li+plus aclarada. Nota de la p. 415 que desbordaba la caja, acortada.
+- Síntesis ampliada: siete entradas con cifras (405, 406, 407, 412, 415, 416, 424).
+
+## v4.22 (7-dic-2026) · revisión del apéndice (pp. 427–436) y barrido final
+- p. 430 reconvertida en «Cifras que circulan y lo que dicen las fuentes» (pages38.p112 regenerada con REGEN de pages102, que ahora admite «módulo.función»); sin filas ni recuadros de proceso.
+- Portada y síntesis del apéndice sin lenguaje de «partida»; síntesis ampliada con entradas propias.
+- Glosario: remisiones del periparto (p. 114) y del viraje (pp. 180–182); fila 13 de la matriz; «≥ 4».
+- Método: corte 7-dic-2026, 919 artículos, NICE sin el error 403, CDDR citado y enlazado en la OMS.
+- p. 428 años en la cabecera; p. 433 H; p. 432 «metaanálisis» y «y colaboradores».
+- Barrido global: niveles E como pastillas retirados en pp. 26–32 y 48–49; «y cols.»/«et al.» sustituidos en el cuerpo del libro; p. 43 H · L16; p. 136 «1.417».
+
+## v4.23 (7-dic-2026) · revisión de la bibliografía
+- Siete pares de claves duplicadas (mismo PMID) unificados en la clave más antigua: P262 → P07 (Ghaemi 2013), P549 → P15 (CINP-BD-2017, parte 3), P676 → P16 (Carvalho 2014), P892 → P13 (Judd 2003), P602 → P563 (Bartoli 2021), P619 → P564, P620 → P243. Se retiran las fichas repetidas (pages102.KEYMAP corrige las láminas replayadas; las nativas, en su fuente).
+- L01 (Ghaemi, Mood Disorders, 2.ª ed.) fechado 2008 en todo el libro; títulos «según Fountoulakis, 2014» → «según Fountoulakis (2015)», en línea con L14 (2015; datos hasta agosto de 2014).
+- «CANMAT/ISBD 2023» explicado como resumen y actualización de la evidencia de 2023 (P201) de la guía de 2018 (P91): glosario (p. 4), mapa de la p. 254 y fichas de fármacos; «CANMAT 2023» → «CANMAT/ISBD 2023».
+- «mg/día» → «mg/d» (forma mayoritaria y símbolo SI) en todas las láminas del atlas. El anexo de dosieres se reproduce tal como lo maquetó el autor y conserva su grafía («et al.», «mg/día», «G1 CANMAT 2023»).
+- Atlas 864 pp. + contraportada (la bibliografía pierde dos pliegos).

@@ -33,7 +33,7 @@ EVID = [
              'frente a 4 % con clorpromazina.', 'P390'),
     (1996.4, 'Manía resistente, 25 (10 bipolares y 15 esquizoafectivos), 13 semanas, abierto: mejoría marcada en la YMRS del '
              '72 % y en la BPRS del 32 %; peor en esquizoafectivos y cicladores rápidos.', 'P391'),
-    (1997.2, 'Manía con litio, 30 aleatorizados en abierto a clozapina (166 mg/día) o clorpromazina (310 mg/día), 3 semanas: '
+    (1997.2, 'Manía con litio, 30 aleatorizados en abierto a clozapina (166 mg/d) o clorpromazina (310 mg/d), 3 semanas: '
              'YMRS menor en la semana 2, sin diferencia al final.', 'P392'),
     (1999.6, 'Resistentes con antecedente de manía, 38 aleatorizados en abierto, 1 año: clozapina añadida mejor que el '
              'tratamiento habitual en todas las escalas salvo la HAM-D; menos medicación total.', 'P393'),
@@ -43,15 +43,15 @@ EVID = [
              'a olanzapina, HR 0,76 (0,58–0,97); intentos, 34 frente a 55.', 'P395'),
     (2006.2, 'Seúl, 51 historias, clozapina añadida más de 6 meses: bajan los días de ingreso en el 90,2 %; no cambian los '
              'ingresos por episodios mixtos.', 'P396'),
-    (2012.8, 'Dinamarca, espejo de 2 años, 326 de 21 473 bipolares (1,5 %): días de cama de 177,8 a 34,6; visitas por '
+    (2012.8, 'Dinamarca, espejo de 2 años, 326 de 21.473 bipolares (1,5 %): días de cama de 177,8 a 34,6; visitas por '
              'autolesión del 8,3 al 3,1 %.', 'P397'),
-    (2015.2, 'Revisión de 15 estudios, 1044 bipolares resistentes: leucopenia 2 %, agranulocitosis 0,3 %, convulsiones '
+    (2015.2, 'Revisión de 15 estudios, 1.044 bipolares resistentes: leucopenia 2 %, agranulocitosis 0,3 %, convulsiones '
              '0,5 %; diseños heterogéneos.', 'P99'),
     (2020.4, 'Metaanálisis de 3 estudios en la manía, 100 frente a 102: igual que otros antipsicóticos (DM 0,03); sedación '
              '49,6 %, estreñimiento 31,8 %, taquicardia 23,2 %.', 'P398'),
     (2021.6, 'Riesgo suicida: clozapina OR 0,229 en 7 de 7 ensayos; el resto de antipsicóticos modernos, OR 0,941 (n. s.).',
      'P399'),
-    (2023.7, 'Finlandia, 60 045 bipolares: ingreso psiquiátrico con clozapina HR 0,75 (0,64–0,87), como el litio, 0,74; la '
+    (2023.7, 'Finlandia, 60.045 bipolares: ingreso psiquiátrico con clozapina HR 0,75 (0,64–0,87), como el litio, 0,74; la '
              'olanzapina de depósito, 0,54.', 'P400'),
 ]
 REG = [
@@ -73,7 +73,7 @@ DISC = [
              'y Heipertz (1977): la mitad de 52 respondió pronto.', 'L13 · pág. 737'),
     (2007.2, 'Goodwin y Jamison: en el ensayo de Suppes, clozapina más tratamiento habitual previno la manía; la mejoría no '
              'alcanzó a la depresión.', 'L13 · págs. 833, 841'),
-    (2007.4, 'Goodwin y Jamison: inicio con 12,5 mg/día, subidas de 25 mg, eficacia entre 300 y 800 mg/día; el peso no se '
+    (2007.4, 'Goodwin y Jamison: inicio con 12,5 mg/d, subidas de 25 mg, eficacia entre 300 y 800 mg/d; el peso no se '
              'estabiliza hasta el mes 46.', 'L13 · pág. 813'),
     (2007.6, 'Goodwin y Jamison: única antipsicótica en la categoría B de la FDA para el embarazo.', 'L13 · pág. 816'),
     (2007.8, 'Goodwin y Jamison: en jóvenes, solo revisiones de historias y casos.', 'L13 · pág. 927'),
@@ -96,12 +96,12 @@ def cloztime(n, part):
 
 def clozguides(n, part):
     it = new_page('Clozapina: autorizaciones, guías y discurso (1989–2026)', 'PARTE %s  ·  MONOGRAFÍA · CLOZAPINA II' % part,
-                  tag_ok(f'F · N27, N28 | G · P91, P323, WFSBP | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cloztime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N27, N28 | G · P91, P323, WFSBP | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cloztime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'Autorizada solo en la esquizofrenia. En el trastorno bipolar, las guías la dejan para la resistencia, en '
                  'tercera línea o más abajo, con evidencia de nivel 4.')
     axis(it, 140)
     lane(it, 158, 420, 'Autorizaciones y guías', 'FDA, AEMPS, WFSBP y CANMAT.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 
@@ -123,10 +123,10 @@ def clozfile(n, part):
     rows = [
         ('Indicación', 'Esquizofrenia resistente; reducción del riesgo de conducta suicida recurrente en la esquizofrenia o el '
                        'trastorno esquizoafectivo. Ninguna en el trastorno bipolar.'),
-        ('Dosis', '12,5 mg una o dos veces al día; de 150 a 225 mg cada 12 h al final de la semana 2; máximo, 900 mg/día.'),
-        ('Neutrófilos', 'RAN basal ≥ 1500/µL (≥ 1000 en la neutropenia étnica benigna). Semanal 6 meses, quincenal hasta el '
+        ('Dosis', '12,5 mg una o dos veces al día; de 150 a 225 mg cada 12 h al final de la semana 2; máximo, 900 mg/d.'),
+        ('Neutrófilos', 'RAN basal ≥ 1.500/µL (≥ 1000 en la neutropenia étnica benigna). Semanal 6 meses, quincenal hasta el '
                         'mes 12 y mensual después; interrumpir entre 500 y 999, suspender por debajo de 500.'),
-        ('Convulsiones', 'Alrededor del 5 % acumulado al año (61 de 1743, bruto 3,5 %), dependientes de la dosis.'),
+        ('Convulsiones', 'Alrededor del 5 % acumulado al año (61 de 1.743, bruto 3,5 %), dependientes de la dosis.'),
         ('Metabolismo', 'Aumento de peso ≥ 7 %: 35 % frente a 46 % con olanzapina y 8 % con clorpromazina. Glucemia normal a '
                         'alta: 27 frente a 10 %.'),
         ('Efectos', 'En 842 pacientes: sedación 39 %, sialorrea 31 %, taquicardia 25 %, estreñimiento 14 %, convulsiones 3 %.'),
@@ -173,10 +173,10 @@ def clozfile(n, part):
          'Semanal 18 semanas, mensual hasta la 52, cada 12 semanas; anual tras 24 meses sin neutropenia.',
          'Mismo riesgo, calendarios distintos.'],
         ['Agranulocitosis', 'Recuadro reescrito en 6/2025; ya no menciona el REMS.',
-         '0,78 % acumulada (registro británico 1989–2001), el 70 % en 18 semanas; 32,0, 2,3 y 1,8 por 100 000 personas-semana.',
+         '0,78 % acumulada (registro británico 1989–2001), el 70 % en 18 semanas; 32,0, 2,3 y 1,8 por 100.000 personas-semana.',
          'La caída tras la semana 18 justifica espaciar.'],
-        ['Dosis', '12,5 mg una o dos veces al día; 300–450 mg/día en la semana 2; máximo 900.',
-         '12,5 mg el día 1; 300 mg/día en 2–3 semanas; habitual 200–450; máximo 900; al menos 6 meses.',
+        ['Dosis', '12,5 mg una o dos veces al día; 300–450 mg/d en la semana 2; máximo 900.',
+         '12,5 mg el día 1; 300 mg/d en 2–3 semanas; habitual 200–450; máximo 900; al menos 6 meses.',
          'Coinciden en el techo.'],
         ['Cinética', 'Unión a proteínas 97 %; semivida 12 h (4–66).', 'Unión 95 %; semivida 12 h (6–26); Vd 1,6 L/kg.',
          'Bases de datos distintas.'],
@@ -195,8 +195,8 @@ def clozfile(n, part):
             'frente al 32 % en la semana 104 (N28). Solo el 27 % era resistente y los criterios no incluían el TB, donde solo '
             'hay el espejo danés (P397).']),
         dict(title='Errores de fuente', pill='I', body=[
-            'Goodwin y Jamison dan a la clorpromazina «3,10 mg/día» (310 en P392) y grupos iguales «a las 4 semanas» de un '
-            'ensayo de 3 (pág. 736). En la pág. 727, inicio de 25–50 mg cada 6 h hasta 1000 mg/día; en la 813, 12,5 mg/día; '
+            'Goodwin y Jamison dan a la clorpromazina «3,10 mg/d» (310 en P392) y grupos iguales «a las 4 semanas» de un '
+            'ensayo de 3 (pág. 736). En la pág. 727, inicio de 25–50 mg cada 6 h hasta 1.000 mg/d; en la 813, 12,5 mg/d; '
             'ambas fichas, máximo 900.'])],
         t3, X3, where='clozfile', bsize=9.6, lead=12.9)
     if tq > 790:

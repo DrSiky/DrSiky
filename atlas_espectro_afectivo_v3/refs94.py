@@ -25,9 +25,9 @@ REFS94 = [
     ('P914', 'Delusions: Concept, Structure, and Clinical Boundaries.', 'J Nordgaard, M G Henriksen',
      'Psychiatr Clin North Am. 2026;49(4):655-667.', '10.1016/j.psc.2026.02.003', '42914488'),
     # typus melancholicus
-    ('P915', '[Endogenicity as the cause of melancholia and of typus melancholicus]. Artículo en alemán, sin resumen.', 'H Tellenbach',
+    ('P915', '[Endogenicity as the cause of melancholia and of typus melancholicus]. Artículo en alemán.', 'H Tellenbach',
      'Folia Psychiatr Neurol Jpn. 1967;21(4):241-9.', '', '5632089'),
-    ('P916', '[Critical remarks on Tellenbach\'s concept of "typus melancholicus"]. Artículo en alemán, sin resumen.', 'J Glatzel',
+    ('P916', '[Critical remarks on Tellenbach\'s concept of "typus melancholicus"]. Artículo en alemán.', 'J Glatzel',
      'Arch Psychiatr Nervenkr. 1974;219(2):197-206.', '', '4848402'),
     # cronometría en manía y depresión
     ('P917', 'Time experience and time judgment in major depression, mania and healthy subjects. A controlled study of 93 subjects.',

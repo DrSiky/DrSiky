@@ -29,7 +29,7 @@ def pg_new(name):
 
 # ------------------------------------------------------------------ carriles
 EVID = [
-    (2003.3, 'Manía, 210 aleatorizados 2:1, 3 semanas, 80–160 mg/día: separa del placebo en la escala de manía del SADS-C '
+    (2003.3, 'Manía, 210 aleatorizados 2:1, 3 semanas, 80–160 mg/d: separa del placebo en la escala de manía del SADS-C '
              'desde el día 2.', 'P378'),
     (2005.5, 'Réplica de 21 días, 137 frente a 65: escala de manía −11,1 frente a −5,6; abandono por efectos adversos 5,8 '
              'frente a 1,5 %.', 'P379'),
@@ -38,7 +38,7 @@ EVID = [
              '32,4 % (p = 0,0104).', 'P382'),
     (2010.3, 'Manía, 12 semanas, 438, con haloperidol de referencia: respuesta en la semana 3 del 36,9, 54,7 y 20,5 % '
              '(ziprasidona, haloperidol, placebo).', 'P381'),
-    (2011.1, 'ZODIAC, esquizofrenia, 18 154 aleatorizados en abierto: mortalidad no suicida 0,91 frente a 0,90 % con '
+    (2011.1, 'ZODIAC, esquizofrenia, 18.154 aleatorizados en abierto: mortalidad no suicida 0,91 frente a 0,90 % con '
              'olanzapina; RR 1,02 (0,76–1,39).', 'P384'),
     (2011.3, 'El ensayo de 12 semanas por países: más respuesta al placebo en Estados Unidos que en Rusia y la India.', 'P383'),
     (2011.6, 'Metaanálisis en red de la manía: DME −0,20 (−0,37 a −0,03), la última de los fármacos eficaces.', 'P83'),
@@ -97,12 +97,12 @@ def ziptime(n, part):
 
 def zipguides(n, part):
     it = new_page('Ziprasidona: autorizaciones, guías y discurso (2001–2025)', 'PARTE %s  ·  MONOGRAFÍA · ZIPRASIDONA II' % part,
-                  tag_ok(f'F · N24–N26 | G · P91, P323, N13 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("ziptime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N24–N26 | G · P91, P323, N13 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("ziptime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'La FDA la autorizó en la manía y en el mantenimiento añadido; la AEMPS, en la manía de adultos y jóvenes. Las '
                  'guías la relegan por su seguridad, no por su eficacia.')
     axis(it, 140)
     lane(it, 158, 420, 'Autorizaciones y guías', 'FDA, AEMPS, CANMAT y NICE.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 426, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 
@@ -126,8 +126,8 @@ def zipfile(n, part):
         ('Dosis', 'Manía: 40 mg cada 12 h con comida; de 60 a 80 mg cada 12 h desde el día 2.'),
         ('Contraindicación', 'QT largo, infarto reciente, insuficiencia cardiaca descompensada, otros fármacos que alargan el QT '
                              'y, desde 2025, IMAO.'),
-        ('QTc', 'Unos 10 ms más que el placebo con 160 mg/día; de 9 a 14 ms más que otros antipsicóticos. QTc > 500 ms: '
-                '2 de 2988 frente a 1 de 440.'),
+        ('QTc', 'Unos 10 ms más que el placebo con 160 mg/d; de 9 a 14 ms más que otros antipsicóticos. QTc > 500 ms: '
+                '2 de 2.988 frente a 1 de 440.'),
         ('Efectos (TB)', 'Somnolencia 31 frente a 12 %; extrapiramidales 31 frente a 12 %; acatisia 10 frente a 5 %; abandono '
                          '6,5 frente a 3,7 %.'),
         ('Peso', 'Aumento ≥ 7 %: 4,4 % (60–80 mg cada 12 h), 2,4 % (20–40 mg) y 1,8 % con placebo.'),
@@ -174,7 +174,7 @@ def zipfile(n, part):
         ['Serotonina', 'Síndrome serotoninérgico (5.4) y contraindicación con IMAO desde 1/2025.',
          'Solo «casos aislados», en interacciones (4.5).', 'El texto español es de 2022.'],
         ['QTc y cinética', 'QTc > 500 ms en el 0,06 %; semivida de 7 h; Vd 1,5 L/kg.',
-         'QTc > 500 ms en el 0,1 % (3 de 3266); semivida de 6,6 h; Vd 1,1 L/kg.', 'Bases de datos distintas.'],
+         'QTc > 500 ms en el 0,1 % (3 de 3.266); semivida de 6,6 h; Vd 1,1 L/kg.', 'Bases de datos distintas.'],
     ]
     _tab(it, 68, t2 + 50, [126, 312, 344, 268], ['Aspecto', 'FDA · N25, 1/2025', 'AEMPS · N24, 10/2022', 'Lectura (I)'], rows2,
          size=9.1, lead=11.3, pad=3.9, where='zipfile-fichas', ymax=608)

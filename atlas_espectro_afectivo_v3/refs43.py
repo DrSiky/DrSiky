@@ -47,7 +47,6 @@ REFS43 = [
     ('P259', 'Toward a Hippocratic psychopharmacology.', 'S Nassir Ghaemi.', 'Can J Psychiatry. 2008 Mar;53(3):189-96.', '10.1177/070674370805300309', '18441665'),
     ('P260', 'Suicide in bipolar disorder: impact of mood stabilizers.', 'Frederick K Goodwin, S Nassir Ghaemi.', 'CNS Spectr. 2000;5(2 Suppl 1). Sin registro en PubMed [δ].', '10.1017/S1092852900023245', ''),
     ('P261', 'Treatment of acute mania.', 'Paul E Holtzheimer, John F Neumaier.', 'CNS Spectr. 2003 Dec;8(12):917-20, 924-8.', '10.1017/s1092852900028698', '14978467'),
-    ('P262', 'Bipolar spectrum: a review of the concept and a vision for the future.', 'S Nassir Ghaemi.', 'Psychiatry Investig. 2013 Sep;10(3):218-24.', '10.4306/pi.2013.10.3.218', '24302943'),
     ('P263', 'Taking disease seriously in DSM.', 'S Nassir Ghaemi.', 'World Psychiatry. 2013 Oct;12(3):210-2.', '10.1002/wps.20082', '24096778'),
     ('P264', 'Diagnostic guidelines for bipolar disorder: a summary of the International Society for Bipolar Disorders Diagnostic Guidelines Task Force Report.', 'S Nassir Ghaemi, Michael Bauer, Frederick Cassidy et al.', 'Bipolar Disord. 2008 Feb;10(1 Pt 2):117-28.', '10.1111/j.1399-5618.2007.00556.x', '18199230'),
     ('P265', 'Cariprazine for bipolar depression: What is the number needed to treat, number needed to harm and likelihood to be helped or harmed?', 'Leslie Citrome.', 'Int J Clin Pract. 2019 Oct;73(10):e13397.', '10.1111/ijcp.13397', '31355510'),
@@ -77,4 +76,4 @@ REFS43 = [
     ('L05', 'The Psychiatry Letter, vols. 1–4 (2015–2018).', 'S Nassir Ghaemi.', 'Boletín del autor; se cita por volumen, número y mes. Sin revisión por pares ni registro en PubMed.', 'Edición recopilada del autor', ''),
     ('L06', 'Physiology of Behavior. Thirteenth edition, Global edition.', 'Neil R Carlson, Melissa A Birkett.', 'Harlow: Pearson Education; 2022 (cap. 17, pp. 566–579). Libro, sin registro en PubMed.', 'ISBN 978-1-292-43028-7', ''),
 ]
-assert len(REFS43) == 74
+assert len(REFS43) == 73   # P262 = P07 (mismo artículo)

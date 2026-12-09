@@ -77,6 +77,7 @@ import pages94 as P94   # lote 72: addendum del inventario (P857–P869)
 import pages97 as P97   # lote 74: TEC, esketamina, cariprazina y lumateperona (P870–P891)
 import pages99 as P99   # mundo vivido del espectro (P909–P922, L18–L25)
 import pages98 as P98   # lote 79: ritmos sociales, NICE, viraje 2026, dextrometorfano (P897–P908)
+import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
 import pages96 as P96   # lote 73: glosario y portada clara   # lote 73: síntesis ampliada lámina a lámina
@@ -126,10 +127,13 @@ from refs91 import REFS91
 from refs92 import REFS92
 from refs93 import REFS93
 from refs94 import REFS94
+from refs95 import REFS95   # v4.5: revisión del cap. 1 (P923)
 import annex313 as AX
-AX.VERSION = 'v4.4'
+AX.VERSION = 'v4.23'
+AX.FECHA = '7 diciembre 2026'
+EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  5 DIC 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  7 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -487,7 +491,7 @@ AXEND = AX0 + len(AXSEQ) - 1
 BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
 BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
@@ -655,6 +659,7 @@ def build(src, out):
     for n in range(4, LAST + 1):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
+    P102.apply(pages, LOG)   # v4.5: revisión del cap. 1
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas
     # lote 73: nota al pie donde la leyenda de pastillas (E = hallazgo empírico) convive con los niveles E1–E7
     for n, items in pages.items():
@@ -692,7 +697,7 @@ def build(src, out):
 
     # portada
     b.replace_text(pages[1], 'Modelo del atlas · edición revisada, ampliada y reordenada v3.11 · 27 noviembre 2026',
-                   'Modelo del atlas · edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026')
+                   'Modelo del atlas · ' + EDICION)
 
     # pie de remisión por partes (antigua p. 20)
     hit = [x for n in pages for x in pages[n] if x['k'] == 'text' and x['text'].startswith('Véase también: moduladores (')]
@@ -740,8 +745,8 @@ def build(src, out):
         '12': 'manía, NNT, depresión, mantenimiento, índice de polaridad',
         '13': 'mecanismos, PK/PD, interacciones, monitorización, viraje, fichas',
         '14': 'litio, asenapina, antipsicóticos, eutimizantes, antidepresivos, coadyuvantes y combinaciones',
-        '15': 'índice de miniaturas y láminas 19–26',
-        '16': 'resistencia, clozapina, riesgo suicida, litio',
+        '15': 'índice de miniaturas, láminas 19–26 y 28–32',
+        '16': 'resistencia, clozapina, TEC y ketamina (láminas 33–34), riesgo suicida, litio',
         'Ap.': 'adherencia, auditoría, glosario, lecturas',
     }
     rows = [('03', 'Guía de lectura: veinte preguntas y sus páginas', None)]
@@ -767,10 +772,10 @@ def build(src, out):
     # método
     m = pages[METHOD]
     i = b.find_text(m, 'CORTE: 27 NOVIEMBRE 2026')
-    m[i]['text'] = 'CORTE: 30 NOVIEMBRE 2026'
+    m[i]['text'] = 'CORTE: 7 DICIEMBRE 2026'
     m[i]['x'] = 1143 - sw(m[i]['text'], 'Roboto-Medium', 10)
     i = b.find_text(m, 'Se verificaron metadatos', startswith=True)
-    m[i]['text'] = m[i]['text'].replace('200 artículos', '307 artículos')
+    m[i]['text'] = m[i]['text'].replace('200 artículos', '919 artículos')
     i = b.find_text(m, 'Cifras P##', startswith=True)
     m[i]['text'] = ('Cifras P##: resúmenes de PubMed; las páginas basadas en textos completos (21, 27, 28 y 29 nov 2026) se enumeran en la p. %d. '
                     'Cifras D##: fichas D01–D13 (anexo, pp. %d–%d).' % (GRAND, AX0, AXEND))
@@ -779,7 +784,7 @@ def build(src, out):
     for _items in pages.values():   # lote 50: la cabecera de las síntesis remite a la página real del método
         for _x in _items:
             if _x['k'] == 'text' and 'véase la p. METODO' in _x['text']:
-                _x['text'] = _x['text'].replace('véase la p. METODO', 'véase la p. %d' % METHOD)
+                _x['text'] = _x['text'].replace('véase la p. METODO', 'véanse las pp. 4 y %d' % METHOD)
 
     for o in range(133, 137):
         for x in pages[F[o]]:
@@ -837,7 +842,7 @@ def build(src, out):
         bc.append(AX.text(150.0, y, c_, 'Roboto-Regular', 13, AX.PALE))
         bc.append(AX.text(250.0, y, t_, 'Roboto-Medium', 14, AX.WHITE))
     bc.append(AX.text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, AX.WHITE))
-    bc.append(AX.text(82.0, 157.0, 'Bibliografía del Atlas clínico-geométrico del espectro afectivo · v4.1 · 3 diciembre 2026', 'Roboto-Regular', 13.0, AX.PALE))
+    bc.append(AX.text(82.0, 157.0, 'Bibliografía del Atlas clínico-geométrico del espectro afectivo · %s · %s' % (AX.VERSION, AX.FECHA), 'Roboto-Regular', 13.0, AX.PALE))
     bnote = ('Las claves de las láminas (P###, N##, L##) remiten a estas fichas; las D## remiten al anexo de fichas técnicas (pp. %d–%d). '
              'La nota de cierre de la p. %d detalla el alcance de la verificación y las fuentes con límites conocidos.' % (AX0, AXEND, GRAND))
     for k, ln in enumerate(AX._wrap(bnote, 'Roboto-Regular', 12.0, 1026)):
@@ -923,18 +928,13 @@ def build(src, out):
     c = canvas.Canvas(tmp, pagesize=(W, H))
     c.setTitle('Atlas clínico-geométrico del espectro afectivo | Fernando José Segovia Vera')
     c.setAuthor('Fernando José Segovia Vera')
-    c.setSubject('Edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026')
+    c.setSubject(EDICION[0].upper() + EDICION[1:])
     covers = {AXR[d][0]: d for d in AXR}
     # lote 77: texto publicable, sin referencias al proceso de trabajo
     PUB = [('Auditoría de los originales disponibles', 'Convenciones gráficas del atlas'),
-           ('Cotejo del corpus aportado con PubMed', 'Cotejo de las cifras con PubMed'),
-           ('Afirmaciones del documento de origen y resultado del cotejo', 'Afirmaciones de partida y resultado del cotejo'),
-           ('Cada cifra del documento de origen se comparó', 'Cada cifra de partida se comparó'),
-           ('Cada cifra del documento de origen se cotejó', 'Cada cifra de partida se cotejó'),
-           ('las afirmaciones del documento de origen sin referencia', 'las afirmaciones de partida sin referencia'),
-           ('prevalece sobre el documento de origen:', 'prevalece sobre las fuentes de partida:'),
-           ('materiales de origen?', 'materiales de partida?'),
+           ('Cotejo del corpus aportado con PubMed', 'Cifras que circulan y lo que dicen las fuentes'),
            ('CORRECCIONES EXPLÍCITAS', 'CONVENCIONES GRÁFICAS'),
+           ('AUDITORÍA DEL CORPUS', 'CIFRAS COTEJADAS'),
            ('incorporado en la v3.10', 'incorporado')]
     used = set()
     for n0, items in pages.items():
@@ -1003,6 +1003,8 @@ def build(src, out):
             c.bookmarkPage(key)
             c.addOutlineEntry(ttl, key, level=lvl)
         for rect, uri in links.get(n, []):
+            if 'drugsandalcohol.ie' in uri:
+                uri = 'https://www.who.int/publications/i/item/9789240077263'
             c.linkURL(uri, tuple(rect), relative=0, thickness=0)
         for rect, dest in INTERNAL.get(n, []):
             c.linkRect('', dest, tuple(rect), relative=0, thickness=0)

@@ -70,7 +70,7 @@ MANIA = [
      'P823 · L14'),
     (2005.6, 'Khanna, India, 290 con YMRS basal de 37,2: −23,2 frente a −10,8 a 3 semanas.', 'P824 · D08'),
     (2005.7, 'Mismo ensayo, análisis de remisión sostenida (YMRS ≤ 8): 42 frente a 13 %.', 'P825'),
-    (2006.1, 'Cochrane, 6 ECA y 1343 participantes: −5,75 puntos de YMRS frente a placebo; igual al haloperidol; más peso, '
+    (2006.1, 'Cochrane, 6 ECA y 1.343 participantes: −5,75 puntos de YMRS frente a placebo; igual al haloperidol; más peso, '
              'extrapiramidalismo, sedación y prolactina.', 'P826'),
     (2009.85, 'Pediatría, 10 a 17 años, 169: −18,5 (0,5–2,5 mg) y −16,5 (3–6 mg) frente a −9,1; el tramo bajo, mejor balance.',
      'P828'),
@@ -85,10 +85,10 @@ PREV = [
     (2006.8, 'Cochrane de largo plazo: no encuentra ningún ensayo aleatorizado de prevención con risperidona.', 'P827'),
     (2009.9, 'Inyectable añadido, ≥ 4 episodios en el año previo, 124, 52 semanas: recaen 23,1 frente a 45,8 %.', 'P829'),
     (2010.5, 'Quiroz, inyectable en monoterapia, 303 aleatorizados, hasta 24 meses: retrasa la recurrencia maníaca '
-             '(P < 0,001), no la depresiva (P = 0,805); recurren 30 frente a 56 %.', 'P830 · L14'),
-    (2012.8, 'Vieta, 18 meses, con brazo de olanzapina: P = 0,057 en el análisis principal; recaída maníaca 19,8 frente a '
+             '(p < 0,001), no la depresiva (p = 0,805); recurren 30 frente a 56 %.', 'P830 · L14'),
+    (2012.8, 'Vieta, 18 meses, con brazo de olanzapina: p = 0,057 en el análisis principal; recaída maníaca 19,8 frente a '
              '39,1 %; depresiva sin diferencia.', 'P772 · L14'),
-    (2026.0, 'Fornaro, red de mantenimiento, 44 ensayos y 10 867 participantes: el inyectable de 25 mg, entre los superiores al '
+    (2026.0, 'Fornaro, red de mantenimiento, 44 ensayos y 10.867 participantes: el inyectable de 25 mg, entre los superiores al '
              'placebo en el análisis restringido.', 'D08'),
 ]
 
@@ -167,7 +167,7 @@ DISC = [
 
 def rspguides(n, part):
     it = new_page('Risperidona: autorizaciones, guías y manuales (2003–2026)', 'PARTE %s  ·  MONOGRAFÍA · RISPERIDONA II' % part,
-                  tag_ok(f'F · N57, N71 | G · D08 | E · P819–P830 | L13, L14 · lectura de manual | I · cada carril por separado | relación con pp. {pg_new("rsptime")} y {pg_new("rspfile")}'), n)
+                  tag_ok(f'F · N57, N71 | G · D08 | E · P819–P830 | H · L13, L14, lectura de manual | I · cada carril por separado | relación con pp. {pg_new("rsptime")} y {pg_new("rspfile")}'), n)
     subtitle(it, 'La FDA aprobó la manía en 2003 y pidió un estudio a largo plazo; el mantenimiento llegó en 2009, pero con el '
                  'inyectable. En España, la indicación bipolar es solo oral y solo de la manía.')
     axis(it, 140)
@@ -210,7 +210,7 @@ def rspfile(n, part):
     rows = [
         ('Indicación', 'FDA: esquizofrenia (1993) y manía o episodio mixto del TB I, sola o con litio o valproato, en adultos '
                        'y de 10 a 17 años (N57, N71). AEMPS: episodios maníacos moderados a graves (D08).'),
-        ('Dosis', 'CIMA: inicio con 2 mg/día y ajustes de 1 mg cada ≥ 24 h, entre 1 y 6 mg; más de 6 mg no se ha estudiado '
+        ('Dosis', 'CIMA: inicio con 2 mg/d y ajustes de 1 mg cada ≥ 24 h, entre 1 y 6 mg; más de 6 mg no se ha estudiado '
                   'en la manía (D08).'),
         ('Cinética', 'Semivida de 3 h del fármaco y de unas 24 h de la fracción activa; el CYP2D6 cambia su proporción. En '
                      'insuficiencia renal o hepática, mitad de dosis (D08).'),
@@ -271,15 +271,15 @@ def rspfile(n, part):
          rows2, size=9.4, lead=11.8, pad=4.2, where='rspfile-atl', ymax=620)
     t3 = 640.0
     tq = card_row(it, [
-        dict(title='El placebo en la India', pill='E · L · I', body=[
-            'El ensayo de Khanna (P824) dio el mayor efecto con pacientes muy graves (L13, p. 740) y abrió un debate sobre la '
+        dict(title='El placebo en la India', pill='E · H · I', body=[
+            'El ensayo de Khanna (P824) dio el mayor efecto con pacientes muy graves (L13, pág. 740) y abrió un debate sobre la '
             'ética del placebo en la manía (L14, pp. 495–496). Su efecto no es trasladable a manías menos graves.']),
         dict(title='Un mantenimiento prometido en 2003', pill='F · E · I', body=[
             'La FDA pidió en 2003 un estudio a largo plazo en respondedores (N71); en 2006 Cochrane no halló ninguno (P827). '
             'El mantenimiento llegó en 2009 con el inyectable (P829, P830); el oral nunca lo obtuvo.']),
-        dict(title='Previene la manía, no la depresión', pill='E · L · I', body=[
-            'Quiroz (P830, P = 0,805) y Vieta (P772, P = 0,655) no separan en la recaída depresiva; en Vieta, solo la olanzapina '
-            'la redujo (L14, p. 564). La protección es de polaridad maníaca.'])],
+        dict(title='Previene la manía, no la depresión', pill='E · H · I', body=[
+            'Quiroz (P830, p = 0,805) y Vieta (P772, p = 0,655) no separan en la recaída depresiva; en Vieta, solo la olanzapina '
+            'la redujo (L14, pág. 564). La protección es de polaridad maníaca.'])],
         t3, X3, where='rspfile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('rspfile: tarjetas hasta %.0f' % tq)

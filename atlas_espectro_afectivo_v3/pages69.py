@@ -87,7 +87,7 @@ def guide69(n, part):
         b = para(tmp, x, b + 8, 'Parte 2 (P548): 57 guías y 531 artículos hasta el 25 de marzo de 2016, con tablas de eficacia '
                  'por fase y un algoritmo preciso. Algunas recomendaciones se apoyan en resultados secundarios de análisis post '
                  'hoc.', w, size=11.0, lead=15.0, color=INK)
-        b = para(tmp, x, b + 8, 'Parte 3 (P549): algoritmo de cinco pasos por fase, con prioridad de la monoterapia sobre la '
+        b = para(tmp, x, b + 8, 'Parte 3 (P15): algoritmo de cinco pasos por fase, con prioridad de la monoterapia sobre la '
                  'combinación; considera la polaridad predominante, los rasgos mixtos y la ciclación rápida.', w, size=9.4,
                  lead=12.4, color=INK)
         b = para(tmp, x, b + 8, 'Parte 4 (P550): necesidades no cubiertas. El diagnóstico de la depresión bipolar es poco fiable; '
@@ -195,7 +195,7 @@ def trbd69(n, part):
                  'frente a placebo:', w, size=11.0, lead=15.0, color=INK)
         y = logdots(tmp, x, 560, b + 22, [('Remisión · NNT 16', 1.37, GREEN, '1,37 (1,06–1,77)'),
                                           ('Abandonos', 1.04, GRAY, '1,04'),
-                                          ('Efectos adversos · NNH 62', 1.30, RED, '1,30')],
+                                          ('Efectos adversos · NND 62', 1.30, RED, '1,30')],
                     0.7, 2.0, (0.7, 1.0, 1.5, 2.0), 190, pitch=30, lsize=10.2)
         return para(tmp, x, y + 26, 'Sin efecto sobre el viraje ni sobre la suicidalidad.', w, size=10.4, lead=14.0, color=GRAY)
     tl = _boxed(it, L[0], t0, L[1], 'Definición y guía de la CINP (P551, 2020)', OCHRE, left)
@@ -241,7 +241,7 @@ def lidose(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Metaanálisis dosis-respuesta de seis ensayos aleatorizados con 975 pacientes (Hsu y cols., '
+        b = para(tmp, x, t0 + 56, 'Metaanálisis dosis-respuesta de seis ensayos aleatorizados con 975 pacientes (Hsu y colaboradores, '
                  '2022), con búsqueda hasta enero de 2021. Odds ratio de recurrencia según la litemia:', w, size=11.2, lead=15.4,
                  color=INK)
         y = logdots(tmp, x, 560, b + 26, [('Cualquier episodio · 0,60 mmol/L', 0.50, GRAY, '0,50'),
@@ -354,7 +354,7 @@ def convmark(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Conversión de unipolar a bipolar (Kessing y cols., 2017): 31 estudios hasta octubre de 2016, '
+        b = para(tmp, x, t0 + 56, 'Conversión de unipolar a bipolar (Kessing y colaboradores, 2017): 31 estudios hasta octubre de 2016, '
                  '11 con análisis de supervivencia. Tasa anual:', w, size=11.2, lead=15.4, color=INK)
         b = bars(tmp, x, b + 24, [('Primer año', 3.9, BLUE, '3,9 %'), ('Años 1–2', 3.1, BLUE, '3,1 %'),
                                   ('Años 2–5', 1.0, BLUE, '1,0 %'), ('Años 5–10', 0.8, BLUE, '0,8 %')], 4.5, w, 120,
@@ -363,14 +363,14 @@ def convmark(n, part):
                  'antidepresivos, historia familiar, depresión psicótica, crónica y gravedad), ninguno se confirmó de forma '
                  'constante (P568).', w, size=11.0, lead=15.0, color=INK)
         tmp.append(line_top(x, b + 10, x + w, b + 10, stroke=LINE, lw=0.6))
-        return para(tmp, x, b + 32, 'Suicidio consumado, bipolar II frente a I (Dev y cols., 2024): ocho estudios hasta junio '
+        return para(tmp, x, b + 32, 'Suicidio consumado, bipolar II frente a I (Dev y colaboradores, 2024): ocho estudios hasta junio '
                     'de 2023; OR agrupada 1,00 (0,75–1,34). Pocos estudios y heterogéneos (P570).', w, size=11.0, lead=15.0,
                     color=INK)
     tl = _boxed(it, L[0], t0, L[1], 'Conversión y suicidio (P568, P570)', BLUE, left)
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'Cribado (Carvalho y cols., 2015): 53 estudios, 21.542 personas. Sensibilidad y especificidad '
+        b = para(tmp, x, t0 + 56, 'Cribado (Carvalho y colaboradores, 2015): 53 estudios, 21.542 personas. Sensibilidad y especificidad '
                  'en servicios de salud mental, con el punto de corte recomendado:', w, size=11.2, lead=15.4, color=INK)
         b += 16
         for name, s, e in [('HCL-32', '81 %', '67 %'), ('MDQ', '66 %', '79 %'), ('BSDS', '69 %', '86 %')]:
@@ -382,7 +382,7 @@ def convmark(n, part):
                  'general, el MDQ con corte 7 tuvo sensibilidad del 43 % y especificidad del 95 % (P569).', w, size=9.4,
                  lead=12.4, color=INK)
         tmp.append(line_top(x, b + 10, x + w, b + 10, stroke=LINE, lw=0.6))
-        return para(tmp, x, b + 32, 'Cognición en eutimia (Bora y cols., 2009): 45 estudios de pacientes (1.423) y 17 de '
+        return para(tmp, x, b + 32, 'Cognición en eutimia (Bora y colaboradores, 2009): 45 estudios de pacientes (1.423) y 17 de '
                     'familiares de primer grado (443). Inhibición de respuesta, cambio de set, función ejecutiva, memoria verbal y '
                     'atención sostenida alteradas en ambos grupos; velocidad de procesamiento, memoria visual y fluidez verbal, '
                     'solo en pacientes. La medicación contribuyó al enlentecimiento; el inicio precoz se asoció a peor memoria '

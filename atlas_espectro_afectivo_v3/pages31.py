@@ -88,7 +88,7 @@ def p27():
         dict(title='HAM-D · referencia histórica', pill='P25', body=[
             'Hamilton (1960): escala clínica de valoración de la depresión, de la que derivan las versiones posteriores (en P24 '
             'se comparan las de 17 y 24 ítems).',
-            'PubMed no ofrece resumen del artículo original, por lo que aquí no se atribuyen datos psicométricos.']),
+            'Aquí no se le atribuyen datos psicométricos: el artículo original no los informa en el sentido actual.']),
         dict(title='QIDS-SR16 · autoinforme', pill='P24', body=[
             'Versión de 16 ítems derivada del IDS de 30 ítems. En 596 adultos ambulatorios con depresión mayor crónica no '
             'psicótica: alfa de Cronbach 0,86; correlación de 0,96 con el IDS-SR30 y de 0,86 con la HAM-D de 24 ítems; igual '
@@ -548,7 +548,7 @@ def p39():
           'correlacionó con evitación del daño (P28).']),
         ('Ansioso', 'alfa 0,67',
          ['Escala añadida después de las otras cuatro; evaluada solo en 345 sujetos (P28).',
-          'Correlación positiva con evitación del daño y con autotrascendencia.']),
+          'Correlación positiva con evitación del daño y con autotrascendencia (P28).']),
     ]
     top = 128.0
     xs = [(48.0 + k * 222.0, 48.0 + k * 222.0 + 207.0) for k in range(5)]
@@ -560,7 +560,7 @@ def p39():
                 'Es una hipótesis.'], kind='info', where='p39') + 14
     note(it, 50, top, 1141, 'I · Cómo se usa en el atlas',
          ['El temperamento se anota como pregunta abierta de entrevista, junto con la vivencia (p. 25); no es un diagnóstico, no '
-          'es un eje de la matriz y no se confunde con la ciclotimia DSM (fila 15, p. 13).'], where='p39')
+          'es un eje de la matriz y no se confunde con la ciclotimia DSM (fila 15 de la matriz; curso de la ciclotimia, p. 13).'], where='p39')
     return it
 
 
@@ -568,17 +568,17 @@ def p39():
 def p40():
     n = 40
     it = new_page('Línea histórica del concepto', 'ESPECTRO · HISTORIA',
-                  'E · cada hito con su fuente (P06–P11, P17, P33; N2) | H · selección: no reconstruye toda la historia del concepto', n)
+                  'E · cada hito con su fuente (P06–P11, P17, P33, P923; N2) | H · selección: no reconstruye toda la historia del concepto', n)
     subtitle(it, 'Del concepto amplio de Kraepelin a la separación bipolar/unipolar y al regreso del espectro.')
     nodes = [
         ('Origen · Kraepelin', 'Concepto amplio de enfermedad maníaco-depresiva, con episodios de ambos polos y estados mixtos.', 'P07 · P10'),
         ('1978–1980', 'Los RDC (1978) y el DSM-III (1980) operacionalizan los estados mixtos maníacos y dejan fuera las depresiones '
                       'mixtas. El DSM-III divide el concepto en bipolar y unipolar, siguiendo a Leonhard.', 'P07 · P10'),
         ('1992', 'Koukopoulos describe el síndrome depresivo mixto.', 'P10'),
-        ('DSM-IV / ICD-10', 'La manía mixta (disfórica) se incluye formalmente. La hipomanía exige ≥4 días, aunque su duración '
-                            'habitual sea de 1–3 días.', 'P06'),
-        ('2000–2005', 'Espectro bipolar de Akiskal y de Angst: umbrales de hipomanía más amplios y síntomas subumbrales. Akiskal '
-                      'propone representar el curso con gráficos de colores (life charting).', 'P06 · P08'),
+        ('1992–1994', 'CIE-10 (1992) y DSM-IV (1994). El episodio mixto del DSM-IV exige manía y depresión mayor completas a la vez '
+                      'durante una semana; la hipomanía, ≥4 días, aunque suela durar 1–3.', 'P06'),
+        ('2000–2005', 'Revisiones del espectro blando, que Akiskal formuló en 1987, y umbrales de hipomanía más amplios de Angst. '
+                      'Akiskal propone representar el curso con gráficos de colores (life charting).', 'P923 · P06 · P08'),
         ('2008', 'Revisión de la ciclación rápida: especificador de curso (≥4 episodios al año) sin otras características clínicas '
                  'que la definan.', 'P11'),
         ('2013', 'Se publica el DSM-5, con el especificador «con características mixtas»; su definición recibe críticas desde el '
@@ -623,7 +623,7 @@ def p41():
     rows = [
         ('mixed features', 'características mixtas', 'Especificador DSM; p. 22 (fila 13).'),
         ('mixed state / mixed episode', 'estado mixto / episodio mixto', 'ICD-11: episodio mixto en bipolar I (p. 3).'),
-        ('anxious distress', 'malestar ansioso (término inglés conservado)', 'Sin traducción oficial certificada (p. 22; fila 09).'),
+        ('anxious distress', 'con ansiedad', 'Especificador DSM (p. 22; fila 09).'),
         ('melancholic features', 'características melancólicas', 'Especificador DSM (fila 10).'),
         ('atypical features', 'características atípicas', 'Especificador DSM (fila 11).'),
         ('with psychotic features', 'con características psicóticas', 'Fila 12; pp. 18 y 25.'),

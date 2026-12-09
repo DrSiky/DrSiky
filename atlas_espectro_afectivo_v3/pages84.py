@@ -68,12 +68,12 @@ BTII = [
              'remisión 44,2 frente a 7,5 %.', 'P833'),
     (2008.4, 'Mismo ensayo por ciclación: la ventaja no depende de ciclar rápido y no hay más conversiones del ánimo.',
      'P834'),
-    (2009.6, '17 que no respondieron al litio pasan a venlafaxina: la HAM-D mejora (P < 0,0005); la YMRS no cambia '
-             '(P = 0,179).', 'P835'),
-    (2015.5, 'Continuación de 6 meses en respondedores: recaen 7,5 frente a 26,7 % (P = 0,079); igual hipomanía.', 'P836'),
+    (2009.6, '17 que no respondieron al litio pasan a venlafaxina: la HAM-D mejora (p < 0,0005); la YMRS no cambia '
+             '(p = 0,179).', 'P835'),
+    (2015.5, 'Continuación de 6 meses en respondedores: recaen 7,5 frente a 26,7 % (p = 0,079); igual hipomanía.', 'P836'),
     (2016.1, 'Doble ciego, 65 frente a 64, 12 semanas: respuesta 67,7 frente a 34,4 %; remisión 58,5 frente a 28,1 %; '
              'hipomanía sin diferencia.', 'P837'),
-    (2016.3, 'Cicladores rápidos en la continuación: hipomanía en el 17,6 % con venlafaxina y el 42,9 % con litio (P = 0,31).',
+    (2016.3, 'Cicladores rápidos en la continuación: hipomanía en el 17,6 % con venlafaxina y el 42,9 % con litio (p = 0,31).',
      'P473'),
     (2016.8, 'Cada antidepresivo previo reduce la respuesta (OR 0,75) y la remisión (OR 0,68), no la recaída.', 'P838'),
     (2017.85, 'Calidad de vida sin diferencia frente al litio, pese a la mejor HAM-D.', 'P839'),
@@ -157,7 +157,7 @@ DISC = [
 
 def venlguides(n, part):
     it = new_page('Venlafaxina: fichas, guías y manuales (1999–2026)', 'PARTE %s  ·  MONOGRAFÍA · VENLAFAXINA II' % part,
-                  tag_ok(f'F · N72, N73 | G · P417, P91 | L13, L14 · lectura de manual | I · cada carril por separado | relación con pp. {pg_new("venltime")} y {pg_new("venlfile")}'), n)
+                  tag_ok(f'F · N72, N73 | G · P417, P91 | H · L13, L14, lectura de manual | I · cada carril por separado | relación con pp. {pg_new("venltime")} y {pg_new("venlfile")}'), n)
     subtitle(it, 'Ninguna agencia la autoriza en el TB y ambas fichas advierten del viraje. Las guías la admiten en el TB II, en '
                  'segunda línea; en el TB I, solo añadida y en líneas posteriores.')
     axis(it, 140)
@@ -173,8 +173,8 @@ def venlguides(n, part):
     rows = [
         ['CANMAT/ISBD 2018 (P91)', 'No la recoge.', 'Segunda línea en monoterapia (nivel 2), sobre todo en la depresión no '
          'mixta.', 'TB II: segunda línea en monoterapia (nivel 2).'],
-        ['CANMAT/ISBD 2013 (L14, p. 646)', 'Añadida a litio o valproato: tercera línea.', '—', '—'],
-        ['WFSBP (L14, p. 651)', 'Añadida a litio o valproato: segunda línea.', '—', '—'],
+        ['CANMAT/ISBD 2013 (L14, pág. 646)', 'Añadida a litio o valproato: tercera línea.', '—', '—'],
+        ['WFSBP (L14, pág. 651)', 'Añadida a litio o valproato: segunda línea.', '—', '—'],
         ['ISBD 2013 (P417)', 'Evitar la monoterapia; los IRSN viran más que ISRS y bupropión.', '—', '—'],
         ['FDA y AEMPS (N72, N73)', 'Sin indicación; cribar (FDA) o usar con precaución (AEMPS) si hay antecedentes de TB.',
          'Sin indicación.', 'Sin indicación; la AEMPS autoriza la prevención de la depresión mayor recurrente.'],
@@ -197,7 +197,7 @@ def venlfile(n, part):
     rows = [
         ('Indicación', 'FDA: depresión mayor, ansiedad generalizada, ansiedad social y pánico. AEMPS: además, prevención de '
                        'las recurrencias de la depresión mayor. Ninguna en el TB.'),
-        ('Dosis', 'CIMA: 75 mg/día de liberación prolongada; en la depresión, hasta 375 mg, con aumentos cada 2 semanas o '
+        ('Dosis', 'CIMA: 75 mg/d de liberación prolongada; en la depresión, hasta 375 mg, con aumentos cada 2 semanas o '
                   'más (N73).'),
         ('Cinética', 'Semivida de 5 ± 2 h de la venlafaxina y de 11 ± 2 h de la O-desmetilvenlafaxina, activa, formada por '
                      'el CYP2D6 (N72, 1999).'),
@@ -218,7 +218,7 @@ def venlfile(n, part):
         ('Vieta 2002 · abandono por viraje', 'P411 · 6 semanas', [(13, 'venlafaxina', PURPLE), (3, 'paroxetina', GRAY)]),
         ('Post 2006 · fase aguda', 'P211 · 10 semanas', [(29, 'venlafaxina', PURPLE), (9, 'sertralina', GRAY),
                                                          (10, 'bupropión', GRAY)]),
-        ('Leverich 2006 · al año', 'L14, p. 591', [(21.8, 'venlafaxina', PURPLE), (14.9, 'bupropión', GRAY)]),
+        ('Leverich 2006 · al año', 'L14, pág. 591', [(21.8, 'venlafaxina', PURPLE), (14.9, 'bupropión', GRAY)]),
         ('TB II, cicladores · continuación', 'P473 · 6 meses', [(17.6, 'venlafaxina', PURPLE), (42.9, 'litio', GRAY)]),
         ('Ficha FDA · depresión mayor', 'N72 · Effexor', [(0.5, 'venlafaxina', PURPLE), (0.0, 'placebo', GRAY)]),
     ]
@@ -254,7 +254,7 @@ def venlfile(n, part):
         ['Viraje en ficha', '0,3 frente a 0,0 % con la forma retardada en la depresión mayor (N72).',
          'Manía e hipomanía, «poco frecuentes» (N73).', 'Cifras de ensayos no bipolares.'],
         ['Guías', 'CANMAT/ISBD 2018: segunda línea en el TB II, agudo y mantenimiento (P91).',
-         'WFSBP: segunda línea añadida en la depresión bipolar (L14, p. 651).',
+         'WFSBP: segunda línea añadida en la depresión bipolar (L14, pág. 651).',
          'El uso en el TB descansa en las guías, no en la ficha.'],
     ]
     _tab(it, 68, t2 + 50, [110, 345, 330, 265], ['Aspecto', 'Norteamérica · N72, P91', 'España y Europa · N73, L14',
@@ -266,9 +266,9 @@ def venlfile(n, part):
             'Toda la evidencia en monoterapia del TB II procede del equipo de Amsterdam (P831–P840): dos estudios pequeños, '
             'un ensayo abierto y uno doble ciego de 129 pacientes con sus análisis secundarios. Sobre esa base, CANMAT/ISBD '
             'le da nivel 2 (P91).']),
-        dict(title='Vira añadida, no sola en el TB II', pill='E · L · I', body=[
+        dict(title='Vira añadida, no sola en el TB II', pill='E · H · I', body=[
             'Con eutimizante, en muestras de TB I y II, viró más que la paroxetina, la sertralina o el bupropión (P411, P211; '
-            'L14, p. 591). Sola en el TB II no subió la hipomanía frente al litio (P837). Población y definición difieren.']),
+            'L14, pág. 591). Sola en el TB II no subió la hipomanía frente al litio (P837). Población y definición difieren.']),
         dict(title='Mejor HAM-D, misma calidad de vida', pill='E · G · I', body=[
             'Frente al litio dobló la respuesta (P837), pero la calidad de vida no difirió (P839). CANMAT atribuye la '
             'desventaja preventiva del litio a niveles medios de 0,7 mEq/L; para el TB II propone 0,8–1,2 (P91).'])],

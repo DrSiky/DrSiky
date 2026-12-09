@@ -103,7 +103,7 @@ def gloss(n, part):
            ('IC 95 %', 'intervalo de confianza del 95 %'), ('NNT', 'número necesario a tratar'),
            ('TEC', 'terapia electroconvulsiva'), ('ISRS', 'inhibidor selectivo de la recaptación de serotonina'),
            ('MADRS · YMRS', 'escalas de depresión y de manía'), ('MDQ · HCL-32', 'cuestionarios de cribado de hipomanía'),
-           ('CANMAT/ISBD', 'guía canadiense e internacional'), ('NICE · BAP', 'guías británicas'),
+           ('CANMAT/ISBD', 'guía de 2018 (P91), actualizada en 2023 (P201)'), ('NICE · BAP', 'guías británicas'),
            ('RANZCP', 'guía australiana y neozelandesa'), ('FDA · CIMA', 'agencias de EE. UU. y España')]
     _rows(it, x0 + 18, x1 - 16, t + 34, sig, kw=96, size=9.8, lead=13.0, kcol=INK, kfont='Roboto-Medium')
     return it
@@ -168,7 +168,7 @@ def back_cover(cover, last, ax0, axend, bib0, grand):
             y -= 21.0
         y -= 14.0
     it.append(AX.text(82.0, 189.0, 'Fernando José Segovia Vera', 'Roboto-Medium', 22.0, AX.WHITE))
-    it.append(AX.text(82.0, 157.0, 'Modelo del atlas · edición revisada, ampliada y reordenada v4.1 · 3 diciembre 2026',
+    it.append(AX.text(82.0, 157.0, 'Modelo del atlas · edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA),
                       'Roboto-Regular', 13.0, AX.PALE))
     it.append(AX.text(82.0, 125.0, 'Edición revisada · evidencia atribuida · geometría conceptual sin calibración individual.', 'Roboto-Regular', 12.0, AX.SOFT))
     return it

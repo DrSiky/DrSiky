@@ -43,7 +43,7 @@ def icddsm(n, part):
     panel(it, 50, t0, 640, t1, 'Diferencias principales · tabla 11.3 (pág. 347)', accent=NAVY)
     rows = [
         ('Un solo capítulo de trastornos del humor (afectivos)', 'Dos capítulos: trastornos bipolares y trastornos depresivos'),
-        ('Sin subtipos de trastorno bipolar', 'Bipolar I y bipolar II'),
+        ('Sin subtipos con criterios propios (véase la nota)', 'Bipolar I y bipolar II'),
         ('La hipomanía es una forma de episodio maníaco', 'La hipomanía es un episodio distinto de la manía'),
         ('Sin especificadores de remisión (véase la nota)', 'En remisión parcial o total'),
         ('Episodio mixto', 'Especificador «con características mixtas»'),
@@ -51,9 +51,11 @@ def icddsm(n, part):
         ('Sin estos especificadores', 'Ansiedad, ciclación rápida, rasgos atípicos, psicosis congruente o no con el ánimo, catatonía, inicio en el '
                                      'periparto y patrón estacional'),
     ]
-    _tab(it, 68, t0 + 50, [262, 292], ['CIE-10', 'DSM-5'], rows, size=9.8, lead=12.8, pad=6.5, bold0=False, where='icddsm', ymax=t1 - 70)
-    para(it, 68, t1 - 50, 'Nota: la tabla 11.1 del mismo libro (pág. 344) recoge el código F31.7, «trastorno bipolar actualmente en remisión», de modo '
-         'que la CIE-10 sí codificaba la remisión, aunque sin distinguir parcial y total. La CIE-10 solo admite la catatonía dentro de la esquizofrenia (pág. 346).',
+    _tab(it, 68, t0 + 50, [262, 292], ['CIE-10', 'DSM-5'], rows, size=9.8, lead=12.8, pad=6.5, bold0=False, where='icddsm', ymax=t1 - 84)
+    para(it, 68, t1 - 70, 'Notas: la tabla 11.1 del mismo libro (pág. 344) recoge el código F31.7, «trastorno bipolar actualmente en remisión», de modo '
+         'que la CIE-10 sí codificaba la remisión, aunque sin distinguir parcial y total. La CIE-10 de la OMS menciona el bipolar II solo como término '
+         'de inclusión de F31.8 («otros trastornos bipolares»), sin criterios propios, y reconoce la catatonía en la esquizofrenia (F20.2) y como '
+         'trastorno orgánico (F06.1), pero no como calificador de los episodios afectivos.',
          556, size=9.0, lead=12.2)
     panel(it, 651, t0, 1141, t1, 'Dos definiciones de lo mixto (págs. 346–347)', accent=PURPLE)
     y = t0 + 58
@@ -68,9 +70,10 @@ def icddsm(n, part):
     y = para(it, 669, y + 22, 'Aunque la coexistencia completa era rara, casi un tercio de los pacientes incluidos en los ensayos farmacológicos de manía '
              'aguda tenía el diagnóstico de episodio mixto; esos datos no se analizaron ni publicaron de forma adecuada (pág. 346).', 454, size=10.0, lead=13.6)
     card_row(it, [
-        dict(title='El bipolar II, solo en el DSM', pill='F · L14', body=[
-            'El bipolar II entró en el DSM-IV en 1994 y no figura en la lista de la CIE-10, que acepta la hipomanía (F30.0) como manía de poca '
-            'gravedad. La hipomanía es la única condición mental que puede acompañarse de mejor funcionamiento (págs. 344–345).']),
+        dict(title='El bipolar II, con criterios solo en el DSM', pill='F · E · L14', body=[
+            'El bipolar II entró en el DSM-IV en 1994. La CIE-10 no le dio categoría ni criterios propios (solo lo nombra en F31.8) y acepta la '
+            'hipomanía (F30.0) como manía de poca gravedad. Para el autor, la hipomanía es la única condición mental que puede acompañarse de '
+            'mejor funcionamiento (págs. 344–345).']),
         dict(title='Una consecuencia que el autor discute', pill='E · L14', body=[
             'Leído al pie de la letra y con fichas técnicas estrictas, el especificador en la depresión unipolar llevaría a tratar una depresión '
             'mixta sin hipomanía previa solo con antidepresivos, sin antimaníaco. El autor lo plantea como un debate con consecuencias de salud '

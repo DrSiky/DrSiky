@@ -18,7 +18,7 @@ def bp2debate(n, part):
     _sync()
     return _lamina(
         n, part, 'Bipolar II: dos síndromes o un continuo (2019–2022)', 'NOSOLOGÍA · DEBATE',
-        'E4 · P848 (clínica especializada, 1.377 pacientes, 2022) | E6 · P846 (2019) y P847 (2022) | I · el estado lo asigna el atlas | relación con pp. %d y %d'
+        'E · P848 (clínica especializada, 1.377 pacientes, 2022) | H · P846 (2019) y P847 (2022) | I · el estado lo asigna el atlas | relación con pp. %d y %d'
         % (pg_old(11), pg_old(12)),
         'Tondo y Baldessarini leen las diferencias entre el TB I y el TB II como prueba de dos síndromes; Malhi responde que son el resultado circular de separar por gravedad.',
         'Las dos posiciones',
@@ -48,9 +48,9 @@ def bp2debate(n, part):
          ['Tratamiento',
           'Menos litio y antipsicóticos; más antidepresivos y benzodiacepinas.',
           'Polaridad']],
-        [dict(title='Lo que comparten', pill='E4 · P848 | E6 · P847', body=[
+        [dict(title='Lo que comparten', pill='E · P848 | H · P847', body=[
             'Ninguna posición resta carga al TB II: P848 subraya su morbilidad prolongada y su riesgo suicida, y P847 remite a guías que tratan todas las formas del trastorno.']),
-         dict(title='La objeción de diseño', pill='E6 · P847 | I', body=[
+         dict(title='La objeción de diseño', pill='H · P847 | I', body=[
             'Si psicosis y hospitalización ya asignan al TB I, las diferencias en psicosis, ingresos y gravedad están garantizadas por el diseño. Probar dos síndromes exigiría '
             'validadores ajenos a los criterios: genética, biología o respuesta al tratamiento (I).']),
          dict(title='Lectura clínica', pill='I', body=[
@@ -64,7 +64,7 @@ def crdcbp(n, part):
     _sync()
     return _lamina(
         n, part, 'CRDC-BP (2022): criterios de investigación frente al DSM', 'NOSOLOGÍA · CRITERIOS',
-        'E6 · P849 (revisión narrativa y consenso, 2022) | H · propuesta para investigación | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'H · P849 (revisión narrativa y consenso, 2022) | H · propuesta para investigación | I · estado asignado por el atlas | relación con pp. %d y %d'
         % (pg_old(11), pg_old(12)),
         'Ghaemi, Angst, Vieta y otros proponen criterios basados solo en datos de investigación, a partir del grupo diagnóstico de la ISBD, como alternativa al DSM.',
         'Ficha de la propuesta (P849, 2022)',
@@ -95,10 +95,10 @@ def crdcbp(n, part):
          ['Temperamentos',
           'Hipertímico, ciclotímico y distímico, cada uno con sus validadores; el ciclotímico respondería a dosis bajas de anticonvulsivantes.',
           'Propuesta']],
-        [dict(title='Tres formas de enfermedad bipolar', pill='E6 · P849', body=[
+        [dict(title='Tres formas de enfermedad bipolar', pill='H · P849', body=[
             'Tipo I: al menos una manía pura o mixta. Tipo II: al menos una hipomanía, con episodios depresivos obligados. Manía unipolar: manía sin ningún episodio '
             'depresivo en la vida, como categoría propia.']),
-         dict(title='Relación con el espectro', pill='E6 · P849 | I', body=[
+         dict(title='Relación con el espectro', pill='H · P849 | I', body=[
             'La depresión del espectro bipolar de Ghaemi (p. %d) entra con validadores propios: alta recurrencia, ciclación previa, historia familiar bipolar y viraje '
             'frecuente con antidepresivos.' % pg_old(11)]),
          dict(title='Lectura y límites', pill='I', body=[

@@ -26,8 +26,8 @@ def pg_new(name):
 EVID = [
     (2000.0, 'NIMH, estudio preliminar con un inhibidor de la PKC; según Zarate, los síntomas maníacos bajan en 3–7 días.',
      'P588 · P589'),
-    (2007.7, 'Doble ciego, 16 pacientes, 20–140 mg/día, 3 semanas: YMRS −18,3 frente a +4,7 (d = 1,08); respuesta 63 '
-             'frente a 13 % (p = 0,12).', 'P589 · L14, p. 501'),
+    (2007.7, 'Doble ciego, 16 pacientes, 20–140 mg/d, 3 semanas: YMRS −18,3 frente a +4,7 (d = 1,08); respuesta 63 '
+             'frente a 13 % (p = 0,12).', 'P589 · L14, pág. 501'),
     (2008.2, 'Doble ciego, 66 pacientes, 3 semanas, lorazepam hasta 5 mg: la YMRS baja 5,84 puntos por semana y sube 1,50 '
              'con placebo (p < 0,001).', 'P590'),
     (2011.0, 'Añadido al litio, 80 mg, 40 hospitalizados, 6 semanas: mejor YMRS (p = 0,02) y PANSS; más cansancio.',
@@ -42,7 +42,7 @@ EVID = [
              'depresión ni en prevención.', 'P599'),
     (2020.6, 'Caso: manía aguda atribuida al tamoxifeno.', 'P606'),
     (2021.0, 'Caso: hipomanía tras suspender el tamoxifeno.', 'P605'),
-    (2021.3, 'Endoxifeno 8 mg (116) frente a divalproato 1000 mg, fase III: YMRS de 33,1 a 17,8 el día 21.', 'P600'),
+    (2021.3, 'Endoxifeno 8 mg (116) frente a divalproato 1.000 mg, fase III: YMRS de 33,1 a 17,8 el día 21.', 'P600'),
     (2021.5, 'Revisión: antimaníaco en 7 de 8 estudios; más depresión en 4 de 9 cohortes oncológicas.', 'P601'),
 ]
 REG = [
@@ -54,15 +54,15 @@ REG = [
 DISC = [
     (2007.0, 'Goodwin y Jamison: piloto «significativamente positivo»; hay estudios mayores en marcha.', 'L13, pp. 531, 554–555'),
     (2009.0, 'Kruszewski y Paczynski: el lorazepam concomitante en los ensayos del tamoxifeno.', 'P591'),
-    (2009.3, 'WFSBP: «tercera elección» en la manía.', 'L14, p. 648'),
-    (2009.7, 'Shen y cols.: carta sobre la tercera línea de CANMAT.', 'P592'),
-    (2013.0, 'CANMAT 2013: tercera línea, solo o añadido.', 'L14, p. 646'),
+    (2009.3, 'WFSBP: «tercera elección» en la manía.', 'L14, pág. 648'),
+    (2009.7, 'Shen y colaboradores: carta sobre la tercera línea de CANMAT.', 'P592'),
+    (2013.0, 'CANMAT 2013: tercera línea, solo o añadido.', 'L14, pág. 646'),
     (2015.4, 'Fountoulakis: «probablemente» eficaz; apoya combinarlo con litio o valproato.', 'L14, pp. 502, 521'),
     (2018.2, 'CANMAT/ISBD: tercera línea, nivel 2; rebajado por el cáncer uterino y la poca '
              'experiencia.', 'P91, tabla 13'),
-    (2021.7, 'Bartoli y cols.: certeza muy baja en la manía.', 'P602'),
+    (2021.7, 'Bartoli y colaboradores: certeza muy baja en la manía.', 'P563'),
     (2023.0, 'Gupta y Singh: ¿decisión prematura o pragmática?', 'P603'),
-    (2024.3, 'Joseph y cols.: comparador quizá subterapéutico; suben los lípidos.', 'P604'),
+    (2024.3, 'Joseph y colaboradores: comparador quizá subterapéutico; suben los lípidos.', 'P604'),
 ]
 
 
@@ -106,8 +106,8 @@ def tamfile(n, part):
     rows = [
         ['Indicación', 'Cáncer de mama, carcinoma ductal in situ y reducción del riesgo en mujeres de alto riesgo.',
          'Solo cáncer de mama.', 'Ninguna menciona el TB ni la manía.'],
-        ['Dosis', '20–40 mg/día.', '20–40 mg/día, durante al menos 5 años.',
-         'Los ensayos de la manía usaron 20–140 mg (P589) y 40–160 mg (L14, p. 501).'],
+        ['Dosis', '20–40 mg/d.', '20–40 mg/d, durante al menos 5 años.',
+         'Los ensayos de la manía usaron 20–140 mg (P589) y 40–160 mg (L14, pág. 501).'],
         ['Psiquiátricos', 'Depresión, «infrecuente».', 'El apartado 4.8 no tiene categoría psiquiátrica.',
          'El riesgo depresivo de las cohortes oncológicas (P601) no llega a las fichas.'],
         ['Útero y trombosis', 'Recuadro: neoplasias uterinas, ictus y embolia pulmonar.',
@@ -143,9 +143,9 @@ def tamfile(n, part):
         it.append(line_top(X(v), base - 3, X(v), base + 3, stroke=INK, lw=0.7))
         s = '%d' % v
         it.append(text(X(v) - sw(s, 'Roboto-Regular', 8.4) / 2, base + 14, s, 'Roboto-Regular', 8.4, GRAY))
-    yy = para(it, 66, base + 36, 'Fuentes: P589 y P598; Yildiz 2008 según L14, p. 501, porque el resumen del artículo da la '
+    yy = para(it, 66, base + 36, 'Fuentes: P589 y P598; Yildiz 2008 según L14, pág. 501, porque el resumen del artículo da la '
               'pendiente semanal de la YMRS y no la tasa de respuesta (P590). En Zarate la diferencia de respuesta no fue '
-              'significativa (p = 0,12). El resumen de Ahmad 2016 no da la respuesta del divalproato, por lo que el brazo '
+              'significativa (p = 0,12). El resumen publicado de Ahmad 2016 no da la respuesta del divalproato, por lo que el brazo '
               'activo no aparece.', 620, size=8.7, lead=11.2, color=GRAY)
     if yy > t3 - 6:
         L.WARN.append('tamfile: gráfico hasta %.0f' % yy)
@@ -153,13 +153,13 @@ def tamfile(n, part):
     y = t2 + 56
     for head, body in (
         ('Mucho efecto, poca certeza', 'Cinco ensayos pequeños, de 3 a 6 semanas, dan un efecto grande (DME −2,14; P599), '
-         'pero la certeza es muy baja (P602). Se permitía lorazepam (P590, P591) y no hay ensayos en depresión ni en '
+         'pero la certeza es muy baja (P563). Se permitía lorazepam (P590, P591) y no hay ensayos en depresión ni en '
          'prevención (P599).'),
         ('Del antiestrógeno al endoxifeno', 'El endoxifeno, metabolito activo que forma el CYP2D6, llegó a autorizarse en '
-         'India (P603). La revisión de 2024 juzga quizá subterapéutico el divalproato de 1000 mg con que se comparó y señala '
+         'India (P603). La revisión de 2024 juzga quizá subterapéutico el divalproato de 1.000 mg con que se comparó y señala '
          'la subida de los lípidos (P604).'),
         ('Discrepancias de fuente', 'Fountoulakis presenta −5,84 y +1,5 como cambio total a la tercera semana; el artículo los '
-         'da por semana (L14, p. 501; P590). La ficha de la FDA da para el sarcoma uterino 0,17 con tamoxifeno frente a 0,4 '
+         'da por semana (L14, pág. 501; P590). La ficha de la FDA da para el sarcoma uterino 0,17 con tamoxifeno frente a 0,4 '
          'con placebo, quizá errata de 0,04 [∆] (N48).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')

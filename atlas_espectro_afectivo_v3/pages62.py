@@ -60,9 +60,9 @@ DISC = [
     (2014.6, 'Los descubridores lo presentan como «modulador de la actividad serotonina-dopamina» con potencial antipsicótico '
              'sin efectos de agonismo ni antagonismo D2.', 'P401'),
     (2015.0, 'Fountoulakis tampoco lo menciona: no había datos en el trastorno bipolar.', 'L14'),
-    (2018.4, 'Romeo y cols.: dosis bajas de agonistas parciales como alternativa añadida en la depresión mayor resistente.',
+    (2018.4, 'Romeo y colaboradores: dosis bajas de agonistas parciales como alternativa añadida en la depresión mayor resistente.',
      'P407'),
-    (2019.5, 'Corponi y cols.: el aumento de peso en la fase aguda sigue siendo una preocupación posible.', 'P276'),
+    (2019.5, 'Corponi y colaboradores: el aumento de peso en la fase aguda sigue siendo una preocupación posible.', 'P276'),
 ]
 
 
@@ -70,7 +70,7 @@ def brextime(n, part):
     it = new_page('Brexpiprazol: la evidencia, de la depresión mayor a la manía negativa', 'PARTE %s  ·  MONOGRAFÍA · BREXPIPRAZOL I' % part,
                   tag_ok(f'E · P401–P409, N32–N33, con año de publicación o de cierre | I · un solo carril | relación con pp. {pg_new("brexguides")}, {pg_new("brexfile")} y {pg_new("cloztime")}'), n)
     subtitle(it, 'Eficaz en la esquizofrenia y añadido en la depresión mayor; en el trastorno bipolar, dos ensayos negativos en '
-                 'la manía, sin artículo localizado, y un piloto abierto en la depresión.')
+                 'la manía, sin publicar, y un piloto abierto en la depresión.')
     axis(it, 140)
     lane(it, 158, 790, 'Evidencia', 'Ensayos, revisiones y estudios preclínicos, por año. Cifras tal como las da cada fuente.',
          RED, EVID, width=196, size=9.1, lead=11.0)
@@ -84,7 +84,7 @@ def brexguides(n, part):
                  'revisiones, porque los dos manuales de referencia son anteriores.')
     axis(it, 140)
     lane(it, 158, 470, 'Autorizaciones', 'FDA, EMA y AEMPS.', TEAL, REG, width=196, size=9.0, lead=10.9)
-    lane(it, 476, 790, 'Discurso de revisiones', 'Opinión de experto fechada (E).', OCHRE, DISC, width=196)
+    lane(it, 476, 790, 'Discurso de revisiones', 'Opinión de experto fechada (H).', OCHRE, DISC, width=196)
     return it
 
 
@@ -158,13 +158,13 @@ def brexfile(n, part):
     tq = card_row(it, [
         dict(title='Manía: dos ensayos negativos', pill='E · F', body=[
             'Los dos ensayos de fase 3 (333 y 322 participantes) no separaron del placebo en la YMRS a las 3 semanas y triplicaron '
-            'o cuadruplicaron la acatisia (N32, N33). No se localiza artículo en PubMed: la evidencia negativa solo está en el '
-            'registro.']),
+            'o cuadruplicaron la acatisia (N32, N33). No hay artículo publicado: la evidencia negativa solo está en el '
+            'registro de ensayos.']),
         dict(title='Depresión: solo un piloto', pill='E · H', body=[
             'En la depresión bipolar solo hay 21 pacientes en abierto (P408). La extrapolación desde la depresión mayor, donde '
             'añadido es eficaz (P404, P405), no está probada en el trastorno bipolar y el viraje no se ha medido.']),
         dict(title='Lecturas de fuente', pill='I', body=[
-            'Corponi y cols. agrupan bajo «EMA y/o FDA» la indicación en la depresión mayor, que solo concede la FDA (P276; '
+            'Corponi y colaboradores agrupan bajo «EMA y/o FDA» la indicación en la depresión mayor, que solo concede la FDA (P276; '
             'N29). La etiqueta «modulador serotonina-dopamina» procede del laboratorio (P401), no de una clasificación '
             'independiente.'])],
         t3, X3, where='brexfile', bsize=9.6, lead=12.9)

@@ -16,6 +16,7 @@ from layout31 import new_page, text, sw, wrap, line_top, NAVY, GRAY, INK, TEAL, 
 PER_PAGE = 22            # láminas por página para reservar sitio; fill avisa si no caben
 REG = []                 # (n, num, idx, total, items)
 H = 842.0
+from leads95 import LEADS
 SUB = ('Cada lámina del capítulo en una entrada: su página, su título, su idea principal y sus claves. '
        'Se lee de corrido.')
 
@@ -60,6 +61,8 @@ def _entry(items):
     lead = ' '.join(x['text'] for x in _get(items, 'Roboto-Regular', 12.5, 119, tol=4)).strip()
     if not (len(lead) >= 40 and lead[-1] in '.)»'):
         lead = ''
+    if title in LEADS:                       # v4.5: idea principal redactada (claves dentro del texto)
+        return title, LEADS[title], []
     tag = ' '.join(x['text'] for x in _get(items, 'Roboto-Medium', 9, 47.5)).strip()
     keys = []
     for k in KEY.findall(tag):
@@ -103,10 +106,30 @@ def fill(pages, chr_ranges):
         width = COLS[0][1] - COLS[0][0]
         lay = _layout(entries, width)
         slots = [(rec[4], c) for rec in sorted(recs, key=lambda r: r[2]) for c in COLS]
+
+        def _plan(cap):
+            si, y, out = 0, TOP, []
+            for n, h, tl, bl in lay:
+                if y + h > min(BOT, TOP + cap) and y > TOP:
+                    si += 1
+                    y = TOP
+                out.append(si)
+                y += h
+            return out
+        plan = _plan(BOT - TOP)
+        # v4.12: si sobra una página reservada entera, se reparte el texto entre todas
+        if plan and plan[-1] <= len(slots) - 3:
+            cap = sum(e[1] for e in lay) / len(slots) * 1.08
+            while True:
+                alt = _plan(cap)
+                if alt[-1] < len(slots):
+                    plan = alt
+                    break
+                cap += 10
         si, y = 0, TOP
-        for n, h, tl, bl in lay:
-            if y + h > BOT:
-                si += 1
+        for (n, h, tl, bl), sj in zip(lay, plan):
+            if sj != si:
+                si = sj
                 y = TOP
             if si >= len(slots):
                 L.WARN.append('síntesis ampliada cap. %s: no caben todas las láminas (faltan desde la p. %d)' % (num, n))

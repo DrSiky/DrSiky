@@ -6,7 +6,7 @@ con hueco grande y 52 con hueco medio. Este lote rellena tres de las grandes, en
 · «Espectro: epidemiología y carga depresiva» (cap. 2): cuánto mide el espectro según cómo se defina, con las cifras de Goodwin y
   Jamison (L13, pp. 174–175) frente a las de Merikangas (P155), y la discrepancia entre las dos lecturas de la NCS-R.
 · «Funcionamiento, cognición y síntomas residuales en la eutimia» (cap. 6): lo que cuantifica la revisión de Gitlin y Miklowitz
-  (P294, texto completo en PMC7213058), con la diferencia frente a la tabla 4-5 de Goodwin y Jamison (L13, p. 142).
+  (P294, texto completo en PMC7213058), con la diferencia frente a la tabla 4-5 de Goodwin y Jamison (L13, pág. 142).
 · «Cuando los ensayos discrepan: cómo razona una guía» (cap. 11): las tablas 1 y 2 de CANMAT/ISBD 2018 (P91, texto completo en
   PMC5947163), nivel de evidencia y línea de tratamiento.
 
@@ -68,7 +68,7 @@ def add_spec(items, n):
          where='spec-def', ymax=t1 - 6)
     x, w = 806, 318
     y = para(items, x, t0 + 48, 'Goodwin y Jamison recogen prevalencias vitales de 3,0 a 8,3 % para distintos tramos del '
-             'espectro y advierten que, cuanto más se extiende, menor es la fiabilidad diagnóstica (L13, p. 175).', w,
+             'espectro y advierten que, cuanto más se extiende, menor es la fiabilidad diagnóstica (L13, pág. 175).', w,
              size=9.0, lead=11.6, color=INK)
     y = para(items, x, y + 8, 'Discrepancia de fuente: la misma muestra de la NCS-R da 1,4 % de bipolar I y 1,4 % de '
              'subumbral en la lectura de Kessler (citada por Goodwin y Jamison) y 1,0 % y 2,4 % en la de Merikangas, porque '
@@ -85,7 +85,7 @@ T_FUNC = 'Funcionamiento, cognición y síntomas residuales en la eutimia'
 def add_func(items, n):
     t0, t1 = 542.0, 778.0
     _free(items, t0, n)
-    _retag(items, 'E · RN P294 (93 artículos, 2017)', '| relación con', '| L13, p. 142 | relación con')
+    _retag(items, 'E · RN P294 (93 artículos, 2017)', '| relación con', '| L13, pág. 142 | relación con')
     panel(items, 50, t0, 1141, t1, 'La función va por detrás: lo que cuantifica la revisión de 2017 (P294, texto completo)',
           accent=TEAL)
     xl, xb0, xb1 = 68, 250, 560
@@ -112,7 +112,7 @@ def add_func(items, n):
         items.append(text(X(v) - sw(s, 'Roboto-Regular', 8.2) / 2, base + 13, s, 'Roboto-Regular', 8.2, GRAY))
     y = para(items, xl, base + 30, 'Recuperación sindrómica frente a vuelta al funcionamiento premórbido, según la revisión. '
              'Goodwin y Jamison dan para la misma cohorte, con seguimiento de hasta 4 años, 98 % sindrómica, 72 % sintomática y '
-             '43 % funcional (L13, p. 142): el periodo y la definición no coinciden.', 500, size=8.6, lead=11.0, color=GRAY)
+             '43 % funcional (L13, pág. 142): el periodo y la definición no coinciden.', 500, size=8.6, lead=11.0, color=GRAY)
     if y > t1 - 6:
         L.WARN.append('add_func: gráfico hasta %.0f' % y)
     x, w = 600, 522
@@ -447,7 +447,7 @@ def add_suigen(items, n):
     y = t0 + 50
     for head, body in (
         ('El primer GWAS grande de la tentativa', 'El Psychiatric Genomics Consortium comparó, dentro de cada diagnóstico, a '
-         'quienes habían hecho una tentativa con quienes no: en el trastorno bipolar, 3264 frente a 5500. Halló tres loci '
+         'quienes habían hecho una tentativa con quienes no: en el trastorno bipolar, 3.264 frente a 5.500. Halló tres loci '
          'significativos, uno de ellos en el bipolar, que no se replicaron en UK Biobank ni en iPSYCH. La carga poligénica de '
          'depresión mayor se asoció con la tentativa en los tres trastornos, pero explicó muy poco: un 0,24 % de la varianza '
          'en el bipolar (Mullins 2019, P670).'),
@@ -565,7 +565,7 @@ T_WPA = 'WPA 2002: límites del espectro y pronóstico'
 def add_wpa(items, n):
     t0, t1 = 566.0, 782.0
     _free(items, t0, n)
-    _retag(items, 'E · L15 (2002), cap. 1', '| relación con', '| E · P675–P676 (2003, 2014) | relación con')
+    _retag(items, 'E · L15 (2002), cap. 1', '| relación con', '| E · P675 (2003), P676 (2014) | relación con')
     panel(items, 50, t0, 1141, t1, 'Una afirmación de 2002 puesta a prueba: la ciclación rápida en dos revisiones posteriores',
           accent=TEAL)
     xl, xb0, xb1 = 68, 330, 520
@@ -718,7 +718,7 @@ def add_fenom(items, n):
     tpl, lead = tpl[0], prv[0]['y'] - tpl[0]['y']
     w = sw('Delirante: obnubilación profunda, inicio brusco, desorientación, inquietud, miedo, confabulación.',
            tpl['font'], tpl['size'])
-    lines = wrap('Intersubjetividad. Dörr Zegers lee la pérdida de la distancia social como un fallo de la «apresentación» '
+    lines = wrap('Intersubjetividad. Doerr-Zegers lee la pérdida de la distancia social como un fallo de la «apresentación» '
                  'husserliana: el maníaco no capta el sentido compartido de la situación, como la paciente de Binswanger '
                  'que pide clases al organista en plena misa (P776).', tpl['font'], tpl['size'], w + 4)
     for k, ln in enumerate(lines):
@@ -816,7 +816,7 @@ def add_depsx(items, n):
     ]
     _tab(items, 68, t0 + 48, [250, 110, 120], ['Rasgo asociado a la depresión bipolar', 'Forty 2008', 'Mitchell 2011'], rows,
          size=8.6, lead=10.6, pad=1.6, hsize=8.8, where='depsx', ymax=t1 - 4)
-    items.append(text(68, t1 - 7, 'El guion indica que el rasgo no figura entre los hallazgos publicados en el resumen del estudio.',
+    items.append(text(68, t1 - 7, 'El guion indica que el estudio no informa de ese rasgo.',
                       'Roboto-Regular', 8.0, GRAY))
     _cols(items, t0, t1, 600, 522, (
         ('Las muestras', 'Forty y colaboradores compararon 443 pacientes bipolares con 593 unipolares (P683). Mitchell y '
@@ -840,7 +840,7 @@ def add_tiempo(items, n):
     tpl = [x for x in items if x['k'] == 'text' and abs(x['x'] - 812) < 1 and abs(842 - x['y'] - 268.0) < 1]
     assert len(tpl) == 1, len(tpl)
     tpl = tpl[0]
-    for k, ln in enumerate(wrap('Dörr Zegers, desde Husserl: en el autorreproche, el futuro invade el pasado; en la idea '
+    for k, ln in enumerate(wrap('Doerr-Zegers, desde Husserl: en el autorreproche, el futuro invade el pasado; en la idea '
                                 'delirante, una posibilidad se vive como ya ocurrida (P776).', tpl['font'], tpl['size'], 300)):
         c = dict(tpl)
         c['text'] = ln
@@ -2279,7 +2279,7 @@ T_LITEM = 'Litemia y prevención: depresión frente a manía (2022)'
 def add_litem(items, n):
     t0, t1 = 594.0, 781.0
     _free(items, t0, n)
-    _retag(items, 'E · P561 (2022)', 'F · P557 (2013) |', 'F · P557 (2013), P728 (2019) |')
+    _retag(items, 'E · P561 (2022)', 'F · P557 (2013) |', 'F · P557 (2013) | H · P728 (2019) |')
     panel(items, 50, t0, 1141, t1, 'La recomendación de consenso: grupo de trabajo ISBD/IGSLI sobre el litio (Nolen y colaboradores, 2019; P728)',
           accent=TEAL)
     xl = 68
@@ -2359,7 +2359,7 @@ def add_litdel(items, n):
     _cols(items, t0, t1, 600, 522, (
         ('El contexto del consenso', 'Los documentos italianos defienden el litio en un momento en que, al menos en EE. UU., los '
          'antipsicóticos de segunda generación han desplazado en gran parte a los estabilizadores (OR ajustada 0,18 para '
-         'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen.'),
+         'estos). El estudio agrupa los estabilizadores y no separa el litio en el resumen publicado.'),
         ('Antidepresivos', 'Su prescripción persistió (57,5 %% de las visitas en 2013–2016) pese a la falta de pruebas de '
          'eficacia en el trastorno bipolar, según los autores (pp. %d y %d).' % (_pg(85), _pg('depresstrials'))),
     ), 'add_litdel')
@@ -2394,7 +2394,7 @@ def add_adher(items, n):
         ('Concordancia con P141', 'La cifra agregada para el trastorno bipolar (44 %) coincide con la «cerca de la mitad» de '
          'la base de datos estadounidense que cita la revisión de arriba.'),
         ('Factores asociados', 'Conducta individual, falta de apoyo social, factores clínicos, del tratamiento y de la '
-         'enfermedad, y del sistema sanitario. Los autores piden intervenciones a varios niveles. El resumen no da intervalos '
+         'enfermedad, y del sistema sanitario. Los autores piden intervenciones a varios niveles. El resumen publicado no da intervalos '
          'para las prevalencias por diagnóstico.'),
     ), 'add_adher')
 
@@ -2508,7 +2508,7 @@ T_POLV = 'Polaridad predominante: cohortes, definiciones y contradicciones'
 def add_bruj(items, n):
     old = '| I · relación con pp. %d y %d–%d' % (_sh(113), _sh(225), _sh(226))
     _retag(items, 'E · HR/RR por polo', old,
-           '| I · relación con pp. %d–%d (polaridad predominante) y %d–%d; Fountoulakis 2014, p. %d' % (_sh(113), _sh(117), _sh(225), _sh(226), _pg('fk_maint')))
+           '| I · relación con pp. %d–%d (polaridad predominante) y %d–%d; L14 (2015), p. %d' % (_sh(113), _sh(117), _sh(225), _sh(226), _pg('fk_maint')))
 
 
 def add_polv(items, n):
@@ -2536,7 +2536,7 @@ def wpadep(n, part):
     from layout31 import new_page
     from pages41 import subtitle
     it = new_page('WPA 2002: depresión, dimensiones y bipolaridad blanda', 'PARTE %s  ·  ESPECTRO · OPINIÓN FECHADA' % part,
-                  'E (experto) · L16 (2002), comentarios 1.2, 1.6, 1.7 y 1.9, págs. 54–75 | I · opiniones de 2002 contrastadas con '
+                  'H · L16 (2002), comentarios 1.2, 1.6, 1.7 y 1.9, págs. 54–75 | I · opiniones de 2002 contrastadas con '
                   'datos posteriores del atlas', n)
     subtitle(it, 'Cuatro comentarios al capítulo de diagnóstico del volumen de depresión de la WPA (2002): cómo medir, qué hay '
                  'debajo de una depresión y dónde empieza la bipolaridad.')
@@ -2666,7 +2666,7 @@ def lithprax(n, part):
     from layout31 import new_page
     from pages41 import subtitle
     it = new_page('El litio en la práctica: IGSLi (2019) y Kessing (2024)', 'PARTE %s  ·  MONOGRAFÍA · LITIO' % part,
-                  'E6 · P732 (2019), consenso de expertos | E6 · P733 (2024), revisión narrativa | '
+                  'H · P732 (2019), consenso de expertos | H · P733 (2024), revisión narrativa | '
                   'I · contraste con las láminas del litio', n)
     subtitle(it, 'Dos textos de autores partidarios del litio: cómo dosificarlo, vigilarlo y retirarlo, y por qué se receta poco.')
     t0, t1, t2, t3 = 132, 352, 366, 566
@@ -2702,7 +2702,7 @@ def lithprax(n, part):
     _bkpanel(it, 48, 580, 1143, 690, 'Lectura del atlas', NAVY, [
         'Son opinión de expertos (E6) y no añaden ensayos. Discrepan en la diana: 0,5–1,0 mEq/L para el IGSLi y 0,6–0,8 '
         'para Kessing. Kessing señala que los ensayos de mantenimiento de la quetiapina están enriquecidos, como recoge '
-        'la síntesis del cap. 14. El efecto antisuicida tiene su nivel propio en P100 y P101 (cap. 16).'],
+        'la síntesis (p. 382). El efecto antisuicida tiene su nivel propio en P100 y P101 (pp. 419 y 422).'],
         'lithprax', size=11.6, lead=15.6)
     return it
 

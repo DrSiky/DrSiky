@@ -992,7 +992,7 @@ def curso18(n, part=None):
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='sin lamotrigina: nueva depresión mayor (ilustrativo)',
         phases=[(0, 52, 'Predominio depresivo'), (52, 58, 'Titulación'), (58, 104, 'Mantenimiento con lamotrigina')],
         events=[(52, 'inicio'), (58, '200 mg/d')],
-        lanes=[dict(kind='ribbon', label='DOSIS', sub='mg/día', color=TEAL,
+        lanes=[dict(kind='ribbon', label='DOSIS', sub='mg/d', color=TEAL,
                     segs=[(52, 54, '', (0.55, 0.75, 0.72)), (54, 56, '', (0.40, 0.66, 0.63)), (56, 58, '', (0.26, 0.56, 0.53)),
                           (58, 104, 'lamotrigina 200 mg/d')]),
                func_lane(w)],
@@ -1074,7 +1074,7 @@ def curso20(n, part=None):
     S = dict(
         title='Curso 20 · Litio en depresión bipolar aguda: efecto incierto', right=CAP15,
         tag='E · D01 [T3, E7], P854 (2022), P88 (2014), P100 (2013) | G · P91 (2018), P300 (2016) | I · trazo gris: placebo en el mismo ensayo',
-        sub='EMBOLDEN I: MADRS −13,60 con litio frente a −11,81 con placebo (p = 0,123); RR de respuesta 1,18 [0,99–1,41].',
+        sub='EMBOLDEN I: MADRS −13,60 con litio frente a −11,81 con placebo (p = 0,123); RR de respuesta 1,18 (0,99–1,41).',
         ptitle='Carta vital: 44 semanas, una barra por semana (abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='placebo en el mismo ensayo (MADRS −11,81)',
         phases=[(0, 4, 'Basal'), (4, 12, 'Fase aguda con litio · 8 sem'), (12, 44, 'Revisión de la estrategia')],
@@ -1086,7 +1086,7 @@ def curso20(n, part=None):
         gnote='G · la diferencia con el placebo no fue significativa',
         left=('EMBOLDEN I (D01 · T3)', [
             ('Cambio en la MADRS', '−13,60 con litio frente a −11,81 con placebo a las 8 semanas (p = 0,123).'),
-            ('Respuesta', 'RR 1,18 [0,99–1,41]: el intervalo incluye 1.'),
+            ('Respuesta', 'RR 1,18 (0,99–1,41): el intervalo incluye 1.'),
             ('Litemia media', '0,61 mEq/L en el brazo de litio.'),
             ('Revisión de 2022 (P854)', 'en la depresión aguda, el litio solo mostró efecto combinado.'),
             ('Termómetro (p. %d)' % p(243), 'ordena la distancia entre ensayos, guías y opinión de expertos.'),
@@ -1116,8 +1116,8 @@ def curso21(n, part=None):
     alt = alt_from(w, 40, 104, g(gap(18) + ep('ele', 8) + gap(38)))
     S = dict(
         title='Curso 21 · Aripiprazol: manía aguda y mantenimiento antimaníaco', right=CAP15,
-        tag='E · D09 [T1, T4], P807 (2006), P646 (2011), P818 (2017), P809, P89 (2012) | F · D09 (CIMA), N58, N70 | G · secuencia ilustrativa',
-        sub='Manía: YMRS −12,0 frente a −9,7 (Young 2009). Mantenimiento: HR maníaco 0,35 [0,16–0,75]; depresivo 0,81 [0,36–1,81].',
+        tag='E · D09 [T1, T4], P807 (2006), P646 (2011), P818 (2017), P809 (2008), P89 (2012) | F · D09 (CIMA), N58, N70 | G · secuencia ilustrativa',
+        sub='Manía: YMRS −12,0 frente a −9,7 (Young 2009). Mantenimiento: HR maníaco 0,35 (0,16–0,75); depresivo 0,81 (0,36–1,81).',
         ptitle='Carta vital: 2 años, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='retirada a placebo: recaída maníaca (ilustrativo)',
         phases=[(0, 9, 'Manía'), (9, 104, 'Mantenimiento con aripiprazol: depresión intercurrente no prevenida')],
@@ -1129,7 +1129,7 @@ def curso21(n, part=None):
         left=('Ensayos de retirada (D09, P807–P818)', [
             ('Manía (Young 2009)', 'YMRS −12,0 frente a −9,7 con placebo.'),
             ('Keck 2006 (P807)', 'oral, 26 semanas: recaída del 25 % frente al 43 %.'),
-            ('Keck 2007 (D09 · T4)', 'HR maníaco 0,35 [0,16–0,75]; depresivo 0,81 [0,36–1,81].'),
+            ('Keck 2007 (D09 · T4)', 'HR maníaco 0,35 (0,16–0,75); depresivo 0,81 (0,36–1,81).'),
             ('Marcus 2011 (P646)', 'añadido, 52 semanas: 17 % frente a 29 %.'),
             ('Calabrese 2017 (P818)', 'mensual, 52 semanas: 26,5 % frente a 51,1 %. Ninguno redujo las recaídas depresivas.'),
         ]),
@@ -1223,7 +1223,7 @@ def curso23(n, part=None):
         right_tab=('Mantenimiento, ficha y tolerancia', [
             ('Mantenimiento (P583, 2024)', '3 mg 17,9 % (HR 0,89 [0,5–1,5]); 1,5 mg 16,8 % (HR 0,83); placebo 19,7 %, recaída baja.'),
             ('FDA (N74)', 'depresión del TB I desde el 24-may-2019; en España, fuera de ficha.'),
-            ('CANMAT 2023 (P201)', 'la sube a primera línea en la depresión del TB I.'),
+            ('CANMAT/ISBD 2023 (P201)', 'la sube a primera línea en la depresión del TB I.'),
             ('Acatisia (P580)', '22 % frente a 6 % en la fase II de manía; aparece en todos los ensayos.'),
             ('Peso (P85, 2021)', '+0,65 kg frente a placebo en 6–8 semanas.'),
         ]),
@@ -1243,7 +1243,7 @@ def curso24(n, part=None):
     alt = alt_from(w, 59, 156, g(gap(18) + ep('ele', 9) + gap(30) + ep('ele', 8) + gap(32)))
     S = dict(
         title='Curso 24 · Risperidona de acción prolongada: prevención por polo', right=CAP15,
-        tag='E · P830 (2010), P772, P89 (2012) | F · D08 [T2, T3], N71 | I · inyectable sin indicación bipolar en España | G · secuencia ilustrativa',
+        tag='E · P830 (2010), P772 (2012), P89 (2012) | F · D08 [T2, T3], N71 | I · inyectable sin indicación bipolar en España | G · secuencia ilustrativa',
         sub='Quiroz 2010: menos recurrencias con elevación del ánimo (p < 0,001) y ninguna diferencia en las depresivas (p = 0,805).',
         ptitle='Carta vital: 3 años, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='oral con mala adherencia: nuevas manías (ilustrativo)',
@@ -1423,7 +1423,7 @@ def curso28(n, part=None):
     alt = alt_from(w, 3, 14, flat('ele', 'may', 4) + flat('ele', 'men', 4) + flat('ele', 'sub', 3))
     S = dict(
         title='Curso 28 · Cariprazina: manía aguda sin prevención demostrada', right=CAP15,
-        tag='E · P580 (2015), P581 (2015), P582 (2020), P583 (2024) | E · Fountoulakis 2014 (p. %d) | G · secuencia ilustrativa' % p(264),
+        tag='E · P580 (2015), P581 (2015), P582 (2020), P583 (2024) | H · L14 (2015; p. %d) | G · secuencia ilustrativa' % p(264),
         sub='Manía: respuesta del 58,9 % frente al 44,1 %, con separación desde el día 4 (P581); mantenimiento: recaída del 17,9 % frente al 19,7 %.',
         ptitle='Carta vital: 61 semanas, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='placebo en la fase aguda (ilustrativo)',
@@ -1440,7 +1440,7 @@ def curso28(n, part=None):
             ('Fase II (P580, 2015)', '118 por brazo, 3 semanas, dosis media de 8,8 mg/d: YMRS −6,1 frente a placebo; respuesta 48 % frente a 25 %.'),
             ('Fase III (P581, 2015)', '158 frente a 154: separación desde el día 4; respuesta 58,9 % frente a 44,1 %; remisión 51,9 % frente a 34,9 %.'),
             ('Pinto 2020 (P582)', '7 ECA. Manía: DME −0,52 (−0,82 a −0,21); remisión OR 2,05 (1,61–2,61); respuesta OR 2,31 (1,35–3,95).'),
-            ('Fountoulakis 2014', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
+            ('Fountoulakis (L14, 2015)', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
             ('Abandonos (P580)', 'completaron el 63,6 % frente al 61,9 %; por efectos adversos, 14 % frente a 10 %.'),
         ]),
         right_tab=('Mantenimiento y tolerancia (P583, P580)', [
@@ -1482,13 +1482,13 @@ def curso29(n, part=None):
             ('Monoterapia (P354, 2005)', '302 pacientes: YMRS −14,6 frente a −6,7 el día 21; respuesta 53,3 % frente a 27,4 %; el litio, similar.'),
             ('Frente a haloperidol (P355)', 'YMRS −12,29 frente a −8,32; extrapiramidales 12,7 %, con haloperidol 59,6 % y con placebo 15,8 %.'),
             ('Añadida (P353, 2004)', '191 pacientes, 3 semanas: YMRS −13,76 frente a −9,93; respuesta 54,3 % frente a 32,6 %.'),
-            ('Fountoulakis 2014', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
-            ('Dosis (N19, N20)', 'manía y mantenimiento, 400–800 mg/día; manía de 10 a 17 años, 400–600 mg/día.'),
+            ('Fountoulakis (L14, 2015)', 'grado A en la manía aguda, con efecto desde el día 4 (p. %d).' % p(264)),
+            ('Dosis (N19, N20)', 'manía y mantenimiento, 400–800 mg/d; manía de 10 a 17 años, 400–600 mg/d.'),
         ]),
         right_tab=('Mantenimiento (P358, P359, P362)', [
             ('Ensayo 126 (P358, 2008)', 'añadida a litio o valproato: episodios 18,5 % frente a 49,0 %; HR 0,28 (manía 0,30; depresión 0,26).'),
             ('Ensayo 127 (P359, 2009)', '628 aleatorizados de 1953: 20,3 % frente a 52,1 %; HR 0,32 (manía 0,30; depresión 0,33).'),
-            ('Ensayo 144 (P362, 2011)', '1226 aleatorizados de 2438: cualquier episodio, HR 0,29 con quetiapina y 0,46 con litio.'),
+            ('Ensayo 144 (P362, 2011)', '1.226 aleatorizados de 2.438: cualquier episodio, HR 0,29 con quetiapina y 0,46 con litio.'),
             ('Diseño enriquecido', 'solo se aleatorizó a quien ya había respondido a la quetiapina; no es una comparación neutral con el litio.'),
             ('Fichas (N17–N20)', 'FDA: mantenimiento solo añadida y sin el ensayo 144; AEMPS: prevención en quien respondió, con ese ensayo.'),
         ]),
@@ -1566,13 +1566,13 @@ def curso31(n, part=None):
         left=('Depresión aguda (P251, P648, P791, P803)', [
             ('PREVAIL 2 (P251, 2014)', 'monoterapia, 505: MADRS −15,4 con 20–60 y con 80–120 mg frente a −10,7 (TE 0,51 en ambos).'),
             ('Añadida (P648, 2014)', '348 con litio o valproato: MADRS −17,1 frente a −13,5 (TE 0,34).'),
-            ('Segundo añadido (P791)', '356: −11,8 frente a −10,4 en la semana 6 (P = 0,176); separa solo en las semanas 2–5.'),
+            ('Segundo añadido (P791)', '356: −11,8 frente a −10,4 en la semana 6 (p = 0,176); separa solo en las semanas 2–5.'),
             ('Dosis (P803, 2024)', '5 ECA y 2032 pacientes: el óptimo está en 40–60 mg (DME −0,60 a 50 mg).'),
             ('Ciclación rápida (P801)', 'tamaños del efecto de 0,04 y 0,02, frente a 0,47 y 0,41 sin ciclación rápida (2023).'),
         ]),
         right_tab=('Mantenimiento, subgrupos y metabolismo', [
             ('Mantenimiento (P796, 2017)', 'añadida a litio o valproato, 496, 28 semanas: HR 0,71, sin significación.'),
-            ('Tras depresión índice', 'HR 0,57 (P = 0,039) en ese subgrupo del mismo ensayo (P796).'),
+            ('Tras depresión índice', 'HR 0,57 (p = 0,039) en ese subgrupo del mismo ensayo (P796).'),
             ('Mixtos, post hoc (P792)', 'el 56 % de PREVAIL 2 tenía YMRS ≥ 4: −15,7 frente a −10,9 (TE 0,48; 2015).'),
             ('Metabolismo (P802, 2023)', 'síndrome metabólico nuevo: 13,9 % frente a 15,3 % en monoterapia a 6 semanas.'),
             ('Financiación (P85, P726)', 'casi todo el expediente, incluidas dos redes, lo diseñó y financió el fabricante.'),
@@ -1595,7 +1595,7 @@ def curso32(n, part=None):
     mx = [1 if i < 6 else 0 for i in range(26)]
     S = dict(
         title='Curso 32 · Lumateperona: depresión bipolar I y II en seis semanas', right=CAP15,
-        tag='E3 · P266 (2021), P889 (2023), P891 (2025) | E4 · P890 (post hoc, 2023) | F · N75 (FDA, 2021) | G · secuencia ilustrativa',
+        tag='E · P266 (2021), P889 (2023), P891 (2025) | E · P890 (post hoc, 2023) | F · N75 (FDA, 2021) | G · secuencia ilustrativa',
         sub='Con 42 mg/d, MADRS −4,6 frente a placebo en monoterapia (P266) y −2,4 añadida a litio o valproato (P889), en el TB I y en el TB II.',
         ptitle='Carta vital: 26 semanas, una barra por semana (abajo, depresión)',
         weeks=w, accent=TEAL, ghost=alt, ghost_lab='placebo: mejora 12,1 puntos sin eutimizante (N75)',
@@ -1636,7 +1636,7 @@ def curso33(n, part=None):
     alt = alt_from(w, 18, 40, flat('dep', 'may', 6) + flat('dep', 'men', 8) + flat('dep', 'sub', 8))
     S = dict(
         title='Curso 33 · TEC en la depresión bipolar resistente', right=CAP16,
-        tag='E3 · P870 (2015), P871, P872 (ECA noruego) | E2 · P873 (2019), P876 (2021) | E5 · P877 (2021) | E6 · P874 | F · P98 | G · secuencia',
+        tag='E · P870 (2015), P871, P872 (ECA noruego) | E · P873 (2019), P876 (2021), P877 (2021) | H · P874 (2019) | F · P98 | G · secuencia',
         sub='ECA noruego (P870): respuesta del 73,9 % con TEC frente al 35,0 % con fármacos; remisión del 34,8 % frente al 30,0 %.',
         ptitle='Carta vital: 60 semanas, una barra por semana (abajo, depresión)',
         weeks=w, accent=OCHRE, ghost=alt, ghost_lab='fármacos guiados por algoritmo (ilustrativo)',
@@ -1682,7 +1682,7 @@ def curso34(n, part=None):
     inf = [1 if i == 14 else 0 for i in range(42)]
     S = dict(
         title='Curso 34 · Ketamina intravenosa añadida en la depresión bipolar', right=CAP16,
-        tag='E2 · P868 (revisión sistemática, 2023), P869 (vía oral, 2023) | I · estado asignado por el atlas | G · secuencia esquemática',
+        tag='E · P868 (revisión sistemática, 2023), P869 (vía oral, 2023) | I · estado asignado por el atlas | G · secuencia esquemática',
         sub='Ocho estudios con 235 pacientes: respuesta del 48 % con ketamina intravenosa añadida al eutimizante frente al 5 % con placebo.',
         ptitle='Carta vital: 6 semanas, una barra por día (abajo, depresión)',
         weeks=w, accent=OCHRE, ghost=alt, ghost_lab='placebo: respuesta del 5 % (ilustrativo)',
@@ -1727,7 +1727,12 @@ MINI = [(17, 'Litio · mantenimiento', 277, 'RR maníaco 0,52; depresivo 0,78'),
         (23, 'Cariprazina · depresión', 390, 'MADRS −4,0 con 1,5 mg; HR 0,89 al mantener'),
         (24, 'Risperidona inyectable', 391, 'elevación p < 0,001; depresión p = 0,805'),
         (25, 'Carbamazepina · autoinducción', 392, 'semivida de ≈36 h a 16–24 h'),
-        (26, 'Litio · interacción', 393, 'tóxica desde 1,5 mEq/L')]
+        (26, 'Litio · interacción', 393, 'tóxica desde 1,5 mEq/L'),
+        (28, 'Cariprazina · manía', -397, 'respuesta 58,9 % frente a 44,1 %'),
+        (29, 'Quetiapina · manía', -398, 'respuesta 53,3 % frente a 27,4 %'),
+        (30, 'Valproato y litio · manía', -399, '48 % valproato, 49 % litio, 25 % placebo'),
+        (31, 'Lurasidona · depresión', -400, 'MADRS −15,4 frente a −10,7'),
+        (32, 'Lumateperona · depresión', -401, 'MADRS −4,6 con 42 mg')]
 
 
 def _spec(fn):
@@ -1743,21 +1748,21 @@ def _spec(fn):
 def curindex(n, part=None):
     from layout31 import note
     it = new_page('Láminas de curso farmacológico: índice en miniatura', 'CAP. 15 · LÁMINAS · ÍNDICE',
-                  'G · miniaturas de las cartas vitales 17–26 (barras semanales: elevación arriba, depresión abajo) | E · dato clave de cada lámina', n)
-    subtitle(it, 'Diez cursos ilustrativos que traducen a la geometría del atlas el efecto por fase y por polo, la exposición y la seguridad.')
-    cw, ch = 212.0, 236.0
+                  'G · miniaturas de las cartas vitales 17–26 y 28–32 (barras semanales: elevación arriba, depresión abajo) | E · dato clave de cada lámina', n)
+    subtitle(it, 'Quince cursos ilustrativos que traducen a la geometría del atlas el efecto por fase y por polo, la exposición y la seguridad.')
+    cw, ch = 212.0, 184.0
     for i, (k, lab, cur, key) in enumerate(MINI):
         S = _spec(globals()['curso%02d' % k])
         col, row = i % 5, i // 5
         x0 = 50 + col * (cw + 6.5)
-        t0 = 128 + row * (ch + 12)
+        t0 = 128 + row * (ch + 8)
         it.append(rect_top(x0, t0, x0 + cw, t0 + ch, 8, fill=WHITE, stroke=LINE, lw=1.0))
         it.append(rect_top(x0, t0, x0 + cw, t0 + 5, 3, fill=NAVY))
         it.append(text(x0 + 12, t0 + 26, 'Curso %d' % k, 'Roboto-Bold', 12, NAVY))
-        pg = 'p. %d' % p(cur)
+        pg = 'p. %d' % (p(cur) if cur > 0 else -cur)   # negativo: página definitiva
         it.append(text(x0 + cw - 12 - sw(pg, 'Roboto-Medium', 9.5), t0 + 26, pg, 'Roboto-Medium', 9.5, TEAL))
         it.append(text(x0 + 12, t0 + 42, lab, 'Roboto-Medium', 10, INK))
-        gx0, gx1, gt, gb = x0 + 12, x0 + cw - 12, t0 + 54, t0 + 188
+        gx0, gx1, gt, gb = x0 + 12, x0 + cw - 12, t0 + 48, t0 + 140
         it.append(rect_top(gx0, gt, gx1, gb, 3, fill=(0.98, 0.97, 0.95), stroke=LINE, lw=0.6))
         weeks = S['weeks']
         nw = len(weeks)
@@ -1793,8 +1798,8 @@ def curindex(n, part=None):
             it.append(text(xa0 + 6, gt + 14, 'eutimia; litemia relativa en turquesa', 'Roboto-Regular', 8.2, GRAY))
         from build_v3 import wrap
         for m, ln in enumerate(wrap(key, 'Roboto-Regular', 9.5, cw - 24)[:2]):
-            it.append(text(x0 + 12, t0 + 206 + 13 * m, ln, 'Roboto-Regular', 9.5, GRAY))
-    note(it, 50, 128 + 2 * (ch + 12) + 4, 1141, 'I · Cómo leer las miniaturas', [
+            it.append(text(x0 + 12, t0 + 156 + 13 * m, ln, 'Roboto-Regular', 9.5, GRAY))
+    note(it, 50, 128 + 3 * (ch + 8) + 2, 1141, 'I · Cómo leer las miniaturas', [
         'Cada miniatura reproduce la carta vital de su lámina: barras semanales hacia arriba (elevación) y hacia abajo (depresión), '
         'umbrales discontinuos, trayectoria alternativa en gris e intervención (línea vertical). Son viñetas, no pacientes ni '
         'promedios: ilustran una cifra fechada y sus límites.'], kind='info', where='curindex')

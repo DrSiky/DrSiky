@@ -300,9 +300,9 @@ def bpdepsx(n, part):
             'apetito y de deseo sexual. La mayoría tiene quejas somáticas y variación diurna, con peor ánimo por la mañana. Las mujeres refieren más cambios de peso '
             'y apetito (págs. 72–73).']),
         dict(title='Psicosis depresiva y bipolar I', pill='E · L13', body=[
-            'En tres estudios familiares (N = 4.274), el bipolar I predijo la psicosis en la depresión mucho más que la depresión recurrente (OR 5,13; Goes, en prensa en '
-            '2007). Las depresiones bipolares psicóticas tienen un curso más grave y crónico, con menos rasgos atípicos (pág. 72). El artículo publicado da 4.724 sujetos y '
-            'OR 4,61 (P234, 2007; p. %d).' % pg_new('psychdep')]),
+            'En tres estudios familiares (4.724 sujetos), el bipolar I predijo la psicosis en la depresión frente a la depresión recurrente (OR 4,61); el bipolar II, no '
+            '(OR 1,05) (P234, 2007; p. %d). El libro, que citaba el trabajo en prensa, da OR 5,13. Las depresiones bipolares psicóticas tienen un curso más grave y '
+            'crónico, con menos rasgos atípicos (pág. 72).' % pg_new('psychdep')]),
         dict(title='Lectura y límites', pill='I', body=[
             'La tabla 2–12 reúne solo tres series (1969–1985) con definiciones distintas, y un guion es un síntoma no medido, no un síntoma ausente. Las cifras de psicosis por '
             'polo proceden de estudios pequeños, salvo Black y Nasrallah (467 pacientes; pág. 55), y no son comparables entre sí.'])],

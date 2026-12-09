@@ -86,12 +86,12 @@ EVID = [
 COH = [
     (2013.2, 'NEAD, 311 niños: CI a los 6 años de 97 tras valproato frente a 105–108 tras carbamazepina, lamotrigina o '
              'fenitoína; efecto dependiente de la dosis.', 'P740', -172),
-    (2013.6, 'Dinamarca, 655 615 nacimientos: autismo en el 4,42 % de los expuestos al valproato frente al 1,53 % global; HR '
+    (2013.6, 'Dinamarca, 655.615 nacimientos: autismo en el 4,42 % de los expuestos al valproato frente al 1,53 % global; HR '
              'ajustado 2,9.', 'P741', -172),
-    (2016.1, 'Reino Unido, 5089 en monoterapia: el 75 % había fracasado a los 0,98 años con valproato y a los 2,05 con litio.',
+    (2016.1, 'Reino Unido, 5.089 en monoterapia: el 75 % había fracasado a los 0,98 años con valproato y a los 2,05 con litio.',
      'P725', 0),
-    (2017.5, 'Suecia, 51 535 con TB: eventos suicidas HR 0,86 con litio y 1,02 con valproato.', 'P102', 0),
-    (2018.4, 'EURAP, 7355 embarazos: malformaciones mayores del 10,3 % con valproato frente al 2,9 % con lamotrigina; '
+    (2017.5, 'Suecia, 51.535 con TB: eventos suicidas HR 0,86 con litio y 1,02 con valproato.', 'P102', 0),
+    (2018.4, 'EURAP, 7.355 embarazos: malformaciones mayores del 10,3 % con valproato frente al 2,9 % con lamotrigina; '
              'dependientes de la dosis.', 'P742', 0),
 ]
 REG = [
@@ -138,7 +138,7 @@ def valtime(n, part):
     subtitle(it, 'Antimaníaco en tres ensayos con placebo y fallido en dos; en la prevención, el análisis principal fue negativo y '
                  'BALANCE lo dejó por detrás del litio. Las cohortes de exposición fetal cambian su lugar.')
     axis(it, 140)
-    lane(it, 158, 552, 'Ensayos y revisiones', 'Por año de publicación. Cifras tal como las da cada resumen.', RED,
+    lane(it, 158, 552, 'Ensayos y revisiones', 'Por año de publicación. Cifras tal como las da cada artículo.', RED,
          EVID, width=200, size=9.1, lead=11.0)
     lane(it, 558, 790, 'Cohortes', 'Efectividad, suicidio y exposición fetal (E4).', PURPLE, COH, width=160, size=8.9, lead=10.8)
     return it
@@ -146,7 +146,7 @@ def valtime(n, part):
 
 def valguides(n, part):
     it = new_page('Valproato: autorizaciones, guías y discurso (2003–2026)', 'PARTE %s  ·  MONOGRAFÍA · VALPROATO II' % part,
-                  tag_ok(f'F · N60–N64, D02 | G · P91, P323 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("valtime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N60–N64, D02 | G · P91, P323 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("valtime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'La FDA lo aprobó en la epilepsia en 1983 y después en la manía, solo a corto plazo; las guías lo mantienen en '
                  'primera línea. Lo que ha cambiado su lugar es la seguridad reproductiva.')
     axis(it, 140)
@@ -156,7 +156,7 @@ def valguides(n, part):
     order = ['N64a', 'N64b', 'L14', 'N60a', 'N61', 'P91', 'N62', 'N63', 'N60b', 'D02a', 'D02b']
     reg = [(e[0], e[1], e[2], cols[k] - (P57.TX0 + (e[0] - Y0) * (P57.TX1 - P57.TX0) / (P57.Y1 - Y0))) for k, e in zip(order, sorted(REG, key=lambda e: e[0]))]
     lane(it, 158, 440, 'Autorizaciones y guías', 'FDA, EMA, AEMPS y CANMAT.', TEAL, reg, width=168, size=9.0, lead=10.9)
-    lane(it, 446, 790, 'Discurso de manuales', 'Opinión de experto fechada (E).', OCHRE, DISC, width=186)
+    lane(it, 446, 790, 'Discurso de manuales', 'Opinión de experto fechada (H).', OCHRE, DISC, width=186)
     return it
 
 
@@ -172,7 +172,7 @@ def valfile(n, part):
     rows = [
         ('Indicación', 'Episodios maníacos del TB, por ensayos de 3 semanas. Más allá de 3 semanas, eficacia y seguridad no '
                        'demostradas: reevaluar.'),
-        ('Dosis', '750 mg/día repartidos, subiendo lo antes posible; en los ensayos, valle de 50–125 µg/mL en unos 14 días. '
+        ('Dosis', '750 mg/d repartidos, subiendo lo antes posible; en los ensayos, valle de 50–125 µg/mL en unos 14 días. '
                   'Máximo, 60 mg/kg/día.'),
         ('Recuadro', 'Hepatotoxicidad (sobre todo los 6 primeros meses; contraindicado con POLG), riesgo fetal y pancreatitis.'),
         ('Manía', 'Náuseas 22 frente a 15 %; somnolencia 19 frente a 12; vómitos 12 frente a 3, la única diferencia significativa. '
@@ -181,7 +181,7 @@ def valfile(n, part):
                          'normal, también con topiramato.'),
         ('Interacciones', 'Los carbapenémicos lo hunden; la semivida de la lamotrigina pasa de 26 a 70 h; los inductores '
                           'duplican su aclaramiento.'),
-        ('Embarazo', 'Espina bífida en el 1–2 % frente al 0,06–0,07 %; malformación mayor en el 9–11 % con unos 1000 mg/día.'),
+        ('Embarazo', 'Espina bífida en el 1–2 % frente al 0,06–0,07 %; malformación mayor en el 9–11 % con unos 1.000 mg/d.'),
     ]
     _tab(it, 68, t0 + 52, [86, 388], ['Apartado', 'Contenido'], [list(r) for r in rows], size=9.0, lead=11.1, pad=3.4,
          where='valfile-ficha', ymax=t1 - 8)
@@ -240,8 +240,8 @@ def valfile(n, part):
             '(N60); CANMAT lo pone en primera línea.']),
         dict(title='Cifras que no casan', pill='I', body=[
             'Del ensayo de Pope, Goodwin y Jamison dan un 24 % de pacientes que completaron (pág. 734) y Fountoulakis, un 24 % '
-            'de abandonos por ineficacia (pág. 481); el resumen no da ninguna de las dos. En Bowden 1994, el 27 % de G&J '
-            'matiza la eficacia «independiente» del litio del resumen (P332).'])],
+            'de abandonos por ineficacia (pág. 481); el resumen publicado no da ninguna de las dos. En Bowden 1994, el 27 % de Goodwin y Jamison '
+            'matiza la eficacia «independiente» del litio del resumen publicado (P332).'])],
         t3, X3, where='valfile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('valfile: tarjetas hasta %.0f' % tq)

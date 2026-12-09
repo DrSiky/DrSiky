@@ -248,7 +248,7 @@ def lithcirc(n, part):
 
     def left(tmp):
         x, w = 68, 504
-        b = para(tmp, x, t0 + 56, 'Revisión sistemática de Melo y cols. (2017): 42 estudios con 3432 pacientes.', w, size=S,
+        b = para(tmp, x, t0 + 56, 'Revisión sistemática de Melo y colaboradores (2017): 42 estudios con 3.432 pacientes.', w, size=S,
                  lead=LD, color=NAVY, font='Roboto-Medium') + 4
         return _bul(tmp, x, b, w, [
             'El ritmo biológico está alterado incluso en pacientes sin tratamiento previo y con independencia del estado de '
@@ -264,14 +264,14 @@ def lithcirc(n, part):
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'McCarthy y cols. (2019), dentro de un ensayo prospectivo multicéntrico de litio en monoterapia', w,
+        b = para(tmp, x, t0 + 56, 'McCarthy y colaboradores (2019), dentro de un ensayo prospectivo multicéntrico de litio en monoterapia', w,
                  size=S, lead=LD, color=NAVY, font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'En 193 pacientes, los que respondían al litio eran más matutinos que los que no; el cronotipo '
                  'vespertino se asoció con más síntomas basales (depresión, manía, insomnio). En fibroblastos de 59 donantes, las '
                  'células de los respondedores tenían con más frecuencia un periodo circadiano corto y el litio lo acortaba.', w,
                  size=S, lead=LD, color=INK)
         tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
-        b = para(tmp, x, b + 30, 'Metaanálisis de Xu y cols. (2021), búsqueda hasta septiembre de 2020', w, size=S, lead=LD,
+        b = para(tmp, x, b + 30, 'Metaanálisis de Xu y colaboradores (2021), búsqueda hasta septiembre de 2020', w, size=S, lead=LD,
                  color=NAVY, font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'Cuatro estudios observacionales (n = 668) y uno experimental (n = 29). Diferencia de medias '
                  'estandarizada con el litio:', w, size=S, lead=LD, color=INK)
@@ -309,35 +309,35 @@ def cari(n, part):
     def left(tmp):
         x, w = 68, 504
         b = para(tmp, x, t0 + 56, 'Agonista parcial D3/D2 con unión preferente a D3. Dos ensayos aleatorizados de tres semanas, '
-                 'con dosis flexible de 3 a 12 mg/día, en episodios maníacos o mixtos del bipolar I. Respuesta en la YMRS (mejoría '
+                 'con dosis flexible de 3 a 12 mg/d, en episodios maníacos o mixtos del bipolar I. Respuesta en la YMRS (mejoría '
                  'del 50 % o más):', w, size=S, lead=LD, color=INK)
         b = bars(tmp, x, b + 22, [('Fase II · cariprazina', 48, MAN, '48 %'), ('Fase II · placebo', 25, GRAY, '25 %'),
                                   ('Fase III · cariprazina', 58.9, MAN, '58,9 %'), ('Fase III · placebo', 44.1, GRAY, '44,1 %')],
                  70, w, 170, pitch=25, lsize=10.2, h=11)
         return _bul(tmp, x, b + 4, w, [
-            'Fase II (Durgam y cols.): 118 por brazo, dosis media de 8,8 mg/día; diferencia en la YMRS de −6,1 puntos. Acatisia '
+            'Fase II (Durgam y colaboradores): 118 por brazo, dosis media de 8,8 mg/d; diferencia en la YMRS de −6,1 puntos. Acatisia '
             'del 22 % frente al 6 % y síntomas extrapiramidales del 16 % frente al 1 %; la glucosa en ayunas subió más que con '
             'placebo.',
-            'Fase III (Sachs y cols.): 158 frente a 154; la separación se vio ya el día 4. Remisión del 51,9 % frente al 34,9 %; '
+            'Fase III (Sachs y colaboradores): 158 frente a 154; la separación se vio ya el día 4. Remisión del 51,9 % frente al 34,9 %; '
             'efectos más frecuentes: acatisia, extrapiramidalismo, temblor, dispepsia y vómitos; cambios metabólicos pequeños.'],
             MAN)
     tl = _boxed(it, L[0], t0, L[1], 'Manía aguda, 2015 (P580, P581)', MAN, left)
 
     def right(tmp):
         x, w = 619, 504
-        b = para(tmp, x, t0 + 56, 'Metaanálisis de Pinto y cols. (2020), 7 ensayos aleatorizados', w, size=S, lead=LD, color=NAVY,
+        b = para(tmp, x, t0 + 56, 'Metaanálisis de Pinto y colaboradores (2020), 7 ensayos aleatorizados', w, size=S, lead=LD, color=NAVY,
                  font='Roboto-Medium') + 4
         b = para(tmp, x, b, 'Manía: DME −0,52 (−0,82 a −0,21) en la YMRS; remisión OR 2,05 (1,61–2,61) y respuesta OR 2,31 '
                  '(1,35–3,95). Depresión: DME −0,26 con 1,5 mg y −0,21 con 3 mg en la MADRS, efectos pequeños. Más efectos '
                  'adversos que con placebo, pero no más abandonos por ellos. Los autores pedían ensayos de profilaxis.', w, size=S,
                  lead=LD, color=INK)
         tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
-        b = para(tmp, x, b + 30, 'Mantenimiento: retirada aleatorizada de fase 3b (McIntyre y cols., 2024)', w, size=S, lead=LD,
+        b = para(tmp, x, b + 30, 'Mantenimiento: retirada aleatorizada de fase 3b (McIntyre y colaboradores, 2024)', w, size=S, lead=LD,
                  color=NAVY, font='Roboto-Medium') + 4
-        b = para(tmp, x, b, 'De 896 pacientes tratados 16 semanas con 3 mg/día en abierto, 440 estables pasaron a doble ciego '
+        b = para(tmp, x, b, 'De 896 pacientes tratados 16 semanas con 3 mg/d en abierto, 440 estables pasaron a doble ciego '
                  'hasta 39 semanas. Recaída de cualquier episodio:', w, size=S, lead=LD, color=INK)
-        b = bars(tmp, x, b + 22, [('3 mg/día · n = 148', 17.9, MAN, '17,9 % · HR 0,89 (0,5–1,5)'),
-                                  ('1,5 mg/día · n = 147', 16.8, MAN, '16,8 % · HR 0,83 (0,5–1,4)'),
+        b = bars(tmp, x, b + 22, [('3 mg/d · n = 148', 17.9, MAN, '17,9 % · HR 0,89 (0,5–1,5)'),
+                                  ('1,5 mg/d · n = 147', 16.8, MAN, '16,8 % · HR 0,83 (0,5–1,4)'),
                                   ('Placebo · n = 145', 19.7, GRAY, '19,7 %')], 40, w, 150, pitch=25, lsize=10.2, h=11)
         return para(tmp, x, b + 2, 'Abandonos por efectos adversos: 7,5 % en la fase abierta y 1,6 % en la doble ciego.', w,
                     size=SS, lead=LS, color=GRAY)

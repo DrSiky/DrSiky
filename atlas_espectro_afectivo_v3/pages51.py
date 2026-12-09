@@ -46,7 +46,7 @@ def _ficha(it, x, y, w, rows, t1, where, tsize=10.8, bsize=10.0, lead=13.4, gap=
 
 
 # ================================================================== cap. 6 · ciclación rápida
-RC_CUR = [('Kukopulos 1980 · 434', 20.0), ('Nurnberger 1988 · 195', 15.0), ('Coryell 1992 · 919', 5.0),
+RC_CUR = [('Koukopoulos 1980 · 434', 20.0), ('Nurnberger 1988 · 195', 15.0), ('Coryell 1992 · 919', 5.0),
           ('Schneck 2004 · STEP-BD · 456', 20.0), ('Azorin 2008 · 1.090', 9.0), ('Cruz 2008 · EMBLEM · 3.089', 17.3),
           ('García-Amador 2009 · 305', 18.0), ('Schneck 2008 · STEP-BD · 1.742', 32.0)]
 RC_LIFE = [('Coryell 2003 · 345 · 13,7 años', 25.8), ('Dittmann 2002 · 152 · 2,5 años', 27.0),
@@ -214,7 +214,7 @@ def cogmeds(n, part):
     _ficha(it, 632, t0 + 52, 490, [
         ('Antipsicóticos', 'Peor rendimiento en todas las pruebas ejecutivas, en la fluidez semántica y en la memoria de reconocimiento; el déficit ejecutivo '
                            'se correlacionó con los años de exposición. No se sabe si es efecto del fármaco o de la psicosis que motivó su uso (pág. 125).', NAVY),
-        ('Topiramato', 'Afecta a la atención, la memoria verbal, la velocidad y la evocación de palabras incluso a 25–50 mg/día; revierte al retirarlo. Se '
+        ('Topiramato', 'Afecta a la atención, la memoria verbal, la velocidad y la evocación de palabras incluso a 25–50 mg/d; revierte al retirarlo. Se '
                        'usa en el TB para perder peso o tratar el consumo de sustancias (págs. 124–125).', RED),
         ('Benzodiacepinas y combinaciones', 'Interfieren con la memoria; el efecto de las combinaciones de litio, antipsicóticos, antiepilépticos, '
                                             'antidepresivos y benzodiacepinas no se ha estudiado (pág. 125).', NAVY),

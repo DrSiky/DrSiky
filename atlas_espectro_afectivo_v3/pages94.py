@@ -228,7 +228,7 @@ def liearly(n, part):
     _sync()
     return _lamina(
         n, part, 'Litio: empezar pronto y vigilar el riñón (2014–2025)', 'LITIO · INICIO Y RIÑÓN',
-        'E4 · P863 (registros daneses, 2014) | E4 · P864 (cohorte histórica, 2025) | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'E · P863 (registros daneses, 2014) | E · P864 (cohorte histórica, 2025) | I · estado asignado por el atlas | relación con pp. %d y %d'
         % (pg_new('lithprax'), pg_new('limort')),
         'Empezar el litio tras el primer contacto o el primer episodio maníaco se asoció a mejor respuesta; con el uso prolongado, el 15 % desarrolló '
         'enfermedad renal crónica de grado 3 o más.',
@@ -256,7 +256,7 @@ def liearly(n, part):
         [dict(title='Una ventana de oportunidad', pill='I', body=[
             'P863 es coherente con los modelos de estadiaje (p. %d): el litio rendiría más al principio. El diseño no excluye que quienes empiezan antes '
             'tengan formas más respondedoras.' % pg_new('berk17')]),
-         dict(title='Comorbilidad más que litio solo', pill='E4 · P864', body=[
+         dict(title='Comorbilidad más que litio solo', pill='E · P864', body=[
             'Los autores concluyen que la progresión renal podría depender de comorbilidades previas más que del litio solo, y recomiendan vigilar la función '
             'renal y los factores de riesgo individuales.']),
          dict(title='Relación con la p. %d' % pg_new('limort'), pill='I', body=[
@@ -270,7 +270,7 @@ def ketabd(n, part):
     _sync()
     return _lamina(
         n, part, 'Ketamina en la depresión bipolar: revisiones de 2023', 'RESISTENCIA · KETAMINA',
-        'E2 · P868 (revisión sistemática, 2023) | E2 · P869 (revisión sistemática de la vía oral, 2023) | I · estado asignado por el atlas | '
+        'E · P868 (revisión sistemática, 2023) | E · P869 (revisión sistemática de la vía oral, 2023) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(158), pg_old(159)),
         'En ocho estudios con 235 pacientes, la ketamina intravenosa añadida al eutimizante logró respuesta en el 48 %, frente al 5 % con placebo; '
         'la vía oral tiene menos ensayos y no separa el TB.',
@@ -301,8 +301,8 @@ def ketabd(n, part):
             'pronóstico.']),
          dict(title='El viraje, con eutimizante de base', pill='I', body=[
             'El 2 % de viraje se observó en pacientes que ya tomaban eutimizante. La revisión no permite saber qué ocurre sin él.']),
-         dict(title='La vía oral', pill='E2 · P869', body=[
-            'El resumen mezcla depresión unipolar y bipolar sin datos separados. Concluye que el efecto antidepresivo oral es posible, pero que faltan '
+         dict(title='La vía oral', pill='E · P869', body=[
+            'El resumen publicado mezcla depresión unipolar y bipolar sin datos separados. Concluye que el efecto antidepresivo oral es posible, pero que faltan '
             'muestras grandes y seguimientos largos.'])],
         'ketabd')
 
@@ -312,7 +312,7 @@ def lisuic17(n, part):
     _sync()
     return _lamina(
         n, part, 'Litio y suicidio: metarrevisión de 1980 a 2017', 'LITIO · SUICIDIO',
-        'E2 · P862 (metarrevisión de revisiones sistemáticas, 2017) | I · estado asignado por el atlas | relación con pp. %d, %d y %d'
+        'E · P862 (metarrevisión de revisiones sistemáticas, 2017) | I · estado asignado por el atlas | relación con pp. %d, %d y %d'
         % (pg_old(163), pg_old(164), pg_new('limort')),
         'Una revisión de las revisiones sistemáticas de 37 años concluye que la evidencia favorece «abrumadoramente» al litio como antisuicida y que la '
         'práctica lo infrautiliza.',

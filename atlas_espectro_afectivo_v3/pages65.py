@@ -27,24 +27,24 @@ def pg_new(name):
 EVID = [
     (1980.1, 'NIMH, doble ciego preliminar: efecto antidepresivo en 3 de 5 deprimidos; en un maníaco, la retirada pareció '
              'agravar los síntomas.', 'P441'),
-    (1980.8, 'Abierto, 8 pacientes, 0,225–0,45 mg/día: mejoría global o parcial en 6; 3 abandonos (hipotensión, 1; '
+    (1980.8, 'Abierto, 8 pacientes, 0,225–0,45 mg/d: mejoría global o parcial en 6; 3 abandonos (hipotensión, 1; '
              'depresión, 2).', 'P429 · P440'),
     (1984.0, 'Carta: manía tras retirar la clonidina a escondidas.', 'P446'),
     (1984.9, 'Tres pacientes psicóticos, dos maníacos y uno mixto, remiten; el efecto corre paralelo a los cambios '
              'cardiovasculares.', 'P430'),
     (1985.4, 'Cruzado frente a verapamilo, 23 varones: el verapamilo supera a la clonidina en la BPRS; ortostatismo con '
              'clonidina.', 'P431 · P440'),
-    (1986.8, 'Abierto, 24 hospitalizados, 0,45–0,9 mg/día, 2 semanas: buena respuesta en 11 (45,8 %); peor con antecedentes '
+    (1986.8, 'Abierto, 24 hospitalizados, 0,45–0,9 mg/d, 2 semanas: buena respuesta en 11 (45,8 %); peor con antecedentes '
              'familiares afectivos o buena respuesta previa a neurolépticos.', 'P432'),
     (1986.95, 'Cruzado frente a litio, 24 varones: el litio es superior a los 30 días; hipotensión en 8 y depresión en 7 con '
               'clonidina.', 'P433'),
-    (1989.1, 'Un paciente con estado mixto mejora al añadir hasta 0,6 mg/día a neurolépticos y antidepresivos.', 'P437'),
+    (1989.1, 'Un paciente con estado mixto mejora al añadir hasta 0,6 mg/d a neurolépticos y antidepresivos.', 'P437'),
     (1989.3, 'Doble ciego frente a placebo, 24 pacientes, 14 días: respuesta 64,7 frente a 53,4 % (p = 0,09).', 'P434 · P440'),
     (1989.45, 'Estado maniforme tras contusión orbitofrontal: la clonidina lo revierte; la carbamazepina no, y la levodopa lo '
               'empeora.', 'P436'),
-    (1989.5, 'Doble ciego frente a placebo, 21 pacientes, 0,2–0,8 mg/día: sin diferencia en la BPRS; abandonos 75 frente a '
+    (1989.5, 'Doble ciego frente a placebo, 21 pacientes, 0,2–0,8 mg/d: sin diferencia en la BPRS; abandonos 75 frente a '
              '44 %.', 'P435 · P440'),
-    (1991.8, 'Abierto, 20 pacientes, 0,45–0,75 mg/día: buena respuesta en 14 (70 %) el día 20.', 'P438'),
+    (1991.8, 'Abierto, 20 pacientes, 0,45–0,75 mg/d: buena respuesta en 14 (70 %) el día 20.', 'P438'),
     (2022.0, 'Añadida al litio, doble ciego, 70 pacientes, 24 días: YMRS de 29,1 a 9,8 frente a 27,3 a 13,6 (p = 0,002); '
              'mejor sueño, igual cognición.', 'P439 · P440'),
     (2022.15, 'Dexmedetomidina sublingual en la agitación del TB I o II, 380 pacientes: PEC −10,4 y −9,0 frente a −4,9 a las '
@@ -60,18 +60,18 @@ REG = [
     (2023.9, 'FDA, clonidina de liberación prolongada (versión de 12/2023): TDAH, sola o con estimulantes.', 'N45'),
 ]
 DISC = [
-    (1980.3, 'Jimerson y cols.: el balance de efectos pre- y postsinápticos limita la interpretación.', 'P441'),
-    (1986.8, 'Hardy y cols.: tolerancia «excelente» y mucha menos sedación que con neurolépticos.', 'P432'),
+    (1980.3, 'Jimerson y colaboradores: el balance de efectos pre- y postsinápticos limita la interpretación.', 'P441'),
+    (1986.8, 'Hardy y colaboradores: tolerancia «excelente» y mucha menos sedación que con neurolépticos.', 'P432'),
     (1987.4, 'Maguire y Singh: apoya la hiperactividad noradrenérgica; posible alternativa a los antimaníacos.', 'P444'),
     (1988.4, 'Alary y Andersson: profilaxis en ciclación rápida, «concluyente» en 4 de 7; proponen acción α2 dependiente '
              'de la dosis.', 'P445'),
-    (1989.4, 'Bakchine y cols.: manía secundaria por hiperactividad noradrenérgica tras lesión frontoorbitaria.', 'P436'),
+    (1989.4, 'Bakchine y colaboradores: manía secundaria por hiperactividad noradrenérgica tras lesión frontoorbitaria.', 'P436'),
     (2007.0, 'Goodwin y Jamison: eficaz en la manía «en estudios pequeños»; la respuesta de la GH está embotada en la manía, '
              'pero no es específica.', 'L13, pp. 479–484'),
-    (2015.4, 'Fountoulakis: solo «estudios tempranos con muestras muy pequeñas», en la depresión bipolar.', 'L14, p. 539'),
+    (2015.4, 'Fountoulakis: solo «estudios tempranos con muestras muy pequeñas», en la depresión bipolar.', 'L14, pág. 539'),
     (2018.2, 'CANMAT/ISBD no la evalúa en la manía: no figura en tercera línea ni entre los no recomendados.', 'P91'),
-    (2022.0, 'Ahmadpanah y cols.: el efecto visto hace 40 años no volvió a investigarse.', 'P439'),
-    (2023.3, 'Singal y cols.: quizá solo funciona a dosis altas; hacen falta ensayos.', 'P440'),
+    (2022.0, 'Ahmadpanah y colaboradores: el efecto visto hace 40 años no volvió a investigarse.', 'P439'),
+    (2023.3, 'Singal y colaboradores: quizá solo funciona a dosis altas; hacen falta ensayos.', 'P440'),
 ]
 
 
@@ -98,7 +98,7 @@ def clonguides(n, part):
     return it
 
 
-DOSE = [  # (etiqueta, mínimo, máximo, tipo) · mg/día · 'o' abierto, 'n' ECA negativo, 'p' ECA positivo
+DOSE = [  # (etiqueta, mínimo, máximo, tipo) · mg/d · 'o' abierto, 'n' ECA negativo, 'p' ECA positivo
     ('Jouvent 1980 · abierto (8)', 0.225, 0.45, 'o'),
     ('Hardy 1986 · abierto (24)', 0.45, 0.9, 'o'),
     ('Tudorache 1991 · abierto (20)', 0.45, 0.75, 'o'),
@@ -121,10 +121,10 @@ def clonfile(n, part):
         ['Indicación', 'Hipertensión.', 'TDAH, sola o añadida a estimulantes (ensayos de 6 a 17 años).',
          'Agitación aguda en esquizofrenia, trastorno esquizoafectivo y TB I o II, en adultos; no para prevenirla ni para la enfermedad de base.',
          'Hipertensión; no recomendada antes de los 18 años; con metilfenidato en el TDAH, reacciones graves, incluida la muerte.'],
-        ['Dosis', 'Habitual 0,2–0,6 mg/día; 2,4 mg es la «dosis máxima eficaz», rara vez usada.',
-         'Desde 0,1 mg al acostarse hasta 0,4 mg/día en dos tomas; no sustituible mg a mg.',
+        ['Dosis', 'Habitual 0,2–0,6 mg/d; 2,4 mg es la «dosis máxima eficaz», rara vez usada.',
+         'Desde 0,1 mg al acostarse hasta 0,4 mg/d en dos tomas; no sustituible mg a mg.',
          '120 µg sin supervisión; 120 o 180 µg supervisada, hasta dos dosis más.',
-         'Desde 0,15 mg por la noche; hasta 1,2 mg/día en la hipertensión grave.'],
+         'Desde 0,15 mg por la noche; hasta 1,2 mg/d en la hipertensión grave.'],
         ['Psiquiátricos', 'Agitación, ansiedad, delirium, alucinaciones, «depresión mental», pesadillas; sin frecuencia.',
          'Somnolencia 38 y 31 % (0,2 y 0,4 mg) frente a 4 %; pesadillas 4 y 9 % frente a 0 %.',
          'Somnolencia 21,4 y 20,6 % frente a 4,8 % en el ensayo del TB (P443).',
@@ -186,9 +186,9 @@ def clonfile(n, part):
         ('Del antihipertensivo al agonista α2A', 'La hipótesis noradrenérgica llegó a una ficha con la dexmedetomidina '
          'sublingual, para la agitación y no para la manía (N46). La manía tras la retirada (P441, P446) concuerda con el '
          'cuadro de retirada de las fichas (N44, N47).'),
-        ('Discrepancias de fuente', 'El resumen de Singal dice «litio y valproato», pero su texto y el ensayo citado son de '
+        ('Discrepancias de fuente', 'El resumen publicado de Singal dice «litio y valproato», pero su texto y el ensayo citado son de '
          'verapamilo (P440, P431); su texto fecha en 1999 el estudio rumano de 1991 (P438). Goodwin y Jamison citan como '
-         'prueba de eficacia solo casos y estudios abiertos, sin los dos ensayos negativos de 1989 (L13, p. 484).'),
+         'prueba de eficacia solo casos y estudios abiertos, sin los dos ensayos negativos de 1989 (L13, pág. 484).'),
     ):
         y = para(it, 729, y, head, 396, size=10.2, lead=13.0, color=NAVY, font='Roboto-Bold')
         y = para(it, 729, y + 2, body, 396, size=9.0, lead=11.6, color=INK) + 12

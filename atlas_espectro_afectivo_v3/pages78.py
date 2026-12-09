@@ -68,11 +68,11 @@ def lane(*a, **k):
 
 # ------------------------------------------------------------------ carriles
 EVID = [
-    (1973.5, 'Okuma, informe preliminar japonés: efecto antimaníaco y profiláctico (sin resumen).', 'P746'),
+    (1973.5, 'Okuma, informe preliminar japonés: efecto antimaníaco y profiláctico (publicación sin resumen).', 'P746'),
     (1980.5, 'Doble ciego con placebo intercalado: respuesta parcial o marcada en 7 de 9 maníacos y mejoría en 5 de 13 '
-             'deprimidos, con 600–1600 mg/día y niveles de 8–12 µg/mL; recaídas al sustituirla por placebo.', 'P745'),
-    (1981.2, 'Profilaxis de 1 año, 22 pacientes con placebo inerte: eficaz en el 60 frente al 22,2 % (P < 0,10).', 'P747'),
-    (1987.5, 'Diseño ABAB, 19 maníacos, 1240 mg/día: mejoría rápida en 12; mejor con disforia y ciclación rápida.',
+             'deprimidos, con 600–1.600 mg/d y niveles de 8–12 µg/mL; recaídas al sustituirla por placebo.', 'P745'),
+    (1981.2, 'Profilaxis de 1 año, 22 pacientes con placebo inerte: eficaz en el 60 frente al 22,2 % (p < 0,10).', 'P747'),
+    (1987.5, 'Diseño ABAB, 19 maníacos, 1.240 mg/d: mejoría rápida en 12; mejor con disforia y ciclación rápida.',
      'citado en L14'),
     (2004.3, 'Forma ER, 204 maníacos o mixtos, 3 semanas: respuesta del 41,5 frente al 22,4 %; completó el 47,1 %; 756 mg y '
              '8,9 µg/mL al final.', 'P752'),
@@ -89,7 +89,7 @@ COMP = [
     (1990.4, 'Frente al litio en la manía, 105, 4 semanas: mejoría del 62 frente al 59 %, con litemia de 0,46 mEq/L y un 80 % '
              'con antipsicóticos.', 'P748', 0),
     (1997.3, 'MAP, 144 durante 2,5 años: sin diferencia en hospitalizaciones ni recurrencias; ventaja del litio al contar '
-             'comedicación (P = 0,041) o efectos adversos (P = 0,007).', 'P749', 0),
+             'comedicación (p = 0,041) o efectos adversos (p = 0,007).', 'P749', 0),
     (1997.6, 'Denicoff, 52, litio, carbamazepina y combinación en cruce: la combinación, mejor en la ciclación rápida.',
      'citado en L13 · L14', 0),
     (2003.1, 'LitCar, 94 sin tratamiento previo, 2 años: episodios en 12/44 con litio y 21/50 con carbamazepina, un 40 % al '
@@ -99,7 +99,7 @@ COMP = [
     (2004.25, 'HLA-B*1502 y síndrome de Stevens-Johnson por carbamazepina en población han.', 'P759', 0),
     (2014.8, 'Red de mantenimiento, 33 ECA: recurrencia RR 0,68 (0,44–1,06) frente a placebo; peor tolerada que la '
              'lamotrigina.', 'P757', 0),
-    (2026.3, 'Red por dosis, 44 ECA: 400 y 650 mg/día superan al placebo en el análisis de bajo riesgo de sesgo.', 'P758', 0),
+    (2026.3, 'Red por dosis, 44 ECA: 400 y 650 mg/d superan al placebo en el análisis de bajo riesgo de sesgo.', 'P758', 0),
 ]
 
 
@@ -109,7 +109,7 @@ def cbztime(n, part):
     subtitle(it, 'Estudiada en Japón en los setenta, sin litio disponible; los ensayos modernos con placebo son de 2004–2006. '
                  'Frente al litio empata en la manía y pierde en la prevención.')
     axis(it, 140)
-    lane(it, 158, 488, 'Ensayos con placebo', 'Por año de publicación. Cifras tal como las da cada resumen.', RED,
+    lane(it, 158, 488, 'Ensayos con placebo', 'Por año de publicación. Cifras tal como las da cada artículo.', RED,
          EVID, width=200, size=9.1, lead=11.0)
     lane(it, 494, 790, 'Litio, síntesis y seguridad', 'Comparaciones directas, redes y farmacogenética.', PURPLE, COMP,
          width=190, size=9.0, lead=10.9)
@@ -136,7 +136,7 @@ DISC = [
     (2007.3, 'Goodwin y Jamison: con Denicoff, menos del 20 % de los cicladores rápidos siguió en remisión durante un año.',
      'L13 · pág. 733'),
     (2007.45, 'Goodwin y Jamison: seis ECA pequeños en la depresión, respuesta media del 44 %.', 'L13 · pág. 763'),
-    (2007.6, 'Goodwin y Jamison: exantema benigno hasta en el 15 %; SSJ/NET 1,4 por 10 000 en el registro alemán.',
+    (2007.6, 'Goodwin y Jamison: exantema benigno hasta en el 15 %; SSJ/NET 1,4 por 10.000 en el registro alemán.',
      'L13 · pág. 810'),
     (2007.75, 'Goodwin y Jamison: el litio, mejor en el TB clásico (Kleindienst y Greil, 2002).', 'L13 · pág. 831'),
     (2015.0, 'Fountoulakis: tres ensayos positivos y un NNT de unos 5; efecto sobre la psicosis desconocido.',
@@ -151,7 +151,7 @@ DISC = [
 
 def cbzguides(n, part):
     it = new_page('Carbamazepina: autorizaciones, guías y discurso (2004–2026)', 'PARTE %s  ·  MONOGRAFÍA · CARBAMAZEPINA II' % part,
-                  tag_ok(f'F · N65, N66 | G · P91, D03 | E · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cbztime")} y {pg_new("guidehist")}'), n)
+                  tag_ok(f'F · N65, N66 | G · P91, D03 | H · L13 (2007), L14 (2015), fechados | I · cada carril por separado | relación con pp. {pg_new("cbztime")} y {pg_new("guidehist")}'), n)
     subtitle(it, 'España autoriza la profilaxis; en EE. UU. solo la forma ER, y solo en la manía aguda. Las guías la dejan en '
                  'segunda línea por tolerancia e interacciones.')
     _SC[:] = [Y0B, GRIDB]
@@ -163,7 +163,7 @@ def cbzguides(n, part):
              'Tegretol, autorizado en España en 1964 (N66); primera aprobación en EE. UU., 1968 (N65).', TEAL, reg,
              width=168, size=9.0, lead=10.9)
         disc = [(e[0], e[1], e[2], (649 if e[0] < 2010 else 856) - X(e[0])) for e in DISC]
-        lane(it, 446, 790, 'Discurso de manuales', 'Opinión de experto fechada (E): Goodwin y Jamison (2007) a la izquierda; '
+        lane(it, 446, 790, 'Discurso de manuales', 'Opinión de experto fechada (H): Goodwin y Jamison (2007) a la izquierda; '
              'Fountoulakis (2015) a la derecha.', OCHRE, disc, width=200, size=9.0, lead=10.9)
     finally:
         _SC[:] = [Y0, GRID]
@@ -180,11 +180,11 @@ def cbzfile(n, part):
     panel(it, 50, t0, 560, t1, 'Ficha de fuente única · FDA, Equetro (N65; 10/2022)', accent=NAVY)
     rows = [
         ('Indicación', 'Episodios maníacos o mixtos agudos del TB I, por dos ensayos de 3 semanas. Solo la forma ER.'),
-        ('Dosis', '200 mg dos veces al día, subiendo 200 mg/día; por encima de 1600 mg no se estudió en la manía.'),
-        ('Recuadro', 'SSJ/NET (1–6 por 10 000 en caucásicos, unas 10 veces más en Asia); anemia aplásica y agranulocitosis, '
+        ('Dosis', '200 mg dos veces al día, subiendo 200 mg/d; por encima de 1.600 mg no se estudió en la manía.'),
+        ('Recuadro', 'SSJ/NET (1–6 por 10.000 en caucásicos, unas 10 veces más en Asia); anemia aplásica y agranulocitosis, '
                      '5–8 veces la población general.'),
         ('Ensayos', 'YMRS −7,8 frente a −4,8 (diferencia −3,5; p = 0,033) y −14,8 frente a −7,0 (−8,0; p < 0,0001); dosis '
-                    'medias de 952 y 726 mg/día.'),
+                    'medias de 952 y 726 mg/d.'),
         ('Efectos', 'Mareo 44 frente a 12 %; somnolencia 32/13; náuseas 29/10; vómitos 18/3; ataxia 15/0,4; exantema 7/4.'),
         ('Interacciones', 'Valproato y quetiapina inhiben la epóxido hidrolasa; el aripiprazol requiere doblar la dosis; '
                           'reduce los anticonceptivos hormonales.'),
@@ -248,7 +248,7 @@ def cbzfile(n, part):
     rows2 = [
         ['Indicación en el TB', 'Episodios maníacos o mixtos agudos del TB I (solo Equetro).',
          'Manía y tratamiento profiláctico de la enfermedad maníaco-depresiva.', 'España autoriza la profilaxis; EE. UU., no.'],
-        ['Dosis', '200 mg/12 h, +200 mg/día; hasta 1600 mg.', '400–1600 mg/día, por lo general 400–600 en 2–3 tomas; subida '
+        ['Dosis', '200 mg/12 h, +200 mg/d; hasta 1.600 mg.', '400–1.600 mg/d, por lo general 400–600 en 2–3 tomas; subida '
          'rápida en la manía.', 'Rangos iguales; la AEMPS da una dosis habitual.'],
         ['HLA', 'Genotipar HLA-B*1502 en ascendencias de riesgo (recuadro); cita HLA-A*3101.', 'HLA-B*1502 en población han y '
          'tailandesa.', 'Misma alerta, distinta población nombrada.'],
@@ -268,8 +268,8 @@ def cbzfile(n, part):
             'Tres ensayos con placebo positivos (P752, P753, P756) y un NNT de unos 5 (L14). Las guías la relegan por la '
             'tolerancia (efectos adversos 90 frente a 64 %, P754), la autoinducción y las interacciones (N65).']),
         dict(title='Cifras que no casan', pill='I', body=[
-            'Okuma 1981: el resumen da 60 frente a 22,2 % sin denominador claro; Goodwin y Jamison, 6/10 frente a 2/9 (pág. '
-            '830). De Denicoff, G&J dan menos del 20 % de cicladores en remisión y Fountoulakis, mejoría del 28, 19 y 56 %: '
+            'Okuma 1981: el resumen publicado da 60 frente a 22,2 % sin denominador claro; Goodwin y Jamison, 6/10 frente a 2/9 (pág. '
+            '830). De Denicoff, Goodwin y Jamison dan menos del 20 % de cicladores en remisión y Fountoulakis, mejoría del 28, 19 y 56 %: '
             'desenlaces distintos.'])],
         t3, X3, where='cbzfile', bsize=9.8, lead=13.2)
     if tq > 790:

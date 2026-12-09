@@ -171,7 +171,7 @@ def dxmbd(n, part):
     _sync()
     return _lamina(
         n, part, 'Dextrometorfano en el TB: memantina (2020) y Auvelity (2022–2026)', 'FARMACOLOGÍA · ANTAGONISTAS NMDA',
-        'E3 · P906 (ECA, 2020) | E5 · P907 (caso, 1996) | F · N77 (ficha de la FDA, 2026) | E6 · P908 (material docente, 2026) [∆] | '
+        'E · P906 (ECA, 2020) | E · P907 (caso, 1996) | F · N77 (ficha de la FDA, 2026) | H · P908 (material docente, 2026) [∆] | '
         'I · estado asignado por el atlas | relación con pp. %d y %d' % (pg_new('ketabd'), pg_new('switch26')),
         'El único ECA en el espectro bipolar usó dosis bajas de dextrometorfano con memantina sobre valproato; Auvelity está indicado en el TDM y su ficha obliga a cribar el TB.',
         'Ficha regulatoria y farmacológica (N77, P908)',
@@ -203,9 +203,9 @@ def dxmbd(n, part):
           'Completó la fase doble ciego el 50,4 % (136 de 270).',
           'Parcial · pérdidas altas']],
         [dict(title='Dosis lejos de Auvelity', pill='I', body=[
-            'El ensayo usó 30 mg/día de dextrometorfano sin inhibidor del CYP2D6; Auvelity da 45 mg, una vez al día y luego dos, potenciados por '
+            'El ensayo usó 30 mg/d de dextrometorfano sin inhibidor del CYP2D6; Auvelity da 45 mg, una vez al día y luego dos, potenciados por '
             'el bupropión. Los resultados de uno no se trasladan al otro.']),
-         dict(title='Un caso de 1996', pill='E5 · P907', body=[
+         dict(title='Un caso de 1996', pill='E · P907', body=[
             'Bostwick publicó el caso de una paciente bipolar en tratamiento con litio que presentó síntomas maníacos con dextrometorfano, '
             'tomado como antitusígeno durante una infección respiratoria.']),
          dict(title='Interacciones', pill='F · N77', body=[

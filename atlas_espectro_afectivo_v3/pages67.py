@@ -178,7 +178,7 @@ def poltime(n, part):
          'la exclusión de las hipomanías inducidas por antidepresivos.'),
         ('2020', MAN, 'P509', 'BipoläR, 4.806 bipolares I y 3.960 II: el tipo II tiene más depresiones, más intentos y más '
          'comorbilidad; el tipo I, más ingresos, más euforia y más carga metabólica.'),
-        ('2025', PURPLE, 'P118', 'Revisión de Berk: síntomas depresivos frente a hipomaníacos en razón de 39 a 1 (fuente primaria: P892, 2003) '
+        ('2025', PURPLE, 'P118', 'Revisión de Berk: síntomas depresivos frente a hipomaníacos en razón de 39 a 1 (fuente primaria: P13, 2003) '
          'y suicidio consumado al menos igual que en el bipolar I.'),
     ]
     b = t0 + 58
@@ -468,7 +468,7 @@ def limort(n, part):
          'adherencia como factores de confusión.', 504, size=9.2, lead=12.2, color=GRAY)
     panel(it, 601, t0, 1141, t1, 'Prevención: antes y durante el litio (P491, 2025)', accent=MAN)
     para(it, 619, t0 + 56, '296 ambulatorios de Roma (171 bipolares), 12 meses sin litio frente a 12 meses con él; litemia media '
-         '0,71 mEq/L con 605 mg/día. Reducción relativa:', 504, size=9.6, lead=12.6, color=INK)
+         '0,71 mEq/L con 605 mg/d. Reducción relativa:', 504, size=9.6, lead=12.6, color=INK)
     y = bars(it, 619, t0 + 104, [('Recurrencias', 3.12, MAN, '÷ 3,12'), ('Ideación suicida', 4.78, MAN, '÷ 4,78'),
                                  ('Intentos de suicidio', 6.54, MAN, '÷ 6,54')], 8.0, 504, 170, pitch=26, lsize=9.8, h=11,
              suffix='')

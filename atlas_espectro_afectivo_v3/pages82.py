@@ -79,14 +79,14 @@ MANIA = [
 ]
 PREV = [
     (2006.3, 'Retirada aleatorizada, 161 estabilizados con aripiprazol, 26 semanas: recaen 25 frente a 43 %; previene la manía, '
-             'no la depresión (P = 0,68).', 'P807'),
+             'no la depresión (p = 0,68).', 'P807'),
     (2007.8, 'Extensión a 100 semanas: HR 0,53; completan 7 con aripiprazol y 5 con placebo; HR de recaída depresiva 0,81, sin '
              'significación.', 'P808'),
     (2008.1, 'Depresión TB I, dos ensayos de 8 semanas: no separan del placebo en el objetivo principal.', 'P250'),
     (2011.2, 'Añadido a litio o valproato, 52 semanas: recaen 17 frente a 29 % (HR 0,54).', 'P646'),
     (2011.4, 'Tsai: un único ensayo sostiene el mantenimiento; de 80 artículos que lo citan, solo 4 (5 %) mencionan sus '
              'limitaciones.', 'P814'),
-    (2012.1, 'Añadido a lamotrigina, 351, 52 semanas: recaída maníaca o mixta del 11 frente al 23 %; HR 0,55 (P = 0,058).',
+    (2012.1, 'Añadido a lamotrigina, 351, 52 semanas: recaída maníaca o mixta del 11 frente al 23 %; HR 0,55 (p = 0,058).',
      'P815'),
     (2014.1, 'EMA: manía de 13 a 17 años, 10 mg durante 12 semanas; la eficacia a 30 semanas no quedó probada.', 'P816'),
     (2017.2, 'Inyectable mensual de 400 mg, 266, 52 semanas: recurrencia 26,5 frente a 51,1 % (HR 0,45), sobre todo maníaca.',
@@ -167,7 +167,7 @@ DISC = [
 
 def ariguides(n, part):
     it = new_page('Aripiprazol: autorizaciones, guías y manuales (2002–2026)', 'PARTE %s  ·  MONOGRAFÍA · ARIPIPRAZOL II' % part,
-                  tag_ok(f'F · N58, N70 | G · D09 | E · P804–P818 | L13, L14 · lectura de manual | I · cada carril por separado | relación con pp. {pg_new("aritime")} y {pg_new("arifile")}'), n)
+                  tag_ok(f'F · N58, N70 | G · D09 | E · P804–P818 | H · L13, L14, lectura de manual | I · cada carril por separado | relación con pp. {pg_new("aritime")} y {pg_new("arifile")}'), n)
     subtitle(it, 'EE. UU. lo autorizó en la manía (2004) y en el mantenimiento (2005); España lo limita a la manía y a la '
                  'prevención de la manía. Los manuales leen el mismo expediente con más reservas.')
     axis(it, 140)
@@ -208,7 +208,7 @@ def arifile(n, part):
     rows = [
         ('Indicación', 'FDA: manía o episodio mixto del TB I, solo o añadido, y mantenimiento (N58). AEMPS: manía moderada a '
                        'grave y prevención de nuevos episodios maníacos en adultos que respondieron (D09).'),
-        ('Dosis', 'Inicio con 15 mg/día y máximo de 30 mg (D09).'),
+        ('Dosis', 'Inicio con 15 mg/d y máximo de 30 mg (D09).'),
         ('Semivida', '75 h; 146 h en metabolizadores lentos del CYP2D6 (D09).'),
         ('Impulsos', 'FDA, 2016: juego, compras, atracones y sexualidad patológicos (N70); la ficha española pide preguntar '
                      'por ellos (D09).'),
@@ -248,7 +248,7 @@ def arifile(n, part):
         it.append(text(H(v) - sw(s, 'Roboto-Regular', 8.2) / 2, base + 13, s, 'Roboto-Regular', 8.2, GRAY))
     para(it, 589, base + 28, 'Turquesa: aripiprazol; gris: placebo. Todos son ensayos de retirada aleatorizada en pacientes '
          'que habían respondido al aripiprazol en la fase abierta. *Carlson: recaída maníaca o mixta estimada a 52 semanas; '
-         'HR 0,55 (P = 0,058). En ninguno se redujeron las recaídas depresivas.', 534, size=9.0, lead=11.6, color=INK)
+         'HR 0,55 (p = 0,058). En ninguno se redujeron las recaídas depresivas.', 534, size=9.0, lead=11.6, color=INK)
     # ---- a uno y otro lado
     t2 = 436.0
     panel(it, 50, t2, 1141, 628, 'Abilify a uno y otro lado del Atlántico', accent=OCHRE)
@@ -269,14 +269,14 @@ def arifile(n, part):
     t3 = 640.0
     tq = card_row(it, [
         dict(title='Prevenir la manía no es prevenir el TB', pill='E · G · I', body=[
-            'Ninguno de los cuatro ensayos redujo las recaídas depresivas (P807, P808, P818). CANMAT 2023 lo pone en primera '
+            'Ninguno de los cuatro ensayos redujo las recaídas depresivas (P807, P808, P818). CANMAT/ISBD 2023 lo pone en primera '
             'línea de mantenimiento; la AEMPS y la IPS lo limitan a prevenir la manía (D09).']),
-        dict(title='Un ensayo, muchas citas', pill='E · L · I', body=[
-            'La indicación de 2005 descansa en un ensayo y su extensión, con 7 y 5 pacientes a las 100 semanas (L14, p. 562). '
+        dict(title='Un ensayo, muchas citas', pill='E · H · I', body=[
+            'La indicación de 2005 descansa en un ensayo y su extensión, con 7 y 5 pacientes a las 100 semanas (L14, pág. 562). '
             'Tsai (P814) halló que solo el 5 % de los artículos que lo citan mencionan sus limitaciones.']),
-        dict(title='Depresión: ¿negativo o mal diseñado?', pill='E · L · I', body=[
+        dict(title='Depresión: ¿negativo o mal diseñado?', pill='E · H · I', body=[
             'Los dos ensayos de 8 semanas fueron negativos (P250). Fountoulakis lo atribuye a que el placebo alcanza al fármaco '
-            'tras la semana 6 (L14, p. 538); la red de 2021 tampoco le ve efecto (P85).'])],
+            'tras la semana 6 (L14, pág. 538); la red de 2021 tampoco le ve efecto (P85).'])],
         t3, X3, where='arifile', bsize=9.8, lead=13.2)
     if tq > 790:
         L.WARN.append('arifile: tarjetas hasta %.0f' % tq)

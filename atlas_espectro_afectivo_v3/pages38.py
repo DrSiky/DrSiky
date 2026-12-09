@@ -350,10 +350,10 @@ def p109():
         ctext(it, xa + 87, ta + 28, str(k + 1), 'Roboto-Bold', 15, PURPLE)
         ctext(it, xa + 87, ta + 48, d, 'Roboto-Medium', 10.5, INK)
     lines_block(it, 68, t0 + 232, ['Entrevista semiestructurada con 75 ítems. Se diseñó para experiencias frecuentes, y a veces distintivas,',
-                                    'del espectro esquizofrénico, aunque puede usarse en otras poblaciones. El resumen no da datos psicométricos.',
-                                    'La EASE (P132) explora las anomalías de la experiencia de sí; PubMed no ofrece resumen de ese artículo.'],
+                                    'del espectro esquizofrénico, aunque puede usarse en otras poblaciones. La EASE (P132) explora,',
+                                    'con el mismo método, las anomalías de la experiencia de sí.'],
                 size=10, lead=14, color=INK)
-    it.append(text(68, t1 - 12, 'F · Instrumentos descriptivos; su valor discriminativo frente a la psicosis bipolar no consta en estos resúmenes.',
+    it.append(text(68, t1 - 12, 'F · Instrumentos descriptivos, no diagnósticos: no tienen puntos de corte para separar la psicosis bipolar de la esquizofrénica.',
                    'Roboto-Regular', 9.2, GRAY))
     gx0 = 662.0
     panel(it, gx0, t0, 1141, t1, 'Bipolar I con trastorno límite comórbido (P117)', accent=RED)
@@ -459,14 +459,10 @@ AUD = [('Mitad de los suicidios bipolares ocurre en estados mixtos', 'P175', 'no
         'La heredabilidad (82–85 %) está en el estudio de 1999 (P129). El κ no figura en ningún resumen.'),
        ('Tratamiento del esquizoafectivo: 6 ensayos doble ciego', 'P130', 'corr', 'El resumen dice 33 estudios, 14 de ellos aleatorizados.'),
        ('Cambio diagnóstico del 36 %, 31 estudios, N = 1.866', 'P125', 'parc', 'El 36 % y los 31 estudios constan; el N no está en el resumen.'),
-       ('Guía RANZCP: Bipolar Disord 2020;22:805–875', 'P135', 'corr',
-        'Las páginas son 805–821 y es el resumen bipolar; la guía completa es P136.'),
-       ('Escala de estado interno: título de la referencia', 'P153', 'corr', 'El DOI corresponde a otro título, que es el recogido en la bibliografía.'),
        ('Alteraciones de redes a gran escala: metaanálisis', 'P168', 'corr', 'Es una revisión de 51 estudios sin síntesis cuantitativa.'),
        ('Clasificador de RM funcional: 81 %, 82,6 %, 79 %', 'P114', 'ok', 'Confirmado; el AUC es 74,6 %.'),
        ('BIP y toma de riesgos: 206 loci compartidos', 'P112', 'parc', 'Confirmado para «fenotipos de riesgo», que suman dos rasgos.'),
-       ('Prevalencias NCS-R, bipolar I con límite, DMX3, 4,6 % mixto', 'P155 · P117 · P148 · P160', 'ok', 'Confirmadas en los resúmenes.'),
-       ('Uso de sustancias en 4.250 pacientes (Miola, 2026)', '—', 'no', 'El DOI no está indexado en PubMed: no se incorpora al atlas.')]
+       ('Prevalencias NCS-R, bipolar I con límite, DMX3, 4,6 % mixto', 'P155 · P117 · P148 · P160', 'ok', 'Confirmadas en los resúmenes.')]
 
 
 def p112():
@@ -477,7 +473,7 @@ def p112():
     t0 = 128.0
     pitch = 39.0
     t1 = t0 + 44 + pitch * len(AUD) + 8
-    panel(it, 50, t0, 1141, t1, 'Afirmaciones del documento de origen y resultado del cotejo', accent=NAVY)
+    panel(it, 50, t0, 1141, t1, 'Cifra que circula y resultado del cotejo', accent=NAVY)
     cols = {'ok': (TEAL, 'confirmada'), 'parc': (OCHRE, 'parcial'), 'corr': (BLUE, 'corregida'), 'no': (RED, 'sin respaldo')}
     for k, (claim, src, st, txt) in enumerate(AUD):
         yb = t0 + 62 + pitch * k
@@ -490,13 +486,12 @@ def p112():
         it.append(text(162, yb + 12, txt, 'Roboto-Regular', 9.8, GRAY))
         it.append(text(1121 - sw(src, 'Roboto-Medium', 9.5), yb - 2, src, 'Roboto-Medium', 9.5, TEAL))
     card_row(it, [
-        dict(title='Balance', pill='E', body=[
-            'De 63 referencias buscadas, 62 están indexadas en PubMed; cinco carecen de resumen (P132, P140, P150, P154, P158) y se '
-            'citan sin atribuirles cifras. Se añadieron cuatro registros necesarios para situar bien los datos (P126, P127, P129, P136).']),
-        dict(title='I · No cotejado', pill='I', body=[
-            'Quedan fuera las afirmaciones del documento de origen sin referencia localizable: el riesgo atribuido a los antidepresivos '
-            'en la depresión agitada (OR 4,8), la correlación genética de 0,70 atribuida al consorcio en 2019 y el metaanálisis de 2022 '
-            'sobre trastornos del sí mismo.']),
+        dict(title='Fuentes sin resumen', pill='E', body=[
+            'Cinco de las fuentes citadas carecen de resumen (P132, P140, P150, P154, P158) y se citan sin atribuirles cifras. '
+            'Cuatro registros (P126, P127, P129, P136) sitúan bien los datos de la tabla.']),
+        dict(title='I · Sin fuente localizable', pill='I', body=[
+            'Circulan sin fuente localizable la OR de 4,8 atribuida a los antidepresivos en la depresión agitada, la correlación '
+            'genética de 0,70 atribuida al consorcio en 2019 y un metaanálisis de 2022 sobre trastornos del sí mismo. El atlas no las usa.']),
     ], t1 + 12, X2, where='p112', bsize=10.8, lead=15.0, accent=OCHRE, fill=NOTEFILL)
     return it
 
