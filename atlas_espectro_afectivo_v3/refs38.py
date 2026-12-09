@@ -153,7 +153,7 @@ REFS38 = [
      'Ana Ghenciulescu, Anna Pearse, Amedeo Minichino et al.', 'The British journal of psychiatry. 2026 Apr;228(4):357-366.',
      '10.1192/bjp.2025.10343', '40831006'),
     ('P162', 'Understanding of Depressive Symptomatology across Major Depressive Disorder and Bipolar Disorder: A Network Analysis.',
-     'Hyukjun Lee, Junwoo Jang, Hyo Shin Kang et al.', 'Medicina (Kaunas, Lithuania). 2023 Dec 24;60(1):32.',
+     'Hyukjun Lee, Junwoo Jang, Hyo Shin Kang et al.', 'Medicina (Kaunas, Lithuania). 2024 Jan;60(1):32 (en línea el 24-dic-2023).',
      '10.3390/medicina60010032', '38256293'),
     ('P163', 'Predictors of functional outcome in patients with major depression and bipolar disorder: A dynamic network approach to identify distinct patterns of interacting symptoms.',
      'Giuseppe Alessio Platania, Claudia Savia Guerrera, Pierfrancesco Sarti et al.', 'PloS one. 2023;18(2):e0276822.',

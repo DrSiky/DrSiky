@@ -43,7 +43,7 @@ SUB = [
     ('E · Según el resumen, el 2,0 % correspondía a ciclotimia dentro del grupo bipolar menor.',
      'E · El 2,0 % corresponde a la ciclotimia, dentro del grupo bipolar menor (P78, 2003).', 1),
     ('E · P118, P144, P147, P155–P157, P162, P163 | L13, pp. 174–175 |',
-     'E · P118 (2025), P144 (2009), P147 (2004), P155 (2007), P156 (2019), P157 (2017), P162–P163 (2023) | L13, págs. 174–175 |', 1),
+     'E · P118 (2025), P144 (2009), P147 (2004), P155 (2007), P156 (2019), P157 (2017), P162 (2024), P163 (2023) | L13, págs. 174–175 |', 1),
     ('Prevalencia en adultos de EE. UU. · NCS-R (P155)', 'Prevalencia en adultos de EE. UU. · NCS-R (P155, 2007)', 1),
     ('Bipolaridad subumbral dentro de la depresión mayor (P144)', 'Bipolaridad subumbral dentro de la depresión mayor (P144, 2009)', 1),
     ('La forma subumbral es la más frecuente del espectro y la depresión ocupa la mayor parte del tiempo enfermo.',
