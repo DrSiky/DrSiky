@@ -338,7 +338,7 @@ MAP6 = [
                                          (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   ((79, 'resid24'), 'Síntomas residuales y función en la eutimia', 'E · H'),
-                                  (('cogphase', 'cogman'), 'Cognición por dominio y fase; la manía', 'E · I'),
+                                  (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
@@ -367,7 +367,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cuarenta y nueve láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cincuenta láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -472,6 +472,7 @@ MAP5 = [
                                           ('dxstab19', 'Estabilidad del diagnóstico: 37 estudios', 'E · I')])],
     [('Diagnóstico diferencial', OCHRE, [(49, 'Causas médicas y farmacológicas', 'E · I · H'),
                                          ('kls13', 'Kleine-Levin tras una depresión resistente', 'E · I'),
+                                         ('demman', 'Manía en las demencias: revisión de 2023', 'E · I'),
                                          (50, 'Diferencial y comorbilidad: preguntas clave', 'E · I · F'),
                                          (51, 'Bipolar II frente a trastorno límite', 'E · I'),
                                          ('bpdcrit', 'Límite frente a bipolar: los criterios uno por uno', 'E · I'),
@@ -533,7 +534,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Treinta y seis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Treinta y siete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -828,9 +829,11 @@ MAP10 = [
                          ('twins', 'Gemelos y adopción: la heredabilidad clásica', 'E · I'),
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
                          ('pgc18', 'TB y esquizofrenia: PGC 2018', 'E · I'),
+                         ('gwasirr', 'Manía irritable frente a eufórica: GWAS', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
-    [('Neurobiología y marcadores', PURPLE, [('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
-                                             (108, 'Genética compartida y neuroimagen', 'E · H'),
+    [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
+                                             ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
+                                             ('neuroman', 'Neuroanatomía funcional de la manía', 'E · H · I'),
                                              (111, 'Autorregistro diario y neuroimagen', 'E · H · I'),
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I'),
@@ -890,7 +893,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Doce láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Catorce láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
@@ -1699,7 +1702,7 @@ MAP2 = [
                                       ('cidival', 'Cribar y entrevistar: acierto de cada instrumento', 'E · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
                            ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
-                           ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
+                           (('creatfk', 'creat23'), 'Creatividad: estudios 2005–2014 y metaanálisis 2023', 'E · H')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
@@ -1776,7 +1779,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y ocho láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y nueve láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
@@ -1804,8 +1807,10 @@ MAP3 = [
                                    ('ndpface', 'Subfenotipo del neurodesarrollo (FACE-BD)', 'E · I')])],
     [('Hipótesis con pruebas parciales', OCHRE, [('kindling', 'Kindling y sensibilización: cuatro predicciones', 'E · H · I'),
                                                 ('primacy', 'Primacía de la manía (Koukopoulos)', 'H · E · I'),
+                                                ('htamood', '¿Es la manía la hipertensión del ánimo?', 'H · I'),
                                                 ('rhythms', 'Ritmos sociales y circadianos', 'E · H · I'),
                                                 ('reward', 'Activación conductual y recompensa', 'E · H · I'),
+                                                ('hopfield', 'Ruido neural y recompensa: dos modelos', 'H · E · I'),
                                                 ('neuroprog', 'Neuroprogresión y estadios', 'H · E · I'),
                                                 ('dopamine', 'Hipótesis dopaminérgica', 'H · E · I'),
                                                 ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E'),
@@ -1855,7 +1860,7 @@ OPEN3 = [
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Dieciséis láminas: HiTOP, el modelo de Watson, RDoC, la estadificación, ACE, el eje maníaco-depresivo, el modelo biaxial, el neurodesarrollo, seis hipótesis y un árbol de derivación.',
+                  'Dieciocho láminas: HiTOP, el modelo de Watson, RDoC, la estadificación, ACE, el eje maníaco-depresivo, el modelo biaxial, el neurodesarrollo, ocho hipótesis y un árbol de derivación.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')
