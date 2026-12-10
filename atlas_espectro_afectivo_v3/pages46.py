@@ -1590,7 +1590,7 @@ MAP1 = [
      ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
                                                 ('epiman', 'EPIMAN: clínico y paciente', 'E · I'),
-                                                ('gpinto03', 'Cinco dimensiones (2003)', 'E · I')]),
+                                                (('gpinto03', 'schn88'), 'Dimensiones; manía de Schneider', 'E · I')]),
      ('Manía delirante y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
                                            ('nmdadm', 'Encefalitis anti-NMDAR (2020)', 'E · I'),
                                            ('catman77', 'Catatonía en 123 maníacos (1977)', 'E · I')]),
@@ -1600,7 +1600,7 @@ MAP1 = [
                                (28, 'Temperamentos afectivos', 'E · H · I')]),
      ('Mundo vivido del espectro', BLUE, [(('fenminkow', 'fenclock'), 'Tiempo vivido en la manía: Minkowski, Binswanger, entrevistas', 'H · E · I'),
                                           ('fenbody', 'Cuerpo, temple y mundo en la manía', 'E · H · I'),
-                                          ('fenother', 'El otro, el yo y el delirio', 'E · I'),
+                                          (('fenother', 'sassint'), 'El otro, el yo; intersubjetividad', 'E · H · I'),
                                           ('fentypus', 'Typus melancholicus', 'E · H · I'),
                                           ('fenmixed', 'Estados mixtos y transiciones', 'E · H · I'),
                                           ('fenmatrix', 'Matriz de estatuto', 'I')])],
@@ -1661,7 +1661,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cuarenta y nueve láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
+                  'Cincuenta y una láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
@@ -1682,7 +1682,7 @@ def chap1synth(n, part):
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
-                                      ('kraepcrit', 'Kraepelin y sus críticos, de Kahlbaum a Leonhard', 'H · E'),
+                                      (('kraepcrit', 'klerman81'), 'Kraepelin y sus críticos; el espectro de Klerman', 'H · E'),
                                       ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
                                       ('angst98', 'Hipomanía breve en Zúrich: validadores', 'E · I'),
                                       ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
@@ -1774,7 +1774,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y siete láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y ocho láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
