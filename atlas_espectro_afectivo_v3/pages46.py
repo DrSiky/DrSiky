@@ -1668,6 +1668,7 @@ def chap1synth(n, part):
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
+                                      ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       ('specfig', 'Del concepto a la cifra: EPIDEP y encuestas', 'H · E · I'),
                                       ('concobj', 'El espectro amplio y sus objeciones', 'H · E · I'),
@@ -1680,11 +1681,14 @@ MAP2 = [
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
-                                          ('epidep2h', 'Bipolar II½ y temperamento familiar', 'E · I')]),
+                                          ('epidep2h', 'Bipolar II½ y temperamento familiar', 'E · I'),
+                                          ('tempsub', 'Temperamentos: dos disposiciones, sin gradiente', 'E · I')]),
      ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
                                   ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I'),
                                   ('unityhet', 'Un espectro o varios síndromes', 'E · H · I'),
-                                  ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I')]),
+                                  ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I'),
+                                  ('dailyesm', 'El espectro en la vida diaria', 'E · I'),
+                                  ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
                            ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
                            ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
@@ -1745,7 +1749,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Veintidós láminas sobre la historia y las propuestas del espectro, sus objeciones y prevalencias, la validez de las entrevistas, su carga depresiva, el temperamento y el debate sobre su unidad.',
+                  'Veintiséis láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, vida diaria, contrapolaridad y unidad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
@@ -1767,7 +1771,8 @@ MAP3 = [
                                                 (14, 'RDoC y estadificación clínica', 'E · H · G'),
                                                 (15, 'El modelo ACE: actividad, cognición y emoción', 'H · E · I')]),
      ('Situar los modelos', NAVY, [(16, 'Mapa de los modelos y lugar del atlas', 'I · G'),
-                                   (17, 'Modelos del eje maníaco-depresivo: una, dos o un sistema', 'H · I · G')])],
+                                   (17, 'Modelos del eje maníaco-depresivo: una, dos o un sistema', 'H · I · G'),
+                                   ('biaxial', 'Modelo biaxial: rango y tonicidad', 'H · I')])],
     [('Hipótesis con pruebas parciales', OCHRE, [('kindling', 'Kindling y sensibilización: cuatro predicciones', 'E · H · I'),
                                                 ('primacy', 'Primacía de la manía (Koukopoulos)', 'H · E · I'),
                                                 ('rhythms', 'Ritmos sociales y circadianos', 'E · H · I'),
@@ -1809,8 +1814,7 @@ PROP3 = [
     (6, 'ACE: actividad, cognición y emoción cambian por separado hacia la excitación o la inhibición (P75, 2018; P76, 2019).'),
     (6, 'El DSM-III siguió a Leonhard, no a Kraepelin, al separar bipolar y unipolar (P07; P263, 2013).'),
     (6, 'Kindling: cada episodio sensibiliza al siguiente; dos predicciones apoyadas y dos parciales (Post 1986 y 1990, según L13).'),
-    (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),
-]
+    (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),]
 OPEN3 = [
     (6, '¿Una enfermedad, dos o un sistema? Un artículo teórico (P240, 1999), un ensayo (P241, 2007) y una revisión de modelos '
         'matemáticos (P239, 2025), sin datos que decidan.'),
@@ -1822,7 +1826,7 @@ OPEN3 = [
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Trece láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo, seis hipótesis con pruebas parciales o sin prueba directa y un árbol de derivación de los modelos.',
+                  'Catorce láminas: HiTOP, RDoC, la estadificación, ACE, las teorías del eje maníaco-depresivo, el modelo biaxial, seis hipótesis y un árbol de derivación.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')

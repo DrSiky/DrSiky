@@ -131,6 +131,9 @@ LEADS = {
         'Areteo ya describió manía y melancolía en la misma persona; Baillarger y Falret (1854) y Kraepelin (1899) las unieron, y '
         'Kleist, Leonhard, Angst y Perris las separaron por la polaridad (P933, 2012). El espectro tiene un sentido de gravedad y '
         'otro proporcional (P934, 2007).',
+    'Lo subumbral entra en el espectro: Pisa, Zúrich y Seattle (1999–2003)':
+        'La SCI-MOODS mide la manía subumbral; el unipolar hipertímico ocupa un lugar puente (P941, 1999). En Zúrich, el bipolar II '
+        'cierto y sospechoso igualó a la depresión mayor pura (P942, 2002); seis estudios dan un espectro del 2,8 al 6,5 % (P943, 2003).',
     'El espectro amplio y sus objeciones: cifras, definiciones y valor predictivo':
         'Akiskal estima al menos un 5 % de espectro amplio (P935, 2007); las cifras poblacionales van del 0,3 al 8,3 % según la '
         'definición. Con una tasa base del 10 %, el valor predictivo de un cribado ronda el 50 % (P936, 2014).',
@@ -141,6 +144,12 @@ LEADS = {
     'La manía a lo largo de la vida: cinco dimensiones en 617 bipolares (2009)':
         'En 617 bipolares, la manía vital se organiza en activación psicomotora y euforia (componentes puros), inestabilidad e '
         'irritabilidad mixtas y un factor místico-psicótico (P940, 2009).',
+    'El espectro en la vida diaria: muestreo de experiencias (2011–2019)':
+        'Con ocho avisos diarios durante una semana, la personalidad hipomaníaca se asoció a un afecto negativo más reactivo, '
+        'variable e inestable y a cambios bruscos de ambos afectos, no a la inercia (P944, 2011; P945, 2019).',
+    'Contrapolaridad en la depresión mayor: tres grupos transdiagnósticos (2022)':
+        'En 300 deprimidos ingresados, el grupo con síntomas hipomaníacos intermedios tuvo más ideación psicótica, intentos e '
+        'ingresos; la depresión mixta de Koukopoulos lo distinguió y el especificador del DSM-5 no (P946, 2022).',
     'Espectro bipolar: del concepto a la cifra (1996–2011)':
         'En EPIDEP, el TB II pasó del 20 al 39 % de 493 depresiones al buscar hipomanías de 2 días, y el espectro sumó el 64,5 % '
         '(P928, 2006). Con entrevista estructurada, en población, mide el 4,4 % (P929, 2006) o el 2,4 % en 11 países (P196, 2011).',
@@ -179,6 +188,9 @@ LEADS = {
         'Según un resumen narrativo, el hipertímico acompaña a la manía clásica, el ciclotímico al TB II, a la ansiedad y a la '
         'suicidalidad, y el depresivo al TB III (L14, 2015). No hay magnitudes, y los datos sobre la hipertimia en familiares son '
         'opuestos entre estudios.',
+    'Temperamentos afectivos: dos disposiciones y ningún gradiente (2010–2012)':
+        'En 89 bipolares I, el factor ciclotímico-sensible se asoció a más depresiones e intentos, y el hipertímico a más manías e '
+        'ingresos (P947, 2012). En 927 sujetos, el TEMPS-A no ordenó del TB I a la depresión recurrente al ajustar (P948, 2010).',
     'Bipolar II: dos síndromes o un continuo (2019–2022)':
         'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad, un riesgo suicida elevado y mejor '
         'funcionamiento (P848, 2022). Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
@@ -221,6 +233,9 @@ LEADS = {
         'Dos enfermedades (P240, 1999), un espectro unido por la recurrencia (P241, 2007) o un sistema de dimensiones latentes cuya '
         'predicción se degrada en pocos días (P239, 2025). Ninguna fuente lo contrasta con datos propios; el DSM-III siguió a '
         'Leonhard (P07, P263, 2013).',
+    'Modelo biaxial: rango y tonicidad del ánimo (Askland y Parsons, 2006)':
+        'Hipótesis sin ensayo: el rango del ánimo dependería de la transducción química y la tonicidad, de la excitabilidad '
+        'eléctrica; la hipertonicidad respondería al litio y la hipotonicidad a la lamotrigina (P949, 2006).',
     'Kindling y sensibilización: cuatro predicciones, pruebas parciales':
         'De cuatro predicciones, dos apoyadas: más recurrencia por episodio (+15 % unipolar, +9 % bipolar; Zúrich, 1,52 con 4 '
         'episodios y 2,19 con 10) y menos peso del estrés, solo en unipolares. Sin corregir por el número de episodios aparece la '
@@ -598,7 +613,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 292–293) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 297–298) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
