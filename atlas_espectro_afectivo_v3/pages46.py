@@ -643,6 +643,8 @@ MAP8 = [
     [('Antidepresivos', OCHRE, [('fkadrule', 'La regla de Fountoulakis (2008)', 'E · I'),
                                 (88, 'Viraje: lo que miden ensayos y observación', 'E · I'),
                                 ('switch26', 'Viraje: revisión de 2026 y jóvenes en riesgo', 'E · H · I'),
+                                ('stimman', 'Metilfenidato y manía: registro sueco', 'E · I'),
+                                ('cyp2d6', 'CYP2D6 y viraje con antidepresivos', 'H · E · I'),
                                 (85, 'Antidepresivos, activación y reclasificación', 'E · F · I')]),
      ('Atribuir en el tiempo', BLUE, [(90, 'Curso 11: exposición, síntomas y reevaluación', 'G · F · E'),
                                       (91, 'Curso 12: reclasificación tras hipomanía', 'G · E · I'),
@@ -725,7 +727,7 @@ OPEN8 = [
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Veinticuatro láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
+                  'Veintiséis láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
