@@ -455,11 +455,13 @@ MAP5 = [
                                       (44, 'Escalas de gravedad y de temperamento', 'E · I'),
                                       ('scales', 'Escalas por dominio según Fountoulakis', 'E'),
                                       ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I'),
-                                      ('rmslara', 'RMS y marcadores de conducta', 'E · I')]),
+                                      ('rmslara', 'RMS y marcadores de conducta', 'E · I'),
+                                      ('troger26', 'MDQ y HCL-32 a tres meses, 2026', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
                                           ('misdx24', 'Bipolares tomados por unipolares en China, 2024', 'E · I'),
+                                          ('pradier21', 'De depresión a TB tras un antidepresivo, 2021', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
@@ -526,7 +528,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veintisiete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veintinueve láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -548,6 +550,7 @@ MAP7 = [
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I'),
                                 ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
                                 ('barlong', 'Criterios BAR a diez años', 'E · I'),
+                                ('lability21', 'Labilidad afectiva como predictor, 2021', 'E · I'),
                                 ('bpnosyouth', 'TB no especificado en jóvenes: COBY', 'E · I'),
                                 ('vmcyc', 'Ciclotimia en niños: LAMS, 2017', 'E · I'),
                                 ('ymrsyouth', 'YMRS en adolescentes deprimidos', 'E · I')])],
@@ -611,7 +614,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Doce láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Trece láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
