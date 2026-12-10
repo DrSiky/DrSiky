@@ -556,8 +556,9 @@ MAP7 = [
                                 ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
                                 ('barlong', 'Criterios BAR a diez años', 'E · I'),
                                 ('lability21', 'Labilidad afectiva como predictor, 2021', 'E · I'),
-                                ('bpnosyouth', 'TB no especificado en jóvenes: COBY', 'E · I'),
-                                ('vmcyc', 'Ciclotimia en niños: LAMS, 2017', 'E · I'),
+                                ('leib03', 'Fenotipos de la manía juvenil, 2003', 'H · I'),
+                                (('bpnosyouth', 'lams13'), 'TB no especificado en jóvenes: COBY y LAMS', 'E · I'),
+                                (('vmcyc', 'biedcd18'), 'Ciclotimia (LAMS) y trastorno de conducta', 'E · I'),
                                 (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
@@ -619,7 +620,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Quince láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Dieciocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
