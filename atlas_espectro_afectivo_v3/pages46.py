@@ -46,6 +46,7 @@ MAP4 = [
                       ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
+                       ('fagmix', 'Diagnóstico, carga y tratamiento: revisión de 2015', 'E · I'),
                        ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'E · I'),
                        (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I'),
                        ('mixthermo', 'Termómetro: antidepresivos en la depresión mixta', 'E · G · H')]),
@@ -72,7 +73,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Veintiuna láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Veintidós láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -458,6 +459,7 @@ MAP5 = [
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
+                                          ('misdx24', 'Bipolares tomados por unipolares en China, 2024', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
@@ -524,7 +526,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veintiséis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Veintisiete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -1685,6 +1687,7 @@ MAP2 = [
                                   ('vieta97', 'TB I frente a TB II en Barcelona, 1997', 'E · I'),
                                   ('akis95', 'Del TDM al TB II: predictores en 11 años', 'E · I'),
                                   ('akis06', 'Temperamento en eutimia: TB I, TB II y TDM', 'E · I'),
+                                  ('akben05', 'Depresión atípica: ¿variante del TB II?', 'E · I'),
                                   ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I'),
                                   ('dailyesm', 'El espectro en la vida diaria', 'E · I'),
                                   ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')])],
@@ -1745,7 +1748,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y tres láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y cuatro láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
