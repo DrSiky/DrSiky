@@ -412,6 +412,18 @@ LEADS = {
         'Solo la manía subumbral predijo el primer episodio (HR 7,57; P172, 2015); el curso va de antecedentes inespecíficos a la depresión y a la manía (P173, 2019); 32 % de trastorno grave a los 20 años (P703, 2014).',
     'Pródromo dimensional en descendencia de riesgo':
         'Labilidad, ansiedad-depresión y manía subumbral predicen el inicio: 49 % frente a 2 % según el perfil (P181, 2016); el pródromo dura 27,1 meses de media (P704, 2016).',
+    'Del DSM-I al DSM-5: cómo se definió el trastorno bipolar (1952–2013)':
+        'El DSM-III (1980) pasó de la recurrencia a la polaridad como eje y creó criterios por episodio; el DSM-5 (2013) añadió actividad o energía al criterio A (P953, 2016).',
+    'DSM-5 y el borrador de la CIE-11: convergencias y divergencias (2014)':
+        'Ambos exigen actividad o energía y separan bipolares de depresivos; la CIE-11 beta conserva el episodio mixto y no recoge el espectro subumbral. Kappa del TB I de 0,56 en los ensayos de campo del DSM-5 (P952, 2014).',
+    'Energía o actividad en el criterio A: cuántos diagnósticos se pierden':
+        'Exigir a la vez ánimo alterado y actividad o energía pierde entre un tercio y la mitad de las elevaciones en corte transversal, y casi ninguna en el diagnóstico de por vida (P951, 2021).',
+    'AREDOC: criterios bipolares reescritos con datos de pacientes (2020)':
+        'Criterios redactados desde los síntomas que afirman los pacientes; el número de ítems no separó el TB I del TB II, y la psicosis queda como única frontera (P950, 2020).',
+    'Hipomanía con antidepresivos: ¿efecto adverso o bipolaridad? (2004)':
+        'En unipolares tratados, el viraje es inferior al 1 % con ISRS y tricíclicos, menos que la conversión espontánea (mediana del 9,7 %): quien vira sería bipolar (P955, 2004).',
+    'Criterios de riesgo bipolar (BAR) a diez años (2008–2023)':
+        'De 28 jóvenes BAR, 8 desarrollaron un TB I o II en unos once años, frente a ninguno de 32 controles; hubo tantas transiciones en la segunda mitad del seguimiento como en la primera (P954, 2023).',
     'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento':
         'Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % (P866, 2010); a 30 años, el 2,5 % desarrolló un TB, predicho por la persistencia de los síntomas (P867, 2025).',
     'Estadiaje tridimensional MNF del consenso ISBD':
@@ -613,7 +625,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 297–298) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 303–304) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',

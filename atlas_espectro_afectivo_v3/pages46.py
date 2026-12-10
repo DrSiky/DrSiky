@@ -565,7 +565,8 @@ def chap5synth(n, part):
 MAP7 = [
     [('Riesgo familiar', BLUE, [(82, 'Descendencia de alto riesgo y estadios', 'E · H'),
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I'),
-                                ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I')])],
+                                ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
+                                ('barlong', 'Criterios BAR a diez años', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
@@ -626,7 +627,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Ocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Nueve láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -1568,7 +1569,12 @@ for _f in (chap15cover, chap15synth, chap16cover, chap16synth, chapApcover, chap
 MAP1 = [
     [('Criterios formales', NAVY, [(4, 'Gramática diagnóstica y límites', 'F'),
                                    (5, 'Precisiones temporales y terminológicas', 'F · E · I'),
-                                   ('icddsm', 'CIE-10 frente a DSM-5 en 2015', 'F · E')]),
+                                   ('icddsm', 'CIE-10 frente a DSM-5 en 2015', 'F · E'),
+                                   ('dsmhist', 'Del DSM-I al DSM-5, 1952–2013', 'H · E'),
+                                   ('dsmicd11', 'DSM-5 y el borrador de la CIE-11', 'E · I'),
+                                   ('energya', 'Energía o actividad en el criterio A', 'E · I'),
+                                   ('aredoc', 'AREDOC: criterios con datos de pacientes', 'E · I'),
+                                   ('adhypo', 'Hipomanía con antidepresivos', 'E · I')]),
      ('Historia y nosología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
                                        (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G')]),
      ('Matriz y geometría', BLUE, [((18, 20), 'Matriz fenomenológica: bandas A, B y C', 'I'),
@@ -1647,7 +1653,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Veintiocho láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido del espectro.',
+                  'Treinta y tres láminas: los criterios y su historia, el concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
