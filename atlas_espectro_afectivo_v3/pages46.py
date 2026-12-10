@@ -1579,7 +1579,7 @@ MAP1 = [
                                    ('aredoc', 'AREDOC: criterios con datos de pacientes', 'E · I'),
                                    ('adhypo', 'Hipomanía con antidepresivos', 'E · I'),
                                    ('ogasdsm', 'El DSM-5 revisado: logros y huecos', 'E · I'),
-                                   ('melanch', 'La melancolía como trastorno propio', 'E · I')]),
+                                   (('melanch', 'parkmel17'), 'La melancolía como trastorno propio', 'E · I')]),
      ('Historia, nosología y fenomenología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
                                        (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G'),
                                        (24, 'Fenomenología más allá de los criterios', 'E · F')]),
@@ -1672,7 +1672,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cincuenta y cinco láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
+                  'Cincuenta y seis láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
