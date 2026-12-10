@@ -57,7 +57,7 @@ def cover(entries, idx):
     c.setFillColor(TEAL); c.setFont('Roboto-Light', 30)
     c.drawString(60, 770, 'Cartas vitales de curso')
     c.setFillColor(NAVY); c.setFont('Roboto-Medium', 15)
-    c.drawString(60, 742, 'Atlas clínico-geométrico del espectro afectivo · v4.23 · las %d cartas reunidas' % len(entries))
+    c.drawString(60, 742, 'Atlas clínico-geométrico del espectro afectivo · v4.34 · las %d cartas reunidas' % len(entries))
     paras = [
         'Cada carta dibuja el curso de un caso tipo semana a semana: una barra por semana, hacia arriba la elevación y hacia abajo '
         'la depresión, con los umbrales de episodio marcados; debajo, carriles alineados con los episodios, el tratamiento, la '
@@ -103,7 +103,7 @@ def cover(entries, idx):
                 c.drawRightString(x + col_w, y, 'p. %d' % pg)
                 y -= 15
     c.setFillColor(GRAY); c.setFont('Roboto-Regular', 10)
-    c.drawString(60, 34, 'Fernando José Segovia Vera · Cartas vitales de curso · Atlas clínico-geométrico del espectro afectivo v4.23 · 7 diciembre 2026')
+    c.drawString(60, 34, 'Fernando José Segovia Vera · Cartas vitales de curso · Atlas clínico-geométrico del espectro afectivo v4.34 · 10 diciembre 2026')
     c.showPage(); c.save()
     return PdfReader(io.BytesIO(buf.getvalue()))
 
@@ -124,7 +124,7 @@ def main(atlas, out):
     w.add_outline_item('Glosario y guía de lectura', 1)
     for t, i in marks:
         w.add_outline_item(t, i)
-    w.add_metadata({'/Title': 'Cartas vitales de curso · Atlas clínico-geométrico del espectro afectivo v4.23',
+    w.add_metadata({'/Title': 'Cartas vitales de curso · Atlas clínico-geométrico del espectro afectivo v4.34',
                     '/Author': 'Fernando José Segovia Vera'})
     w.compress_identical_objects()
     with open(out, 'wb') as f:
