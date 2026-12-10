@@ -463,6 +463,7 @@ MAP5 = [
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
                                           (('misdx24', 'pradier21'), 'Tomados por unipolares: 2024 y 2021', 'E · I'),
                                           (('wino93', 'leonp15'), 'Firma clínica y rasgos que separan, 1993–2015', 'E · I'),
+                                          (('ramsley07', 'miola23'), 'Guías prácticas y clases latentes, 2007–2023', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
@@ -534,7 +535,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Cuarenta y tres láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Cuarenta y nueve láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -836,6 +837,7 @@ MAP10 = [
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
                                              ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
                                              ('neuroman', 'Neuroanatomía funcional de la manía', 'E · H · I'),
+                                             ('almeida13', 'Neuroimagen: depresión bipolar frente a unipolar', 'E · I'),
                                              (111, 'Autorregistro diario y neuroimagen', 'E · H · I'),
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I'),
@@ -895,7 +897,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Catorce láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Quince láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
