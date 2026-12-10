@@ -334,7 +334,8 @@ MAP6 = [
      ('Recaída y viraje', OCHRE, [((74, 'manpred'), 'Nuevo episodio, primer ingreso y reingreso', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
                                   ((76, 'fletch13'), 'Curso 10; vivencia del curso en el TB II', 'G · E · H'),
-                                  (77, 'Viraje entre estados: disparadores y modelos', 'E · H')])],
+                                  (77, 'Viraje entre estados: disparadores y modelos', 'E · H'),
+                                  (('bunn72a', 'bunn70'), 'Proceso de viraje: Bunney, 1970–1972', 'E · H · I')])],
     [('Polaridad predominante', PURPLE, [(69, 'Polaridad predominante y depresión bipolar o unipolar', 'E · H · I'),
                                          (70, 'Reglas y continuo de cinco fenotipos', 'H · E · I'),
                                          (71, 'El primer episodio anticipa la polaridad', 'E · H · I'),
@@ -373,7 +374,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Ochenta y tres láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ochenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
