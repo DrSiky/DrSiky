@@ -44,7 +44,8 @@ MAP4 = [
                       ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I'),
                       ('mixspec', 'Especificador mixto en depresiones y manías', 'E · I'),
                       ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I'),
-                      ('daia22', 'DAIA en la depresión mixta, 2022', 'E · I')]),
+                      ('daia22', 'DAIA en la depresión mixta, 2022', 'E · I'),
+                      (('benazzi04', 'miller16'), 'Depresión mixta: definición, umbral y validadores, 2004–2016', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
                        ('fagmix', 'Diagnóstico, carga y tratamiento: revisión de 2015', 'E · I'),
@@ -74,7 +75,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Veintitrés láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Veintiocho láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
