@@ -1044,6 +1044,24 @@ PARA += [
       'depresivos fueron mucho más largos que los maníacos en todos',
       'los subtipos, salvo el psicótico. La depresión explica la mayor',
       'parte del tiempo enfermo y de la carga.'],
-     '1.130 pacientes tratados, 16,7 años de riesgo: el episodio depresivo duró más que el maníaco en todos los subtipos, y solo en el '
-     'psicótico la manía ocupó casi tanto tiempo como la depresión. La depresión explica la mayor parte de la carga.', 4),
+     '1.130 pacientes, 16,7 años de riesgo: el episodio depresivo duró más que el maníaco en todos los subtipos (5,2 frente a 3,5 '
+     'meses); solo en el psicótico la manía ocupó algo más tiempo que la depresión (21,6 frente a 20,8 %).', 4),
+    (['En 322 pacientes con TDM y 516 bipolares, el afecto deprimido',
+      'fue el nodo central y la estructura de la red no difirió. En otra',
+      'cohorte de 143, la red bipolar estuvo guiada por la',
+      'neurocognición. Asociación, no causalidad.'],
+     'En 322 pacientes con TDM y 516 bipolares, el afecto deprimido fue el nodo central y la estructura de la red no difirió. En otra '
+     'cohorte de 143 (56 con bipolar I), la red bipolar estuvo guiada por la neurocognición. Asociación, no causalidad.', 4),
+    (['Revisión de estado del arte: el bipolar II se',
+      'confunde a menudo con la depresión mayor y',
+      'se solapa con el trastorno límite; su tasa de',
+      'suicidio consumado es al menos equivalente',
+      'a la del bipolar I.'],
+     'Revisión de estado del arte: el bipolar II se confunde a menudo con la depresión mayor y se solapa con el trastorno límite; '
+     'su tasa de suicidio consumado es al menos equivalente a la del bipolar I (P118, 2025).', 5),
+    (['Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una',
+      'enfermedad cerebral, y no solo en episodios espontáneos. Bipolar 0 (esquizofrenia) es una extensión',
+      'del propio autor; el esquema de Akiskal suele empezar en ½.'],
+     'Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una enfermedad cerebral, y no '
+     'solo en episodios espontáneos. P206 atribuye toda la escalera a Akiskal y colaboradores, cuyo esquema suele empezar en ½.', 3),
 ]

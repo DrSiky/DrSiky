@@ -1708,7 +1708,7 @@ EST2 = [
         '(P144, 2009).'),
     (4, 'En el bipolar II, los síntomas depresivos ocupan el 50,3 % de las semanas y los hipomaníacos el 1,3 % (P13, 2003); '
         'los episodios depresivos duran más que los maníacos (P157, 2017).'),
-    (4, 'Un familiar de primer grado bipolar: 27–32 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
+    (4, 'Un familiar de primer grado bipolar: 27–34 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
     (2, 'El viraje con antidepresivos en la depresión unipolar fue del 3,42 % al año en 51 estudios (P686, 2013).'),
     (2, 'La ciclación rápida afectó al 16,3 % de 2.054 ingresos, y más de la mitad respondió al menos en parte al litio '
         '(P675, 2003).'),
@@ -1731,7 +1731,7 @@ OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
     (6, 'Validación. El trastorno del espectro bipolar se presenta como definición heurística, sin consenso sobre sus límites (P197, 2001; L01, 2008).'),
     (6, 'Depresión mixta. El constructo de Koukopoulos tiene validación limitada (P09, 2005; P10, 2015).'),
-    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes, la neurocognición parece guiar la red '
+    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes (56 con bipolar I), la neurocognición parece guiar la red '
         'bipolar (P163, 2023); el diseño no permite hablar de causa.'),
     (4, 'Bipolar II: ¿dos síndromes o un continuo? En 1.377 pacientes, el TB II tuvo depresiones más largas y mejor '
         'funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '

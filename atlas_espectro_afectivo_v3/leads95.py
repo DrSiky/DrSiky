@@ -135,8 +135,8 @@ LEADS = {
         '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P13, 2003), y los '
         'episodios depresivos duran más que los maníacos (P157, 2017).',
     'Espectro y bipolaridad subumbral: historia familiar y propuestas':
-        'En 305 historias, el 27–32 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
-        'depresión mayor; los intentos de suicidio solo fueron más frecuentes en el bipolar I (P518, 2007). El sobrediagnóstico es '
+        'En 305 historias, el 27–34 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
+        'depresión mayor; solo el bipolar I tuvo más intentos de suicidio que el no especificado y la depresión recurrente (P518, 2007). El sobrediagnóstico es '
         'uno de los cinco problemas que señala la revisión sobre la bipolaridad subumbral (P517, 2011).',
     'WPA 2002: límites del espectro y pronóstico':
         'En 2002, Akiskal daba por consistente un espectro más amplio que el DSM-IV (L15, opinión de experto) y Marneros y Brieger '

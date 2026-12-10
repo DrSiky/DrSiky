@@ -130,14 +130,14 @@ def spectfam(n, part):
     panel(it, 50, t0, 590, t1, 'Historia familiar e intentos por diagnóstico (P518, 2007)', accent=MAN)
     para(it, 68, t0 + 56, 'Revisión de 305 historias clínicas: bipolar I, II y no especificado frente a depresión mayor.', 504,
          size=9.6, lead=12.6, color=INK)
-    y = bars(it, 68, t0 + 100, [('Bipolar I, II o no especificado', 32.0, MAN, '27–32 %'),
+    y = bars(it, 68, t0 + 100, [('Bipolar I, II o no especificado', 34.0, MAN, '27–34 %'),
                                 ('Depresión mayor', 11.0, DEP, '11 %')], 45.0, 504, 210, pitch=26, lsize=9.8, h=11)
     it.append(text(68, t0 + 86, 'Familiar de primer grado con bipolaridad', 'Roboto-Medium', 9.4, NAVY))
     y = bars(it, 68, y + 30, [('Bipolar I', 42.0, MAN, '42 %'), ('Bipolar no especificado', 17.0, OCHRE, '17 %'),
                               ('Depresión recurrente', 16.0, DEP, '16 %')], 45.0, 504, 210, pitch=26, lsize=9.8, h=11)
     it.append(text(68, y - 92, 'Intentos de suicidio', 'Roboto-Medium', 9.4, NAVY))
-    para(it, 68, y + 6, 'El grupo bipolar se dibuja con el máximo del intervalo publicado (27–32 %). Estudio retrospectivo de '
-         'una consulta.', 504, size=9.0, lead=11.8, color=GRAY)
+    para(it, 68, y + 6, 'Tabla 3: 27 % no especificado, 34 % bipolar II, 32 % bipolar I (el resumen dice 27–32 %); se dibuja el '
+         'máximo. Estudio retrospectivo de una consulta terciaria.', 504, size=9.0, lead=11.8, color=GRAY)
     yy = y + 44
     it.append(line_top(68, yy, 572, yy, stroke=LINE, lw=0.6))
     para(it, 68, yy + 20, 'Unipolares con historia familiar bipolar (P120, 2003): el 20 % de 135 unipolares la tenía. Ese subgrupo '
@@ -168,7 +168,7 @@ def spectfam(n, part):
             'Inicio precoz de la depresión e historia familiar bipolar aparecen también en las formas «blandas». Son los '
             'validadores que más se repiten en 2003–2007.']),
         dict(title='Qué no lo distingue', pill='E · P518', body=[
-            'Los intentos de suicidio fueron más frecuentes solo en el bipolar I. Indican gravedad más que pertenencia al '
+            'Solo el bipolar I superó en intentos de suicidio, con significación, al no especificado y a la depresión recurrente. Los intentos indican gravedad más que pertenencia al '
             'espectro.']),
         dict(title='Lectura en el atlas', pill='I', body=[
             'Las propuestas subumbrales piden registrar los marcadores no maníacos. Aumentan la sensibilidad, pero el riesgo de '

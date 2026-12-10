@@ -29,7 +29,7 @@ def bp2debate(n, part):
          ('Argumento de circularidad', 'Si los grupos se forman por la gravedad de la manía, que difieran en gravedad es esperable y no prueba que sean entidades '
                                        'distintas (P847).'),
          ('Propuesta dimensional', 'Bajar el umbral de duración a 2 días y anotar los días de síntomas maníacos, en lugar de cortar en 4 y en 7 (P847).'),
-         ('Estado', 'Sin resolver. P847 afirma que cuatro décadas de investigación no han dado pruebas inequívocas para dividir el trastorno; P848 sostiene lo contrario.',
+         ('Estado', 'Sin resolver. P847 afirma que más de cuatro décadas de investigación no han dado pruebas inequívocas para dividir el trastorno; P848 sostiene lo contrario.',
           ESTADO['Sin probar'])],
         'Lo que distinguió al TB II del TB I (P848, n = 1.377)',
         [('Dominio', 524), ('Hallazgo en el TB II frente al TB I', 676), ('Según P847', 1050)],
