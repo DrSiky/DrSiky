@@ -1723,7 +1723,7 @@ MAP2 = [
                                   ('vieta97', 'TB I frente a TB II en Barcelona, 1997', 'E · I'),
                                   ('akis95', 'Del TDM al TB II: predictores en 11 años', 'E · I'),
                                   ('akis06', 'Temperamento en eutimia: TB I, TB II y TDM', 'E · I'),
-                                  ('akben05', 'Depresión atípica: ¿variante del TB II?', 'E · I'),
+                                  (('akben05', 'mallmann21'), 'Depresión atípica: TB II, límite y curso', 'E · I'),
                                   ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I'),
                                   ('dailyesm', 'El espectro en la vida diaria', 'E · I'),
                                   ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')])],
@@ -1784,7 +1784,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y nueve láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Cuarenta y tres láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
