@@ -198,6 +198,9 @@ LEADS = {
         'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad, un riesgo suicida elevado y mejor '
         'funcionamiento (P848, 2022). Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
         '(P847, 2022). El debate sigue abierto, y el TB II no equivale a «leve».',
+    'El TB II no es un mito: las dos respuestas de 2019':
+        'Nierenberg: sin fisiopatología conocida, la falta de diferencias biológicas no invalida el TB II. Vieta: su utilidad está en '
+        'separarlo del TDM, y su fiabilidad en el DSM-5 fue buena (P967, P968, 2019).',
     'CRDC-BP (2022): criterios de investigación frente al DSM':
         'Proponen una hipomanía de dos días, el control cognitivo como frontera con la manía, tres tipos de depresión mixta y la '
         'manía unipolar como categoría propia (P849, 2022). Es una revisión narrativa de consenso: sirve para investigar, no para '
@@ -205,6 +208,12 @@ LEADS = {
     'Un espectro o varios síndromes: fronteras, herencia y diferencias (1992–2022)':
         'En gemelos, la heredabilidad fue de 0,73 (TB I), 0,77 (con TB II) y 0,71 (con ciclotimia), sin ambiente compartido '
         '(P930, 2008); el TB II difiere en curso (P848, 2022). Ningún validador separa los tipos (P931, 1992).',
+    'TB I frente a TB II: una frontera trazada por el DSM (2014)':
+        'Mismos síntomas para manía e hipomanía: la frontera la ponen psicosis, ingreso y deterioro. Definido el TB I por la psicosis, '
+        'la depresión psicótica fue del 41 % frente al 0 % (P965, 2014).',
+    'TB I frente a TB II en Barcelona: más episodios, menos psicosis (1997)':
+        'El TB II tuvo 12,6 episodios frente a 6,3, pero 1,0 ingresos frente a 3,0 y psicosis en el 45 frente al 90 %; inicio a los '
+        '31 frente a los 22 años (P966, 1997).',
     'Creatividad y trastorno del ánimo: escritores y artistas':
         'En las biografías de personas eminentes, la depresión, la bipolaridad y el suicidio superan las tasas de la población '
         '(Ludwig 1992). En Iowa, el 43 % de 30 escritores tuvo un trastorno bipolar, frente al 10 % de los controles (Andreasen '
@@ -650,7 +659,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 312–313) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 315–316) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
