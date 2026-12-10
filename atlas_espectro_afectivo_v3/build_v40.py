@@ -104,6 +104,7 @@ import pages126 as P126   # v4.48: correlatos de la manía (P1029–P1036)
 import pages127 as P127   # v4.49: manía inducida (P1037–P1039)
 import pages128 as P128   # v4.50: depresión bipolar, diferencial clínico (P1040–P1045)
 import pages129 as P129   # v4.51: depresión bipolar, diferencial práctico (P1046–P1052)
+import pages130 as P130   # v4.52: depresión bipolar, subtipos y estabilidad (P1053–P1058)
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
@@ -180,8 +181,9 @@ from refs117 import REFS117   # v4.48: P1029–P1036
 from refs118 import REFS118   # v4.49: P1037–P1039
 from refs119 import REFS119   # v4.50: P1040–P1045
 from refs120 import REFS120   # v4.51: P1046–P1052
+from refs121 import REFS121   # v4.52: P1053–P1058
 import annex313 as AX
-AX.VERSION = 'v4.51'
+AX.VERSION = 'v4.52'
 AX.FECHA = '10 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
@@ -259,7 +261,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE + P130.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -537,6 +539,8 @@ P128.PG = P46.PG
 P128.POS = POS48
 P129.PG = P46.PG
 P129.POS = POS48
+P130.PG = P46.PG
+P130.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
@@ -601,7 +605,7 @@ AXEND = AX0 + len(AXSEQ) - 1
 BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
 BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101 + REFS102 + REFS103 + REFS104 + REFS105 + REFS106 + REFS107 + REFS108 + REFS109 + REFS110 + REFS111 + REFS112 + REFS113 + REFS114 + REFS115 + REFS116 + REFS117 + REFS118 + REFS119 + REFS120
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101 + REFS102 + REFS103 + REFS104 + REFS105 + REFS106 + REFS107 + REFS108 + REFS109 + REFS110 + REFS111 + REFS112 + REFS113 + REFS114 + REFS115 + REFS116 + REFS117 + REFS118 + REFS119 + REFS120 + REFS121
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
@@ -770,7 +774,7 @@ def build(src, out):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
     # v4.24: láminas posteriores a las correcciones; v4.25: también la quinta página de la síntesis ampliada del cap. 14; v4.46: tercera del cap. 6
-    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE]
+    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE + P130.PLACE]
                         + [POS48[k] for k in ('brev_1_3', 'brev_2_2', 'brev_4_2', 'brev_5_2', 'brev_6_3', 'brev_5_3', 'brev_5_4', 'brev_14_5') if k in POS48])
     P102.apply(pages, LOG)   # v4.5: revisión del cap. 1
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas

@@ -43,7 +43,8 @@ MAP4 = [
                       (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I'),
                       ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I'),
                       ('mixspec', 'Especificador mixto en depresiones y manías', 'E · I'),
-                      ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I')]),
+                      ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I'),
+                      ('daia22', 'DAIA en la depresión mixta, 2022', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
                        ('fagmix', 'Diagnóstico, carga y tratamiento: revisión de 2015', 'E · I'),
@@ -73,7 +74,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Veintidós láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Veintitrés láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -329,7 +330,7 @@ MAP6 = [
                                 (('rcseason', 'rc08'), 'Ciclación rápida: estación, tratamiento, EPIMAN', 'E · H · I')]),
      ('Recaída y viraje', OCHRE, [((74, 'manpred'), 'Nuevo episodio, primer ingreso y reingreso', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
-                                  (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
+                                  ((76, 'fletch13'), 'Curso 10; vivencia del curso en el TB II', 'G · E · H'),
                                   (77, 'Viraje entre estados: disparadores y modelos', 'E · H')])],
     [('Polaridad predominante', PURPLE, [(69, 'Polaridad predominante y depresión bipolar o unipolar', 'E · H · I'),
                                          (70, 'Reglas y continuo de cinco fenotipos', 'H · E · I'),
@@ -337,7 +338,7 @@ MAP6 = [
                                          (72, 'Polaridad de inicio y en la edad avanzada', 'E · I'),
                                          (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
-                                  ((79, 'resid24'), 'Síntomas residuales y función en la eutimia', 'E · H'),
+                                  ((79, 'subsyn08'), 'Síntomas residuales: función y TB frente a TDM', 'E · H'),
                                   (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
@@ -367,7 +368,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cincuenta láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cincuenta y dos láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -1595,7 +1596,7 @@ MAP1 = [
     [('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
                                                    ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
                                                    ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
-                                                   ('bpdepsx', 'Depresión bipolar: síntomas somáticos y psicosis', 'E · I')]),
+                                                   (('bpdepsx', 'perlis09'), 'Depresión bipolar: síntomas, subtipos y estabilidad', 'E · I')]),
      ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
                                                 (('epiman', 'mvas01'), 'EPIMAN: clínico y paciente', 'E · I'),
@@ -1670,7 +1671,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cincuenta y dos láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
+                  'Cincuenta y cinco láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
