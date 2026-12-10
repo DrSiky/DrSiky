@@ -698,11 +698,20 @@ def fpg(p):
     return p
 
 
-def _remap(t, lead=False):
+def _remap(t, lead=False, split=''):
     import re
     if not NEWPG or not isinstance(t, str):
         return t
-    num = lambda g: re.sub(r'\d+', lambda d: str(fpg(int(d.group(0)))), g)
+
+    def _tok(m):
+        if m.group(2) is None:
+            return str(fpg(int(m.group(0))))
+        a, b = int(m.group(1)), int(m.group(2))
+        fa, fb = fpg(a), fpg(b)
+        if split and b == a + 1 and fb > fa + 1:   # dos páginas contiguas separadas ahora por una lámina nueva
+            return '%d%s%d' % (fa, split, fb)
+        return '%d–%d' % (fa, fb)
+    num = lambda g: re.sub(r'(\d+)(?:–(\d+))?', _tok, g)
     t = _PREF.sub(lambda m: m.group(1) + num(m.group(2)), t)
     if lead:   # número partido al final de la línea anterior («pp.» / «133–183).»)
         t = re.sub(r'^\d+(?:[–-]\d+)?(?=[).,;\s]|$)', lambda m: num(m.group(0)), t)
@@ -711,10 +720,11 @@ def _remap(t, lead=False):
 
 def _pick(old, new, count):
     """Devuelve (viejo, nuevo) en la paginación actual: prueba el texto desplazado y, si no aparece, el original."""
-    for lead in (False, True):
-        ro = _remap(old, lead)
-        if ro != old and count(ro):
-            return ro, _remap(new, lead)
+    for split in ('', ', ', ' y '):
+        for lead in (False, True):
+            ro = _remap(old, lead, split)
+            if ro != old and count(ro):
+                return ro, _remap(new, lead, split)
     # el texto viejo no estaba desplazado: sus cifras son de un libro o literales; las que el nuevo repite se conservan
     keep = set(m.group(0) for m in _PREF.finditer(old))
     return old, _PREF.sub(lambda m: m.group(0) if m.group(0) in keep else _remap(m.group(0)), new)

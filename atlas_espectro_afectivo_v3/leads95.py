@@ -244,6 +244,14 @@ LEADS = {
         'El 1,36 % de 67.807 pacientes con depresión recibió un diagnóstico de TB a los tres meses del primer antidepresivo; un modelo de historia clínica alcanzó un AUC de 0,76 (P978).',
     'Labilidad afectiva como predictor prospectivo del TB (2021)':
         'La labilidad afectiva previa se asoció con TB en 6 de 8 estudios prospectivos y con el espectro bipolar en los 4 que lo evaluaron, con calidad mayoritariamente regular o pobre (P979).',
+    'Estabilidad del diagnóstico de TB en 37 estudios (2019)':
+        'En 37 estudios, la consistencia del diagnóstico fue del 77,4 % hacia delante y del 67,6 % hacia atrás; en los centrados en el TB, la retrospectiva bajó al 39,9 % (P981).',
+    'Kleine-Levin oculto tras una depresión «resistente» (2013)':
+        'Un TB I grave ocultó 24 años un síndrome de Kleine-Levin: la hipersomnia episódica se tomó por depresión atípica resistente (P984, caso único).',
+    'TB y TDAH en la infancia: comorbilidad y diferencias (2015)':
+        'El 48 % de los jóvenes con TB tiene TDAH; separan al TB el ánimo disfórico cambiante, la menor necesidad de sueño, la psicosis y el curso fluctuante (P982).',
+    'F23 frente a esquizoafectivo bipolar: Halle (2002)':
+        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983).',
     'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
         'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
         'suicidio y comorbilidad que los controles (P971, 1998).',
@@ -692,7 +700,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 329–330) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 333–334) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',

@@ -467,16 +467,20 @@ MAP5 = [
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
                                           (46, 'Predictores, marcadores y bienestar', 'E · H'),
                                           (47, 'Infradiagnóstico: las cifras de 1994–2000', 'E · I'),
-                                          (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G')])],
+                                          (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G'),
+                                          ('dxstab19', 'Estabilidad del diagnóstico: 37 estudios', 'E · I')])],
     [('Diagnóstico diferencial', OCHRE, [(49, 'Causas médicas y farmacológicas', 'E · I · H'),
+                                         ('kls13', 'Kleine-Levin tras una depresión resistente', 'E · I'),
                                          (50, 'Diferencial y comorbilidad: preguntas clave', 'E · I · F'),
                                          (51, 'Bipolar II frente a trastorno límite', 'E · I'),
                                          ('bpdcrit', 'Límite frente a bipolar: los criterios uno por uno', 'E · I'),
                                          ('bpdcourse', 'Bipolar y límite: solapamiento y orden de aparición', 'E · H'),
                                          ('ocdbp', 'TOC y trastorno bipolar', 'E · I'),
+                                         ('adhdbd', 'TB y TDAH en la infancia', 'E · I'),
                                          ('bpdrx', 'Personalidad y límite: desarrollo, eje II y fármacos', 'E · I')]),
      ('Psicosis', PURPLE, [(52, 'Psicosis, catatonía y contexto perinatal', 'F · E · I · H'),
                            (53, 'Psicosis cicloide de Leonhard en el diferencial', 'E · I · G'),
+                           ('atpd02', 'F23 frente a esquizoafectivo bipolar', 'E · I'),
                            (54, 'Trastorno esquizoafectivo: estabilidad y fiabilidad', 'E · I · H'),
                            (55, 'Psicosis en la depresión: polaridad y pronóstico', 'E · I')])],
 ]
@@ -528,7 +532,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veintinueve láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Treinta y tres láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
