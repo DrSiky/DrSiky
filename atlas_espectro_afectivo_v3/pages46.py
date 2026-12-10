@@ -321,7 +321,7 @@ MAP6 = [
                                  (65, 'Transiciones y revisión diagnóstica', 'I · G')]),
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 ('convyouth', 'Conversión en registros y en jóvenes', 'E · I'),
-                                ('convmark', 'Conversión, cribado, suicidio y cognición', 'E · I'),
+                                (('convmark', 'pfen16'), 'Conversión: cribado, predictores y cognición', 'E · I'),
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
@@ -369,7 +369,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cincuenta y dos láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cincuenta y cuatro láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -563,7 +563,8 @@ MAP7 = [
                                 ('leib03', 'Fenotipos de la manía juvenil, 2003', 'H · I'),
                                 (('bpnosyouth', 'lams13'), 'TB no especificado en jóvenes: COBY y LAMS', 'E · I'),
                                 (('vmcyc', 'biedcd18'), 'Ciclotimia (LAMS) y trastorno de conducta', 'E · I'),
-                                (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I')])],
+                                (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I'),
+                                (('oqu13', 'yang23'), 'Depresión juvenil bipolar o unipolar; familia', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
@@ -624,7 +625,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Dieciocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Veintidós láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
