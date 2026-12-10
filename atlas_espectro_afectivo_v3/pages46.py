@@ -1587,6 +1587,9 @@ MAP1 = [
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
                                                 ('epiman', 'EPIMAN: clínico y paciente', 'E · I'),
                                                 ('gpinto03', 'Cinco dimensiones (2003)', 'E · I')]),
+     ('Manía delirante y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
+                                           ('nmdadm', 'Encefalitis anti-NMDAR (2020)', 'E · I'),
+                                           ('catman77', 'Catatonía en 123 maníacos (1977)', 'E · I')]),
      ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
                                (27, 'Fenomenología diferencial y frontera con el trastorno límite', 'F · E · I'),
                                (25, 'Bipolos de síntomas: depresión y manía en espejo', 'I · G'),
@@ -1654,7 +1657,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cuarenta y dos láminas: los criterios y su historia, la melancolía, el concepto, la matriz fenomenológica, la clínica clásica y la estructura de la manía, la manía unipolar, la depresión bipolar y el mundo vivido.',
+                  'Cuarenta y cinco láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica y estructura de la manía, manía unipolar, delirante y catatónica, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
