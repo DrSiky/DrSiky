@@ -1575,7 +1575,10 @@ MAP1 = [
                                    (21, 'Conectores entre perfiles y capas', 'I'),
                                    (22, 'Cartografía de dimensiones, no de gravedad', 'G · I · E'),
                                    (23, 'La identidad se conserva al cambiar de plano', 'G · I')]),
-     ('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')])],
+     ('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')]),
+     ('Manía unipolar', RED, [('umhist', 'Historia, familia y mortalidad (2015)', 'E · I'),
+                              ('umcomm', 'Nueve encuestas poblacionales (2019)', 'E · I'),
+                              ('umclin', 'India e Italia (2021–2025)', 'E · I')])],
     [('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
                                                    ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
                                                    ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
@@ -1651,7 +1654,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Treinta y nueve láminas: los criterios y su historia, la melancolía, el concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido.',
+                  'Cuarenta y dos láminas: los criterios y su historia, la melancolía, el concepto, la matriz fenomenológica, la clínica clásica y la estructura de la manía, la manía unipolar, la depresión bipolar y el mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
