@@ -41,7 +41,9 @@ MAP4 = [
                       (35, 'El umbral cambia el diagnóstico', 'E · I'),
                       (36, 'Dinámica momentánea de las configuraciones mixtas', 'E · G'),
                       (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I'),
-                      ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I')]),
+                      ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I'),
+                      ('mixspec', 'Especificador mixto en depresiones y manías', 'E · I'),
+                      ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
                        ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'E · I'),
@@ -70,7 +72,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Diecinueve láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Veintiuna láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -90,31 +92,8 @@ def chap4cover(n, part):
         para(it, x0 + 18, t + 50, body, x1 - x0 - 36, size=11.2, lead=15.6)
         t += h + 12
     _bottom('portada cap. 4 (ideas)', t - 12)
-    # mapa
-    X0, X1 = 590, 1143
-    panel(it, X0, 140, X1, 786, 'Mapa del capítulo', BLUE)
-    y = 186
-    for gname, col, rows in MAP4:
-        chip(it, X0 + 18, y, gname, col, size=10.4)
-        y += 24
-        for old, ttl, pills in rows:
-            num = '%d' % PG(old)
-            it.append(text(X0 + 22, y, num, 'Roboto-Bold', 13, col))
-            lines = wrap(ttl, 'Roboto-Regular', 12, X1 - X0 - 150)
-            for k, ln in enumerate(lines):
-                it.append(text(X0 + 64, y + k * 16, ln, 'Roboto-Regular', 12, INK))
-            it.append(text(X1 - 18 - sw(pills, 'Roboto-Medium', 9.6), y, pills, 'Roboto-Medium', 9.6, GRAY))
-            y += 16 * len(lines) + 5
-        it.append(line_top(X0 + 18, y - 2, X1 - 18, y - 2, LINE, 0.8))
-        y += 14
-    num = '%d' % PG('chap4synth')
-    chip(it, X0 + 18, y, 'Síntesis', NAVY, size=10.4)
-    it.append(text(X0 + 22, y + 26, num, 'Roboto-Bold', 13, NAVY))
-    it.append(text(X0 + 64, y + 26, 'Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 12, INK))
-    y += 26 + 24
-    para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
-         'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial. No confundir la pastilla E con los niveles de '
-             'evidencia E1–E7, que llevan siempre número (glosario, p. 4).', X1 - X0 - 36, size=10, lead=14)
+    # mapa (v4.31: en dos columnas; con veintiuna láminas no cabía en una)
+    _map2(it, 590, 1143, [MAP4[:2], MAP4[2:]], None, 'portada cap. 4 (mapa)', '4')
     return it
 
 
@@ -566,7 +545,8 @@ MAP7 = [
     [('Riesgo familiar', BLUE, [(82, 'Descendencia de alto riesgo y estadios', 'E · H'),
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I'),
                                 ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
-                                ('barlong', 'Criterios BAR a diez años', 'E · I')])],
+                                ('barlong', 'Criterios BAR a diez años', 'E · I'),
+                                ('bpnosyouth', 'TB no especificado en jóvenes: COBY', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
@@ -627,7 +607,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Nueve láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Diez láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -1675,6 +1655,7 @@ MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
                                       ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
+                                      ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       ('specfig', 'Del concepto a la cifra: EPIDEP y encuestas', 'H · E · I'),
                                       ('concobj', 'El espectro amplio y sus objeciones', 'H · E · I'),
@@ -1755,7 +1736,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Veintiséis láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, vida diaria, contrapolaridad y unidad.',
+                  'Veintisiete láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, vida diaria, contrapolaridad y unidad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
@@ -1774,6 +1755,7 @@ def chap2synth(n, part):
 
 MAP3 = [
     [('Dimensiones, mecanismos y curso', TEAL, [(13, 'Modelos jerárquicos: HiTOP y el factor p', 'E · H · G'),
+                                                ('hiermodel', 'Watson 2005: trastornos emocionales', 'H · E · I'),
                                                 (14, 'RDoC y estadificación clínica', 'E · H · G'),
                                                 (15, 'El modelo ACE: actividad, cognición y emoción', 'H · E · I')]),
      ('Situar los modelos', NAVY, [(16, 'Mapa de los modelos y lugar del atlas', 'I · G'),
@@ -1832,7 +1814,7 @@ OPEN3 = [
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Catorce láminas: HiTOP, RDoC, la estadificación, ACE, las teorías del eje maníaco-depresivo, el modelo biaxial, seis hipótesis y un árbol de derivación.',
+                  'Quince láminas: HiTOP, el modelo de Watson, RDoC, la estadificación, ACE, las teorías del eje maníaco-depresivo, el modelo biaxial, seis hipótesis y un árbol de derivación.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')

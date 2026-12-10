@@ -94,7 +94,8 @@ SUB = [
      'E · H · P81 (2013, marco de investigación) | H · P82 (2009, modelo de estadios)', 1),
     ('H · modelo de Malhi et al. (P75, P76) | E · antecedente histórico (P74)',
      'H · modelo de Malhi y colaboradores (P75, 2018; P76, 2019) | E · antecedente histórico (P74, 2002)', 1),
-    ('remite a pp. 6, 9–10, 39, 56–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56–58 y 75', 1),
+    # v4.31: «56, 57–58» porque la lámina de Watson se inserta tras la p. 56 y la cabecera no debe abarcarla
+    ('remite a pp. 6, 9–10, 39, 56, 57–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56, 57–58 y 75', 1),
     ('estadios ordinales (P82)', 'estadios ordinales (P82, 2009)', 1),
     ('tres dominios en el tiempo (P75)', 'tres dominios en el tiempo (P75, 2018)', 1),
     ('estructura de covariación (P79, P80)', 'estructura de covariación (P79, 2017; P80, 2014)', 1),

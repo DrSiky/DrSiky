@@ -134,6 +134,9 @@ LEADS = {
     'Lo subumbral entra en el espectro: Pisa, Zúrich y Seattle (1999–2003)':
         'La SCI-MOODS mide la manía subumbral; el unipolar hipertímico ocupa un lugar puente (P941, 1999). En Zúrich, el bipolar II '
         'cierto y sospechoso igualó a la depresión mayor pura (P942, 2002); seis estudios dan un espectro del 2,8 al 6,5 % (P943, 2003).',
+    'Manía subumbral en la población: curso a tres años (NEMESIS-2, 2023)':
+        'En población general neerlandesa, el 4,9 % tuvo manía subumbral en tres años; el 6,1 % pasó a TB en los tres siguientes, '
+        'frente al 0,2 % sin síntomas, y el 25,0 % siguió subumbral (P959, 2023).',
     'El espectro amplio y sus objeciones: cifras, definiciones y valor predictivo':
         'Akiskal estima al menos un 5 % de espectro amplio (P935, 2007); las cifras poblacionales van del 0,3 al 8,3 % según la '
         'definición. Con una tasa base del 10 %, el valor predictivo de un cribado ronda el 50 % (P936, 2014).',
@@ -219,6 +222,9 @@ LEADS = {
         'En Dunedin, a 20 años, un factor general de psicopatología (p) explicó la estructura mejor que tres espectros y se asoció '
         'a más deterioro (P80, 2014). HiTOP propone una jerarquía dimensional construida por covariación (P79, 2017). Explica la '
         'comorbilidad, no el curso ni la polaridad.',
+    'Watson (2005): un modelo jerárquico de los trastornos emocionales':
+        'Ánimo y ansiedad en una clase de trastornos emocionales con tres subclases: bipolares, malestar y miedo. En la NCS, el TB '
+        'cargó débil y por igual en los tres factores (0,29–0,33) y se mantuvo aparte por tradición (P960, 2005).',
     'RDoC y estadificación clínica':
         'RDoC, iniciado por el NIMH en 2009, es un marco de investigación por dimensiones, no un sistema diagnóstico (P81, 2013). '
         'La estadificación ordena el trastorno bipolar del estadio latente al IV y pone el acento en el intervalo (P82, 2009).',
@@ -286,6 +292,12 @@ LEADS = {
         'Con el DSM-5 estricto, el 21,9 % de 3.099 ambulatorios tenía rasgos mixtos: 35,8 % en el bipolar II, 23,2 % en el I y 16,8 % en el TDM (P224, 2018). A lo largo del curso, en torno al 40 % (P225, 2017).',
     'Depresión mixta: la definición de Benazzi frente a la del DSM-5 (2025)':
         'En 160 episodios depresivos mayores, la definición de Benazzi halló un 48,8 % de mixtos, asociados al TB (OR 3,70) y a la ansiedad (OR 6,14); el DSM-5, un 1,9 % (P859, 2025).',
+    'Especificador mixto del DSM-5 en depresiones y manías (2014–2015)':
+        'Rasgos mixtos en el 26,0 % de las depresiones del TDM y en un tercio de las bipolares; con ellos, la depresión fue más grave (P956, 2015). '
+        'El 39 % de los TB I recordó síntomas depresivos en su manía (P174, 2014).',
+    'Rasgos mixtos del DSM-5 frente a depresión mixta de Benazzi (2015)':
+        'Para separar bipolares de unipolares, Benazzi dio una sensibilidad del 55,1 % y una especificidad del 87,2 %; el DSM-5, del '
+        '5,1 y el 100 %. La irritabilidad fue el síntoma más discriminante (P957, 2015).',
     'Estados mixtos: tratamiento':
         'CANMAT/ISBD 2021 no sitúa ningún fármaco en primera línea para los rasgos mixtos DSM-5 (P142). El único ECA dedicado, en la depresión unipolar mixta, favoreció a la lurasidona (MADRS −20,5 frente a −13,0; P692, 2016).',
     'Tratamiento de lo mixto: cronología de la evidencia, 2012–2025':
@@ -424,6 +436,9 @@ LEADS = {
         'En unipolares tratados, el viraje es inferior al 1 % con ISRS y tricíclicos, menos que la conversión espontánea (mediana del 9,7 %): quien vira sería bipolar (P955, 2004).',
     'Criterios de riesgo bipolar (BAR) a diez años (2008–2023)':
         'De 28 jóvenes BAR, 8 desarrollaron un TB I o II en unos once años, frente a ninguno de 32 controles; hubo tantas transiciones en la segunda mitad del seguimiento como en la primera (P954, 2023).',
+    'TB no especificado en jóvenes: cinco años de seguimiento (COBY, 2011)':
+        'De 140 jóvenes con TB no especificado, el 45 % pasó a TB I o II en unos cinco años (mediana, 58 semanas); el antecedente '
+        'familiar de manía o hipomanía fue el predictor más fuerte (HR 3,08; P958, 2011).',
     'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento':
         'Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % (P866, 2010); a 30 años, el 2,5 % desarrolló un TB, predicho por la persistencia de los síntomas (P867, 2025).',
     'Estadiaje tridimensional MNF del consenso ISBD':
@@ -625,7 +640,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 303–304) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 308–309) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',

@@ -83,6 +83,7 @@ import pages105 as P105   # v4.26: nosología del espectro con fuentes originale
 import pages106 as P106   # v4.28: historia, objeciones, II½ y estructura de la manía (P933–P940, L28)
 import pages107 as P107   # v4.29: subumbral, vida diaria, contrapolaridad, temperamento y modelo biaxial (P941–P949)
 import pages108 as P108   # v4.30: criterios DSM y CIE (P950–P955)
+import pages109 as P109   # v4.31: criterios DSM y CIE, lote 2 (P956–P960)
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
@@ -139,8 +140,9 @@ from refs97 import REFS97   # v4.26: P926–P932
 from refs98 import REFS98   # v4.28: P933–P940, L28
 from refs99 import REFS99   # v4.29: P941–P949
 from refs100 import REFS100   # v4.30: P950–P955
+from refs101 import REFS101   # v4.31: P956–P960
 import annex313 as AX
-AX.VERSION = 'v4.30'
+AX.VERSION = 'v4.31'
 AX.FECHA = '10 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
@@ -218,7 +220,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -452,6 +454,8 @@ P107.PG = P46.PG
 P107.POS = POS48
 P108.PG = P46.PG
 P108.POS = POS48
+P109.PG = P46.PG
+P109.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
@@ -516,7 +520,7 @@ AXEND = AX0 + len(AXSEQ) - 1
 BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
 BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
@@ -685,7 +689,7 @@ def build(src, out):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
     # v4.24: láminas posteriores a las correcciones; v4.25: también la quinta página de la síntesis ampliada del cap. 14
-    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE]
+    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE]
                         + [POS48[k] for k in ('brev_2_2', 'brev_14_5') if k in POS48])
     P102.apply(pages, LOG)   # v4.5: revisión del cap. 1
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas
