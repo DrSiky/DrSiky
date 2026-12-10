@@ -92,6 +92,7 @@ import pages114 as P114   # v4.36: ciclotimia (P975–P977)
 import pages115 as P115   # v4.37: unipolar y bipolar, cribado (P978–P980)
 import pages116 as P116   # v4.38: estabilidad diagnóstica y fronteras (P981–P984)
 import pages117 as P117   # v4.39: estructura factorial de la manía (P985–P989)
+import pages118 as P118   # v4.40: Kraepelin y sus críticos; manía infantil y DMDD (P953)
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
@@ -158,7 +159,7 @@ from refs107 import REFS107   # v4.37: P978–P980
 from refs108 import REFS108   # v4.38: P981–P984
 from refs109 import REFS109   # v4.39: P985–P989
 import annex313 as AX
-AX.VERSION = 'v4.39'
+AX.VERSION = 'v4.40'
 AX.FECHA = '10 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
@@ -236,7 +237,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -488,6 +489,8 @@ P116.PG = P46.PG
 P116.POS = POS48
 P117.PG = P46.PG
 P117.POS = POS48
+P118.PG = P46.PG
+P118.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
@@ -721,7 +724,7 @@ def build(src, out):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
     # v4.24: láminas posteriores a las correcciones; v4.25: también la quinta página de la síntesis ampliada del cap. 14
-    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE]
+    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE]
                         + [POS48[k] for k in ('brev_2_2', 'brev_4_2', 'brev_5_2', 'brev_14_5') if k in POS48])
     P102.apply(pages, LOG)   # v4.5: revisión del cap. 1
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas

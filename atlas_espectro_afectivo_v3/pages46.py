@@ -746,6 +746,7 @@ MAP9 = [
     [('Edad', BLUE, [(99, 'Infancia y adolescencia', 'E · I'),
                      (100, 'Curso 15: inicio en la adolescencia', 'G · E · I'),
                      ('kidmania', 'Manía infantil: síntomas y paso desde la depresión', 'E · I'),
+                     ('dmddhist', 'Manía infantil: de la folie circulaire al DMDD', 'H · E'),
                      ('kidcomorb', 'Comorbilidad en siete muestras pediátricas', 'E · I'),
                      ('kidtx', 'Fármacos en la manía pediátrica, 2007', 'F · E'),
                      (101, 'Edad avanzada: manía en mayores de 60 años', 'E · I'),
@@ -803,7 +804,7 @@ OPEN9 = [
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Doce láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Trece láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
@@ -1671,6 +1672,7 @@ def chap1synth(n, part):
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
+                                      ('kraepcrit', 'Kraepelin y sus críticos, de Kahlbaum a Leonhard', 'H · E'),
                                       ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
                                       ('angst98', 'Hipomanía breve en Zúrich: validadores', 'E · I'),
                                       ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
@@ -1762,7 +1764,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y seis láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y siete láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
