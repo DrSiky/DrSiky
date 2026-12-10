@@ -1573,12 +1573,16 @@ MAP1 = [
      ('Matriz y geometría', BLUE, [((18, 20), 'Matriz fenomenológica: bandas A, B y C', 'I'),
                                    (21, 'Conectores entre perfiles y capas', 'I'),
                                    (22, 'Cartografía de dimensiones, no de gravedad', 'G · I · E'),
-                                   (23, 'La identidad se conserva al cambiar de plano', 'G · I')])],
-    [('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')]),
-     ('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
+                                   (23, 'La identidad se conserva al cambiar de plano', 'G · I')]),
+     ('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')])],
+    [('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
                                                    ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
                                                    ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
                                                    ('bpdepsx', 'Depresión bipolar: síntomas somáticos y psicosis', 'E · I')]),
+     ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
+                                                ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
+                                                ('epiman', 'EPIMAN: clínico y paciente', 'E · I'),
+                                                ('gpinto03', 'Cinco dimensiones (2003)', 'E · I')]),
      ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
                                (27, 'Fenomenología diferencial y frontera con el trastorno límite', 'F · E · I'),
                                (25, 'Bipolos de síntomas: depresión y manía en espejo', 'I · G'),
@@ -1646,7 +1650,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Treinta y cinco láminas: los criterios y su historia, la melancolía, el concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido.',
+                  'Treinta y nueve láminas: los criterios y su historia, la melancolía, el concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
