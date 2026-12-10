@@ -242,6 +242,9 @@ LEADS = {
     'Modelo biaxial: rango y tonicidad del ánimo (Askland y Parsons, 2006)':
         'Hipótesis sin ensayo: el rango del ánimo dependería de la transducción química y la tonicidad, de la excitabilidad '
         'eléctrica; la hipertonicidad respondería al litio y la hipotonicidad a la lamotrigina (P949, 2006).',
+    'Un subfenotipo del neurodesarrollo en el TB: la cohorte FACE-BD (2025)':
+        'Nueve rasgos (edad de los padres, inicios tempranos, maltrato, TDAH, aprendizaje) definen una carga mayor en el TB II, con '
+        'peor curso y peor respuesta al litio en dos de tres cohortes (P962, 2025).',
     'Kindling y sensibilización: cuatro predicciones, pruebas parciales':
         'De cuatro predicciones, dos apoyadas: más recurrencia por episodio (+15 % unipolar, +9 % bipolar; Zúrich, 1,52 con 4 '
         'episodios y 2,19 con 10) y menos peso del estrés, solo en unipolares. Sin corregir por el número de episodios aparece la '
@@ -434,11 +437,18 @@ LEADS = {
         'Criterios redactados desde los síntomas que afirman los pacientes; el número de ítems no separó el TB I del TB II, y la psicosis queda como única frontera (P950, 2020).',
     'Hipomanía con antidepresivos: ¿efecto adverso o bipolaridad? (2004)':
         'En unipolares tratados, el viraje es inferior al 1 % con ISRS y tricíclicos, menos que la conversión espontánea (mediana del 9,7 %): quien vira sería bipolar (P955, 2004).',
+    'El DSM-5 en los trastornos del ánimo: logros y huecos (2018)':
+        'El DSM-5 añade la energía al criterio A y el especificador mixto; quedan abiertas la frontera entre TB I y TB II, que no depende de síntomas, y la de las hipomanías breves con el TDM (P964, 2018).',
+    'La melancolía como trastorno propio: la propuesta de 2010 para el DSM-5':
+        'Diecisiete autores propusieron separar la melancolía: afecto no reactivo, alteración psicomotora, no supresión con dexametasona y mejor respuesta a tricíclicos y TEC; el DSM-5 la mantuvo como especificador (P963, 2010).',
     'Criterios de riesgo bipolar (BAR) a diez años (2008–2023)':
         'De 28 jóvenes BAR, 8 desarrollaron un TB I o II en unos once años, frente a ninguno de 32 controles; hubo tantas transiciones en la segunda mitad del seguimiento como en la primera (P954, 2023).',
     'TB no especificado en jóvenes: cinco años de seguimiento (COBY, 2011)':
         'De 140 jóvenes con TB no especificado, el 45 % pasó a TB I o II en unos cinco años (mediana, 58 semanas); el antecedente '
         'familiar de manía o hipomanía fue el predictor más fuerte (HR 3,08; P958, 2011).',
+    'Síntomas maníacos subumbrales en adolescentes deprimidos (2021)':
+        'En 598 adolescentes ingresados por depresión, la YMRS fue de 14,4 y 13,8 en el TB I y el TB II frente a 8,2 en el TDM; '
+        'actividad motora e hipersexualidad separaron mejor (P961, 2021).',
     'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento':
         'Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % (P866, 2010); a 30 años, el 2,5 % desarrolló un TB, predicho por la persistencia de los síntomas (P867, 2025).',
     'Estadiaje tridimensional MNF del consenso ISBD':
@@ -640,7 +650,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 308–309) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 312–313) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',

@@ -56,7 +56,7 @@ SUB = [
     ('95 786 pacientes', '95.786 pacientes', 1),
     ('E · P21 (validación de la BSDS)', 'E · P21 (validación de la BSDS, 2005)', 1),
     ('H · P206 (tablas 3 y 4; derivadas de Akiskal)', 'H · P206 (2008; tablas 3 y 4, derivadas de Akiskal)', 1),
-    ('| relación con pp. 46 y 7', '| relación con pp. 25 y 46', 1),
+    ('2014 | relación con pp. 46 y 7', '2014 | relación con pp. 25 y 46', 1),   # v4.32: con «2014» para no tocar «… y 70»
     # ── cap. 1 (v4.5) ──
     # p. 7 · páginas de las CDDR de la OMS, no del atlas
     ('aplica reglas propias (N3, p. 240).', 'aplica reglas propias (N3, pág. 240).', 1),
