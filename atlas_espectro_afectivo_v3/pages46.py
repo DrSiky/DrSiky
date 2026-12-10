@@ -318,7 +318,8 @@ def _synth(it, cols, note_lines, where):
 # ================================================================== capítulo 6 · curso, polaridad y residuo
 MAP6 = [
     [('Dibujar el curso', BLUE, [((56, 64), 'Cursos 01–09: del episodio único a la dimensión psicótica', 'G · F · E'),
-                                 (65, 'Transiciones y revisión diagnóstica', 'I · G')]),
+                                 (65, 'Transiciones y revisión diagnóstica', 'I · G'),
+                                 (('kuk80', 'keller86'), 'Secuencias MDI y DMI; episodio mixto', 'E · I')]),
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 ('convyouth', 'Conversión en registros y en jóvenes', 'E · I'),
                                 (('convmark', 'pfen16'), 'Conversión: cribado, predictores y cognición', 'E · I'),
@@ -370,7 +371,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Sesenta y dos láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Sesenta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
