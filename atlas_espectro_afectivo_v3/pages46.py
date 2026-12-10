@@ -568,7 +568,8 @@ MAP7 = [
                                 (('bpnosyouth', 'lams13'), 'TB no especificado en jóvenes: COBY y LAMS', 'E · I'),
                                 (('vmcyc', 'biedcd18'), 'Ciclotimia (LAMS) y trastorno de conducta', 'E · I'),
                                 (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I'),
-                                (('oqu13', 'yang23'), 'Depresión juvenil bipolar o unipolar; familia', 'E · I')])],
+                                (('oqu13', 'yang23'), 'Depresión juvenil bipolar o unipolar; familia', 'E · I'),
+                                (('egel00', 'ebl26'), 'Pródromo: síntomas previos, BPSS y transición', 'E · H · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
@@ -624,12 +625,13 @@ OPEN7 = [
     (6, 'Base del estadiaje. Cinco modelos (2007–2014) coinciden en el riesgo y en la fase tardía, pero se apoyan sobre todo en datos transversales y '
         'muestras pequeñas (L14, 2015).'),
     (4, 'Criterios BAR. Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % del resto, en una auditoría retrospectiva (P866, 2010); a 30 años, el TB inequívoco apareció en el 2,5 % y lo predijo la persistencia de ansiedad y depresión (P867, 2025). Falta validación prospectiva.'),
+    (4, 'Pródromo. La primera manía juvenil llegó tras unos diez meses de síntomas, pocos específicos (P1126, 2014), y el pródromo de la depresión duró más que el de la (hipo)manía (P1128, 2013); en 1.083 personas en riesgo, la suicidalidad predijo la transición, con solo 31 casos en dos años (P1130, 2026).'),
 ]
 
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Veintidós láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Veintiocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
