@@ -323,11 +323,11 @@ MAP6 = [
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
-                                ('ageonset', 'Edad de inicio: de 28 a 22 años de media', 'E · H · I'),
+                                (('ageonset', 'hipodur'), 'Edad de inicio y duración de la hipomanía', 'E · H · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
                                 ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G'),
-                                (('rcseason', 'rctreat'), 'Ciclación rápida: estación y tratamiento', 'E · H · I')]),
-     ('Recaída y viraje', OCHRE, [(74, 'Riesgo de un nuevo episodio tras el índice', 'E · I'),
+                                (('rcseason', 'rc08'), 'Ciclación rápida: estación, tratamiento, EPIMAN', 'E · H · I')]),
+     ('Recaída y viraje', OCHRE, [((74, 'manpred'), 'Nuevo episodio, primer ingreso y reingreso', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
                                   (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
                                   (77, 'Viraje entre estados: disparadores y modelos', 'E · H')])],
@@ -337,8 +337,8 @@ MAP6 = [
                                          (72, 'Polaridad de inicio y en la edad avanzada', 'E · I'),
                                          (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
-                                  (79, 'Síntomas residuales y función en la eutimia', 'E · H'),
-                                  ('cogphase', 'Cognición por dominio y fase', 'E · I'),
+                                  ((79, 'resid24'), 'Síntomas residuales y función en la eutimia', 'E · H'),
+                                  (('cogphase', 'cogman'), 'Cognición por dominio y fase; la manía', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
@@ -367,7 +367,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cuarenta y tres láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cuarenta y nueve láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
