@@ -244,8 +244,8 @@ def parker21(n, part):
             'Frente a la felicidad: desinhibición, ignorar la etiqueta y las reglas, juicio alterado, ver coincidencias, menos '
             'conciencia de las señales sociales, hablar alto, ira inusual y gasto excesivo.']),
          dict(title='Lectura', pill='I', body=[
-            'La psicosis separa sobre todo el TB I; la frontera TB II y unipolar se apoya en síntomas de conducta. En la '
-            'discusión, la tercera clase del modelo B reúne el 82,8 % de los unipolares, no el 86,2 %.'])],
+            'La psicosis separa sobre todo el TB I; la frontera TB II y unipolar se apoya en síntomas de conducta. Los '
+            'unipolares, además, tenían más edad al primer episodio depresivo y depresiones más largas.'])],
         'parker21')
     _extra(it, 405, 'Diagnóstico clínico recogido por su clase latente, % (P1050)',
            [('Modelo A: TB I en su clase', 72.5, '72,5'), ('Modelo A: TB II en su clase', 58.3, '58,3'),
