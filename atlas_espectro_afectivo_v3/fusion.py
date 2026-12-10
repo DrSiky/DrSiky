@@ -25,7 +25,7 @@ def words(pdf, a=None, b=None):
 def keymap(atlas, d):
     km = {}
     for pg, x0, y0, x1, y1, w in words(atlas, d['bib'][0], d['bib'][1]):
-        if re.fullmatch(r'[PNL]\d{1,3}', w) and y0 > 60 and w not in km:
+        if re.fullmatch(r'[PNL]\d{1,4}', w) and y0 > 60 and w not in km:
             km[w] = pg
     txt = subprocess.run(['pdftotext', '-layout', '-f', str(d['annex'][0]), '-l', str(d['annex'][0]), atlas, '-'],
                          capture_output=True, text=True).stdout
@@ -34,8 +34,8 @@ def keymap(atlas, d):
     return km
 
 
-KEY = re.compile(r'^[\[\(«]*([PNLD]\d{1,3})(?:[–-][PNLD]?\d{1,3})?[\],.;:\)»]*$')
-NUM = re.compile(r'^[\[\(]*(\d{1,3})(?:[–-]\d{1,3})?[\],.;:\)»]*$')
+KEY = re.compile(r'^[\[\(«]*([PNLD]\d{1,4})(?:[–-][PNLD]?\d{1,4})?[\],.;:\)»]*$')
+NUM = re.compile(r'^[\[\(]*(\d{1,4})(?:[–-]\d{1,4})?[\],.;:\)»]*$')
 
 
 def main(brev, atlas, data, out):

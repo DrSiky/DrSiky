@@ -43,7 +43,7 @@ def pages_for(n_laminas):
     return max(1, math.ceil(n_laminas / PER_PAGE))
 
 
-KEY = re.compile(r'\b(?:[PNLD]\d{1,3}(?:–[PNLD]?\d{1,3})?)\b')
+KEY = re.compile(r'\b(?:[PNLD]\d{1,4}(?:–[PNLD]?\d{1,4})?)\b')
 
 
 def _get(items, font, size, top, tol=1.2):

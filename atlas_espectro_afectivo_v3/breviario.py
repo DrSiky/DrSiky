@@ -47,7 +47,7 @@ LV = {1: ('E1', NAVY, 'guía'), 2: ('E2', TEAL, 'metaanálisis o revisión siste
       6: ('E6', PURPLE, 'experto o consenso'), 7: ('E7', GRAY, 'preclínico')}
 SEC = {'Establecido': (GREEN, 'Lo establecido'), 'Propuesta': (PURPLE, 'Lo propuesto'), 'Abierto': (OCHRE, 'Lo abierto')}
 DATE = '10 diciembre 2026'
-KEY = re.compile(r'\b([PNL])(\d{1,3})(?:–([PNL]?)(\d{1,3}))?\b')
+KEY = re.compile(r'\b([PNL])(\d{1,4})(?:–([PNL]?)(\d{1,4}))?\b')
 
 
 def hexc(c):
@@ -208,7 +208,7 @@ def parse_atlas_bib(pdf, a, z):
     out, cur, buf = {}, None, []
     for ln in txt.splitlines():
         ln = ln.strip()
-        if re.fullmatch(r'[PNL]\d{1,3}', ln):
+        if re.fullmatch(r'[PNL]\d{1,4}', ln):
             cur, buf = ln, []
             continue
         if cur is None or not ln:

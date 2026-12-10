@@ -80,7 +80,7 @@ def main(pdfpath):
             generic = tag.startswith('F criterio formal')
             pills = '' if generic else ''.join(sorted(set(re.findall(r'(?:^|\|\s)([FEIHG])(?:/[FEIHG])?\s·', tag)), key='FEIHG'.index))
             txt = pg.extract_text() or ''
-            refs = set(re.findall(r'\b([PDLN])(\d{1,3})\b', txt))
+            refs = set(re.findall(r'\b([PDLN])(\d{1,4})\b', txt))
             n = lambda c: len({r for r in refs if r[0] == c})
             p = i + 1
             cap = next((c, t) for (a, b), c, t in CAPS if a <= p <= b)
