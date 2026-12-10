@@ -337,7 +337,8 @@ MAP6 = [
                                          (70, 'Reglas y continuo de cinco fenotipos', 'H · E · I'),
                                          (71, 'El primer episodio anticipa la polaridad', 'E · H · I'),
                                          (72, 'Polaridad de inicio y en la edad avanzada', 'E · I'),
-                                         (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
+                                         (73, 'Cohortes, definiciones y contradicciones', 'E · I'),
+                                         (('bartoli24', 'kamali21'), 'Metaanálisis, tendencia mixta y estadio', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   ((79, 'mich08'), 'Residuo, función y calidad de vida', 'E · H'),
                                   (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
@@ -369,7 +370,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cincuenta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Sesenta y dos láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
