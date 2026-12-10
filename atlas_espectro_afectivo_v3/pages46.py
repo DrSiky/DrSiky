@@ -327,7 +327,7 @@ MAP6 = [
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
                                 (('ageonset', 'hipodur'), 'Edad de inicio y duración de la hipomanía', 'E · H · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
-                                ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G'),
+                                (('seasonal', 'kimsea15'), 'Estacionalidad: criterios, picos y polos', 'E · G'),
                                 (('rcseason', 'rc08'), 'Ciclación rápida: estación, tratamiento, EPIMAN', 'E · H · I')]),
      ('Recaída y viraje', OCHRE, [((74, 'manpred'), 'Nuevo episodio, primer ingreso y reingreso', 'E · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
@@ -339,7 +339,7 @@ MAP6 = [
                                          (72, 'Polaridad de inicio y en la edad avanzada', 'E · I'),
                                          (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
-                                  ((79, 'subsyn08'), 'Síntomas residuales: función y TB frente a TDM', 'E · H'),
+                                  ((79, 'mich08'), 'Residuo, función y calidad de vida', 'E · H'),
                                   (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
@@ -369,7 +369,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cincuenta y cuatro láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Cincuenta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
