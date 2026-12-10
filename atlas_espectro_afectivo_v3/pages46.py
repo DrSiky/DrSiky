@@ -461,8 +461,8 @@ MAP5 = [
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
-                                          ('misdx24', 'Bipolares tomados por unipolares en China, 2024', 'E · I'),
-                                          ('pradier21', 'De depresión a TB tras un antidepresivo, 2021', 'E · I'),
+                                          (('misdx24', 'pradier21'), 'Tomados por unipolares: 2024 y 2021', 'E · I'),
+                                          (('wino93', 'leonp15'), 'Firma clínica y rasgos que separan, 1993–2015', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
@@ -534,7 +534,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Treinta y siete láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Cuarenta y tres láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
