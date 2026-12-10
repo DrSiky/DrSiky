@@ -229,6 +229,15 @@ LEADS = {
     'Bipolares que pasaban por unipolares en China (2024)':
         'Tras el cribado clínico, la MINI halló un 14,5 % de TB entre 1.463 deprimidos tratados como TDM; el TB II se apartaba '
         'más del TDM que el TB I (P973, 2024).',
+    'Ciclotimia: cinco modelos entre temperamento y trastorno (2012)':
+        'Dos modelos de independencia y tres de interdependencia (continuo, estadificación y espectro); los autores proponen un '
+        'temperamento no patológico y situar el trastorno dentro del TB II (P975, 2012).',
+    'Ciclotimia: la primacía del temperamento (2017)':
+        'La ciclotimia como desregulación emocional de raíz neuroevolutiva; psicoeducación desde el inicio, dosis bajas y '
+        'antidepresivos en tercera línea, como opinión de experto (P976, 2017).',
+    'Ciclotimia en niños: criterios operativos y curso a dos años (2017)':
+        'En LAMS, 37 niños cumplieron criterios operativos de ciclotimia: se parecían a los TB y estaban más afectados que los '
+        'niños con TDAH o trastornos de conducta; 5 viraron a manía (P977, 2017).',
     'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
         'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
         'suicidio y comorbilidad que los controles (P971, 1998).',
@@ -677,7 +686,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 323–324) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 326–327) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',

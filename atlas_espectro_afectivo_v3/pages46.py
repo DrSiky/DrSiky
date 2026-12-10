@@ -549,6 +549,7 @@ MAP7 = [
                                 ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
                                 ('barlong', 'Criterios BAR a diez años', 'E · I'),
                                 ('bpnosyouth', 'TB no especificado en jóvenes: COBY', 'E · I'),
+                                ('vmcyc', 'Ciclotimia en niños: LAMS, 2017', 'E · I'),
                                 ('ymrsyouth', 'YMRS en adolescentes deprimidos', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
@@ -610,7 +611,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Once láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Doce láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -1678,7 +1679,9 @@ MAP2 = [
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
                                           ('epidep2h', 'Bipolar II½ y temperamento familiar', 'E · I'),
-                                          ('tempsub', 'Temperamentos: dos disposiciones, sin gradiente', 'E · I')]),
+                                          ('tempsub', 'Temperamentos: dos disposiciones, sin gradiente', 'E · I'),
+                                          ('cycmodels', 'Ciclotimia: cinco modelos', 'E · I'),
+                                          ('cycperugi', 'Ciclotimia: primacía del temperamento', 'E · I')]),
      ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
                                   ('bp2reply', 'El TB II no es un mito: respuestas de 2019', 'E · I'),
                                   ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I'),
@@ -1748,7 +1751,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta y cuatro láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y seis láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
