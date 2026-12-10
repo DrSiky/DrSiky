@@ -456,7 +456,8 @@ MAP5 = [
                                       ('scales', 'Escalas por dominio según Fountoulakis', 'E'),
                                       ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I'),
                                       ('rmslara', 'RMS y marcadores de conducta', 'E · I'),
-                                      ('troger26', 'MDQ y HCL-32 a tres meses, 2026', 'E · I')]),
+                                      (('troger26', 'hcl32es'), 'MDQ y HCL-32: estabilidad; versión española', 'E · I'),
+                                      (('msrs71', 'ymrs25'), 'Escalas de manía; umbral de la YMRS', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
@@ -532,7 +533,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Treinta y tres láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Treinta y seis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -557,7 +558,7 @@ MAP7 = [
                                 ('lability21', 'Labilidad afectiva como predictor, 2021', 'E · I'),
                                 ('bpnosyouth', 'TB no especificado en jóvenes: COBY', 'E · I'),
                                 ('vmcyc', 'Ciclotimia en niños: LAMS, 2017', 'E · I'),
-                                ('ymrsyouth', 'YMRS en adolescentes deprimidos', 'E · I')])],
+                                (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
@@ -618,7 +619,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Trece láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Quince láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -1589,7 +1590,7 @@ MAP1 = [
                                                    ('bpdepsx', 'Depresión bipolar: síntomas somáticos y psicosis', 'E · I')]),
      ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
-                                                ('epiman', 'EPIMAN: clínico y paciente', 'E · I'),
+                                                (('epiman', 'mvas01'), 'EPIMAN: clínico y paciente', 'E · I'),
                                                 (('gpinto03', 'schn88'), 'Dimensiones; manía de Schneider', 'E · I')]),
      ('Manía delirante y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
                                            ('nmdadm', 'Encefalitis anti-NMDAR (2020)', 'E · I'),
@@ -1661,7 +1662,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cincuenta y una láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
+                  'Cincuenta y dos láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
