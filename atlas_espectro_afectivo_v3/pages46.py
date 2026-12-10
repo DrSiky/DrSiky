@@ -1658,6 +1658,7 @@ MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
                                       ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
+                                      ('angst98', 'Hipomanía breve en Zúrich: validadores', 'E · I'),
                                       ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       ('specfig', 'Del concepto a la cifra: EPIDEP y encuestas', 'H · E · I'),
@@ -1667,7 +1668,10 @@ MAP2 = [
                                       ('wpa1', 'WPA 2002: límites y pronóstico', 'E · I'),
                                       ('wpadep', 'WPA 2002: depresión y bipolaridad blanda', 'E · I'),
                                       ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I'),
-                                      ('cidival', 'Cribar y entrevistar: acierto de cada instrumento', 'E · I')])],
+                                      ('cidival', 'Cribar y entrevistar: acierto de cada instrumento', 'E · I')]),
+     ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
+                           ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
+                           ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
                                           ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
@@ -1679,12 +1683,11 @@ MAP2 = [
                                   ('unityhet', 'Un espectro o varios síndromes', 'E · H · I'),
                                   ('cleave', 'TB I frente a TB II: la frontera del DSM', 'E · H · I'),
                                   ('vieta97', 'TB I frente a TB II en Barcelona, 1997', 'E · I'),
+                                  ('akis95', 'Del TDM al TB II: predictores en 11 años', 'E · I'),
+                                  ('akis06', 'Temperamento en eutimia: TB I, TB II y TDM', 'E · I'),
                                   ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I'),
                                   ('dailyesm', 'El espectro en la vida diaria', 'E · I'),
-                                  ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')]),
-     ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
-                           ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
-                           ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
+                                  ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')])],
 ]
 
 IDEAS2 = [
@@ -1742,7 +1745,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Treinta láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Treinta y tres láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)

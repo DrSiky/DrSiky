@@ -214,6 +214,15 @@ LEADS = {
     'TB I frente a TB II en Barcelona: más episodios, menos psicosis (1997)':
         'El TB II tuvo 12,6 episodios frente a 6,3, pero 1,0 ingresos frente a 3,0 y psicosis en el 45 frente al 90 %; inicio a los '
         '31 frente a los 22 años (P966, 1997).',
+    'Del TDM al TB II: quién cambia de polaridad en 11 años (1995)':
+        'De 559 deprimidos unipolares, el 8,6 % viró al TB II y el 3,9 % al TB I. Labilidad, energía y ensoñación predijeron el TB II '
+        'con una sensibilidad del 91 % (P969, 1995).',
+    'Temperamento en eutimia: TB I, TB II y unipolar (2006)':
+        'Fuera de los episodios, el TB II marcó 10,1 de 15 ítems de labilidad, frente a 5,8 en el TB I, 7,0 en el unipolar y 2,9 en '
+        'los controles (P970, 2006).',
+    'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
+        'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
+        'suicidio y comorbilidad que los controles (P971, 1998).',
     'Creatividad y trastorno del ánimo: escritores y artistas':
         'En las biografías de personas eminentes, la depresión, la bipolaridad y el suicidio superan las tasas de la población '
         '(Ludwig 1992). En Iowa, el 43 % de 30 escritores tuvo un trastorno bipolar, frente al 10 % de los controles (Andreasen '
@@ -659,7 +668,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 315–316) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 318–319) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
