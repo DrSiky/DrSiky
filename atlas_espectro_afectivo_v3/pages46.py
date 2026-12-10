@@ -1667,8 +1667,10 @@ def chap1synth(n, part):
 
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
+                                      ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
                                       ('specfig', 'Del concepto a la cifra: EPIDEP y encuestas', 'H · E · I'),
+                                      ('concobj', 'El espectro amplio y sus objeciones', 'H · E · I'),
                                       (10, 'Espectro: epidemiología y carga depresiva', 'E · I'),
                                       ('spectfam', 'Espectro subumbral e historia familiar', 'E · I'),
                                       ('wpa1', 'WPA 2002: límites y pronóstico', 'E · I'),
@@ -1677,10 +1679,12 @@ MAP2 = [
                                       ('cidival', 'Cribar y entrevistar: acierto de cada instrumento', 'E · I')])],
     [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
                                           (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
-                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')]),
+                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
+                                          ('epidep2h', 'Bipolar II½ y temperamento familiar', 'E · I')]),
      ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
                                   ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I'),
-                                  ('unityhet', 'Un espectro o varios síndromes', 'E · H · I')]),
+                                  ('unityhet', 'Un espectro o varios síndromes', 'E · H · I'),
+                                  ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
                            ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
                            ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
@@ -1741,7 +1745,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Dieciocho láminas sobre las propuestas del espectro, sus prevalencias, la validez de las entrevistas, su carga depresiva, el temperamento y el debate sobre su unidad.',
+                  'Veintidós láminas sobre la historia y las propuestas del espectro, sus objeciones y prevalencias, la validez de las entrevistas, su carga depresiva, el temperamento y el debate sobre su unidad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)

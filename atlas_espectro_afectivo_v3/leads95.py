@@ -127,6 +127,20 @@ LEADS = {
         'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 %; los '
         'autores proponen una hipomanía sin duración mínima si hay tres de siete síntomas (P78, 2003). Akiskal y Pinto describen '
         'los subtipos I a IV con casos prototípicos (P77, 1999).',
+    'De la manía y la melancolía al espectro: historia de una controversia':
+        'Areteo ya describió manía y melancolía en la misma persona; Baillarger y Falret (1854) y Kraepelin (1899) las unieron, y '
+        'Kleist, Leonhard, Angst y Perris las separaron por la polaridad (P933, 2012). El espectro tiene un sentido de gravedad y '
+        'otro proporcional (P934, 2007).',
+    'El espectro amplio y sus objeciones: cifras, definiciones y valor predictivo':
+        'Akiskal estima al menos un 5 % de espectro amplio (P935, 2007); las cifras poblacionales van del 0,3 al 8,3 % según la '
+        'definición. Con una tasa base del 10 %, el valor predictivo de un cribado ronda el 50 % (P936, 2014).',
+    'Bipolar II½ y temperamento familiar: EPIDEP y familias bipolares (2005–2006)':
+        'El II½ ciclotímico fue el 33,5 % de las depresiones de EPIDEP, con un 47 % de intentos de suicidio, sin carga familiar '
+        'significativa entre subgrupos (P938, 2006). Distimia, ciclotimia, irritabilidad y ansiedad siguen un gradiente familiar '
+        '(P939, 2005).',
+    'La manía a lo largo de la vida: cinco dimensiones en 617 bipolares (2009)':
+        'En 617 bipolares, la manía vital se organiza en activación psicomotora y euforia (componentes puros), inestabilidad e '
+        'irritabilidad mixtas y un factor místico-psicótico (P940, 2009).',
     'Espectro bipolar: del concepto a la cifra (1996–2011)':
         'En EPIDEP, el TB II pasó del 20 al 39 % de 493 depresiones al buscar hipomanías de 2 días, y el espectro sumó el 64,5 % '
         '(P928, 2006). Con entrevista estructurada, en población, mide el 4,4 % (P929, 2006) o el 2,4 % en 11 países (P196, 2011).',
@@ -584,7 +598,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 287–288) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 292–293) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
