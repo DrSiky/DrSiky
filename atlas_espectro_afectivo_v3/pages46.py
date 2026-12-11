@@ -849,13 +849,18 @@ MAP10 = [
                          ('gwasirr', 'Manía irritable frente a eufórica: GWAS', 'E · I'),
                          (('lich09', 'kend20'), 'Familias y adopciones suecas: genes y crianza', 'E · I'),
                          (('gord20', 'kong24'), 'Brecha de la heredabilidad y curva del GWAS', 'E · I'),
-                         (('ivle08', 'askl06'), 'Genes candidatos, circadianos y modelos de herencia', 'E · I'),
+                         (('ivle08', 'mans06'), 'Genes candidatos de la psicosis y circadianos', 'E · I'),
+                         (('crad05', 'bdnf21'), 'Psicosis antes del GWAS y candidatos clásicos', 'E · I'),
+                         ('askl06', 'Herencia poligénica: el modelo biaxial', 'E · I'),
                          (('mcgu03', 'kels03'), 'Gemelos de Maudsley y genes del espectro', 'E · I'),
                          (('baro01', 'ocon21'), 'Ligamiento y solapamiento con otros trastornos', 'E · I'),
                          ('palm22', 'Variantes raras: AKAP11 y HECTD2', 'E'),
                          (('hara23', 'rich22'), 'CNV, puntuación poligénica y dimensiones', 'E · I'),
                          (('aman20', 'zhan23'), 'Depresión amplia y ancestría: DRD2', 'E · I'),
                          (('zhan21', 'li22'), 'Del locus a la función: CACNA1C y modelos', 'E · I'),
+                         (('gree13', 'askl09'), 'Replicación y análisis de vías', 'E · I'),
+                         (('holm22', 'shan22'), 'Isoforma de ANK3 e inteligencia', 'E · I'),
+                         (('pisa21', 'pana25'), 'Riesgo asumido y TB frente a depresión', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
                                              ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
@@ -920,7 +925,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Treinta y nueve láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Cuarenta y siete láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
