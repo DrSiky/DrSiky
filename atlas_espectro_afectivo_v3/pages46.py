@@ -1040,6 +1040,7 @@ OPEN11 = [
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
     (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),    (2, 'Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022).'),
+    (1, 'Luz y rTMS: la guía VA/DoD de 2023 las sugiere como añadidos en la depresión bipolar, con recomendación débil (P1362).'),
 ]
 
 
