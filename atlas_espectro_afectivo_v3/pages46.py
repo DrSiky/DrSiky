@@ -346,15 +346,13 @@ MAP6 = [
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   ((79, 'mich08'), 'Residuo, función y calidad de vida', 'E · H'),
                                   (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
-                                  ('cogmeds', 'Cognición y tratamiento', 'E'),
-                                  ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
+                                  (('cogmeds', 'neurotests'), 'Cognición y tratamiento; pruebas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
                                   (('bort15', 'scha25'), 'Cognición: magnitud, fase, psicosis y esquizofrenia', 'E · H · I'),
                                   (('rosa13', 'ruoc14'), 'Queja, reserva, demencia; cognición social', 'E · H · I'),
-                                  (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
-                                  ('longoutcome', 'Resultado a largo plazo', 'E · H · I'),
-                                  (81, 'Carga social y factores protectores', 'E · I'),
-                                  ('socload', 'Empleo, estudios e ingresos', 'E · I')])],
+                                  (('xu20', 'zahn25'), 'Fármacos, mecanismos y ensayos para tratar la cognición', 'E · I'),
+                                  (('brie07', 'grov23'), 'Dimensiones del resultado, discapacidad, calidad de vida, introspección', 'E · I'),
+                                  ((80, 'socload'), 'Discapacidad, resultado a largo plazo, carga social y empleo', 'E · H · I')])],
 ]
 
 IDEAS6 = [
@@ -376,7 +374,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Ciento cuarenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ciento sesenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -849,6 +847,23 @@ MAP10 = [
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
                          ('pgc18', 'TB y esquizofrenia: PGC 2018', 'E · I'),
                          ('gwasirr', 'Manía irritable frente a eufórica: GWAS', 'E · I'),
+                         (('lich09', 'kend20'), 'Familias y adopciones suecas: genes y crianza', 'E · I'),
+                         (('gord20', 'kong24'), 'Brecha de la heredabilidad y curva del GWAS', 'E · I'),
+                         (('ivle08', 'mans06'), 'Genes candidatos de la psicosis y circadianos', 'E · I'),
+                         (('crad05', 'bdnf21'), 'Psicosis antes del GWAS y candidatos clásicos', 'E · I'),
+                         ('askl06', 'Herencia poligénica: el modelo biaxial', 'E · I'),
+                         (('mcgu03', 'kels03'), 'Gemelos de Maudsley y genes del espectro', 'E · I'),
+                         (('baro01', 'ocon21'), 'Ligamiento y solapamiento con otros trastornos', 'E · I'),
+                         ('palm22', 'Variantes raras: AKAP11 y HECTD2', 'E'),
+                         (('hara23', 'rich22'), 'CNV, puntuación poligénica y dimensiones', 'E · I'),
+                         (('aman20', 'zhan23'), 'Depresión amplia y ancestría: DRD2', 'E · I'),
+                         (('zhan21', 'li22'), 'Del locus a la función: CACNA1C y modelos', 'E · I'),
+                         (('gree13', 'askl09'), 'Replicación y análisis de vías', 'E · I'),
+                         (('holm22', 'shan22'), 'Isoforma de ANK3 e inteligencia', 'E · I'),
+                         (('pisa21', 'pana25'), 'Riesgo asumido y TB frente a depresión', 'E · I'),
+                         (('char17', 'mark18'), 'Subtipos, esquizoafectivo y psicosis', 'E · I'),
+                         (('coom20', 'wist14'), 'Subfenotipos, dimensiones y depresión', 'E · I'),
+                         (('crad09', 'hami20'), 'Psicosis, curso, TDAH y TOC', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
                                              ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
@@ -858,7 +873,16 @@ MAP10 = [
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I'),
                                              ('biocourse', 'Biología del curso: genes, inflamación y dinámica', 'E · H')]),
-     ('Litio y ritmos', GREEN, [(112, 'Respuesta al litio y biomarcadores digitales', 'E · G · H')])],
+     ('Litio y ritmos', GREEN, [(112, 'Respuesta al litio y biomarcadores digitales', 'E · G · H'),
+                         (('amar21', 'amar23'), 'Cargas poligénicas y respuesta al litio', 'E · I'),
+                         (('shar25', 'lirsq'), 'Vías y varianza explicada', 'E · I'),
+                         (('nune21', 'herr24i'), 'Fenotipo clásico, subtipos e inmunidad', 'E · I')]),
+     ('Neuroprogresión', OCHRE, [(('woll21', 'huan23f'), 'Vías, estadios y biomarcadores', 'E · I'),
+                                 (('pass16', 'card15'), 'Factores de curso, ciclos y cognición', 'E · I'),
+                                 (('szmu20', 'velo20'), 'Seguimientos, resonancia y demencia', 'E · I'),
+                                 (('prog17', 'stag18'), 'Programa biológico, estadio y respuesta', 'E · I'),
+                                 (('farr20', 'mart24n'), 'Niños, cognición a largo plazo y neurodesarrollo', 'E · I'),
+                                 (('deb24', 'argu24'), 'El debate de 2023–2024', 'E · I')])],
 ]
 
 IDEAS10 = [
@@ -899,6 +923,8 @@ PROP10 = [
         '(P299, 2021).'),
     (4, 'Microbiota, metabolitos del suero y conectividad cerebral cambian juntos en la depresión bipolar sin medicación; es un '
         'estudio transversal sin grupo unipolar (P205, 2022).'),
+    (4, 'La manía repetida se asoció a adelgazamiento cortical prefrontal en 307 pacientes con dos resonancias; el '
+        'adelgazamiento global no se aceleró (P1315, 2022).'),
 ]
 OPEN10 = [
     (4, 'Clasificadores de conversión. Uno de RM funcional predijo la conversión en 92 pacientes con depresión mayor, 23 de los '
@@ -908,12 +934,16 @@ OPEN10 = [
     (2, 'Psiquiatría transdiagnóstica. En 111 estudios, la calidad fue en general baja y la definición del término, inconsistente '
         '(P286, 2019).'),
     (4, 'Test de respuesta al litio. El locus explica una parte pequeña de la respuesta; hoy no hay un test genético (P107, 2016).'),
+    (2, 'Neuroprogresión cognitiva. A 8,9 años, la cognición cambió igual que en los controles (P1324, 2022); el debate de '
+        '2023–2024 no resuelve si un subgrupo progresa (P1317–P1323).'),
+    (2, 'Demencia y litio. El TB casi triplica el riesgo de demencia (OR 2,96) y el litio se asocia a la mitad (OR 0,51), '
+        'con estudios solo observacionales (P1316, 2020).'),
 ]
 
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Veinte láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Ochenta y siete láminas sobre genética clásica y molecular, neuroimagen, neuroprogresión, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
