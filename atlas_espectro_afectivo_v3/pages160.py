@@ -16,7 +16,7 @@ from layout31 import PURPLE, TEAL, NAVY, RED, OCHRE, BLUE, INK, GRAY, LINE, WHIT
 
 # ------------------------------------------------------------------ paneles genéricos
 def P_multi(it, x0, x1, b, title, series, rows, lo, hi, ticks, suffix='', lw=150, pitch=22.0, rpad=90, log=False,
-            ref=None, lsize=9.4, vsize=8.6, legx=None, legrow=False):
+            ref=None, lsize=9.4, vsize=8.6, legx=None, legrow=False, tcol=None):
     """Varios grupos por fila sobre una escala común. series: (nombre, color, forma, lleno); rows: (etiqueta, [valores],
     texto). Devuelve la base inferior (rótulos del eje incluidos)."""
     head(it, x0, b, title)
@@ -38,7 +38,8 @@ def P_multi(it, x0, x1, b, title, series, rows, lo, hi, ticks, suffix='', lw=150
             if v is not None:
                 mark(it, X(v), y, col, shape, full, r=4.8)
         if txt:
-            it.append(text(a1 + 12, y + 3.3, txt, 'Roboto-Regular', vsize, GRAY))
+            it.append(text(a1 + 12, y + 3.3, txt, 'Roboto-Medium' if tcol else 'Roboto-Regular', vsize,
+                           (tcol[k] if isinstance(tcol, list) else tcol) if tcol else GRAY))
     return bot + 14
 
 

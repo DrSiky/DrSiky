@@ -46,20 +46,20 @@ def _wrap(mod, fn, fig, titulo):
         def nota(it, top, head, body, where):
             ext.append(dict(kind='note', head=head, body=list(body)))
 
-        old = (mod.__dict__.get('_lamina'), mod.__dict__.get('_extra'), mod.__dict__.get('_note'))
-        mod._lamina = lam
-        if old[1] is not None:
-            mod._extra = extra
-        if old[2] is not None:
-            mod._note = nota
+        def texto(it, top, head, body, where):
+            ext.append(dict(kind='note', head=head, body=[body]))
+
+        subs = dict(_lamina=lam, _extra=extra, _note=nota, _texto=texto)
+        old = {k: mod.__dict__.get(k) for k in subs}
+        for k, v in subs.items():
+            if k == '_lamina' or old[k] is not None:
+                setattr(mod, k, v)
         try:
             it = fn(n, part)
         finally:
-            mod._lamina = old[0]
-            if old[1] is not None:
-                mod._extra = old[1]
-            if old[2] is not None:
-                mod._note = old[2]
+            for k in subs:
+                if k == '_lamina' or old[k] is not None:
+                    setattr(mod, k, old[k])
         if it:
             L.WARN.append('%s: la lámina dibujaba elementos que el rediseño no traslada' % fn.__name__)
         _P153.PG, _P153.POS = mod.PG, mod.POS
