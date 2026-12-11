@@ -326,7 +326,7 @@ MAP6 = [
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
-                                (('angsel00', 'alm16'), 'Historia natural: cohortes clásicas', 'E · I'),
+                                (('angsel00', 'mcin22'), 'Historia natural y cohortes', 'E · H · I'),
                                 (('ageonset', 'engs03'), 'Edad de inicio: modos, pronóstico; hipomanía', 'E · H · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
                                 (('seasonal', 'rose20'), 'Estacionalidad: criterios, picos, fotoperiodo y luz', 'E · G · H'),
@@ -374,7 +374,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Ciento doce láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ciento veintiuna láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
