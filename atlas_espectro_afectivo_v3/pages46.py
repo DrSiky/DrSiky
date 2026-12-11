@@ -346,16 +346,13 @@ MAP6 = [
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
                                   ((79, 'mich08'), 'Residuo, función y calidad de vida', 'E · H'),
                                   (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
-                                  ('cogmeds', 'Cognición y tratamiento', 'E'),
-                                  ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
+                                  (('cogmeds', 'neurotests'), 'Cognición y tratamiento; pruebas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
                                   (('bort15', 'scha25'), 'Cognición: magnitud, fase, psicosis y esquizofrenia', 'E · H · I'),
                                   (('rosa13', 'ruoc14'), 'Queja, reserva, demencia; cognición social', 'E · H · I'),
                                   (('xu20', 'zahn25'), 'Fármacos, mecanismos y ensayos para tratar la cognición', 'E · I'),
-                                  (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
-                                  ('longoutcome', 'Resultado a largo plazo', 'E · H · I'),
-                                  (81, 'Carga social y factores protectores', 'E · I'),
-                                  ('socload', 'Empleo, estudios e ingresos', 'E · I')])],
+                                  (('brie07', 'grov23'), 'Dimensiones del resultado, discapacidad, calidad de vida, introspección', 'E · I'),
+                                  ((80, 'socload'), 'Discapacidad, resultado a largo plazo, carga social y empleo', 'E · H · I')])],
 ]
 
 IDEAS6 = [
@@ -377,7 +374,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Ciento cincuenta y siete láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ciento sesenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
