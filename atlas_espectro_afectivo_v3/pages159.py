@@ -43,16 +43,23 @@ def _wrap(mod, fn, fig, titulo):
         def extra(it, top, head, rows, vmax, width, color, note, where, pitch=17.5):
             ext.append(dict(head=head, rows=rows, vmax=vmax, color=color, note=note))
 
-        old = (mod.__dict__.get('_lamina'), mod.__dict__.get('_extra'))
+        def nota(it, top, head, body, where):
+            ext.append(dict(kind='note', head=head, body=list(body)))
+
+        old = (mod.__dict__.get('_lamina'), mod.__dict__.get('_extra'), mod.__dict__.get('_note'))
         mod._lamina = lam
         if old[1] is not None:
             mod._extra = extra
+        if old[2] is not None:
+            mod._note = nota
         try:
             it = fn(n, part)
         finally:
             mod._lamina = old[0]
             if old[1] is not None:
                 mod._extra = old[1]
+            if old[2] is not None:
+                mod._note = old[2]
         if it:
             L.WARN.append('%s: la lámina dibujaba elementos que el rediseño no traslada' % fn.__name__)
         _P153.PG, _P153.POS = mod.PG, mod.POS
@@ -154,6 +161,15 @@ def dirs(it, X, ref, lo_v, hi_v, y, lo_s, hi_s, col_lo=TEAL, col_hi=RED, size=8.
 
 def note(it, x0, base, s, x1, size=9.0, col=GRAY):
     return para(it, x0, base, s, x1 - x0, size=size, lead=size + 3.2, color=col)
+
+
+def textnote(it, x0, base, e, x1, size=9.2):
+    """Texto de contexto capturado de `_note` (título y párrafos)."""
+    head(it, x0, base, e['head'])
+    y = base + 18
+    for p in e['body']:
+        y = para(it, x0, y, p, x1 - x0, size=size, lead=size + 3.4, color=GRAY) + 5
+    return y
 
 
 def pctrow(it, X, y, v, col, label=None, full=True, shape='o', vfmt=None, track=None):
