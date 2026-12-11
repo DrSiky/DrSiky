@@ -873,7 +873,10 @@ MAP10 = [
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I'),
                                              ('biocourse', 'Biología del curso: genes, inflamación y dinámica', 'E · H')]),
-     ('Litio y ritmos', GREEN, [(112, 'Respuesta al litio y biomarcadores digitales', 'E · G · H')])],
+     ('Litio y ritmos', GREEN, [(112, 'Respuesta al litio y biomarcadores digitales', 'E · G · H'),
+                         (('amar21', 'amar23'), 'Cargas poligénicas y respuesta al litio', 'E · I'),
+                         (('shar25', 'lirsq'), 'Vías y varianza explicada', 'E · I'),
+                         (('nune21', 'herr24i'), 'Fenotipo clásico, subtipos e inmunidad', 'E · I')])],
 ]
 
 IDEAS10 = [
@@ -928,7 +931,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Sesenta y una láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Setenta láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
