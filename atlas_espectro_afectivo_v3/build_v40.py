@@ -140,6 +140,7 @@ import pages162 as P162   # v4.84: rediseño, OR/HR en ficha o tarjetas (III)
 import pages163 as P163   # v4.85: rediseño (IV): clasificaciones, melancolía, estructura de la manía
 import pages164 as P164   # v4.86: rediseño (V): historia del concepto, espectro bipolar, cribado, temperamentos
 import pages165 as P165   # v4.87: rediseño (VI): tipos bipolares, polaridad, personalidad
+import pages166 as P166   # v4.88: rediseño (VII): manía delirante y catatónica, modelos del espectro, estados mixtos
 P159.aplicar([P105, P106, P107, P108, P109, P110, P111, P112, P113, P114, P115, P116, P117, P118, P119, P120, P121, P122, P123, P124, P125, P126, P127, P128, P129, P130, P131, P132, P133, P134, P135, P136, P137, P138, P139, P140, P141, P142, P143, P144, P145, P146, P147, P148, P149, P150, P151, P152])
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
@@ -247,7 +248,7 @@ from refs147 import REFS147   # v4.78: P1188–P1192
 from refs148 import REFS148   # v4.79: P1193–P1199
 from refs149 import REFS149   # v4.80: P1200–P1206
 import annex313 as AX
-AX.VERSION = 'v4.87'
+AX.VERSION = 'v4.88'
 AX.FECHA = '11 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
