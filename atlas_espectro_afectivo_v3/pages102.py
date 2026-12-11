@@ -43,7 +43,7 @@ SUB = [
     ('E · Según el resumen, el 2,0 % correspondía a ciclotimia dentro del grupo bipolar menor.',
      'E · El 2,0 % corresponde a la ciclotimia, dentro del grupo bipolar menor (P78, 2003).', 1),
     ('E · P118, P144, P147, P155–P157, P162, P163 | L13, pp. 174–175 |',
-     'E · P118 (2025), P144 (2009), P147 (2004), P155 (2007), P156 (2019), P157 (2017), P162–P163 (2023) | L13, págs. 174–175 |', 1),
+     'E · P118 (2025), P144 (2009), P147 (2004), P155 (2007), P156 (2019), P157 (2017), P162 (2024), P163 (2023) | L13, págs. 174–175 |', 1),
     ('Prevalencia en adultos de EE. UU. · NCS-R (P155)', 'Prevalencia en adultos de EE. UU. · NCS-R (P155, 2007)', 1),
     ('Bipolaridad subumbral dentro de la depresión mayor (P144)', 'Bipolaridad subumbral dentro de la depresión mayor (P144, 2009)', 1),
     ('La forma subumbral es la más frecuente del espectro y la depresión ocupa la mayor parte del tiempo enfermo.',
@@ -56,7 +56,7 @@ SUB = [
     ('95 786 pacientes', '95.786 pacientes', 1),
     ('E · P21 (validación de la BSDS)', 'E · P21 (validación de la BSDS, 2005)', 1),
     ('H · P206 (tablas 3 y 4; derivadas de Akiskal)', 'H · P206 (2008; tablas 3 y 4, derivadas de Akiskal)', 1),
-    ('| relación con pp. 46 y 7', '| relación con pp. 25 y 46', 1),
+    ('2014 | relación con pp. 46 y 7', '2014 | relación con pp. 25 y 46', 1),   # v4.32: con «2014» para no tocar «… y 70»
     # ── cap. 1 (v4.5) ──
     # p. 7 · páginas de las CDDR de la OMS, no del atlas
     ('aplica reglas propias (N3, p. 240).', 'aplica reglas propias (N3, pág. 240).', 1),
@@ -94,7 +94,8 @@ SUB = [
      'E · H · P81 (2013, marco de investigación) | H · P82 (2009, modelo de estadios)', 1),
     ('H · modelo de Malhi et al. (P75, P76) | E · antecedente histórico (P74)',
      'H · modelo de Malhi y colaboradores (P75, 2018; P76, 2019) | E · antecedente histórico (P74, 2002)', 1),
-    ('remite a pp. 6, 9–10, 39, 56–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56–58 y 75', 1),
+    # v4.31: «56, 57–58» porque la lámina de Watson se inserta tras la p. 56 y la cabecera no debe abarcarla
+    ('remite a pp. 6, 9–10, 39, 56, 57–58, 75, 121–124, 126, 128 y 130–132', 'remite a pp. 9–10, 39, 56, 57–58 y 75', 1),
     ('estadios ordinales (P82)', 'estadios ordinales (P82, 2009)', 1),
     ('tres dominios en el tiempo (P75)', 'tres dominios en el tiempo (P75, 2018)', 1),
     ('estructura de covariación (P79, P80)', 'estructura de covariación (P79, 2017; P80, 2014)', 1),
@@ -683,6 +684,52 @@ def _regen(pages, log):
         log.append((n, 'REGEN %s: %d elementos' % (title, len(old)), '%d elementos' % len(new)))
 
 
+# v4.24 · láminas insertadas después de fijar estas correcciones. Las correcciones están escritas sobre la paginación final
+# de la v4.23; NEWPG (páginas finales de las láminas añadidas desde entonces, en orden) desplaza los números de página del
+# atlas que contienen y las páginas de SUBP. Si el texto viejo solo se encuentra sin desplazar, la cifra era de un libro.
+NEWPG = []
+_PREF = __import__('re').compile(r'\b(pp?\.\s)(\d+(?:[–-]\d+)?(?:(?:, | y | e )\d+(?:[–-]\d+)?)*)')
+
+
+def fpg(p):
+    for q in NEWPG:
+        if q <= p:
+            p += 1
+    return p
+
+
+def _remap(t, lead=False, split=''):
+    import re
+    if not NEWPG or not isinstance(t, str):
+        return t
+
+    def _tok(m):
+        if m.group(2) is None:
+            return str(fpg(int(m.group(0))))
+        a, b = int(m.group(1)), int(m.group(2))
+        fa, fb = fpg(a), fpg(b)
+        if split and b == a + 1 and fb > fa + 1:   # dos páginas contiguas separadas ahora por una lámina nueva
+            return '%d%s%d' % (fa, split, fb)
+        return '%d–%d' % (fa, fb)
+    num = lambda g: re.sub(r'(\d+)(?:–(\d+))?', _tok, g)
+    t = _PREF.sub(lambda m: m.group(1) + num(m.group(2)), t)
+    if lead:   # número partido al final de la línea anterior («pp.» / «133–183).»)
+        t = re.sub(r'^\d+(?:[–-]\d+)?(?=[).,;\s]|$)', lambda m: num(m.group(0)), t)
+    return t
+
+
+def _pick(old, new, count):
+    """Devuelve (viejo, nuevo) en la paginación actual: prueba el texto desplazado y, si no aparece, el original."""
+    for split in ('', ', ', ' y '):
+        for lead in (False, True):
+            ro = _remap(old, lead, split)
+            if ro != old and count(ro):
+                return ro, _remap(new, lead, split)
+    # el texto viejo no estaba desplazado: sus cifras son de un libro o literales; las que el nuevo repite se conservan
+    keep = set(m.group(0) for m in _PREF.finditer(old))
+    return old, _PREF.sub(lambda m: m.group(0) if m.group(0) in keep else _remap(m.group(0)), new)
+
+
 def apply(pages, log):
     import os
     if os.environ.get('P102_DUMP'):
@@ -692,6 +739,7 @@ def apply(pages, log):
                     f.write('%d\t%.1f\t%.1f\t%s\t%.1f\t%s\n' % (n, x['x'], H - x['y'], x['font'], x['size'], x['text']))
     _regen(pages, log)
     for old, new, want in SUB:
+        old, new = _pick(old, new, lambda o: sum(1 for items in pages.values() for x in _texts(items) if o in x['text']) == want)
         hits = [(n, x) for n, items in pages.items() for x in _texts(items) if old in x['text']]
         assert len(hits) == want, ('pages102 SUB', old[:70], len(hits))
         for n, x in hits:
@@ -699,6 +747,7 @@ def apply(pages, log):
             log.append((n, x['text'], t))
             x['text'] = t
     for old, new, want in SUBC:
+        old, new = _pick(old, new, lambda o: sum(1 for items in pages.values() for x in _texts(items) if x['text'] == o) == want)
         hits = [(n, x) for n, items in pages.items() for x in _texts(items) if x['text'] == old]
         assert len(hits) == want, ('pages102 SUBC', old, len(hits))
         for n, x in hits:
@@ -709,6 +758,8 @@ def apply(pages, log):
     for entry in SUBP:
         pg, old, new = entry[:3]
         want = entry[3] if len(entry) > 3 else 1
+        pg = fpg(pg)
+        old, new = _pick(old, new, lambda o: sum(1 for x in _texts(pages[pg]) if x['text'] == o) == want)
         hits = [x for x in _texts(pages[pg]) if x['text'] == old]
         assert len(hits) == want, ('pages102 SUBP', pg, old, len(hits))
         for x in hits:
@@ -717,6 +768,14 @@ def apply(pages, log):
     for entry in PARA:
         olds, new, maxl = entry[:3]
         up = entry[3] if len(entry) > 3 else 0.0
+        if NEWPG:
+            alltx = set(x['text'] for items in pages.values() for x in _texts(items))
+            fixed = []
+            for o in olds:
+                c = [v for v in (_remap(o), _remap(o, True)) if v != o and v in alltx]
+                fixed.append(c[0] if c else o)
+            olds = fixed
+            new = _remap(new)
         hits = []
         for n, items in pages.items():
             ts = _texts(items)
@@ -989,3 +1048,31 @@ PARA += [
      'Respuesta 56,1 % frente a 30,4 %; DME 0,41 frente a placebo (P84); manía emergente 6,4 % frente a 6,7 %.', 2),
 ]
 SUB += [('Mayor SMD de la red', 'Mayor DME de la red', 1)]
+
+PARA += [
+    # v4.27 · cotejo del cap. 2 con los originales: P157
+    (['1.130 pacientes tratados, 16,7 años de riesgo: los episodios',
+      'depresivos fueron mucho más largos que los maníacos en todos',
+      'los subtipos, salvo el psicótico. La depresión explica la mayor',
+      'parte del tiempo enfermo y de la carga.'],
+     '1.130 pacientes, 16,7 años de riesgo: el episodio depresivo duró más que el maníaco en todos los subtipos (5,2 frente a 3,5 '
+     'meses); solo en el psicótico la manía ocupó algo más tiempo que la depresión (21,6 frente a 20,8 %).', 4),
+    (['En 322 pacientes con TDM y 516 bipolares, el afecto deprimido',
+      'fue el nodo central y la estructura de la red no difirió. En otra',
+      'cohorte de 143, la red bipolar estuvo guiada por la',
+      'neurocognición. Asociación, no causalidad.'],
+     'En 322 pacientes con TDM y 516 bipolares, el afecto deprimido fue el nodo central y la estructura de la red no difirió. En otra '
+     'cohorte de 143 (56 con bipolar I), la red bipolar estuvo guiada por la neurocognición. Asociación, no causalidad.', 4),
+    (['Revisión de estado del arte: el bipolar II se',
+      'confunde a menudo con la depresión mayor y',
+      'se solapa con el trastorno límite; su tasa de',
+      'suicidio consumado es al menos equivalente',
+      'a la del bipolar I.'],
+     'Revisión de estado del arte: el bipolar II se confunde a menudo con la depresión mayor y se solapa con el trastorno límite; '
+     'su tasa de suicidio consumado es al menos equivalente a la del bipolar I (P118, 2025).', 5),
+    (['Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una',
+      'enfermedad cerebral, y no solo en episodios espontáneos. Bipolar 0 (esquizofrenia) es una extensión',
+      'del propio autor; el esquema de Akiskal suele empezar en ½.'],
+     'Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una enfermedad cerebral, y no '
+     'solo en episodios espontáneos. P206 atribuye toda la escalera a Akiskal y colaboradores, cuyo esquema suele empezar en ½.', 3),
+]

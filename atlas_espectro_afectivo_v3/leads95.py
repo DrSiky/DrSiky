@@ -127,14 +127,43 @@ LEADS = {
         'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave llegó al 23,7 % y el bipolar II amplio al 10,9 %; los '
         'autores proponen una hipomanía sin duración mínima si hay tres de siete síntomas (P78, 2003). Akiskal y Pinto describen '
         'los subtipos I a IV con casos prototípicos (P77, 1999).',
+    'De la manía y la melancolía al espectro: historia de una controversia':
+        'Areteo ya describió manía y melancolía en la misma persona; Baillarger y Falret (1854) y Kraepelin (1899) las unieron, y '
+        'Kleist, Leonhard, Angst y Perris las separaron por la polaridad (P933, 2012). El espectro tiene un sentido de gravedad y '
+        'otro proporcional (P934, 2007).',
+    'Lo subumbral entra en el espectro: Pisa, Zúrich y Seattle (1999–2003)':
+        'La SCI-MOODS mide la manía subumbral; el unipolar hipertímico ocupa un lugar puente (P941, 1999). En Zúrich, el bipolar II '
+        'cierto y sospechoso igualó a la depresión mayor pura (P942, 2002); seis estudios dan un espectro del 2,8 al 6,5 % (P943, 2003).',
+    'Manía subumbral en la población: curso a tres años (NEMESIS-2, 2023)':
+        'En población general neerlandesa, el 4,9 % tuvo manía subumbral en tres años; el 6,1 % pasó a TB en los tres siguientes, '
+        'frente al 0,2 % sin síntomas, y el 25,0 % siguió subumbral (P959, 2023).',
+    'El espectro amplio y sus objeciones: cifras, definiciones y valor predictivo':
+        'Akiskal estima al menos un 5 % de espectro amplio (P935, 2007); las cifras poblacionales van del 0,3 al 8,3 % según la '
+        'definición. Con una tasa base del 10 %, el valor predictivo de un cribado ronda el 50 % (P936, 2014).',
+    'Bipolar II½ y temperamento familiar: EPIDEP y familias bipolares (2005–2006)':
+        'El II½ ciclotímico fue el 33,5 % de las depresiones de EPIDEP, con un 47 % de intentos de suicidio, sin carga familiar '
+        'significativa entre subgrupos (P938, 2006). Distimia, ciclotimia, irritabilidad y ansiedad siguen un gradiente familiar '
+        '(P939, 2005).',
+    'La manía a lo largo de la vida: cinco dimensiones en 617 bipolares (2009)':
+        'En 617 bipolares, la manía vital se organiza en activación psicomotora y euforia (componentes puros), inestabilidad e '
+        'irritabilidad mixtas y un factor místico-psicótico (P940, 2009).',
+    'El espectro en la vida diaria: muestreo de experiencias (2011–2019)':
+        'Con ocho avisos diarios durante una semana, la personalidad hipomaníaca se asoció a un afecto negativo más reactivo, '
+        'variable e inestable y a cambios bruscos de ambos afectos, no a la inercia (P944, 2011; P945, 2019).',
+    'Contrapolaridad en la depresión mayor: tres grupos transdiagnósticos (2022)':
+        'En 300 deprimidos ingresados, el grupo con síntomas hipomaníacos intermedios tuvo más ideación psicótica, intentos e '
+        'ingresos; la depresión mixta de Koukopoulos lo distinguió y el especificador del DSM-5 no (P946, 2022).',
+    'Espectro bipolar: del concepto a la cifra (1996–2011)':
+        'En EPIDEP, el TB II pasó del 20 al 39 % de 493 depresiones al buscar hipomanías de 2 días, y el espectro sumó el 64,5 % '
+        '(P928, 2006). Con entrevista estructurada, en población, mide el 4,4 % (P929, 2006) o el 2,4 % en 11 países (P196, 2011).',
     'Espectro: epidemiología y carga depresiva':
         'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I, del 1,1 % para el II y del 2,4 % para el subumbral (P155, '
         '2007). En el bipolar II, los síntomas depresivos ocuparon 39 semanas por cada semana hipomaníaca (P13, 2003), y los '
         'episodios depresivos duran más que los maníacos (P157, 2017).',
     'Espectro y bipolaridad subumbral: historia familiar y propuestas':
-        'En 305 historias, el 27–32 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
-        'depresión mayor; los intentos de suicidio solo fueron más frecuentes en el bipolar I (P518, 2007). El sobrediagnóstico es '
-        'la objeción más citada a las propuestas subumbrales (P517, 2011).',
+        'En 305 historias, el 27–34 % de las formas bipolares tenía un familiar bipolar de primer grado, frente al 11 % de la '
+        'depresión mayor; solo el bipolar I tuvo más intentos de suicidio que el no especificado y la depresión recurrente (P518, 2007). El sobrediagnóstico es '
+        'uno de los cinco problemas que señala la revisión sobre la bipolaridad subumbral (P517, 2011).',
     'WPA 2002: límites del espectro y pronóstico':
         'En 2002, Akiskal daba por consistente un espectro más amplio que el DSM-IV (L15, opinión de experto) y Marneros y Brieger '
         'rebajaban el suicidio consumado del 15–20 % al 7–10 %. La ciclación rápida afectó al 16,3 % de los ingresos, y más de la '
@@ -147,26 +176,85 @@ LEADS = {
         'Con entrevistadores legos, la prevalencia vital del bipolar I fue del 0,3 % en Taiwán al 1,7 % en Estados Unidos, y el '
         'riesgo de intento de suicidio fue de 5,5 a 25,7 veces mayor (L13, 2007). Un metaanálisis de 25 estudios da el 1,06 % '
         'para el tipo I y el 1,57 % para el II (P688, 2015).',
+    'Cribar y entrevistar: cuánto acierta cada instrumento (2006–2015)':
+        'La CIDI 3.0 concordó con la SCID en el TB I (κ 0,88) y en el espectro (κ 0,94), no en el TB II (κ 0,50) (P929, 2006). Los '
+        'cribados breves aciertan en el 31–52 % de los positivos; el MDQ en primaria detecta el 43 % (P569, 2015).',
     'El espectro bipolar según Ghaemi: criterios, cribado y conceptos':
         'El trastorno del espectro bipolar exige depresión mayor sin hipomanía espontánea y combina dos criterios fuertes con '
         'nueve menores (P197, 2001); su autor lo declara no validado. El viraje con antidepresivos en la depresión unipolar fue '
         'del 3,42 % al año en 51 estudios (P686, 2013).',
     'Tipos bipolares de 0 a VI; temperamento y personalidad':
-        'Una escalera de once tipos ancla la bipolaridad en la psicosis, el episodio, el temperamento, la sustancia o el cerebro; '
-        'el tipo 0 (esquizofrenia) es una extensión del autor (P206, 2008). Ningún tipo es categoría oficial ni tiene criterios '
+        'Una escalera de tipos va del 0 (esquizofrenia) al VI (bipolaridad en el marco de la demencia), con tipos intermedios por temperamento y sustancia; '
+        'el autor la presenta como propuesta de otros (P206, 2008). Ningún tipo es categoría oficial ni tiene criterios '
         'validados.',
     'Temperamento y rasgo clínico: qué temperamento acompaña a cada forma':
         'Según un resumen narrativo, el hipertímico acompaña a la manía clásica, el ciclotímico al TB II, a la ansiedad y a la '
         'suicidalidad, y el depresivo al TB III (L14, 2015). No hay magnitudes, y los datos sobre la hipertimia en familiares son '
         'opuestos entre estudios.',
+    'Temperamentos afectivos: dos disposiciones y ningún gradiente (2010–2012)':
+        'En 89 bipolares I, el factor ciclotímico-sensible se asoció a más depresiones e intentos, y el hipertímico a más manías e '
+        'ingresos (P947, 2012). En 927 sujetos, el TEMPS-A no ordenó del TB I a la depresión recurrente al ajustar (P948, 2010).',
     'Bipolar II: dos síndromes o un continuo (2019–2022)':
-        'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad y riesgo suicida y mejor '
+        'En 1.377 pacientes, el TB II tuvo depresiones más largas y predominantes, más ansiedad, un riesgo suicida elevado y mejor '
         'funcionamiento (P848, 2022). Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
         '(P847, 2022). El debate sigue abierto, y el TB II no equivale a «leve».',
+    'El TB II no es un mito: las dos respuestas de 2019':
+        'Nierenberg: sin fisiopatología conocida, la falta de diferencias biológicas no invalida el TB II. Vieta: su utilidad está en '
+        'separarlo del TDM, y su fiabilidad en el DSM-5 fue buena (P967, P968, 2019).',
     'CRDC-BP (2022): criterios de investigación frente al DSM':
         'Proponen una hipomanía de dos días, el control cognitivo como frontera con la manía, tres tipos de depresión mixta y la '
         'manía unipolar como categoría propia (P849, 2022). Es una revisión narrativa de consenso: sirve para investigar, no para '
         'codificar.',
+    'Un espectro o varios síndromes: fronteras, herencia y diferencias (1992–2022)':
+        'En gemelos, la heredabilidad fue de 0,73 (TB I), 0,77 (con TB II) y 0,71 (con ciclotimia), sin ambiente compartido '
+        '(P930, 2008); el TB II difiere en curso (P848, 2022). Ningún validador separa los tipos (P931, 1992).',
+    'TB I frente a TB II: una frontera trazada por el DSM (2014)':
+        'Mismos síntomas para manía e hipomanía: la frontera la ponen psicosis, ingreso y deterioro. Definido el TB I por la psicosis, '
+        'la depresión psicótica fue del 41 % frente al 0 % (P965, 2014).',
+    'TB I frente a TB II en Barcelona: más episodios, menos psicosis (1997)':
+        'El TB II tuvo 12,6 episodios frente a 6,3, pero 1,0 ingresos frente a 3,0 y psicosis en el 45 frente al 90 %; inicio a los '
+        '31 frente a los 22 años (P966, 1997).',
+    'Del TDM al TB II: quién cambia de polaridad en 11 años (1995)':
+        'De 559 deprimidos unipolares, el 8,6 % viró al TB II y el 3,9 % al TB I. Labilidad, energía y ensoñación predijeron el TB II '
+        'con una sensibilidad del 91 % (P969, 1995).',
+    'Temperamento en eutimia: TB I, TB II y unipolar (2006)':
+        'Fuera de los episodios, el TB II marcó 10,1 de 15 ítems de labilidad, frente a 5,8 en el TB I, 7,0 en el unipolar y 2,9 en '
+        'los controles (P970, 2006).',
+    'Depresión atípica: ¿una variante del TB II? (2005)':
+        'Las características atípicas afectaron al 52,8 % de los TB II y al 29,5 % de los unipolares, y el antecedente familiar '
+        'bipolar creció con el número de síntomas atípicos (P972, 2005).',
+    'Estados mixtos: diagnóstico, carga y tratamiento (2015)':
+        'Revisión narrativa: unos 40 % de los TB I tienen episodios mixtos, más graves y resistentes; casi ningún ensayo los '
+        'analiza aparte (P974, 2015).',
+    'Bipolares que pasaban por unipolares en China (2024)':
+        'Tras el cribado clínico, la MINI halló un 14,5 % de TB entre 1.463 deprimidos tratados como TDM; el TB II se apartaba '
+        'más del TDM que el TB I (P973, 2024).',
+    'Ciclotimia: cinco modelos entre temperamento y trastorno (2012)':
+        'Dos modelos de independencia y tres de interdependencia (continuo, estadificación y espectro); los autores proponen un '
+        'temperamento no patológico y situar el trastorno dentro del TB II (P975, 2012).',
+    'Ciclotimia: la primacía del temperamento (2017)':
+        'La ciclotimia como desregulación emocional de raíz neuroevolutiva; psicoeducación desde el inicio, dosis bajas y '
+        'antidepresivos en tercera línea, como opinión de experto (P976, 2017).',
+    'Ciclotimia en niños: criterios operativos y curso a dos años (2017)':
+        'En LAMS, 37 niños cumplieron criterios operativos de ciclotimia: se parecían a los TB y estaban más afectados que los '
+        'niños con TDAH o trastornos de conducta; 5 viraron a manía (P977, 2017).',
+    'MDQ y HCL-32: fiabilidad a tres meses en pacientes con TB (2026)':
+        'En 331 pacientes con TB, la HCL-32 fue consistente y estable a tres meses (alfa 0,815; rs 0,725) y el MDQ no (alfa 0,531; rs 0,582) (P980).',
+    'De depresión a TB tras iniciar un antidepresivo (2021)':
+        'El 1,36 % de 67.807 pacientes con depresión recibió un diagnóstico de TB a los tres meses del primer antidepresivo; un modelo de historia clínica alcanzó un AUC de 0,76 (P978).',
+    'Labilidad afectiva como predictor prospectivo del TB (2021)':
+        'La labilidad afectiva previa se asoció con TB en 6 de 8 estudios prospectivos y con el espectro bipolar en los 4 que lo evaluaron, con calidad mayoritariamente regular o pobre (P979).',
+    'Estabilidad del diagnóstico de TB en 37 estudios (2019)':
+        'En 37 estudios, la consistencia del diagnóstico fue del 77,4 % hacia delante y del 67,6 % hacia atrás; en los centrados en el TB, la retrospectiva bajó al 39,9 % (P981).',
+    'Kleine-Levin oculto tras una depresión «resistente» (2013)':
+        'Un TB I grave ocultó 24 años un síndrome de Kleine-Levin: la hipersomnia episódica se tomó por depresión atípica resistente (P984, caso único).',
+    'TB y TDAH en la infancia: comorbilidad y diferencias (2015)':
+        'El 48 % de los jóvenes con TB tiene TDAH; separan al TB el ánimo disfórico cambiante, la menor necesidad de sueño, la psicosis y el curso fluctuante (P982).',
+    'F23 frente a esquizoafectivo bipolar: Halle (2002)':
+        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983).',
+    'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
+        'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
+        'suicidio y comorbilidad que los controles (P971, 1998).',
     'Creatividad y trastorno del ánimo: escritores y artistas':
         'En las biografías de personas eminentes, la depresión, la bipolaridad y el suicidio superan las tasas de la población '
         '(Ludwig 1992). En Iowa, el 43 % de 30 escritores tuvo un trastorno bipolar, frente al 10 % de los controles (Andreasen '
@@ -184,6 +272,9 @@ LEADS = {
         'En Dunedin, a 20 años, un factor general de psicopatología (p) explicó la estructura mejor que tres espectros y se asoció '
         'a más deterioro (P80, 2014). HiTOP propone una jerarquía dimensional construida por covariación (P79, 2017). Explica la '
         'comorbilidad, no el curso ni la polaridad.',
+    'Watson (2005): un modelo jerárquico de los trastornos emocionales':
+        'Ánimo y ansiedad en una clase de trastornos emocionales con tres subclases: bipolares, malestar y miedo. En la NCS, el TB '
+        'cargó débil y por igual en los tres factores (0,29–0,33) y se mantuvo aparte por tradición (P960, 2005).',
     'RDoC y estadificación clínica':
         'RDoC, iniciado por el NIMH en 2009, es un marco de investigación por dimensiones, no un sistema diagnóstico (P81, 2013). '
         'La estadificación ordena el trastorno bipolar del estadio latente al IV y pone el acento en el intervalo (P82, 2009).',
@@ -198,6 +289,12 @@ LEADS = {
         'Dos enfermedades (P240, 1999), un espectro unido por la recurrencia (P241, 2007) o un sistema de dimensiones latentes cuya '
         'predicción se degrada en pocos días (P239, 2025). Ninguna fuente lo contrasta con datos propios; el DSM-III siguió a '
         'Leonhard (P07, P263, 2013).',
+    'Modelo biaxial: rango y tonicidad del ánimo (Askland y Parsons, 2006)':
+        'Hipótesis sin ensayo: el rango del ánimo dependería de la transducción química y la tonicidad, de la excitabilidad '
+        'eléctrica; la hipertonicidad respondería al litio y la hipotonicidad a la lamotrigina (P949, 2006).',
+    'Un subfenotipo del neurodesarrollo en el TB: la cohorte FACE-BD (2025)':
+        'Nueve rasgos (edad de los padres, inicios tempranos, maltrato, TDAH, aprendizaje) definen una carga mayor en el TB II, con '
+        'peor curso y peor respuesta al litio en dos de tres cohortes (P962, 2025).',
     'Kindling y sensibilización: cuatro predicciones, pruebas parciales':
         'De cuatro predicciones, dos apoyadas: más recurrencia por episodio (+15 % unipolar, +9 % bipolar; Zúrich, 1,52 con 4 '
         'episodios y 2,19 con 10) y menos peso del estrés, solo en unipolares. Sin corregir por el número de episodios aparece la '
@@ -248,6 +345,12 @@ LEADS = {
         'Con el DSM-5 estricto, el 21,9 % de 3.099 ambulatorios tenía rasgos mixtos: 35,8 % en el bipolar II, 23,2 % en el I y 16,8 % en el TDM (P224, 2018). A lo largo del curso, en torno al 40 % (P225, 2017).',
     'Depresión mixta: la definición de Benazzi frente a la del DSM-5 (2025)':
         'En 160 episodios depresivos mayores, la definición de Benazzi halló un 48,8 % de mixtos, asociados al TB (OR 3,70) y a la ansiedad (OR 6,14); el DSM-5, un 1,9 % (P859, 2025).',
+    'Especificador mixto del DSM-5 en depresiones y manías (2014–2015)':
+        'Rasgos mixtos en el 26,0 % de las depresiones del TDM y en un tercio de las bipolares; con ellos, la depresión fue más grave (P956, 2015). '
+        'El 39 % de los TB I recordó síntomas depresivos en su manía (P174, 2014).',
+    'Rasgos mixtos del DSM-5 frente a depresión mixta de Benazzi (2015)':
+        'Para separar bipolares de unipolares, Benazzi dio una sensibilidad del 55,1 % y una especificidad del 87,2 %; el DSM-5, del '
+        '5,1 y el 100 %. La irritabilidad fue el síntoma más discriminante (P957, 2015).',
     'Estados mixtos: tratamiento':
         'CANMAT/ISBD 2021 no sitúa ningún fármaco en primera línea para los rasgos mixtos DSM-5 (P142). El único ECA dedicado, en la depresión unipolar mixta, favoreció a la lurasidona (MADRS −20,5 frente a −13,0; P692, 2016).',
     'Tratamiento de lo mixto: cronología de la evidencia, 2012–2025':
@@ -374,6 +477,28 @@ LEADS = {
         'Solo la manía subumbral predijo el primer episodio (HR 7,57; P172, 2015); el curso va de antecedentes inespecíficos a la depresión y a la manía (P173, 2019); 32 % de trastorno grave a los 20 años (P703, 2014).',
     'Pródromo dimensional en descendencia de riesgo':
         'Labilidad, ansiedad-depresión y manía subumbral predicen el inicio: 49 % frente a 2 % según el perfil (P181, 2016); el pródromo dura 27,1 meses de media (P704, 2016).',
+    'Del DSM-I al DSM-5: cómo se definió el trastorno bipolar (1952–2013)':
+        'El DSM-III (1980) pasó de la recurrencia a la polaridad como eje y creó criterios por episodio; el DSM-5 (2013) añadió actividad o energía al criterio A (P953, 2016).',
+    'DSM-5 y el borrador de la CIE-11: convergencias y divergencias (2014)':
+        'Ambos exigen actividad o energía y separan bipolares de depresivos; la CIE-11 beta conserva el episodio mixto y no recoge el espectro subumbral. Kappa del TB I de 0,56 en los ensayos de campo del DSM-5 (P952, 2014).',
+    'Energía o actividad en el criterio A: cuántos diagnósticos se pierden':
+        'Exigir a la vez ánimo alterado y actividad o energía pierde entre un tercio y la mitad de las elevaciones en corte transversal, y casi ninguna en el diagnóstico de por vida (P951, 2021).',
+    'AREDOC: criterios bipolares reescritos con datos de pacientes (2020)':
+        'Criterios redactados desde los síntomas que afirman los pacientes; el número de ítems no separó el TB I del TB II, y la psicosis queda como única frontera (P950, 2020).',
+    'Hipomanía con antidepresivos: ¿efecto adverso o bipolaridad? (2004)':
+        'En unipolares tratados, el viraje es inferior al 1 % con ISRS y tricíclicos, menos que la conversión espontánea (mediana del 9,7 %): quien vira sería bipolar (P955, 2004).',
+    'El DSM-5 en los trastornos del ánimo: logros y huecos (2018)':
+        'El DSM-5 añade la energía al criterio A y el especificador mixto; quedan abiertas la frontera entre TB I y TB II, que no depende de síntomas, y la de las hipomanías breves con el TDM (P964, 2018).',
+    'La melancolía como trastorno propio: la propuesta de 2010 para el DSM-5':
+        'Diecisiete autores propusieron separar la melancolía: afecto no reactivo, alteración psicomotora, no supresión con dexametasona y mejor respuesta a tricíclicos y TEC; el DSM-5 la mantuvo como especificador (P963, 2010).',
+    'Criterios de riesgo bipolar (BAR) a diez años (2008–2023)':
+        'De 28 jóvenes BAR, 8 desarrollaron un TB I o II en unos once años, frente a ninguno de 32 controles; hubo tantas transiciones en la segunda mitad del seguimiento como en la primera (P954, 2023).',
+    'TB no especificado en jóvenes: cinco años de seguimiento (COBY, 2011)':
+        'De 140 jóvenes con TB no especificado, el 45 % pasó a TB I o II en unos cinco años (mediana, 58 semanas); el antecedente '
+        'familiar de manía o hipomanía fue el predictor más fuerte (HR 3,08; P958, 2011).',
+    'Síntomas maníacos subumbrales en adolescentes deprimidos (2021)':
+        'En 598 adolescentes ingresados por depresión, la YMRS fue de 14,4 y 13,8 en el TB I y el TB II frente a 8,2 en el TDM; '
+        'actividad motora e hipersexualidad separaron mejor (P961, 2021).',
     'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento':
         'Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % (P866, 2010); a 30 años, el 2,5 % desarrolló un TB, predicho por la persistencia de los síntomas (P867, 2025).',
     'Estadiaje tridimensional MNF del consenso ISBD':
@@ -575,7 +700,7 @@ LEADS = {
     'Combinaciones: frente a frente, lo que mide cada ensayo y tres lecturas': 'Las combinaciones mejor estudiadas, antipsicótico con litio o valproato; la más usada, litio con valproato, solo tiene un ensayo abierto.',
     'Los demás fármacos del trastorno bipolar: orígenes': 'Ninguno se diseñó para el TB: el valproato (1882), la carbamazepina (1953) y otros llegaron de la epilepsia, la anestesia y la tuberculosis.',
     # ── cap. 15 (v4.20) ──
-    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 280–281) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
+    'Láminas de curso farmacológico: índice en miniatura': 'Quince miniaturas, de los Cursos 17–18 (pp. 556–557) a los Cursos 19–32: cada una con la cifra fechada que la ancla.',
     'Curso 24 · Risperidona de acción prolongada: prevención por polo': 'Quiroz 2010: menos recurrencias con elevación del ánimo (p\xa0<\xa00,001) y ninguna diferencia en las depresivas (p\xa0=\xa00,805).',
     # ── cap. 16 (v4.21) ──
     'Resistencia al tratamiento: definiciones y niveles': 'Resistente: sin remisión sostenida de 8 semanas tras dos ensayos adecuados; multirresistente, además tras un antidepresivo, una psicoterapia y la TEC (P98, 2019).',
@@ -592,4 +717,33 @@ LEADS = {
     'Glosario bilingüe y equivalencias de términos': 'Veinte términos ingleses con su equivalente en el atlas y su página; las traducciones son descriptivas, no las de la edición oficial.',
     'Lecturas recomendadas · artículos, 2002–2025': 'Diecinueve revisiones y metaanálisis de 2002 a 2025, ordenados por año; una línea dice qué es cada uno, no lo que concluye.',
     'Lecturas recomendadas · libros y material docente': 'Cinco libros y cinco presentaciones del NEI; los libros se citan como opinión de experto fechada (H) y las presentaciones, como material docente.',
+    # ── v4.24 ──
+    'Olanzapina: receptorama de la ficha y discurso por ediciones (2000–2024)': 'Ficha FDA (N56, 2026): mayor afinidad por 5-HT2A (Ki 4 nM), 5-HT6 y H1, con mecanismo declarado incierto. Stahl la presenta en 2000 como coadyuvante en el TB (L26) y desde 2008 atribuye el efecto en el ánimo «quizá» al 5-HT2C (L07).',
+    'Lurasidona: receptorama de la ficha y discurso por ediciones (2000–2024)': 'Ficha FDA (N59, 2025): 5-HT2A y 5-HT7 con Ki 0,5 nM, D2 1 nM y 5-HT1A 6,4 nM; sin afinidad relevante por H1 ni M1. La acción antidepresiva 5-HT7 pasó de «plausible pero no probada» (L08, 2013) a apoyarse en modelos animales (L10, 2021); ningún ensayo clínico aísla ese receptor.',
+    'Aripiprazol: receptorama de la ficha y discurso por ediciones (2000–2024)': 'Ficha FDA (N58, 2025): agonista parcial D2 (Ki 0,34 nM) y 5-HT1A (1,7 nM). El receptorama sugiere un antidepresivo y los manuales lo repiten desde 2013 (L08), pero los ensayos de depresión bipolar fueron negativos y la prevención es solo antimaníaca.',
+    'Risperidona: receptorama de la ficha y discurso por ediciones (2000–2024)': 'La ficha FDA (N57, 2026) da tres intervalos, no un Ki por receptor: 0,12–7,3 nM para 5-HT2, D2, α1, α2 y H1. Sobre el α2 y el 5-HT7 los manuales construyen una hipótesis antidepresiva sin ensayo que la confirme; la forma de depósito tiene indicación de mantenimiento.',
+    'Litio: discurso por ediciones de los manuales (2000–2024)': 'Todas las ediciones, de Stahl 2000 a Schatzberg 2024, mantienen la profilaxis y el efecto antisuicida; cambian la reserva sobre lo mixto y la ciclación rápida y la valoración de la depresión, «menos establecida» en 2008 (L07) y «A» en 2024 (L12).',
+    'Valproato: discurso por ediciones de los manuales (2000–2024)': 'Antimaníaco en todas las ediciones; el mantenimiento llega a 2024 con una «B» y sin indicación de la FDA (L12). Ghaemi atribuye el ensayo fallido a su diseño (L03, 2019) y prefiere el divalproato en lo mixto (L01, 2008).',
+    'Carbamazepina: discurso por ediciones de los manuales (2000–2024)': 'De tercera línea en 2000 (L26) a autorizada en la manía aguda y mixta (L10, 2021): cambió la ficha, no el cuerpo de ensayos de mantenimiento. La preferencia en el trastorno «no clásico» procede de un subgrupo de un solo ensayo (L12, 2024).',
+    'Lamotrigina: discurso por ediciones de los manuales (2000–2024)': "Previene la depresión según todos los autores; en la depresión aguda, eficaz para Stahl y la Prescriber's Guide, ineficaz para Ghaemi y «A» para Schatzberg 2024. Stahl reconoce en 2008 que la práctica se adelantó a los ensayos (L07).",
+    'Oxcarbazepina: discurso por ediciones de los manuales (2000–2024)': 'Ausente en 2000, inferida de la carbamazepina en 2008 (L07) e «ineficaz» para Ghaemi en 2019 (L03); Schatzberg 2024 juzga que su uso en la manía aguda «no está respaldado por la evidencia» (L12).',
+    'Quetiapina: discurso por ediciones de los manuales (2000–2024)': 'De promesa en 2000 (L26) a única monoterapia autorizada en la depresión bipolar (L11, 2010; L08, 2013). Ghaemi lee su efecto como antimixto y «probablemente sobreestimado» (L03, 2019); el mantenimiento autorizado es solo en asociación (L12, 2024).',
+    'Ziprasidona: discurso por ediciones de los manuales (2000–2024)': 'La promesa antidepresiva de 2000 (L26) termina en una «D» en la depresión bipolar (L12, 2024); el mantenimiento llegó por la vía de la asociación con litio o valproato (L27, 2017). Ghaemi le reconoce eficacia en la depresión mixta unipolar (L03, 2019).',
+    'Clozapina: discurso por ediciones de los manuales (2000–2024)': 'Todas las ediciones la reservan para la resistencia, con series de casos y estudios abiertos (L27, 2017) y sin ensayo controlado con placebo en la manía (L12, 2024).',
+    'Brexpiprazol: discurso por ediciones de los manuales (2000–2024)': 'Aparece en 2013 como promesa antidepresiva por el agonismo parcial 5-HT1A (L08); su lugar bipolar se infiere de la clase (L10, 2021), Ghaemi lo da por desconocido (L03, 2019) y Schatzberg 2024 le asigna «C», «D» y «D» (L12).',
+    'ISRS: discurso por ediciones de los manuales (2000–2024)': 'De «agentes habituales de primera línea» asociados a eutimizantes en 2017 (L27) a «como mucho una opción coadyuvante» en 2024 (L12). Ghaemi distingue el viraje por fármaco y por tipo de trastorno (L01, 2008).',
+    'Bupropión: discurso por ediciones de los manuales (2000–2024)': 'Vira menos que otros antidepresivos según todos los manuales; las guías que cita Stahl lo prefieren (L08, 2013), Schatzberg lo pone en primera línea en 2017 (L27) y Ghaemi lo da por ineficaz, como todos los antidepresivos (L03, 2019).',
+    'Venlafaxina: discurso por ediciones de los manuales (2000–2024)': 'Componente de asociaciones para la depresión bipolar resistente en Stahl 2008 (L07) y, para Ghaemi y Schatzberg, el antidepresivo moderno con más viraje (L01, 2008; L03, 2019; L12, 2024).',
+    'Clonidina: discurso por ediciones de los manuales (2000–2024)': "Ningún manual general la recoge en el trastorno bipolar. Ghaemi 2019 la describe como bloqueante alfa postsináptico (L03), frente al agonismo α2 central de la Prescriber's Guide (L10, 2021).",
+    'Tamoxifeno: discurso por ediciones de los manuales (2000–2024)': 'Tres ensayos pequeños positivos en la manía en Schatzberg 2017 (L27); en la edición de 2024 solo aparece como sustrato del CYP2D6, cuya inhibición por la paroxetina impide formar endoxifeno (L12).',
+    'Pramipexol: discurso por ediciones de los manuales (2000–2024)': '«Probado» en la depresión bipolar para Ghaemi (L01, 2008) y «preliminar» para Schatzberg (L27, 2017); los manuales de 2019 a 2024 dejan de mencionarlo, y todos son anteriores al ensayo PAX-BD (2025).',
+    'Hormona tiroidea: discurso por ediciones de los manuales (2000–2024)': 'Práctica frecuente en la ciclación rápida en 2000 (L26), «poco investigada y algo controvertida» en 2008 (L07) y, después, solo potenciación unipolar (L01, L03, L10) o fisiopatología del eje tiroideo (L12, 2024).',
+    'Combinaciones: discurso por ediciones de los manuales (2000–2024)': 'La combinación es la norma desde 2000 (L26). Stahl separa las asociaciones con ensayo de las de práctica (L08, 2013), Ghaemi prefiere dos de práctica (L01, 2008) y Schatzberg 2024 fija un techo de tres psicotrópicos diarios (L12).',
+    'Cariprazina: la evidencia, de 2015 a 2024': 'Tres ensayos de manía de 3 semanas (YMRS −6,1 y −5,9 en el de 497 pacientes; P925, 2015) y tres de depresión del TB I con efectos pequeños (DME −0,26 con 1,5 mg; P582, 2020). En la retirada aleatorizada de 2024 no separó del placebo (P583).',
+    'Cariprazina: autorizaciones, guías y discurso (2010–2026)': 'FDA: manía o episodio mixto del TB I (2015) y depresión del TB I (2019), sin indicación de mantenimiento (N78, 2025); en España, solo esquizofrenia (D10). CANMAT/ISBD la sube a primera línea en la depresión del TB I en 2023 (P201).',
+    'Cariprazina: la ficha, el receptorama y tres discrepancias': 'Ficha FDA (N78, 2025): agonista parcial D3 (Ki 0,085 nM), D2 y 5-HT1A, con mecanismo desconocido. Los manuales discrepan sobre su acción en D2, sobre el valor clínico del D3 y sobre la prevención, que el ensayo de 2024 no demostró.',
+    'Termómetro de discrepancia: el tratamiento de lo mixto': 'La revisión de 2012 (E2; P227) prevalece sobre las opiniones que prefieren el litio o el valproato en la manía mixta (E6). En la depresión con rasgos mixtos, CANMAT/ISBD 2021 (E1; P142) no da primera línea; lo demás procede sobre todo de subgrupos post hoc.',
+    'Termómetro de discrepancia: antidepresivos en el trastorno bipolar': 'A igual nivel (E2), el metaanálisis de 2011 (P257) prevalece: el antidepresivo añadido no aumentó el viraje ni superó al placebo en la depresión bipolar aguda. La regla de 2008 (P206) y la opinión de 2019 (L03) quedan como opinión de experto (E6).',
+    'Termómetro de discrepancia: qué polo previene cada fármaco': 'Red de 2021 (E2; P87): la olanzapina previene la recurrencia maníaca y la depresiva; el aripiprazol, solo la maníaca. La crítica al diseño enriquecido (L13, 2007; L03, 2019) se mantiene como opinión de experto (E6).',
+    'Árbol de derivación de los modelos': 'Cuatro linajes con fuente: del eje kraepeliniano a Leonhard, al espectro y al sistema dinámico de 2025 (P239); del curso a kindling y a la estadificación; de la dopamina y la activación conductual a los ritmos sociales; y de la crítica de las categorías a RDoC, HiTOP y ACE.',
 }

@@ -22,14 +22,14 @@ def bp2debate(n, part):
         % (pg_old(11), pg_old(12)),
         'Tondo y Baldessarini leen las diferencias entre el TB I y el TB II como prueba de dos síndromes; Malhi responde que son el resultado circular de separar por gravedad.',
         'Las dos posiciones',
-        [('Dos síndromes (P848, 2022)', 'El TB II no es un TB I leve: depresiones más largas y predominantes, ansiedad y riesgo suicida altos, con mejor nivel '
+        [('Dos síndromes (P848, 2022)', 'El TB II no es un TB I leve: depresiones más largas y predominantes, ansiedad alta y riesgo suicida elevado, con mejor nivel '
                                         'socioeconómico y funcional. Los autores piden tratamientos individualizados para cada subtipo.'),
          ('Un continuo (P846, 2019; P847, 2022)', 'Salvo la psicosis, ningún síntoma maníaco es exclusivo de un subtipo, y la hospitalización es solo un indicador '
                                                    'de gravedad. El TB II sería la parte leve de un único trastorno dimensional; P846 lo resume en su título: es un mito.'),
          ('Argumento de circularidad', 'Si los grupos se forman por la gravedad de la manía, que difieran en gravedad es esperable y no prueba que sean entidades '
                                        'distintas (P847).'),
          ('Propuesta dimensional', 'Bajar el umbral de duración a 2 días y anotar los días de síntomas maníacos, en lugar de cortar en 4 y en 7 (P847).'),
-         ('Estado', 'Sin resolver. P847 afirma que cuatro décadas de investigación no han dado pruebas inequívocas para dividir el trastorno; P848 sostiene lo contrario.',
+         ('Estado', 'Sin resolver. P847 afirma que más de cuatro décadas de investigación no han dado pruebas inequívocas para dividir el trastorno; P848 sostiene lo contrario.',
           ESTADO['Sin probar'])],
         'Lo que distinguió al TB II del TB I (P848, n = 1.377)',
         [('Dominio', 524), ('Hallazgo en el TB II frente al TB I', 676), ('Según P847', 1050)],
@@ -68,7 +68,7 @@ def crdcbp(n, part):
         % (pg_old(11), pg_old(12)),
         'Ghaemi, Angst, Vieta y otros proponen criterios basados solo en datos de investigación, a partir del grupo diagnóstico de la ISBD, como alternativa al DSM.',
         'Ficha de la propuesta (P849, 2022)',
-        [('Tipo', 'Criterios diagnósticos de investigación (H), en la tradición de los RDC de los años setenta, construidos sobre el informe diagnóstico de la ISBD (P264).'),
+        [('Tipo', 'Criterios diagnósticos de investigación (H), en la tradición de los RDC de los años setenta (P849), construidos sobre el informe diagnóstico de la ISBD (P264).'),
          ('Fundamento', 'Desde el DSM-IV, según los autores, las definiciones responden a fines pragmáticos; los CRDC se apoyan solo en validadores de síntomas, curso, '
                         'historia familiar, respuesta al tratamiento y biología.'),
          ('Cambios mayores', 'Criterios de depresión mixta, definiciones de los temperamentos afectivos y un criterio de duración del episodio más largo, porque un '

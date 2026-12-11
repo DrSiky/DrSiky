@@ -41,11 +41,17 @@ MAP4 = [
                       (35, 'El umbral cambia el diagnóstico', 'E · I'),
                       (36, 'Dinámica momentánea de las configuraciones mixtas', 'E · G'),
                       (37, 'Prevalencia por diagnóstico, 2017–2018', 'E · I'),
-                      ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I')]),
+                      ('dmx25', 'Depresión mixta: Benazzi frente al DSM-5, 2025', 'E · I'),
+                      ('mixspec', 'Especificador mixto en depresiones y manías', 'E · I'),
+                      ('mixbenazzi', 'DSM-5 frente a Benazzi en Japón, 2015', 'E · I'),
+                      ('daia22', 'DAIA en la depresión mixta, 2022', 'E · I'),
+                      (('benazzi04', 'dils05'), 'Depresión mixta: definición, validadores y formas, 2004–2023', 'E · I')]),
     ('Tratar', OCHRE, [(38, 'Tratamiento según CANMAT/ISBD 2021', 'F · E · H'),
                        (39, 'Cronología de la evidencia, 2012–2025', 'E · H'),
+                       ('fagmix', 'Diagnóstico, carga y tratamiento: revisión de 2015', 'E · I'),
                        ('fk_mixed', 'Episodios mixtos y ciclación rápida según Fountoulakis (2015)', 'E · I'),
-                       (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I')]),
+                       (40, 'Estados mixtos según Ghaemi, 2015–2019 (opinión de experto)', 'E · I'),
+                       ('mixthermo', 'Termómetro: antidepresivos en la depresión mixta', 'E · G · H')]),
     ('Formas graves', PURPLE, [(41, 'Seis subtipos fenomenológicos de los mixtos graves (2014)', 'E · I')]),
 ]
 
@@ -69,7 +75,7 @@ IDEAS4 = [
 def chap4cover(n, part):
     it = new_page('Capítulo 4 · Mixticidad', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Dieciocho láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
+    subtitle(it, 'Treinta y una láminas sobre los síntomas del polo contrario dentro de un mismo episodio, ordenadas de la definición a las formas graves.')
     # pregunta
     x0, x1 = 48, 560
     panel(it, x0, 140, x1, 318, 'La pregunta clínica', NAVY)
@@ -89,31 +95,8 @@ def chap4cover(n, part):
         para(it, x0 + 18, t + 50, body, x1 - x0 - 36, size=11.2, lead=15.6)
         t += h + 12
     _bottom('portada cap. 4 (ideas)', t - 12)
-    # mapa
-    X0, X1 = 590, 1143
-    panel(it, X0, 140, X1, 786, 'Mapa del capítulo', BLUE)
-    y = 186
-    for gname, col, rows in MAP4:
-        chip(it, X0 + 18, y, gname, col, size=10.4)
-        y += 24
-        for old, ttl, pills in rows:
-            num = '%d' % PG(old)
-            it.append(text(X0 + 22, y, num, 'Roboto-Bold', 13, col))
-            lines = wrap(ttl, 'Roboto-Regular', 12, X1 - X0 - 150)
-            for k, ln in enumerate(lines):
-                it.append(text(X0 + 64, y + k * 16, ln, 'Roboto-Regular', 12, INK))
-            it.append(text(X1 - 18 - sw(pills, 'Roboto-Medium', 9.6), y, pills, 'Roboto-Medium', 9.6, GRAY))
-            y += 16 * len(lines) + 5
-        it.append(line_top(X0 + 18, y - 2, X1 - 18, y - 2, LINE, 0.8))
-        y += 14
-    num = '%d' % PG('chap4synth')
-    chip(it, X0 + 18, y, 'Síntesis', NAVY, size=10.4)
-    it.append(text(X0 + 22, y + 26, num, 'Roboto-Bold', 13, NAVY))
-    it.append(text(X0 + 64, y + 26, 'Qué está establecido, qué es propuesta y qué sigue abierto', 'Roboto-Regular', 12, INK))
-    y += 26 + 24
-    para(it, X0 + 18, y, 'Las letras de la derecha son las pastillas que declara cada lámina: F criterio formal, E hallazgo '
-         'empírico, H hipótesis o propuesta, I interpretación, G geometría editorial. No confundir la pastilla E con los niveles de '
-             'evidencia E1–E7, que llevan siempre número (glosario, p. 4).', X1 - X0 - 36, size=10, lead=14)
+    # mapa (v4.31: en dos columnas; con veintiuna láminas no cabía en una)
+    _map2(it, 590, 1143, [MAP4[:2], MAP4[2:]], None, 'portada cap. 4 (mapa)', '4')
     return it
 
 
@@ -335,32 +318,39 @@ def _synth(it, cols, note_lines, where):
 # ================================================================== capítulo 6 · curso, polaridad y residuo
 MAP6 = [
     [('Dibujar el curso', BLUE, [((56, 64), 'Cursos 01–09: del episodio único a la dimensión psicótica', 'G · F · E'),
-                                 (65, 'Transiciones y revisión diagnóstica', 'I · G')]),
+                                 (65, 'Transiciones y revisión diagnóstica', 'I · G'),
+                                 (('kuk80', 'keller86'), 'Secuencias MDI y DMI; episodio mixto', 'E · I')]),
      ('Medir el curso', GREEN, [(66, 'Conversión de depresión a bipolar, 2017–2025', 'E · I'),
                                 ('convyouth', 'Conversión en registros y en jóvenes', 'E · I'),
-                                ('convmark', 'Conversión, cribado, suicidio y cognición', 'E · I'),
+                                (('convmark', 'pfen16'), 'Conversión: cribado, predictores y cognición', 'E · I'),
                                 (67, 'Curso semanal a veinte años: bipolar I frente a II', 'E · I'),
                                 ('poltime', 'Tiempo en cada polo, 2001–2025', 'E · I'),
                                 (68, 'Episodios a diez años: fenotipo y tratamiento', 'E · I'),
-                                ('ageonset', 'Edad de inicio: de 28 a 22 años de media', 'E · H · I'),
+                                (('angsel00', 'mcin22'), 'Historia natural y cohortes', 'E · H · I'),
+                                (('ageonset', 'engs03'), 'Edad de inicio: modos, pronóstico; hipomanía', 'E · H · I'),
                                 ('rapidcyc', 'Ciclación rápida: prevalencia, curso, sexo y tiroides', 'E · I'),
-                                ('seasonal', 'Patrón estacional: criterios y picos del año', 'E · G'),
-                                (('rcseason', 'rctreat'), 'Ciclación rápida: estación y tratamiento', 'E · H · I')]),
-     ('Recaída y viraje', OCHRE, [(74, 'Riesgo de un nuevo episodio tras el índice', 'E · I'),
+                                (('seasonal', 'rose20'), 'Estacionalidad: criterios, picos, fotoperiodo y luz', 'E · G · H'),
+                                (('rcseason', 'brau90'), 'Ciclación rápida: tratamiento, curso y revisiones', 'E · H · I')]),
+     ('Recaída y viraje', OCHRE, [((74, 'elma06'), 'Nuevo episodio, recurrencia y cronicidad', 'E · H · I'),
                                   (75, 'Pródromos, sueño y ritmos', 'E · H · I'),
-                                  (76, 'Curso 10: pródromo y recaída maníaca', 'G · E · H'),
-                                  (77, 'Viraje entre estados: disparadores y modelos', 'E · H')])],
+                                  ((76, 'fletch13'), 'Curso 10; vivencia del curso en el TB II', 'G · E · H'),
+                                  (77, 'Viraje entre estados: disparadores y modelos', 'E · H'),
+                                  (('bunn72a', 'mizu13'), 'Viraje: Bunney, predictores y neurobiología', 'E · H · I')])],
     [('Polaridad predominante', PURPLE, [(69, 'Polaridad predominante y depresión bipolar o unipolar', 'E · H · I'),
                                          (70, 'Reglas y continuo de cinco fenotipos', 'H · E · I'),
                                          (71, 'El primer episodio anticipa la polaridad', 'E · H · I'),
                                          (72, 'Polaridad de inicio y en la edad avanzada', 'E · I'),
-                                         (73, 'Cohortes, definiciones y contradicciones', 'E · I')]),
+                                         (('kalm21', 'wang23'), 'Inicio: genética, mixto, edad, cognición', 'E · H · I'),
+                                         (73, 'Cohortes, definiciones y contradicciones', 'E · I'),
+                                         (('bartoli24', 'kamali21'), 'Metaanálisis, tendencia mixta y estadio', 'E · I')]),
      ('Residuo y función', TEAL, [(78, 'Residuo funcional y cognitivo entre episodios', 'E · I'),
-                                  (79, 'Síntomas residuales y función en la eutimia', 'E · H'),
-                                  ('cogphase', 'Cognición por dominio y fase', 'E · I'),
+                                  ((79, 'mich08'), 'Residuo, función y calidad de vida', 'E · H'),
+                                  (('cogphase', 'impman09'), 'Cognición por fase; la manía y su impulsividad', 'E · I'),
                                   ('cogmeds', 'Cognición y tratamiento', 'E'),
                                   ('neurotests', 'Pruebas neuropsicológicas por dominio', 'E'),
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
+                                  (('bort15', 'scha25'), 'Cognición: magnitud, fase, psicosis y esquizofrenia', 'E · H · I'),
+                                  (('rosa13', 'ruoc14'), 'Queja, reserva, demencia; cognición social', 'E · H · I'),
                                   (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
                                   ('longoutcome', 'Resultado a largo plazo', 'E · H · I'),
                                   (81, 'Carga social y factores protectores', 'E · I'),
@@ -386,7 +376,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Cuarenta y tres láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ciento cuarenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
@@ -474,25 +464,35 @@ MAP5 = [
                                       (44, 'Escalas de gravedad y de temperamento', 'E · I'),
                                       ('scales', 'Escalas por dominio según Fountoulakis', 'E'),
                                       ('phelpsbi', 'Phelps: cuña e índice de bipolaridad', 'E · I'),
-                                      ('rmslara', 'RMS y marcadores de conducta', 'E · I')]),
+                                      ('rmslara', 'RMS y marcadores de conducta', 'E · I'),
+                                      (('troger26', 'hcl32es'), 'MDQ y HCL-32: estabilidad; versión española', 'E · I'),
+                                      (('msrs71', 'ymrs25'), 'Escalas de manía; umbral de la YMRS', 'E · I')]),
      ('Sospechar la bipolaridad', GREEN, [(45, 'Marcadores de bipolaridad en el episodio depresivo', 'E · I'),
                                           ('bipdep', 'Gradiente de gravedad y cribado de la depresión bipolar', 'E · I'),
                                           ('bpup', 'Depresión bipolar frente a unipolar', 'E · I'),
+                                          (('misdx24', 'pradier21'), 'Tomados por unipolares: 2024 y 2021', 'E · I'),
+                                          (('wino93', 'leonp15'), 'Firma clínica y rasgos que separan, 1993–2015', 'E · I'),
+                                          (('ramsley07', 'miola23'), 'Guías prácticas y clases latentes, 2007–2023', 'E · I'),
                                           ('bp1bp2', 'Bipolar I frente a bipolar II', 'E · I'),
                                           ('isbddx', 'Guía diagnóstica de la ISBD, 2008', 'E · I'),
                                           ('jaddx', 'Bipolaridad oculta: el monográfico de 2005', 'E · I'),
                                           (46, 'Predictores, marcadores y bienestar', 'E · H'),
                                           (47, 'Infradiagnóstico: las cifras de 1994–2000', 'E · I'),
-                                          (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G')])],
+                                          (48, 'Latencias del diagnóstico: 2002 y 2022', 'E · G'),
+                                          ('dxstab19', 'Estabilidad del diagnóstico: 37 estudios', 'E · I')])],
     [('Diagnóstico diferencial', OCHRE, [(49, 'Causas médicas y farmacológicas', 'E · I · H'),
+                                         ('kls13', 'Kleine-Levin tras una depresión resistente', 'E · I'),
+                                         ('demman', 'Manía en las demencias: revisión de 2023', 'E · I'),
                                          (50, 'Diferencial y comorbilidad: preguntas clave', 'E · I · F'),
                                          (51, 'Bipolar II frente a trastorno límite', 'E · I'),
                                          ('bpdcrit', 'Límite frente a bipolar: los criterios uno por uno', 'E · I'),
                                          ('bpdcourse', 'Bipolar y límite: solapamiento y orden de aparición', 'E · H'),
                                          ('ocdbp', 'TOC y trastorno bipolar', 'E · I'),
+                                         ('adhdbd', 'TB y TDAH en la infancia', 'E · I'),
                                          ('bpdrx', 'Personalidad y límite: desarrollo, eje II y fármacos', 'E · I')]),
      ('Psicosis', PURPLE, [(52, 'Psicosis, catatonía y contexto perinatal', 'F · E · I · H'),
                            (53, 'Psicosis cicloide de Leonhard en el diferencial', 'E · I · G'),
+                           ('atpd02', 'F23 frente a esquizoafectivo bipolar', 'E · I'),
                            (54, 'Trastorno esquizoafectivo: estabilidad y fiabilidad', 'E · I · H'),
                            (55, 'Psicosis en la depresión: polaridad y pronóstico', 'E · I')])],
 ]
@@ -544,7 +544,7 @@ OPEN5 = [
 
 def chap5cover(n, part):
     return _cover(n, part, '5', 'Evaluación y diagnóstico diferencial',
-                  'Veintiséis láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
+                  'Cuarenta y nueve láminas sobre cómo se sospecha, se mide y se delimita el trastorno bipolar frente a sus vecinos.',
                   '¿Qué datos de la historia y de la exploración hacen sospechar un trastorno bipolar, y qué otros cuadros hay que '
                   'descartar antes de afirmarlo?',
                   'Escalas y cribados miden intensidad o probabilidad; la polaridad y la cronología se establecen en la entrevista. '
@@ -564,12 +564,24 @@ def chap5synth(n, part):
 MAP7 = [
     [('Riesgo familiar', BLUE, [(82, 'Descendencia de alto riesgo y estadios', 'E · H'),
                                 (83, 'Pródromo dimensional en descendencia de riesgo', 'E · H · I'),
-                                ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I')])],
+                                ('barrisk', 'Criterios BAR y treinta años de seguimiento', 'E · I'),
+                                ('barlong', 'Criterios BAR a diez años', 'E · I'),
+                                ('lability21', 'Labilidad afectiva como predictor, 2021', 'E · I'),
+                                ('leib03', 'Fenotipos de la manía juvenil, 2003', 'H · I'),
+                                (('bpnosyouth', 'lams13'), 'TB no especificado en jóvenes: COBY y LAMS', 'E · I'),
+                                (('vmcyc', 'biedcd18'), 'Ciclotimia (LAMS) y trastorno de conducta', 'E · I'),
+                                (('ymrsyouth', 'pedmrs'), 'YMRS y escalas pediátricas de manía', 'E · I'),
+                                (('oqu13', 'yang23'), 'Depresión juvenil bipolar o unipolar; familia', 'E · I'),
+                                (('egel00', 'ebl26'), 'Pródromo: síntomas previos, BPSS y transición', 'E · H · I')])],
     [('Estadiaje', PURPLE, [(84, 'Estadiaje tridimensional MNF del consenso ISBD', 'F · H · I'),
                             ('stagemodels', 'Cinco modelos de estadificación alineados', 'H · E'),
                             ('stagefindings', 'Qué cambia en cada fase y qué la sostiene', 'E · H'),
                             ('berk17', 'Estadiaje de Berk: del marco a la clínica, 2017', 'H · I'),
-                            ('isbdtf', 'Consensos ISBD: curso, mixtos y precursores', 'E · I')])],
+                            ('isbdtf', 'Consensos ISBD: curso, mixtos y precursores', 'E · I'),
+                            (('berk14', 'marc22'), 'Estadios y eficacia según la trayectoria', 'H · E · I'),
+                            (('vdma22', 'serr17'), 'Perfiles por estadio y morbilidad temprana', 'E · I'),
+                            (('duff14', 'whit21'), 'Trayectoria temprana y demora diagnóstica', 'E · I'),
+                            (('salp23', 'allo09'), 'Predicción del inicio: modelos y trayectorias', 'E · H · I')])],
 ]
 
 IDEAS7 = [
@@ -620,12 +632,13 @@ OPEN7 = [
     (6, 'Base del estadiaje. Cinco modelos (2007–2014) coinciden en el riesgo y en la fase tardía, pero se apoyan sobre todo en datos transversales y '
         'muestras pequeñas (L14, 2015).'),
     (4, 'Criterios BAR. Convirtió a manía el 22,7 % del grupo BAR frente al 0,7 % del resto, en una auditoría retrospectiva (P866, 2010); a 30 años, el TB inequívoco apareció en el 2,5 % y lo predijo la persistencia de ansiedad y depresión (P867, 2025). Falta validación prospectiva.'),
+    (4, 'Pródromo. La primera manía juvenil llegó tras unos diez meses de síntomas, pocos específicos (P1126, 2014), y el pródromo de la depresión duró más que el de la (hipo)manía (P1128, 2013); en 1.083 personas en riesgo, la suicidalidad predijo la transición, con solo 31 casos en dos años (P1130, 2026).'),
 ]
 
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Ocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Cuarenta y seis láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
@@ -647,13 +660,16 @@ MAP8 = [
     [('Antidepresivos', OCHRE, [('fkadrule', 'La regla de Fountoulakis (2008)', 'E · I'),
                                 (88, 'Viraje: lo que miden ensayos y observación', 'E · I'),
                                 ('switch26', 'Viraje: revisión de 2026 y jóvenes en riesgo', 'E · H · I'),
+                                ('stimman', 'Metilfenidato y manía: registro sueco', 'E · I'),
+                                ('cyp2d6', 'CYP2D6 y viraje con antidepresivos', 'H · E · I'),
                                 (85, 'Antidepresivos, activación y reclasificación', 'E · F · I')]),
      ('Atribuir en el tiempo', BLUE, [(90, 'Curso 11: exposición, síntomas y reevaluación', 'G · F · E'),
                                       (91, 'Curso 12: reclasificación tras hipomanía', 'G · E · I'),
                                       (92, 'Curso 13: activación asociada al tratamiento', 'G · F · E')]),
      ('Ciclación, eficacia y diseño', OCHRE, [(86, 'Antidepresivos y ciclación rápida', 'E · H · I'),
                                 (89, 'Antidepresivos en el TB: cifras fechadas, 2001–2019', 'E · H'),
-                                (87, 'Duración del ensayo: 6 frente a 8 semanas', 'E · I')]),
+                                (87, 'Duración del ensayo: 6 frente a 8 semanas', 'E · I'),
+                                ('adthermo', 'Termómetro: antidepresivo añadido en el TB', 'E · G · H')]),
      ('Sustancias', GREEN, [(95, 'Sustancias emergentes, chemsex y episodios afectivos', 'E · F · I'),
                             (96, 'Patología dual: psicosis, ánimo y consumo', 'F · E · I'),
                             (97, 'Rasgos límite y trayectorias de consumo', 'E · I'),
@@ -728,7 +744,7 @@ OPEN8 = [
 
 def chap8cover(n, part):
     return _cover(n, part, '8', 'Moduladores: antidepresivos, sustancias, minorías',
-                  'Veintitrés láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
+                  'Veintiséis láminas sobre lo que modifica el curso desde fuera del episodio: fármacos, periparto, sustancias, contexto social y comorbilidad.',
                   '¿Qué factores externos al episodio cambian el curso, y cómo se atribuye un cambio de ánimo a una exposición?',
                   'La atribución se hace por cronología: exposición, síntomas, retirada y seguimiento. Una asociación temporal orienta, '
                   'pero por sí sola no demuestra causalidad (p. %d).' % PG(90), IDEAS8, MAP8, 98)
@@ -752,6 +768,7 @@ MAP9 = [
     [('Edad', BLUE, [(99, 'Infancia y adolescencia', 'E · I'),
                      (100, 'Curso 15: inicio en la adolescencia', 'G · E · I'),
                      ('kidmania', 'Manía infantil: síntomas y paso desde la depresión', 'E · I'),
+                     ('dmddhist', 'Manía infantil: de la folie circulaire al DMDD', 'H · E'),
                      ('kidcomorb', 'Comorbilidad en siete muestras pediátricas', 'E · I'),
                      ('kidtx', 'Fármacos en la manía pediátrica, 2007', 'F · E'),
                      (101, 'Edad avanzada: manía en mayores de 60 años', 'E · I'),
@@ -809,7 +826,7 @@ OPEN9 = [
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Doce láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Trece láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
@@ -831,9 +848,12 @@ MAP10 = [
                          ('twins', 'Gemelos y adopción: la heredabilidad clásica', 'E · I'),
                          (106, 'Correlación genética entre trastornos', 'E · G · I'),
                          ('pgc18', 'TB y esquizofrenia: PGC 2018', 'E · I'),
+                         ('gwasirr', 'Manía irritable frente a eufórica: GWAS', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
-    [('Neurobiología y marcadores', PURPLE, [('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
-                                             (108, 'Genética compartida y neuroimagen', 'E · H'),
+    [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
+                                             ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
+                                             ('neuroman', 'Neuroanatomía funcional de la manía', 'E · H · I'),
+                                             (('almeida13', 'macd19'), 'Biología: depresión bipolar frente a unipolar', 'E · I'),
                                              (111, 'Autorregistro diario y neuroimagen', 'E · H · I'),
                                              (109, 'Eje microbiota-intestino-cerebro', 'E · H · I'),
                                              (110, 'Marco transdiagnóstico y biomarcadores, 2019–2026', 'E · H · I'),
@@ -893,7 +913,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Doce láminas sobre genética clásica y molecular, neuroimagen, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Veinte láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
@@ -1028,6 +1048,7 @@ MAP12 = [
                               (132, 'Brújula preventiva: manía frente a depresión', 'E · G · I'),
                               (133, 'Mantenimiento: tiempo hasta la recaída y NNT', 'E · G · I'),
                               ('maintain', 'Profilaxis: ensayos frente a placebo y fuerza de la evidencia', 'E · G'),
+                              ('polthermo', 'Termómetro: prevención por polo', 'E · G · H'),
                               ('fk_maint', 'Mantenimiento: polaridad y viraje según Fountoulakis (2015)', 'E · I')]),
      ('Mecanismo antidepresivo', PURPLE, [('fkcircles', 'Depresión bipolar: el modelo de círculos de Fountoulakis', 'H · E'),
                                           ('fkreceptors', 'Perfil de receptores con y sin eficacia', 'E · I')])],
@@ -1090,7 +1111,7 @@ OPEN12 = [
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Diecinueve láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
+                  'Veinte láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)
@@ -1205,31 +1226,31 @@ MAP14 = [
                           (127, 'Origen, receptorama y depresión', 'E · F · H · I')]),
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
-                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · I'),
+                     (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · H · I'),
                      (('lithcirc', 'liearly'), 'Cronotipo, inicio precoz y riñón', 'E · H · I')]),
-     ('Antiepilépticos', OCHRE, [(('valtime', 'valfile'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · I'),
-                                 (('cbztime', 'cbzfile'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · I'),
-                                 (('lamotime', 'lamofile'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · I'),
-                                 (('oxctime', 'oxcfile'), 'Oxcarbazepina: de Múnich a hoy', 'E · F · G · I')]),
-     ('Otros mecanismos', PURPLE, [(('clontime', 'clonfile'), 'Clonidina y dexmedetomidina', 'E · F · G · I'),
-                                   (('tamtime', 'tamfile'), 'Tamoxifeno: del NIMH al endoxifeno', 'E · F · G · I'),
-                                   (('pramtime', 'pramfile'), 'Pramipexol: de las series a PAX-BD', 'E · F · G · I'),
-                                   (('thytime', 'thyfile'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · I')]),
+     ('Antiepilépticos', OCHRE, [(('valtime', 'valed'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · H · I'),
+                                 (('cbztime', 'cbzed'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · H · I'),
+                                 (('lamotime', 'lamoed'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · H · I'),
+                                 (('oxctime', 'oxced'), 'Oxcarbazepina: de Múnich a hoy', 'E · F · G · H · I')]),
+     ('Otros mecanismos', PURPLE, [(('clontime', 'cloned'), 'Clonidina y dexmedetomidina', 'E · F · G · H · I'),
+                                   (('tamtime', 'tamed'), 'Tamoxifeno: del NIMH al endoxifeno', 'E · F · G · H · I'),
+                                   (('pramtime', 'prammed'), 'Pramipexol: de las series a PAX-BD', 'E · F · G · H · I'),
+                                   (('thytime', 'thyed'), 'Tiroides: de Stancer a Walshaw', 'E · F · G · H · I')]),
      ('Orígenes', OCHRE, [('aedhist', 'Tres familias de psicofármacos', 'E · I')]),
-     ('Combinaciones', PURPLE, [(('combtime', 'combfile'), 'Fármacos añadidos; práctica real', 'E · F · G · I')])],
-    [('Antipsicóticos', NAVY, [(('oftime', 'offile'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
-                               (('luratime', 'lurafile'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
-                               (('aritime', 'arifile'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
-                               (('rsptime', 'rspfile'), 'Risperidona: manía y depósito', 'E · F · G · I'),
-                               (('quettime', 'quetfile'), 'Quetiapina: manía, ensayo 144', 'E · F · G · I'),
-                               (('ziptime', 'zipfile'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · I'),
-                               (('cloztime', 'clozfile'), 'Clozapina: resistencia y registros', 'E · F · G · I'),
-                               (('brextime', 'brexfile'), 'Brexpiprazol: depresión mayor', 'E · F · I'),
-                               (('cari', 'caribd'), 'Cariprazina: manía, mantenimiento y depresión', 'E · I'),
+     ('Combinaciones', PURPLE, [(('combtime', 'combed'), 'Fármacos añadidos; práctica real', 'E · F · G · H · I')])],
+    [('Antipsicóticos', NAVY, [(('oftime', 'olzrec'), 'Olanzapina: seis ensayos y OFC', 'E · F · G · I'),
+                               (('luratime', 'lurrec'), 'Lurasidona: añadida y dosis', 'E · F · G · I'),
+                               (('aritime', 'arirec'), 'Aripiprazol: manía, no depresión', 'E · F · G · I'),
+                               (('rsptime', 'rsprec'), 'Risperidona: manía y depósito', 'E · F · G · I'),
+                               (('quettime', 'queted'), 'Quetiapina: manía, ensayo 144', 'E · F · G · H · I'),
+                               (('ziptime', 'ziped'), 'Ziprasidona: manía y réplica juvenil', 'E · F · G · H · I'),
+                               (('cloztime', 'clozed'), 'Clozapina: resistencia y registros', 'E · F · G · H · I'),
+                               (('brextime', 'brexed'), 'Brexpiprazol: depresión mayor', 'E · F · H · I'),
+                               (('cari', 'carifile'), 'Cariprazina: manía, depresión, ficha y discurso', 'E · F · G · H · I'),
                                ('lumabd', 'Lumateperona: depresión bipolar I y II', 'E · I')]),
-     ('Antidepresivos', TEAL, [(('ssritime', 'ssrifile'), 'ISRS: seis fármacos y viraje', 'E · F · G · I'),
-                               (('buptime', 'bupfile'), 'Bupropión: series y viraje', 'E · F · G · I'),
-                               (('venltime', 'venlfile'), 'Venlafaxina: TB II y viraje', 'E · F · G · I'),
+     ('Antidepresivos', TEAL, [(('ssritime', 'ssried'), 'ISRS: seis fármacos y viraje', 'E · F · G · H · I'),
+                               (('buptime', 'buped'), 'Bupropión: series y viraje', 'E · F · G · H · I'),
+                               (('venltime', 'venled'), 'Venlafaxina: TB II y viraje', 'E · F · G · H · I'),
                                ('dxmbd', 'Dextrometorfano: memantina y Auvelity', 'E · F · H · I')])],
 ]
 
@@ -1269,6 +1290,10 @@ PROP14 = [
         '(P390–P400; P99).'),
     (5, 'Hormona tiroidea: series abiertas de levotiroxina a dosis suprafisiológicas muy favorables, frente a un ECA fallido en '
         'la depresión; en la ciclación rápida, un ensayo de 32 pacientes favoreció a la levotiroxina y no a la T3 (P634, 2018).'),
+    (6, 'Antidepresivos en el TB: de «agentes habituales de primera línea» asociados a eutimizantes (L27, 2017) a «como mucho '
+        'una opción coadyuvante» (L12, 2024), el mayor cambio entre dos ediciones de un mismo manual.'),
+    (6, 'Lamotrigina en la depresión aguda: eficaz para Stahl, por la práctica más que por los ensayos (L07, 2008), ineficaz para '
+        'Ghaemi (L03, 2019) y con una «A» en la tabla de Schatzberg (L12, 2024).'),
 ]
 OPEN14 = [
     (3, 'Asenapina en la depresión bipolar: el único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes y se '
@@ -1287,7 +1312,8 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Setenta y seis láminas: asenapina (dos), litio (nueve), cariprazina (dos), lumateperona (una), dextrometorfano (una), veinte monografías de tres láminas y una de orígenes.',
+                  'Cien láminas: asenapina (dos), litio (diez), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
+                  'cuatro láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1299,8 +1325,8 @@ def chap14synth(n, part):
                       EST14, PROP14, OPEN14,
                       ['Prevalecen los ensayos (E2–E3) sobre las series y el discurso de los manuales. De las monografías, solo la quetiapina '
                        'tiene ensayos positivos en las tres fases. El efecto antidepresivo de la asenapina es opinión (L03, L07, L11); la señal '
-                       'antisuicida del litio se trata en las pp. 419–423 (P100, P102, P862). En la prevención depresiva del litio prevalece '
-                       'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).'])
+                       'antisuicida del litio se trata en las pp. %d–%d (P100, P102, P862). En la prevención depresiva del litio prevalece '
+                       'la revisión de 2022 (P854, E2: no aclarada) sobre la opinión de expertos (P855, E6).' % (PG('lisuic17') - 1, PG('lithiummyths'))])
 
 
 for _f in (chap12cover, chap12synth, chap13cover, chap13synth, chap14cover, chap14synth):
@@ -1386,8 +1412,8 @@ def chap15synth(n, part):
                       'Lo establecido es el ensayo que ancla cada curso; lo propuesto, las pautas y el uso fuera de ficha; lo abierto, la continuación y la prevención depresiva.',
                       EST15, PROP15, OPEN15,
                       ['Cada curso remite a un ensayo de su dosier y no permite comparar fármacos entre sí: para eso prevalecen los '
-                       'metaanálisis de las pp. 263–284. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
-                       'recogidas en las pp. 285–304.'])
+                       'metaanálisis de las pp. %d–%d. Para la exposición y la monitorización prevalecen la ficha y NICE CG185, '
+                       'recogidas en las pp. %d–%d.' % (PG('chap12cover'), PG('chap13cover') - 1, PG('chap13cover'), PG('chap14cover') - 1)])
 
 
 # ───────────────────────── Capítulo 16 · Resistencia y suicidio ─────────────────────────
@@ -1560,25 +1586,46 @@ for _f in (chap15cover, chap15synth, chap16cover, chap16synth, chapApcover, chap
 MAP1 = [
     [('Criterios formales', NAVY, [(4, 'Gramática diagnóstica y límites', 'F'),
                                    (5, 'Precisiones temporales y terminológicas', 'F · E · I'),
-                                   ('icddsm', 'CIE-10 frente a DSM-5 en 2015', 'F · E')]),
-     ('Historia y nosología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
-                                       (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G')]),
+                                   ('icddsm', 'CIE-10 frente a DSM-5 en 2015', 'F · E'),
+                                   ('dsmhist', 'Del DSM-I al DSM-5, 1952–2013', 'H · E'),
+                                   ('dsmicd11', 'DSM-5 y el borrador de la CIE-11', 'E · I'),
+                                   ('energya', 'Energía o actividad en el criterio A', 'E · I'),
+                                   ('aredoc', 'AREDOC: criterios con datos de pacientes', 'E · I'),
+                                   ('adhypo', 'Hipomanía con antidepresivos', 'E · I'),
+                                   ('ogasdsm', 'El DSM-5 revisado: logros y huecos', 'E · I'),
+                                   (('melanch', 'parkmel17'), 'La melancolía como trastorno propio', 'E · I')]),
+     ('Historia, nosología y fenomenología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
+                                       (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G'),
+                                       (24, 'Fenomenología más allá de los criterios', 'E · F')]),
      ('Matriz y geometría', BLUE, [((18, 20), 'Matriz fenomenológica: bandas A, B y C', 'I'),
                                    (21, 'Conectores entre perfiles y capas', 'I'),
                                    (22, 'Cartografía de dimensiones, no de gravedad', 'G · I · E'),
-                                   (23, 'La identidad se conserva al cambiar de plano', 'G · I')])],
-    [('Fenomenología', GREEN, [(24, 'Fenomenología más allá de los criterios', 'E · F')]),
-     ('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
+                                   (23, 'La identidad se conserva al cambiar de plano', 'G · I')]),
+     ('Manía unipolar y psicótica', RED, [('umhist', 'Historia, familia y mortalidad (2015)', 'E · I'),
+                              ('umcomm', 'Nueve encuestas poblacionales (2019)', 'E · I'),
+                              ('umclin', 'India e Italia (2021–2025)', 'E · I'),
+                              ('psicoman', 'Manía psicótica y pronóstico', 'E · I'),
+                              ('psicodim', 'Psicosis maníaca frente a esquizofrenia', 'E · I'),
+                              ('spot', 'SPOT: observar en planta (2024)', 'E · I'),
+                              ('prodman', 'Pródromo y riesgo de manía', 'E · I')])],
+    [('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
                                                    ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
                                                    ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
-                                                   ('bpdepsx', 'Depresión bipolar: síntomas somáticos y psicosis', 'E · I')]),
+                                                   (('bpdepsx', 'perlis09'), 'Depresión bipolar: síntomas, subtipos y estabilidad', 'E · I')]),
+     ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
+                                                ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
+                                                (('epiman', 'mvas01'), 'EPIMAN: clínico y paciente', 'E · I'),
+                                                (('gpinto03', 'schn88'), 'Dimensiones; manía de Schneider', 'E · I')]),
+     ('Manía delirante y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
+                                           ('nmdadm', 'Encefalitis anti-NMDAR (2020)', 'E · I'),
+                                           ('catman77', 'Catatonía en 123 maníacos (1977)', 'E · I')]),
      ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),
                                (27, 'Fenomenología diferencial y frontera con el trastorno límite', 'F · E · I'),
                                (25, 'Bipolos de síntomas: depresión y manía en espejo', 'I · G'),
                                (28, 'Temperamentos afectivos', 'E · H · I')]),
      ('Mundo vivido del espectro', BLUE, [(('fenminkow', 'fenclock'), 'Tiempo vivido en la manía: Minkowski, Binswanger, entrevistas', 'H · E · I'),
                                           ('fenbody', 'Cuerpo, temple y mundo en la manía', 'E · H · I'),
-                                          ('fenother', 'El otro, el yo y el delirio', 'E · I'),
+                                          (('fenother', 'sassint'), 'El otro, el yo; intersubjetividad', 'E · H · I'),
                                           ('fentypus', 'Typus melancholicus', 'E · H · I'),
                                           ('fenmixed', 'Estados mixtos y transiciones', 'E · H · I'),
                                           ('fenmatrix', 'Matriz de estatuto', 'I')])],
@@ -1639,7 +1686,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Veintiocho láminas sobre los criterios formales, la historia del concepto, la matriz fenomenológica, la clínica clásica de la manía y la depresión bipolar y el mundo vivido del espectro.',
+                  'Cincuenta y seis láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
@@ -1659,20 +1706,43 @@ def chap1synth(n, part):
 
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
+                                      ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
+                                      (('kraepcrit', 'klerman81'), 'Kraepelin y sus críticos; el espectro de Klerman', 'H · E'),
+                                      ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
+                                      ('angst98', 'Hipomanía breve en Zúrich: validadores', 'E · I'),
+                                      ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
                                       (9, 'El espectro bipolar: prototipos y prevalencias', 'H · E · G'),
+                                      ('specfig', 'Del concepto a la cifra: EPIDEP y encuestas', 'H · E · I'),
+                                      ('concobj', 'El espectro amplio y sus objeciones', 'H · E · I'),
                                       (10, 'Espectro: epidemiología y carga depresiva', 'E · I'),
                                       ('spectfam', 'Espectro subumbral e historia familiar', 'E · I'),
                                       ('wpa1', 'WPA 2002: límites y pronóstico', 'E · I'),
                                       ('wpadep', 'WPA 2002: depresión y bipolaridad blanda', 'E · I'),
-                                      ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I')])],
-    [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
-                                          (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
-                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I')]),
-     ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
-                                  ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I')]),
+                                      ('epicross', 'Bipolar I en siete países, 1980–2005', 'E · I'),
+                                      ('cidival', 'Cribar y entrevistar: acierto de cada instrumento', 'E · I')]),
      ('Creatividad', RED, [('creatwriters', 'Escritores y artistas: tasas por grupo', 'E · I'),
                            ('creatfamily', 'Familiares y adoptados de los creativos', 'E · H'),
-                           ('creatfk', 'Creatividad: los estudios de 2005 a 2014', 'E · H')])],
+                           (('creatfk', 'creat23'), 'Creatividad: estudios 2005–2014 y metaanálisis 2023', 'E · H')])],
+    [('Operativizar el espectro', OCHRE, [(11, 'El espectro según Ghaemi: criterios, cribado y conceptos', 'H · E · F'),
+                                          (12, 'Tipos bipolares de 0 a VI; temperamento y personalidad', 'H · I'),
+                                          ('tempclin', 'Temperamento y rasgo clínico, según Fountoulakis', 'E · I'),
+                                          ('epidep2h', 'Bipolar II½ y temperamento familiar', 'E · I'),
+                                          ('tempsub', 'Temperamentos: dos disposiciones, sin gradiente', 'E · I'),
+                                          ('cycmodels', 'Ciclotimia: cinco modelos', 'E · I'),
+                                          ('cycperugi', 'Ciclotimia: primacía del temperamento', 'E · I')]),
+     ('Debate nosológico', BLUE, [('bp2debate', 'Bipolar II: dos síndromes o un continuo', 'E · I'),
+                                  ('bp2reply', 'El TB II no es un mito: respuestas de 2019', 'E · I'),
+                                  ('crdcbp', 'CRDC-BP: criterios de investigación', 'E · H · I'),
+                                  ('unityhet', 'Un espectro o varios síndromes', 'E · H · I'),
+                                  ('cleave', 'TB I frente a TB II: la frontera del DSM', 'E · H · I'),
+                                  ('vieta97', 'TB I frente a TB II en Barcelona, 1997', 'E · I'),
+                                  (('angst78', 'benbridge07'), 'Unipolar y bipolar: ¿continuo o dos grupos? 1978–2007', 'E · H · I'),
+                                  ('akis95', 'Del TDM al TB II: predictores en 11 años', 'E · I'),
+                                  (('akis06', 'dell02'), 'Temperamento, rasgos e insight: TB y TDM', 'E · I'),
+                                  (('akben05', 'mallmann21'), 'Depresión atípica: TB II, límite y curso', 'E · I'),
+                                  ('manstruct', 'La manía a lo largo de la vida: cinco dimensiones', 'E · I'),
+                                  ('dailyesm', 'El espectro en la vida diaria', 'E · I'),
+                                  ('contrapol', 'Contrapolaridad en la depresión mayor', 'E · I')])],
 ]
 
 IDEAS2 = [
@@ -1680,8 +1750,8 @@ IDEAS2 = [
      'En la cohorte de Zúrich, seguida 20 años, el espectro bipolar suave completo llegó al 23,7 % y el bipolar II de definición '
      'amplia al 10,9 %. Los autores proponen no exigir duración mínima si hay tres de siete síntomas (P78, 2003).', 9),
     ('2 · Lo subumbral es lo más frecuente si se define con amplitud',
-     'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 1,4 al 2,4 % según '
-     'cómo se defina (P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
+     'En la NCS-R, la prevalencia vital fue del 1,0 % para el bipolar I y del 1,1 % para el II; la subumbral, del 2,4 % '
+     '(1,4 % a 12 meses; P155, 2007). En 86 pacientes con bipolar II seguidos 13,4 años, los síntomas depresivos ocuparon el 50,3 % de '
      'las semanas y los hipomaníacos el 1,3 %, unos 39 a 1 (P13, 2003; P118, 2025); en otra muestra, comparada con el bipolar I, '
      '37 a 1 (P01, 2003).', 10),
     ('3 · Una propuesta operativa que su autor declara no validada',
@@ -1697,7 +1767,7 @@ EST2 = [
         '(P144, 2009).'),
     (4, 'En el bipolar II, los síntomas depresivos ocupan el 50,3 % de las semanas y los hipomaníacos el 1,3 % (P13, 2003); '
         'los episodios depresivos duran más que los maníacos (P157, 2017).'),
-    (4, 'Un familiar de primer grado bipolar: 27–32 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
+    (4, 'Un familiar de primer grado bipolar: 27–34 % en las formas bipolares, 11 % en la depresión mayor (P518, 2007).'),
     (2, 'El viraje con antidepresivos en la depresión unipolar fue del 3,42 % al año en 51 estudios (P686, 2013).'),
     (2, 'La ciclación rápida afectó al 16,3 % de 2.054 ingresos, y más de la mitad respondió al menos en parte al litio '
         '(P675, 2003).'),
@@ -1709,7 +1779,7 @@ PROP2 = [
     (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV (P77, 1999).'),
     (6, 'Una hipomanía sin duración mínima si hay tres de siete síntomas, con la hiperactividad en el criterio principal '
         '(P78, 2003).'),
-    (6, 'Una escalera bipolar de 0 a VI anclada en la psicosis, el episodio, el temperamento, la sustancia o el cerebro (P206, 2008).'),
+    (6, 'Una escalera bipolar de 0 (esquizofrenia) a VI (bipolaridad en el marco de la demencia), con tipos intermedios por temperamento y sustancia (P206, 2008).'),
     (6, 'Es estabilizador lo que previene episodios (definición simple); la conservadora exige eficacia en dos de las tres fases, '
         'una de ellas la profilaxis (L01, 2008; P486).'),
     (6, 'El hipertímico acompañaría a la manía clásica, el ciclotímico al TB II y el depresivo al TB III; resumen sin magnitudes '
@@ -1718,18 +1788,19 @@ PROP2 = [
 ]
 OPEN2 = [
     (4, 'Confirmación. Los autores de Zúrich piden replicar sus cifras en una cohorte nacional mayor (P78, 2003).'),
-    (6, 'Validación. El trastorno del espectro bipolar sigue sin validación propia, como reconoce su autor (P197, 2001; L01, 2008).'),
+    (6, 'Validación. El trastorno del espectro bipolar se presenta como definición heurística, sin consenso sobre sus límites (P197, 2001; L01, 2008).'),
     (6, 'Depresión mixta. El constructo de Koukopoulos tiene validación limitada (P09, 2005; P10, 2015).'),
-    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes la guió, pero es asociación, no causalidad '
-        '(P163, 2023).'),
+    (4, 'Redes. ¿Organiza la neurocognición la red bipolar? En 143 pacientes (56 con bipolar I), la neurocognición parece guiar la red '
+        'bipolar (P163, 2023); el diseño no permite hablar de causa.'),
     (4, 'Bipolar II: ¿dos síndromes o un continuo? En 1.377 pacientes, el TB II tuvo depresiones más largas y mejor '
         'funcionamiento (P848, 2022, E4); Malhi responde que separar por gravedad y hallar diferencias de gravedad es circular '
         '(P847, 2022, E6).'),
+    (4, 'Unidad. Heredabilidad similar con TB I solo o con TB II y ciclotimia (P930, 2008).'),
 ]
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Quince láminas sobre las propuestas del espectro, sus prevalencias en población, su carga depresiva, los intentos de operativizarlo, el temperamento asociado y el debate sobre el bipolar II.',
+                  'Cincuenta y cuatro láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)
@@ -1748,17 +1819,23 @@ def chap2synth(n, part):
 
 MAP3 = [
     [('Dimensiones, mecanismos y curso', TEAL, [(13, 'Modelos jerárquicos: HiTOP y el factor p', 'E · H · G'),
+                                                ('hiermodel', 'Watson 2005: trastornos emocionales', 'H · E · I'),
                                                 (14, 'RDoC y estadificación clínica', 'E · H · G'),
                                                 (15, 'El modelo ACE: actividad, cognición y emoción', 'H · E · I')]),
      ('Situar los modelos', NAVY, [(16, 'Mapa de los modelos y lugar del atlas', 'I · G'),
-                                   (17, 'Modelos del eje maníaco-depresivo: una, dos o un sistema', 'H · I · G')])],
+                                   (17, 'Modelos del eje maníaco-depresivo: una, dos o un sistema', 'H · I · G'),
+                                   ('biaxial', 'Modelo biaxial: rango y tonicidad', 'H · I'),
+                                   ('ndpface', 'Subfenotipo del neurodesarrollo (FACE-BD)', 'E · I')])],
     [('Hipótesis con pruebas parciales', OCHRE, [('kindling', 'Kindling y sensibilización: cuatro predicciones', 'E · H · I'),
                                                 ('primacy', 'Primacía de la manía (Koukopoulos)', 'H · E · I'),
+                                                ('htamood', '¿Es la manía la hipertensión del ánimo?', 'H · I'),
                                                 ('rhythms', 'Ritmos sociales y circadianos', 'E · H · I'),
                                                 ('reward', 'Activación conductual y recompensa', 'E · H · I'),
+                                                ('hopfield', 'Ruido neural y recompensa: dos modelos', 'H · E · I'),
                                                 ('neuroprog', 'Neuroprogresión y estadios', 'H · E · I'),
                                                 ('dopamine', 'Hipótesis dopaminérgica', 'H · E · I'),
-                                                ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E')])],
+                                                ('modelmatrix', 'Matriz de modelos: tipo, pruebas y estado', 'I · E'),
+                                                ('modeltree', 'Árbol de derivación de los modelos', 'I · E')])],
 ]
 
 IDEAS3 = [
@@ -1792,8 +1869,7 @@ PROP3 = [
     (6, 'ACE: actividad, cognición y emoción cambian por separado hacia la excitación o la inhibición (P75, 2018; P76, 2019).'),
     (6, 'El DSM-III siguió a Leonhard, no a Kraepelin, al separar bipolar y unipolar (P07; P263, 2013).'),
     (6, 'Kindling: cada episodio sensibiliza al siguiente; dos predicciones apoyadas y dos parciales (Post 1986 y 1990, según L13).'),
-    (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),
-]
+    (6, 'Primacía de la manía: la depresión sería su consecuencia; contrastable, sin prueba directa (Koukopoulos 2006, según L13).'),]
 OPEN3 = [
     (6, '¿Una enfermedad, dos o un sistema? Un artículo teórico (P240, 1999), un ensayo (P241, 2007) y una revisión de modelos '
         'matemáticos (P239, 2025), sin datos que decidan.'),
@@ -1805,7 +1881,7 @@ OPEN3 = [
 
 def chap3cover(n, part):
     return _cover(n, part, '3', 'Modelos de la enfermedad',
-                  'Doce láminas: HiTOP, RDoC, la estadificación, el modelo ACE, las teorías del eje maníaco-depresivo y seis hipótesis, con pruebas parciales o sin prueba directa.',
+                  'Dieciocho láminas: HiTOP, el modelo de Watson, RDoC, la estadificación, ACE, el eje maníaco-depresivo, el modelo biaxial, el neurodesarrollo, ocho hipótesis y un árbol de derivación.',
                   '¿Qué ilumina cada modelo de la enfermedad, y dónde se sitúa el atlas?',
                   'Ningún modelo responde a todas las preguntas. El atlas se coloca entre los dimensionales y los longitudinales, '
                   'sin renunciar a la utilidad de las categorías.', IDEAS3, MAP3, 'modelmatrix')

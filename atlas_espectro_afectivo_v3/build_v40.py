@@ -77,6 +77,62 @@ import pages94 as P94   # lote 72: addendum del inventario (P857–P869)
 import pages97 as P97   # lote 74: TEC, esketamina, cariprazina y lumateperona (P870–P891)
 import pages99 as P99   # mundo vivido del espectro (P909–P922, L18–L25)
 import pages98 as P98   # lote 79: ritmos sociales, NICE, viraje 2026, dextrometorfano (P897–P908)
+import pages103 as P103   # v4.24: compromisos pendientes del plan (receptorama y discurso, cariprazina, termómetros, árbol)
+import pages104 as P104   # v4.25: discurso por ediciones en las diecisiete monografías restantes del cap. 14
+import pages105 as P105   # v4.26: nosología del espectro con fuentes originales (P926–P932)
+import pages106 as P106   # v4.28: historia, objeciones, II½ y estructura de la manía (P933–P940, L28)
+import pages107 as P107   # v4.29: subumbral, vida diaria, contrapolaridad, temperamento y modelo biaxial (P941–P949)
+import pages108 as P108   # v4.30: criterios DSM y CIE (P950–P955)
+import pages109 as P109   # v4.31: criterios DSM y CIE, lote 2 (P956–P960)
+import pages110 as P110   # v4.32: criterios DSM y CIE, lote 3 (P961–P964)
+import pages111 as P111   # v4.33: TB I frente a TB II, lote 1 (P965–P968)
+import pages112 as P112   # v4.34: TB I frente a TB II, lote 2 (P969–P971)
+import pages113 as P113   # v4.35: depresión atípica, diagnóstico erróneo y estados mixtos (P972–P974)
+import pages114 as P114   # v4.36: ciclotimia (P975–P977)
+import pages115 as P115   # v4.37: unipolar y bipolar, cribado (P978–P980)
+import pages116 as P116   # v4.38: estabilidad diagnóstica y fronteras (P981–P984)
+import pages117 as P117   # v4.39: estructura factorial de la manía (P985–P989)
+import pages118 as P118   # v4.40: Kraepelin y sus críticos; manía infantil y DMDD (P953)
+import pages119 as P119   # v4.41: manía unipolar (P990–P993)
+import pages120 as P120   # v4.42: manía delirante y catatonía (P994–P999)
+import pages121 as P121   # v4.43: psicosis en la manía (P1000–P1006)
+import pages122 as P122   # v4.44: fenomenología e historia de la manía (P1007–P1010)
+import pages123 as P123   # v4.45: escalas de manía e hipomanía (P1011–P1018)
+import pages124 as P124   # v4.46: curso y pronóstico de la manía (P1019–P1025)
+import pages125 as P125   # v4.47: manía en niños y adolescentes (P1026–P1028)
+import pages126 as P126   # v4.48: correlatos de la manía (P1029–P1036)
+import pages127 as P127   # v4.49: manía inducida (P1037–P1039)
+import pages128 as P128   # v4.50: depresión bipolar, diferencial clínico (P1040–P1045)
+import pages129 as P129   # v4.51: depresión bipolar, diferencial práctico (P1046–P1052)
+import pages130 as P130   # v4.52: depresión bipolar, subtipos y estabilidad (P1053–P1058)
+import pages131 as P131   # v4.53: depresión atípica (P1059–P1062)
+import pages132 as P132   # v4.54: depresión mixta I (P1063–P1067)
+import pages133 as P133   # v4.55: depresión mixta II (P1068–P1070)
+import pages134 as P134   # v4.56: continuidad unipolar-bipolar (P1071–P1076)
+import pages135 as P135   # v4.57: melancolía (P1077)
+import pages136 as P136   # v4.58: conversión y depresión juvenil (P1078–P1083)
+import pages137 as P137   # v4.59: temperamento, rasgos e insight (P1084–P1089)
+import pages138 as P138   # v4.60: estacionalidad y calidad de vida (P1090–P1092)
+import pages139 as P139   # v4.61: biología comparada (P1093–P1097)
+import pages140 as P140   # v4.62: polaridad predominante (P1098–P1102)
+import pages141 as P141   # v4.63: secuencias del ciclo (P1103–P1107)
+import pages142 as P142   # v4.64: historia natural (P1108–P1114)
+import pages143 as P143   # v4.65: polaridad y forma de inicio (P1115–P1118)
+import pages144 as P144   # v4.66: edad de inicio (P1119–P1124)
+import pages145 as P145   # v4.67: pródromo (P1125–P1130)
+import pages146 as P146   # v4.68: viraje, Bunney (P1131–P1133)
+import pages147 as P147   # v4.69: viraje, neurobiología y predictores (P1134–P1137)
+import pages148 as P148   # v4.70: ciclación rápida (P1138–P1145)
+import pages149 as P149   # v4.71: recurrencia, recaída y cronicidad (P1146–P1150)
+import pages150 as P150   # v4.72: estacionalidad (P1151–P1155)
+import pages151 as P151   # v4.73: instrumentos y cohortes (P1156–P1163)
+import pages152 as P152   # v4.74: estadiaje (P1164–P1169)
+import pages153 as P153   # v4.75: trayectoria temprana (P1170–P1173)
+import pages154 as P154   # v4.76: predicción del inicio (P1174–P1181)
+import pages155 as P155   # v4.77: cognición, magnitud y perfil (P1182–P1187)
+import pages156 as P156   # v4.78: cognición por fase, psicosis y continuo con la esquizofrenia (P1188–P1192)
+import pages157 as P157   # v4.79: cognición subjetiva, reserva cognitiva y neurodegeneración (P1193–P1199)
+import pages158 as P158   # v4.80: cognición afectiva y social (P1200–P1206)
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
@@ -128,12 +184,66 @@ from refs92 import REFS92
 from refs93 import REFS93
 from refs94 import REFS94
 from refs95 import REFS95   # v4.5: revisión del cap. 1 (P923)
+from refs96 import REFS96   # v4.24: P925, N78, L26, L27
+from refs97 import REFS97   # v4.26: P926–P932
+from refs98 import REFS98   # v4.28: P933–P940, L28
+from refs99 import REFS99   # v4.29: P941–P949
+from refs100 import REFS100   # v4.30: P950–P955
+from refs101 import REFS101   # v4.31: P956–P960
+from refs102 import REFS102   # v4.32: P961–P964
+from refs103 import REFS103   # v4.33: P965–P968
+from refs104 import REFS104   # v4.34: P969–P971
+from refs105 import REFS105   # v4.35: P972–P974
+from refs106 import REFS106   # v4.36: P975–P977
+from refs107 import REFS107   # v4.37: P978–P980
+from refs108 import REFS108   # v4.38: P981–P984
+from refs109 import REFS109   # v4.39: P985–P989
+from refs110 import REFS110   # v4.41: P990–P993
+from refs111 import REFS111   # v4.42: P994–P999
+from refs112 import REFS112   # v4.43: P1000–P1006
+from refs113 import REFS113   # v4.44: P1007–P1010
+from refs114 import REFS114   # v4.45: P1011–P1018
+from refs115 import REFS115   # v4.46: P1019–P1025
+from refs116 import REFS116   # v4.47: P1026–P1028
+from refs117 import REFS117   # v4.48: P1029–P1036
+from refs118 import REFS118   # v4.49: P1037–P1039
+from refs119 import REFS119   # v4.50: P1040–P1045
+from refs120 import REFS120   # v4.51: P1046–P1052
+from refs121 import REFS121   # v4.52: P1053–P1058
+from refs122 import REFS122   # v4.53: P1059–P1062
+from refs123 import REFS123   # v4.54: P1063–P1067
+from refs124 import REFS124   # v4.55: P1068–P1070
+from refs125 import REFS125   # v4.56: P1071–P1076
+from refs126 import REFS126   # v4.57: P1077
+from refs127 import REFS127   # v4.58: P1078–P1083
+from refs128 import REFS128   # v4.59: P1084–P1089
+from refs129 import REFS129   # v4.60: P1090–P1092
+from refs130 import REFS130   # v4.61: P1093–P1097
+from refs131 import REFS131   # v4.62: P1098–P1102
+from refs132 import REFS132   # v4.63: P1103–P1107
+from refs133 import REFS133   # v4.64: P1108–P1114
+from refs134 import REFS134   # v4.65: P1115–P1118
+from refs135 import REFS135   # v4.66: P1119–P1124
+from refs136 import REFS136   # v4.67: P1125–P1130
+from refs137 import REFS137   # v4.68: P1131–P1133
+from refs138 import REFS138   # v4.69: P1134–P1137
+from refs139 import REFS139   # v4.70: P1138–P1145
+from refs140 import REFS140   # v4.71: P1146–P1150
+from refs141 import REFS141   # v4.72: P1151–P1155
+from refs142 import REFS142   # v4.73: P1156–P1163
+from refs143 import REFS143   # v4.74: P1164–P1169
+from refs144 import REFS144   # v4.75: P1170–P1173
+from refs145 import REFS145   # v4.76: P1174–P1181
+from refs146 import REFS146   # v4.77: P1182–P1187
+from refs147 import REFS147   # v4.78: P1188–P1192
+from refs148 import REFS148   # v4.79: P1193–P1199
+from refs149 import REFS149   # v4.80: P1200–P1206
 import annex313 as AX
-AX.VERSION = 'v4.23'
-AX.FECHA = '7 diciembre 2026'
+AX.VERSION = 'v4.80'
+AX.FECHA = '11 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  7 DIC 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  11 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -207,7 +317,7 @@ assert sum(len(c[2]) for c in CH16) == sum(len(c[2]) for c in CH) + len(P41.NEW4
 CH151, CH = CH, CH16
 # --- láminas nativas de la v4.0 (pages48): se colocan tras su ancla dentro del capítulo
 _byc = {c[0]: c for c in CH}
-for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE:
+for _ch, _anchor, _fn in P48.PLACE + P49.PLACE + P50.PLACE + P51.PLACE + P52.PLACE + P53.PLACE + P54.PLACE + P55.PLACE + P56.PLACE + P57.PLACE + P58.PLACE + P59.PLACE + P60.PLACE + P61.PLACE + P62.PLACE + P63.PLACE + P64.PLACE + P65.PLACE + P66.PLACE + P67.PLACE + P68.PLACE + P69.PLACE + P70.PLACE + P71.PLACE + P72.PLACE + P73.PLACE + P74.PLACE + P75.PLACE + P76.PLACE + P77.PLACE + P78.PLACE + P79.PLACE + P80.PLACE + P81.PLACE + P82.PLACE + P83.PLACE + P84.PLACE + P85.PLACE + P86.PLACE + P87.PLACE + P90.PLACE + P91.PLACE + P92.PLACE + P93.PLACE + P94.PLACE + P97.PLACE + P98.PLACE + P99.PLACE + P101.PLACE + P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE + P130.PLACE + P131.PLACE + P132.PLACE + P133.PLACE + P134.PLACE + P135.PLACE + P136.PLACE + P137.PLACE + P138.PLACE + P139.PLACE + P140.PLACE + P141.PLACE + P142.PLACE + P143.PLACE + P144.PLACE + P145.PLACE + P146.PLACE + P147.PLACE + P148.PLACE + P149.PLACE + P150.PLACE + P151.PLACE + P152.PLACE + P153.PLACE + P154.PLACE + P155.PLACE + P156.PLACE + P157.PLACE + P158.PLACE:
     _lst = _byc[_ch][2]
     if isinstance(_anchor, int):
         _a = M151[_anchor]
@@ -230,8 +340,8 @@ def _ckey(p):
 
 
 REORDER = {
-    '8': ['fkadrule', 'switchrates', 'switch26', ('old', 67), ('old', 68), ('old', 69), ('old', 70), 'adcycling', 'adghaemi', 'trialdur'],
-    '12': [('old', 96), ('old', 97), ('old', 98), 'fk_maint', ('old', 99), 'maintain'],
+    '8': ['fkadrule', 'switchrates', 'switch26', 'stimman', 'cyp2d6', ('old', 67), ('old', 68), ('old', 69), ('old', 70), 'adcycling', 'adghaemi', 'adthermo', 'trialdur'],
+    '12': [('old', 96), ('old', 97), ('old', 98), 'fk_maint', ('old', 99), 'maintain', 'polthermo'],
     '16': [('old', 126), 'lisuic17', 'lithiumsuicide'],   # lote 73: la metarrevisión, tras ensayos y registros
 }
 for _ch, _want in REORDER.items():
@@ -257,8 +367,14 @@ for _c in CH:
     _l = _c[2]
     _isyn = next(i for i, f in enumerate(_l) if getattr(f, '__name__', '').startswith('chap') and f.__name__.endswith('synth'))
     _k = P95.pages_for(len(_l) - 2)
-    if _c[0] in ('5', '11'):   # lote 78: sus entradas caben en una página; la segunda quedaba vacía
+    if _c[0] in ('11',):   # lote 78: sus entradas caben en una página; la segunda quedaba vacía (el cap. 5 salió de la lista en la v4.35)
         _k = 1
+    if _c[0] in ('2', '4', '5'):   # v4.28 (cap. 2) y v4.35 (caps. 4 y 5): entradas largas que no caben en una página
+        _k = max(_k, 2)
+    if _c[0] == '1':   # v4.41: con cuarenta y dos láminas, las entradas del cap. 1 no caben en dos páginas
+        _k = max(_k, 3)
+    if _c[0] == '2':   # v4.53: con cuarenta y tres láminas, las entradas del cap. 2 no caben en dos páginas
+        _k = max(_k, 3)
     _adds.append((_c[0], _isyn, _k, _base + _isyn + 2))   # página actual de la lámina que sigue a la síntesis
     _base += len(_l)
 for _num, _isyn, _k, _next in _adds:
@@ -427,6 +543,118 @@ P101.P100.PG = P46.PG
 P76.ADD_OLD.update(P101.SWAP)   # v4.3: cartas vitales en lugar de las láminas de curso replayadas (sustituye los ganchos de P88/P89)
 P80.PG = P46.PG
 P80.POS = POS48
+P103.PG = P46.PG
+P103.POS = POS48
+P104.PG = P46.PG
+P104.POS = POS48
+P105.PG = P46.PG
+P105.POS = POS48
+P106.PG = P46.PG
+P106.POS = POS48
+P107.PG = P46.PG
+P107.POS = POS48
+P108.PG = P46.PG
+P108.POS = POS48
+P109.PG = P46.PG
+P109.POS = POS48
+P110.PG = P46.PG
+P110.POS = POS48
+P111.PG = P46.PG
+P111.POS = POS48
+P112.PG = P46.PG
+P112.POS = POS48
+P113.PG = P46.PG
+P113.POS = POS48
+P114.PG = P46.PG
+P114.POS = POS48
+P115.PG = P46.PG
+P115.POS = POS48
+P116.PG = P46.PG
+P116.POS = POS48
+P117.PG = P46.PG
+P117.POS = POS48
+P118.PG = P46.PG
+P118.POS = POS48
+P119.PG = P46.PG
+P119.POS = POS48
+P120.PG = P46.PG
+P120.POS = POS48
+P121.PG = P46.PG
+P121.POS = POS48
+P122.PG = P46.PG
+P122.POS = POS48
+P123.PG = P46.PG
+P123.POS = POS48
+P124.PG = P46.PG
+P124.POS = POS48
+P125.PG = P46.PG
+P125.POS = POS48
+P126.PG = P46.PG
+P126.POS = POS48
+P127.PG = P46.PG
+P127.POS = POS48
+P128.PG = P46.PG
+P128.POS = POS48
+P129.PG = P46.PG
+P129.POS = POS48
+P130.PG = P46.PG
+P130.POS = POS48
+P131.PG = P46.PG
+P131.POS = POS48
+P132.PG = P46.PG
+P132.POS = POS48
+P133.PG = P46.PG
+P133.POS = POS48
+P134.PG = P46.PG
+P134.POS = POS48
+P135.PG = P46.PG
+P135.POS = POS48
+P136.PG = P46.PG
+P136.POS = POS48
+P137.PG = P46.PG
+P137.POS = POS48
+P138.PG = P46.PG
+P138.POS = POS48
+P139.PG = P46.PG
+P139.POS = POS48
+P140.PG = P46.PG
+P140.POS = POS48
+P141.PG = P46.PG
+P141.POS = POS48
+P142.PG = P46.PG
+P142.POS = POS48
+P143.PG = P46.PG
+P143.POS = POS48
+P144.PG = P46.PG
+P144.POS = POS48
+P145.PG = P46.PG
+P145.POS = POS48
+P146.PG = P46.PG
+P146.POS = POS48
+P147.PG = P46.PG
+P147.POS = POS48
+P148.PG = P46.PG
+P148.POS = POS48
+P149.PG = P46.PG
+P149.POS = POS48
+P150.PG = P46.PG
+P150.POS = POS48
+P151.PG = P46.PG
+P151.POS = POS48
+P152.PG = P46.PG
+P152.POS = POS48
+P153.PG = P46.PG
+P153.POS = POS48
+P154.PG = P46.PG
+P154.POS = POS48
+P155.PG = P46.PG
+P155.POS = POS48
+P156.PG = P46.PG
+P156.POS = POS48
+P157.PG = P46.PG
+P157.POS = POS48
+P158.PG = P46.PG
+P158.POS = POS48
 INV151 = {v: k for k, v in PG151.items()}
 K = len(SEQ) - 131
 CHR, CHAP_OF = {}, {}
@@ -491,7 +719,7 @@ AXEND = AX0 + len(AXSEQ) - 1
 BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
 BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101 + REFS102 + REFS103 + REFS104 + REFS105 + REFS106 + REFS107 + REFS108 + REFS109 + REFS110 + REFS111 + REFS112 + REFS113 + REFS114 + REFS115 + REFS116 + REFS117 + REFS118 + REFS119 + REFS120 + REFS121 + REFS122 + REFS123 + REFS124 + REFS125 + REFS126 + REFS127 + REFS128 + REFS129 + REFS130 + REFS131 + REFS132 + REFS133 + REFS134 + REFS135 + REFS136 + REFS137 + REFS138 + REFS139 + REFS140 + REFS141 + REFS142 + REFS143 + REFS144 + REFS145 + REFS146 + REFS147 + REFS148 + REFS149
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
@@ -659,6 +887,9 @@ def build(src, out):
     for n in range(4, LAST + 1):
         fix_head(pages[n], n)
         fix_partes(pages[n], n)
+    # v4.24: láminas posteriores a las correcciones; v4.25: también la quinta página de la síntesis ampliada del cap. 14; v4.46: tercera del cap. 6; v4.63: cuarta del cap. 6; v4.79: séptima del cap. 6
+    P102.NEWPG = sorted([POS48[f.__name__] for _c, _a, f in P103.PLACE + P104.PLACE + P105.PLACE + P106.PLACE + P107.PLACE + P108.PLACE + P109.PLACE + P110.PLACE + P111.PLACE + P112.PLACE + P113.PLACE + P114.PLACE + P115.PLACE + P116.PLACE + P117.PLACE + P118.PLACE + P119.PLACE + P120.PLACE + P121.PLACE + P122.PLACE + P123.PLACE + P124.PLACE + P125.PLACE + P126.PLACE + P127.PLACE + P128.PLACE + P129.PLACE + P130.PLACE + P131.PLACE + P132.PLACE + P133.PLACE + P134.PLACE + P135.PLACE + P136.PLACE + P137.PLACE + P138.PLACE + P139.PLACE + P140.PLACE + P141.PLACE + P142.PLACE + P143.PLACE + P144.PLACE + P145.PLACE + P146.PLACE + P147.PLACE + P148.PLACE + P149.PLACE + P150.PLACE + P151.PLACE + P152.PLACE + P153.PLACE + P154.PLACE + P155.PLACE + P156.PLACE + P157.PLACE + P158.PLACE]
+                        + [POS48[k] for k in ('brev_1_3', 'brev_2_2', 'brev_2_3', 'brev_4_2', 'brev_5_2', 'brev_6_3', 'brev_6_4', 'brev_6_5', 'brev_6_6', 'brev_6_7', 'brev_7_2', 'brev_7_3', 'brev_5_3', 'brev_5_4', 'brev_14_5') if k in POS48])
     P102.apply(pages, LOG)   # v4.5: revisión del cap. 1
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas
     # lote 73: nota al pie donde la leyenda de pastillas (E = hallazgo empírico) convive con los niveles E1–E7

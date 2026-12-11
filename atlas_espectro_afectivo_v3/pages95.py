@@ -43,7 +43,7 @@ def pages_for(n_laminas):
     return max(1, math.ceil(n_laminas / PER_PAGE))
 
 
-KEY = re.compile(r'\b(?:[PNLD]\d{1,3}(?:–[PNLD]?\d{1,3})?)\b')
+KEY = re.compile(r'\b(?:[PNLD]\d{1,4}(?:–[PNLD]?\d{1,4})?)\b')
 
 
 def _get(items, font, size, top, tol=1.2):
@@ -118,7 +118,7 @@ def fill(pages, chr_ranges):
             return out
         plan = _plan(BOT - TOP)
         # v4.12: si sobra una página reservada entera, se reparte el texto entre todas
-        if plan and plan[-1] <= len(slots) - 3:
+        if plan and plan[-1] <= len(slots) - 2:   # v4.35: también si la última página usaría una sola columna
             cap = sum(e[1] for e in lay) / len(slots) * 1.08
             while True:
                 alt = _plan(cap)
