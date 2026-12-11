@@ -128,6 +128,8 @@ def P_stack(it, x0, x1, b, title, segs, h=22):
             below.append((cx + w / 2, s, col))
         cx += w
     for k, (xc, s, col) in enumerate(below):
+        half = sw(s, 'Roboto-Bold', 8.8) / 2
+        xc = min(max(xc, x0 + half), x1 - half)
         ctext(it, xc, by + h + 13 + (k % 2) * 12, s, 'Roboto-Bold', 8.8, col)
     return by + h + (14 + 12 * min(len(below), 2) if below else 6)
 
