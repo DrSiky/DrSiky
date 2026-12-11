@@ -861,9 +861,9 @@ MAP10 = [
                          (('gree13', 'askl09'), 'Replicación y análisis de vías', 'E · I'),
                          (('holm22', 'shan22'), 'Isoforma de ANK3 e inteligencia', 'E · I'),
                          (('pisa21', 'pana25'), 'Riesgo asumido y TB frente a depresión', 'E · I'),
-                         (('char17', 'lizb22'), 'Subtipos: TB I, TB II y esquizoafectivo', 'E · I'),
-                         (('allar18', 'mark18'), 'Carga de esquizofrenia y psicosis', 'E · I'),
+                         (('char17', 'mark18'), 'Subtipos, esquizoafectivo y psicosis', 'E · I'),
                          (('coom20', 'wist14'), 'Subfenotipos, dimensiones y depresión', 'E · I'),
+                         (('crad09', 'hami20'), 'Psicosis, curso, TDAH y TOC', 'E · I'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
                                              ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
@@ -928,7 +928,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Cincuenta y cuatro láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Sesenta y una láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
