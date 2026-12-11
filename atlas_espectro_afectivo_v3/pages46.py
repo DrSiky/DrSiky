@@ -1174,11 +1174,13 @@ MAP13 = [
      ('Vigilar', OCHRE, [(140, 'Monitorización: qué se controla y cuándo', 'F · I'),
                          (141, 'Seguridad: alertas por fármaco y carga motora', 'E · I'),
                          ('adherence', 'Adherencia al litio: cifras y motivos', 'E · I'),
+                         ('lai26', 'Antipsicóticos inyectables de liberación prolongada', 'E · H · I'),
                          ('lithcreat', 'Litio, productividad y creatividad', 'E · I')])],
     [('Seguridad y elección', GREEN, [(142, 'Seguridad, tolerabilidad y viraje por fármaco', 'F · I'),
                                       (143, 'Antipsicóticos en depresión bipolar: NNT y juicio de experto', 'E · H'),
                                       (144, 'Carga metabólica y endocrina comparada', 'E · F · I'),
                                       ('metab4', 'Peso de cuatro antipsicóticos nuevos, 2012', 'E · I'),
+                                      ('metab24', 'Metabolismo en red: 41 ensayos del TB, 2024', 'E · I'),
                                       (145, 'Seguridad reproductiva, anticoncepción y periparto', 'F · E · I')]),
      ('Integrar', NAVY, [(146, 'Fichas sintéticas por fármaco · 1', 'F · E'),
                          (147, 'Fichas sintéticas por fármaco · 2', 'F · E'),
@@ -1233,12 +1235,16 @@ OPEN13 = [
         'directos (D07).'),
     (1, 'Exposición paterna al valproato. El PRAC concluyó en junio de 2026 que los estudios son inconsistentes y la causalidad '
         'incierta, y mantuvo las medidas de 2024 (D02).'),
+    (2, 'Metabolismo en red. En 41 ensayos del TB, risperidona encabeza la glucosa, olanzapina los lípidos y amisulprida el peso; '
+        'la clasificación no mide cuánto cambia cada valor (P1346, 2024).'),
+    (4, 'Inyectables frente a orales. En estudios observacionales, recaída u hospitalización RR 0,63 en cohortes y 0,46 en espejo, '
+        'sin ventaja en los de alta calidad; GRADE bajo o muy bajo (P1352, 2026). En ensayos, solo en ciclación rápida (P1347, 2016).'),
 ]
 
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Diecisiete láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
+                  'Diecinueve láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',
