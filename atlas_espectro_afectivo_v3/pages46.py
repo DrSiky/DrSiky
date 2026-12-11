@@ -965,6 +965,7 @@ MAP11 = [
     [('Leer la evidencia', BLUE, [(113, 'Moduladores y tratamiento: capa separada', 'I'),
                                   (114, 'Intervenciones psicosociales: línea y evidencia', 'F · E · I'),
                                   ('psytrials1', 'Ensayos de psicoeducación y TCC', 'E · I'),
+                                  ('psico22', 'Psicoeducación y adherencia, 2019–2022', 'E · I'),
                                   ('psytrials2', 'Ensayos de IPSRT y terapia familiar', 'E · I'),
                                   ('srtpract', 'Ritmos sociales en la práctica, 1997–2024', 'E · I'),
                                   ('nicepsy', 'La polémica NICE y la red de 2017', 'E · H · I'),
@@ -1038,13 +1039,13 @@ OPEN11 = [
         'extrapola a los no respondedores (D05, D08, D11, D12).'),
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
-    (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),
+    (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),    (2, 'Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022).'),
 ]
 
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veintiséis láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintisiete láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1133,6 +1134,7 @@ PROP12 = [
         'centro, y bloqueos 5-HT2A, muscarínico, D2/D3, α1 y D1 alrededor; la recaptación de serotonina no distingue a los eficaces (P322, 2012; P328, 2015).'),
 ]
 OPEN12 = [
+    (2, 'Nutracéuticos: en 28 ECA, ninguno superó al placebo en la depresión bipolar; certeza baja o muy baja (P1367, 2026).'),
     (4, 'Validez del índice. En 653 pacientes italianos, el índice medio de lo prescrito no difirió según la polaridad '
         'predominante, salvo con el criterio menos estricto; los autores piden estudios prospectivos (P90, 2021).'),
     (3, 'NNT de mantenimiento. En los diseños de retirada enriquecidos la recaída con placebo es alta (80,1 % en Tohen 2006), lo '
