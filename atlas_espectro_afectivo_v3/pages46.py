@@ -351,6 +351,7 @@ MAP6 = [
                                   ('cogbp', 'Bipolar I frente a II; cognición y función', 'E · I'),
                                   (('bort15', 'scha25'), 'Cognición: magnitud, fase, psicosis y esquizofrenia', 'E · H · I'),
                                   (('rosa13', 'ruoc14'), 'Queja, reserva, demencia; cognición social', 'E · H · I'),
+                                  (('xu20', 'mcin21'), 'Fármacos y cognición; mecanismos', 'E · I'),
                                   (80, 'Discapacidad según el nivel de síntomas', 'E · I'),
                                   ('longoutcome', 'Resultado a largo plazo', 'E · H · I'),
                                   (81, 'Carga social y factores protectores', 'E · I'),
@@ -376,7 +377,7 @@ IDEAS6 = [
 def chap6cover(n, part):
     it = new_page('Capítulo 6 · Curso, polaridad y residuo', 'PARTE %s  ·  PORTADA DE CAPÍTULO' % part,
                   'I · portada: pregunta clínica, mapa del capítulo y tres ideas | cada idea remite a su lámina y a su fuente', n)
-    subtitle(it, 'Ciento cuarenta y seis láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
+    subtitle(it, 'Ciento cincuenta y una láminas sobre cómo evoluciona el trastorno: la forma del curso, hacia qué polo tiende, cuándo recae y qué deja entre episodios.')
     _question(it, 48, 560, '¿Cómo evoluciona el trastorno a lo largo de los años, hacia qué polo tiende y qué queda entre un '
               'episodio y el siguiente?',
               'Las viñetas de curso (G) dibujan formas sin escala. Las láminas de datos ponen cifras a esas formas: conversión, '
