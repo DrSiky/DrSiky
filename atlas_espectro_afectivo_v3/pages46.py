@@ -985,7 +985,8 @@ MAP11 = [
                                 (121, 'Primera línea según la población', 'F · I'),
                                 (122, 'Guía de la BAP, 2016', 'F · E'),
                                 (123, 'Guía RANZCP, 2020', 'F · H · I'),
-                                ('guidemetro', 'Mapa de metro de las guías, 2002–2026', 'F · E · G')]),
+                                ('guidemetro', 'Mapa de metro de las guías, 2002–2026', 'F · E · G'),
+                                ('guias25', 'Corea, Veteranos de EE. UU. e India, 2022–2025', 'E · I')]),
      ('Integrar', NAVY, [(124, 'Antes de elegir: un mapa de preguntas', 'I')])],
 ]
 
@@ -1037,12 +1038,13 @@ OPEN11 = [
         'extrapola a los no respondedores (D05, D08, D11, D12).'),
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
+    (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),
 ]
 
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veinticinco láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintiséis láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
