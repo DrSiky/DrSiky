@@ -35,7 +35,7 @@ def P_span(it, x0, x1, b, title, rows, lo, hi, ticks, suffix='', lw=170, pitch=2
 
 
 def P_lines(it, x0, x1, b, title, xs, series, xlo, xhi, xticks, ylo, yhi, yticks, h=150, lw=40, rpad=110, xlab='',
-            ylabfmt=None):
+            ylabfmt=None, xticklabels=None):
     """Curvas sobre un eje continuo. series: (nombre, color, [valores en xs])."""
     head(it, x0, b, title)
     a0, a1 = x0 + lw, x1 - rpad
@@ -45,9 +45,10 @@ def P_lines(it, x0, x1, b, title, xs, series, xlo, xhi, xticks, ylo, yhi, yticks
     for t in yticks:
         it.append(line_top(a0, Yv(t), a1, Yv(t), stroke=INFOFILL if t != ylo else GRAY, lw=0.55 if t != ylo else 0.8))
         rtext(it, a0 - 6, Yv(t) + 3, ylabfmt(t) if ylabfmt else ('%g' % t).replace('.', ','), 'Roboto-Regular', 8.6, GRAY)
-    for t in xticks:
+    for i, t in enumerate(xticks):
         it.append(line_top(X(t), top, X(t), bot, stroke=INFOFILL, lw=0.55))
-        ctext(it, X(t), bot + 12, ('%g' % t).replace('.', ','), 'Roboto-Regular', 8.8, GRAY)
+        ctext(it, X(t), bot + 12, xticklabels[i] if xticklabels else ('%g' % t).replace('.', ','), 'Roboto-Regular',
+              8.8, GRAY)
     if xlab:
         ctext(it, (a0 + a1) / 2, bot + 25, xlab, 'Roboto-Regular', 8.8, GRAY)
     ends = []
