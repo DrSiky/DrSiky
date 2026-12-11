@@ -879,7 +879,10 @@ MAP10 = [
                          (('nune21', 'herr24i'), 'Fenotipo clásico, subtipos e inmunidad', 'E · I')]),
      ('Neuroprogresión', OCHRE, [(('woll21', 'huan23f'), 'Vías, estadios y biomarcadores', 'E · I'),
                                  (('pass16', 'card15'), 'Factores de curso, ciclos y cognición', 'E · I'),
-                                 (('szmu20', 'velo20'), 'Seguimientos, resonancia y demencia', 'E · I')])],
+                                 (('szmu20', 'velo20'), 'Seguimientos, resonancia y demencia', 'E · I'),
+                                 (('prog17', 'stag18'), 'Programa biológico, estadio y respuesta', 'E · I'),
+                                 (('farr20', 'mart24n'), 'Niños, cognición a largo plazo y neurodesarrollo', 'E · I'),
+                                 (('deb24', 'argu24'), 'El debate de 2023–2024', 'E · I')])],
 ]
 
 IDEAS10 = [
@@ -920,6 +923,8 @@ PROP10 = [
         '(P299, 2021).'),
     (4, 'Microbiota, metabolitos del suero y conectividad cerebral cambian juntos en la depresión bipolar sin medicación; es un '
         'estudio transversal sin grupo unipolar (P205, 2022).'),
+    (4, 'La manía repetida se asoció a adelgazamiento cortical prefrontal en 307 pacientes con dos resonancias; el '
+        'adelgazamiento global no se aceleró (P1315, 2022).'),
 ]
 OPEN10 = [
     (4, 'Clasificadores de conversión. Uno de RM funcional predijo la conversión en 92 pacientes con depresión mayor, 23 de los '
@@ -929,12 +934,16 @@ OPEN10 = [
     (2, 'Psiquiatría transdiagnóstica. En 111 estudios, la calidad fue en general baja y la definición del término, inconsistente '
         '(P286, 2019).'),
     (4, 'Test de respuesta al litio. El locus explica una parte pequeña de la respuesta; hoy no hay un test genético (P107, 2016).'),
+    (2, 'Neuroprogresión cognitiva. A 8,9 años, la cognición cambió igual que en los controles (P1324, 2022); el debate de '
+        '2023–2024 no resuelve si un subgrupo progresa (P1317–P1323).'),
+    (2, 'Demencia y litio. El TB casi triplica el riesgo de demencia (OR 2,96) y el litio se asocia a la mitad (OR 0,51), '
+        'con estudios solo observacionales (P1316, 2020).'),
 ]
 
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Setenta y nueve láminas sobre genética clásica y molecular, neuroimagen, neuroprogresión, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Ochenta y siete láminas sobre genética clásica y molecular, neuroimagen, neuroprogresión, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
