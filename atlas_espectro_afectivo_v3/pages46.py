@@ -850,6 +850,9 @@ MAP10 = [
                          (('lich09', 'kend20'), 'Familias y adopciones suecas: genes y crianza', 'E · I'),
                          (('gord20', 'kong24'), 'Brecha de la heredabilidad y curva del GWAS', 'E · I'),
                          (('ivle08', 'askl06'), 'Genes candidatos y modelos de herencia', 'E · I'),
+                         (('mcgu03', 'kels03'), 'Gemelos de Maudsley y genes del espectro', 'E · I'),
+                         (('baro01', 'ocon21'), 'Ligamiento y solapamiento con otros trastornos', 'E · I'),
+                         ('palm22', 'Variantes raras: AKAP11 y HECTD2', 'E'),
                          (107, 'Genómica multiancestral', 'E · G · I')])],
     [('Neurobiología y marcadores', PURPLE, [(108, 'Genética compartida y neuroimagen', 'E · H'),
                                              ('ventricles', 'Ventrículos y surcos: metaanálisis clásicos', 'E · H'),
@@ -914,7 +917,7 @@ OPEN10 = [
 
 def chap10cover(n, part):
     return _cover(n, part, '10', 'Biología y marcadores',
-                  'Veintiséis láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
+                  'Treinta y una láminas sobre genética clásica y molecular, neuroimagen, biología comparada con la depresión unipolar, microbiota y biomarcadores digitales del trastorno bipolar.',
                   '¿Qué sabemos de la biología del trastorno bipolar, y sirve ya algún marcador para diagnosticar o elegir tratamiento?',
                   'Los hallazgos de grupo no son pruebas individuales. Cada lámina declara el tamaño de su muestra y si su resultado se ha '
                   'validado fuera de ella.', IDEAS10, MAP10, 112)
