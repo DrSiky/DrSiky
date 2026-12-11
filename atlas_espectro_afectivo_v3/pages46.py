@@ -737,6 +737,8 @@ OPEN8 = [
         'ansiedad» (13,9 %). Su síndrome metabólico (29,5 %) queda bajo el 37,3 % del metaanálisis bipolar (P671, 2013).'),
     (3, 'Ciclación rápida en STEP-BD. En el único ensayo aleatorizado, continuar el antidepresivo triplicó las depresiones de los '
         'cicladores rápidos (1,29 frente a 0,42 al año; P705, 2010; P858, 2015).'),
+    (2, 'Antidepresivo añadido en la fase aguda. En 19 ECA, respuesta RR 1,10 (0,98–1,23) y viraje RR 0,97 (P1338, 2022); un '
+        'metaanálisis posterior halló RR 1,12 (1,01–1,25), con heterogeneidad (P1339, 2024).'),
 ]
 
 
@@ -1069,7 +1071,8 @@ MAP12 = [
                            (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I'),
                            ('depresstrials', 'Depresión bipolar: ensayos frente a placebo y litio', 'E · G'),
                            ('fk_dep', 'Depresión bipolar: grados según Fountoulakis (2015)', 'E · I'),
-                           ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I')]),
+                           ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I'),
+                           ('redes26', 'Redes por dosis de 2026: depresión, mixtos y manía', 'E · I')]),
      ('Cursos ilustrativos', OCHRE, [(134, 'Curso 17 · Mantenimiento con litio: antes y después', 'G · E · I'),
                                      (135, 'Curso 18 · Lamotrigina: titulación y prevención depresiva', 'G · E · I'),
                                      ('ltgstab', 'Lamotrigina y anticonvulsivos: qué es un eutimizante', 'E · I')])],
@@ -1136,12 +1139,15 @@ OPEN12 = [
     (3, 'Escalas. YMRS y MRS no son intercambiables, y el cambio bruto de dos ensayos pivotales no se compara entre sí (D01–D13).'),
     (6, 'Riesgo de viraje. La graduación de 2014 lo marca para desipramina, imipramina y venlafaxina en la depresión aguda y para imipramina y '
         'perfenazina en el mantenimiento, y no para bupropión, escitalopram ni paroxetina (L14).'),
+    (2, 'Redes por dosis de 2026. En la depresión bipolar, lamotrigina, quetiapina XR y lumateperona superaron al placebo en la '
+        'puntuación y ninguno en la respuesta (P1342); con rasgos mixtos, lurasidona y lumateperona (P1344). A menor calidad, '
+        'mayor efecto.'),
 ]
 
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Veinte láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
+                  'Veintiuna láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)
@@ -1452,8 +1458,9 @@ MAP16 = [
     [('Resistencia', OCHRE, [(158, 'Resistencia al tratamiento: definiciones y niveles', 'F · H · E · G'),
                              (159, 'Estrategias en resistencia: combinación y clozapina', 'E · H'),
                              ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
+                             ('trbd22', 'Ensayos con dos fracasos previos, 2022', 'E · I'),
                              ('jadtrd', 'Resistencia y diátesis bipolar, 2005', 'E · I'),
-                             ('ketabd', 'Ketamina en la depresión bipolar, 2023', 'E · I'),
+                             ('ketabd', 'Ketamina en la depresión bipolar, 2023–2024', 'E · I'),
                              ('tecbd', 'TEC en la depresión resistente y en la manía', 'E · I'),
                              ('eskbd', 'Esketamina: solo datos de práctica real', 'E · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H'),
@@ -1515,7 +1522,9 @@ OPEN16 = [
         'transversal, sin inferencia causal (P111, 2026).'),
     (5, 'Cifras antiguas. El 18,9 % de suicidio y los 3,2 frente a 0,37 eventos por 100 pacientes-año proceden de series no '
         'aleatorizadas y no estiman el mismo parámetro que los ECA (P260, 2000) [δ].'),
-    (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023).'),
+    (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023). Una metarrevisión de 44 ECA da certeza baja y no separa el TB (P1341, 2024).'),
+    (3, 'Resistencia con criterio estricto. Con dos fracasos previos solo hay doce ECA pequeños: pramipexol, 67 % frente a 20 %, y '
+        'modafinilo, 43,9 % frente a 22,7 %; la TEC aumentó la respuesta, no la remisión (P1340, 2022).'),
     (4, 'Esketamina en la depresión bipolar: ningún ECA; cohortes con respuesta parecida a la unipolar y viraje sobre todo en el '
         'mantenimiento (P878–P881). La mayor cohorte está discutida (P882, 2026).'),
 ]
@@ -1523,7 +1532,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Veinte láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Veintiuna láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
