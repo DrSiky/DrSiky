@@ -1235,10 +1235,7 @@ OPEN13 = [
         'directos (D07).'),
     (1, 'Exposición paterna al valproato. El PRAC concluyó en junio de 2026 que los estudios son inconsistentes y la causalidad '
         'incierta, y mantuvo las medidas de 2024 (D02).'),
-    (2, 'Metabolismo en red. En 41 ensayos del TB, risperidona encabeza la glucosa, olanzapina los lípidos y amisulprida el peso; '
-        'la clasificación no mide cuánto cambia cada valor (P1346, 2024).'),
-    (4, 'Inyectables frente a orales. En estudios observacionales, recaída u hospitalización RR 0,63 en cohortes y 0,46 en espejo, '
-        'sin ventaja en los de alta calidad; GRADE bajo o muy bajo (P1352, 2026). En ensayos, solo en ciclación rápida (P1347, 2016).'),
+    (4, 'Inyectables frente a orales: RR 0,46–0,63 en estudios observacionales, con GRADE bajo (P1352, 2026).'),
 ]
 
 
@@ -1269,7 +1266,7 @@ MAP14 = [
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
                      (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · H · I'),
-                     (('lithcirc', 'liearly'), 'Cronotipo, inicio precoz y riñón', 'E · H · I')]),
+                     (('lithcirc', 'lit26'), 'Cronotipo, riñón y cognición', 'E · H · I')]),
      ('Antiepilépticos', OCHRE, [(('valtime', 'valed'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · H · I'),
                                  (('cbztime', 'cbzed'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · H · I'),
                                  (('lamotime', 'lamoed'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · H · I'),
@@ -1348,13 +1345,13 @@ OPEN14 = [
     (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
         'P607–P623).'),
     (2, 'Prevención depresiva del litio. La revisión de 2022 la considera no aclarada en monoterapia (P854, E2), y la opinión de expertos la da por supuesta (P855, 2022, E6). Prevalece la revisión.'),
-    (4, 'Riñón. Con litio a largo plazo, el 15,3 % desarrolló enfermedad renal crónica de grado 3 o más; sin enfermedad renal, el filtrado se recuperó al suspenderlo, y con ella no (P864, 2025). La comorbilidad pesa tanto como el litio.'),
+    (4, 'Riñón. Con litio a largo plazo, el 15,3 % desarrolló enfermedad renal crónica de grado 3 o más; sin enfermedad renal, el filtrado se recuperó al suspenderlo, y con ella no (P864, 2025). En mayores, HR 2,07 con litemias altas (P1353, 2026).'),
 ]
 
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cien láminas: asenapina (dos), litio (diez), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
+                  'Ciento una láminas: asenapina (dos), litio (once), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
                   'cuatro láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
