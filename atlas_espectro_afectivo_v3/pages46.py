@@ -577,7 +577,8 @@ MAP7 = [
                             ('berk17', 'Estadiaje de Berk: del marco a la clínica, 2017', 'H · I'),
                             ('isbdtf', 'Consensos ISBD: curso, mixtos y precursores', 'E · I'),
                             (('berk14', 'marc22'), 'Estadios y eficacia según la trayectoria', 'H · E · I'),
-                            (('vdma22', 'serr17'), 'Perfiles por estadio y morbilidad temprana', 'E · I')])],
+                            (('vdma22', 'serr17'), 'Perfiles por estadio y morbilidad temprana', 'E · I'),
+                            (('duff14', 'whit21'), 'Trayectoria temprana y demora diagnóstica', 'E · I')])],
 ]
 
 IDEAS7 = [
@@ -634,7 +635,7 @@ OPEN7 = [
 
 def chap7cover(n, part):
     return _cover(n, part, '7', 'Riesgo y estadificación',
-                  'Treinta y cuatro láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
+                  'Treinta y ocho láminas sobre quién está en riesgo, qué anuncia el inicio, qué acordó la ISBD y si la enfermedad avanza por estadios.',
                   '¿Se puede reconocer el riesgo antes del primer episodio y describir la enfermedad por estadios que orienten el '
                   'tratamiento?',
                   'Las cohortes de hijos de pacientes miden el riesgo familiar; los modelos de estadiaje proponen una notación. Ninguno '
