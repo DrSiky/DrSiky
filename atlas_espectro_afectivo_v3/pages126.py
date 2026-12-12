@@ -30,8 +30,8 @@ def creat23(n, part):
     _sync()
     it = _lamina(
         n, part, 'Pensamiento divergente y TB: metaanálisis (2023)', 'CREATIVIDAD · COGNICIÓN',
-        'E · P1031 (metaanálisis de 13 estudios, 42 tamaños del efecto y 1.857 participantes, 2023) | I · el estado lo asigna el '
-        'atlas | relación con pp. %d y %d' % (pg_new('creatfk'), pg_new('lithcreat')),
+        'E · P1031 (metaanálisis de 13 estudios, 42 tamaños del efecto y 1.857 participantes, 2023); E · P1374 (transversal, 2022); '
+        'H · P1373 (2016) | I · el estado lo asigna el atlas | relación con pp. %d y %d' % (pg_new('creatfk'), pg_new('lithcreat')),
         'El potencial creativo apenas se asoció al TB (d = 0,11); la asociación se invirtió en la depresión y fue mayor, pero '
         'incierta, en la manía.',
         'Diseño y resultados (P1031)',
@@ -43,6 +43,9 @@ def creat23(n, part):
                         'la escala de personalidad hipomaníaca, d = 0,21 (p = 0,029).'),
          ('Por estado', 'Depresión, d = −0,51 (p < 0,001); eutimia, 0,14; subclínico, 0,17; manía, 0,25 (p = 0,097). Los cuatro '
                         'efectos de la depresión y los cuatro de la manía proceden de un solo estudio.'),
+         ('Rasgos (P1374)', 'En 316 adultos (2022), la personalidad hipomaníaca, el temperamento ciclotímico y la esquizotipia '
+                            'positiva separaron de los no creativos a creativos sanos y bipolares; solo los primeros tuvieron mejor '
+                            'cognición.'),
          ('Estado', 'Parcial. Asociación pequeña y heterogénea; el diseño, la muestra y la prueba se confunden entre sí, y los '
                     'efectos por estado descansan en un único estudio (E2).', ESTADO['Parcial'])],
         'Tamaño del efecto por subgrupo (P1031)',
@@ -59,9 +62,11 @@ def creat23(n, part):
          dict(title='Robustez', pill='E · P1031', body=[
             'Sin los tres estudios más influyentes, el efecto global subió a d = 0,16. La única muestra turca dio un efecto '
             'negativo (d = −0,97).']),
-         dict(title='Lectura', pill='I', body=[
-            'La creatividad atribuida al TB apenas se refleja en el pensamiento divergente medido en el laboratorio; los registros '
-            'de las pp. %d y %d miden profesión y logros, no potencial.' % (pg_new('creatwriters'), pg_new('creatfk'))])],
+         dict(title='U invertida', pill='H · P1373 · E · P1374', body=[
+            'Greenwood propone que la creatividad crece con la carga de rasgos del espectro hasta un umbral y cae con la '
+            'enfermedad. En 2022, apertura, personalidad hipomaníaca, pensamiento divergente y razonamiento explicaron el 34 %% '
+            'del logro creativo, con o sin TB. Los registros de las pp. %d y %d miden profesión y logros, no potencial.'
+            % (pg_new('creatwriters'), pg_new('creatfk'))])],
         'creat23')
     _extra(it, 405, 'Tamaño del efecto (d) por puntuación, dominio y escala (P1031)',
            [('Fluidez', 0.09, '0,09'), ('Originalidad', 0.05, '0,05'), ('Puntuación total', 0.18, '0,18'),

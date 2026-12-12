@@ -377,9 +377,18 @@ def _fig_bp2reply(it, x0, t0, x1, t1, cap, ext):
             ('Igual respuesta a fármacos', 'Casi no hay ensayos propios del TB II (P967, P968).', RED),
             ('Mejor un espectro', '¿Y la ciclotimia? Propone la polaridad predominante (P968).', RED)]
     y = P_list(it, x0, x1, t0 + 2, 'Las objeciones de Malhi (P846, a la izquierda) y las réplicas de Nierenberg y Vieta',
-               rows, lw=200, gap=8.0)
-    return note(it, x0, y + 4, 'Fiabilidad en los ensayos de campo del DSM-5: buena para el TB I y el TB II; no para el TDM '
-                'ni la ansiedad generalizada (P968).', x1)
+               rows, lw=200, gap=4.0)
+    y = note(it, x0, y + 2, 'Fiabilidad en los ensayos de campo del DSM-5: buena para el TB I y el TB II; no para el TDM '
+             'ni la ansiedad generalizada (P968).', x1)
+    rows = [('Sin fronteras nítidas', 'Los estudios taxométricos describen un continuo, no categorías separadas.', TEAL),
+            ('Riesgo poligénico', 'Factores de riesgo inespecíficos y aditivos, como en otras enfermedades complejas.', TEAL),
+            ('Diátesis y estrés', 'El temperamento y los acontecimientos modulan cuándo y cómo se expresa el riesgo.', TEAL),
+            ('Validez prospectiva', 'El TB no especificado deteriora como el TDM; más del 30 % de las ciclotimias progresa '
+                                    'en 2–4 años.', TEAL)]
+    y = P_list(it, x0, x1, y + 14, 'Antes del debate: el espectro, ¿mito o realidad? Argumentos a favor (P1372, 2010)', rows,
+               lw=200, gap=4.0)
+    return note(it, x0, y - 4, 'En contra: sin definiciones canónicas, invasión diagnóstica, menos eficacia del litio y más '
+                'antipsicóticos. Propone intervenciones graduadas y revisar el diagnóstico con el tiempo (P1372).', x1)
 
 
 rehacer('bp2reply', _fig_bp2reply, 'El TB II no es un mito: objeciones y réplicas (P846, P967, P968)')

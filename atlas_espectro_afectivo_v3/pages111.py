@@ -26,7 +26,8 @@ def bp2reply(n, part):
     _sync()
     it = _lamina(
         n, part, 'El TB II no es un mito: las dos respuestas de 2019', 'NOSOLOGÍA · DEBATE',
-        'E · P967 y P968 (comentarios, 2019); H · P846 (2019) | I · el estado lo asigna el atlas | relación con pp. %d y %d'
+        'E · P967 y P968 (comentarios, 2019); H · P846 (2019); H · P1372 (2010) | I · el estado lo asigna el atlas | relación con '
+        'pp. %d y %d'
         % (pg_new('bp2debate'), pg_new('dsmicd11')),
         'En el mismo número de la revista en que Malhi llamó mito al TB II, Nierenberg y Vieta respondieron: el primero, que la '
         'pregunta sigue abierta; el segundo, que la categoría es frecuente, válida y fiable.',

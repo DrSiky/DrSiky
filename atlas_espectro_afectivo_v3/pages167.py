@@ -341,7 +341,13 @@ def _fig_ramsley07(it, x0, t0, x1, t1, cap, ext):
     y = note(it, x0, y + 8, ext[0]['note'], x1)
     chips = [('tres matrimonios', OCHRE), ('tres antidepresivos fallidos', OCHRE), ('tres empleos a la vez', OCHRE),
              ('signo rojo: vestimenta u objetos llamativos', RED)]
-    return P_chips2(it, x0, x1, y + 16, 'Pistas de conducta: la «regla de tres» y el «signo rojo» de Akiskal (P777)', chips)
+    y = P_chips2(it, x0, x1, y + 16, 'Pistas de conducta: la «regla de tres» y el «signo rojo» de Akiskal (P777)', chips)
+    lr = [('Toda la muestra (n 240)', 60, RED, '60 %; especificidad 0,40'), ('Solo TDM', 54, OCHRE, '54 %'),
+          ('TDM con fobia social', 78, RED, '78 %; OR 2,41 (1,24 a 4,75)')]
+    y = P_lolli(it, x0, x1, y + 12, 'BSDS ≥ 13 en jóvenes deprimidos sin TB: falsos positivos, % (P1375, 2025)', lr, 0, 100,
+                [0, 25, 50, 75, 100], suffix=' %', lw=230, pitch=15.0, rpad=160)
+    return note(it, x0, y + 6, '15–25 años, sin TB ni psicosis; el 17 % puntuó más de 19 y ninguno viró a TB en 26 semanas. Sin '
+                'grupo bipolar no pudo estimarse la sensibilidad.', x1)
 
 
 rehacer('ramsley07', _fig_ramsley07, 'Pistas, regla de tres y cribado en atención primaria (P1046)')

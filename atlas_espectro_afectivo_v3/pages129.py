@@ -31,8 +31,8 @@ def ramsley07(n, part):
     _sync()
     it = _lamina(
         n, part, 'Pistas, regla de tres y cribado en atención primaria (2007)', 'DIFERENCIAL · PRÁCTICA',
-        'E · P1046 (revisión práctica para enfermería de atención primaria, 2007) | I · el estado lo asigna el atlas | relación '
-        'con pp. %d y %d' % (pg_old(43), pg_new('hirsch14')),
+        'E · P1046 (revisión práctica para enfermería de atención primaria, 2007); E · P1375 (BSDS en jóvenes, 2025) | I · el '
+        'estado lo asigna el atlas | relación con pp. %d y %d' % (pg_old(43), pg_new('hirsch14')),
         'Entre una quinta y una cuarta parte de los deprimidos de atención primaria tendrían un TB; las pistas biográficas y dos '
         'cuestionarios breves ayudan a no pasarlo por alto.',
         'Lo que propone la revisión (P1046)',
