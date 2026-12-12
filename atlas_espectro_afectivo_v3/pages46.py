@@ -1340,8 +1340,8 @@ PROP14 = [
         'Ghaemi (L03, 2019) y con una «A» en la tabla de Schatzberg (L12, 2024).'),
 ]
 OPEN14 = [
-    (3, 'Asenapina en la depresión bipolar: el único ensayo registrado (NCT01807741) incluyó a 51 de 86 pacientes y se '
-        'interrumpió en 2017 sin resultados.'),
+    (3, 'Asenapina en la depresión bipolar: NCT01807741 se interrumpió en 2017; un subgrupo de 9 pacientes dio MADRS −19,8 '
+        'frente a −3,8 con placebo (P1376, 2020).'),
     (2, 'Litio y suicidio. En 48 ECA del ánimo, unipolares y bipolares, OR 0,13 (0,03–0,66), con pocos eventos (P100, 2013); el '
         'único ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
     (3, 'Oxcarbazepina: cuarenta años de uso; el único ensayo con placebo, en la manía juvenil, fue negativo (P365–P377).'),

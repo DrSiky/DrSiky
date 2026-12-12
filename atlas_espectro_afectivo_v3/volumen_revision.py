@@ -12,10 +12,10 @@ register_fonts()
 D = '/mnt/project-files/atlas/espectro_afectivo/v40/'
 NAVY=(0.0627,0.149,0.2118); GRAY=(0.345,0.439,0.502); TEAL=(0.247,0.490,0.467); BG=(0.957,0.945,0.914); OCHRE=(0.71,0.545,0.263)
 PARTS = [
- ('BREVIARIO_ESPECTRO_AFECTIVO_v1_8_texto.pdf', 'I', 'Breviario del espectro afectivo', 'Edición de texto · v1.8', 'Síntesis clínica del atlas capítulo a capítulo, sin figuras: pregunta clínica, tres ideas clave, lo establecido, lo propuesto, lo abierto y la lectura lámina a lámina.'),
- ('BREVIARIO_ESPECTRO_AFECTIVO_v1_8.pdf', 'II', 'Breviario del espectro afectivo', 'Edición ilustrada · v1.8', 'El mismo breviario con las figuras clave del atlas recortadas en su sitio.'),
- ('CARTAS_VITALES_CURSO_v5_13.pdf', 'III', 'Cartas vitales de curso', 'Las 37 cartas reunidas · v5.13', 'Una barra por semana, elevación hacia arriba y depresión hacia abajo, con episodios, tratamiento y cifras de las fuentes; cada carta remite a su página del atlas.'),
- ('ATLAS_v5_13.pdf', 'IV', 'Atlas clínico-geométrico del espectro afectivo', 'Edición v5.13 · 1.356 páginas más contraportada', 'Dieciséis capítulos y un apéndice; método, catálogo de dosieres, anexo de fichas técnicas y bibliografía verificada.'),
+ ('BREVIARIO_ESPECTRO_AFECTIVO_v1_9_texto.pdf', 'I', 'Breviario del espectro afectivo', 'Edición de texto · v1.9', 'Síntesis clínica del atlas capítulo a capítulo, sin figuras: pregunta clínica, tres ideas clave, lo establecido, lo propuesto, lo abierto y la lectura lámina a lámina.'),
+ ('BREVIARIO_ESPECTRO_AFECTIVO_v1_9.pdf', 'II', 'Breviario del espectro afectivo', 'Edición ilustrada · v1.9', 'El mismo breviario con las figuras clave del atlas recortadas en su sitio.'),
+ ('CARTAS_VITALES_CURSO_v5_14.pdf', 'III', 'Cartas vitales de curso', 'Las 37 cartas reunidas · v5.14', 'Una barra por semana, elevación hacia arriba y depresión hacia abajo, con episodios, tratamiento y cifras de las fuentes; cada carta remite a su página del atlas.'),
+ ('ATLAS_v5_14.pdf', 'IV', 'Atlas clínico-geométrico del espectro afectivo', 'Edición v5.14 · 1.356 páginas más contraportada', 'Dieciséis capítulos y un apéndice; método, catálogo de dosieres, anexo de fichas técnicas y bibliografía verificada.'),
 ]
 def wrap(t, font, size, w):
     out, cur = [], ''
@@ -47,7 +47,7 @@ w = PdfWriter()
 # portada general
 b = io.BytesIO(); c = canvas.Canvas(b, pagesize=(419.53, 595.28)); c.setFillColorRGB(*BG); c.rect(0,0,419.53,595.28,0,1)
 c.setFillColorRGB(*NAVY); c.setFont('Roboto-Bold', 20); c.drawString(42, 470, 'Espectro afectivo'); c.drawString(42, 446, 'Volumen de revisión')
-c.setFillColorRGB(*TEAL); c.setFont('Roboto-Medium', 11); c.drawString(42, 420, 'Breviarios, cartas vitales y atlas · edición v5.13')
+c.setFillColorRGB(*TEAL); c.setFont('Roboto-Medium', 11); c.drawString(42, 420, 'Breviarios, cartas vitales y atlas · edición v5.14')
 y = 370; c.setFont('Roboto-Regular', 9.5)
 rs = [PdfReader(D + f) for f, *_ in PARTS]
 pos = 1
@@ -72,7 +72,7 @@ for (f, num, t, sub, desc), r, st in zip(PARTS, rs, starts):
     last = top['/Last'].get_object()
     last[__import__('pypdf').generic.NameObject('/Dest')] = __import__('pypdf').generic.ArrayObject([w.pages[dpage].indirect_reference, __import__('pypdf').generic.NameObject('/Fit')])
     if '/A' in last: del last['/A']
-w.add_metadata({'/Title': 'Espectro afectivo · volumen de revisión v5.13 (breviarios, cartas vitales y atlas)', '/Author': 'Fernando José Segovia Vera'})
+w.add_metadata({'/Title': 'Espectro afectivo · volumen de revisión v5.14 (breviarios, cartas vitales y atlas)', '/Author': 'Fernando José Segovia Vera'})
 w.page_mode = '/UseOutlines'
-out = D + 'VOLUMEN_REVISION_ESPECTRO_AFECTIVO_v5_13.pdf'
+out = D + 'VOLUMEN_REVISION_ESPECTRO_AFECTIVO_v5_14.pdf'
 w.write(out); print(out, len(w.pages), starts)
