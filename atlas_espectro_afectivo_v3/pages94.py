@@ -269,8 +269,8 @@ def liearly(n, part):
 def ketabd(n, part):
     _sync()
     return _lamina(
-        n, part, 'Ketamina en la depresión bipolar: revisiones de 2023', 'RESISTENCIA · KETAMINA',
-        'E · P868 (revisión sistemática, 2023) | E · P869 (revisión sistemática de la vía oral, 2023) | I · estado asignado por el atlas | '
+        n, part, 'Ketamina en la depresión bipolar: revisiones de 2023 y 2024', 'RESISTENCIA · KETAMINA',
+        'E · P868 (revisión sistemática, 2023) | E · P869 (revisión sistemática de la vía oral, 2023) | E · P1341 (metarrevisión, 2024) | H · P1369 (revisión narrativa, 2021) | I · estado asignado por el atlas | '
         'relación con pp. %d y %d' % (pg_old(158), pg_old(159)),
         'En ocho estudios con 235 pacientes, la ketamina intravenosa añadida al eutimizante logró respuesta en el 48 %, frente al 5 % con placebo; '
         'la vía oral tiene menos ensayos y no separa el TB.',
@@ -280,7 +280,7 @@ def ketabd(n, part):
          ('Dosis', 'Ketamina intravenosa 0,5–0,75 mg/kg, siempre añadida a un eutimizante; esketamina 28–84 mg; dosis flexibles en la práctica real.'),
          ('Respuesta', 'Reducción de al menos el 50 % de la gravedad depresiva inicial.'),
          ('Estado', 'Parcial: evidencia preliminar; faltan ensayos aleatorizados de infusiones repetidas y de mantenimiento.', ESTADO['Parcial'])],
-        'Eficacia y seguridad (P868, P869)',
+        'Eficacia y seguridad (P868, P869, P1341, P1369)',
         [('Medida', 524), ('Resultado', 676), ('Estado', 1050)],
         [['Respuesta',
           '48 % con ketamina frente a 5 % con placebo. Media de los ensayos, 63 %; práctica real, 30 %.',
@@ -295,15 +295,23 @@ def ketabd(n, part):
          ['Vía oral (P869)',
           '22 estudios (4 ECA) con 2.336 pacientes con depresión unipolar o bipolar; 0,5–1,25 mg/kg, de diaria a mensual. Mejoría en todos y buena '
           'tolerancia, pero los ECA tenían alto riesgo de sesgo.',
-          'Sin probar · en el TB']],
+          'Sin probar · en el TB'],
+         ['Metarrevisión (P1341)',
+          '26 revisiones sistemáticas y 44 ECA con 3.316 participantes, hasta 2023: eficacia y tolerancia buenas, con certeza baja; los datos no '
+          'separan ketamina de esketamina ni la depresión unipolar de la bipolar.',
+          'Parcial · certeza baja'],
+         ['Curso de una dosis (P1369)',
+          'Según un metaanálisis de 9 ECA citado en la revisión de 2021, el efecto de una infusión empieza a los 40 minutos, culmina hacia las 24 h y deja de '
+          'separarse del placebo a los 10–12 días. Los demás moduladores glutamatérgicos ensayados han tenido efectos modestos.',
+          'Parcial · efecto breve']],
         [dict(title='Ensayo frente a práctica', pill='I', body=[
             'La respuesta cae del 63 % en los ensayos al 30 % en la práctica real. La diferencia sugiere que los ensayos seleccionan pacientes con mejor '
             'pronóstico.']),
          dict(title='El viraje, con eutimizante de base', pill='I', body=[
             'El 2 % de viraje se observó en pacientes que ya tomaban eutimizante. La revisión no permite saber qué ocurre sin él.']),
-         dict(title='La vía oral', pill='E · P869', body=[
-            'El resumen publicado mezcla depresión unipolar y bipolar sin datos separados. Concluye que el efecto antidepresivo oral es posible, pero que faltan '
-            'muestras grandes y seguimientos largos.'])],
+         dict(title='Ketamina frente a TEC', pill='I', body=[
+            'El metaanálisis de 2024 que comparaba ketamina y TEC fue objeto en 2025 de una expresión de preocupación en la misma revista; el atlas no lo usa. La TEC, '
+            'en la p. %d.' % pg_new('tecbd')])],
         'ketabd')
 
 

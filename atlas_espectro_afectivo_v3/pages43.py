@@ -461,9 +461,9 @@ def trialdur(n, part):
 
 # ================================================================== G2 · VII · antidepresivos, cifras fechadas
 def adghaemi(n, part):
-    it = new_page('Antidepresivos en el trastorno bipolar: cifras fechadas, 2001–2019', 'PARTE %s  ·  MODULADORES · ANTIDEPRESIVOS' % part,
-                  tag_ok('E · P256 (2007), P257 (2011), P258 (2008), P212 | E (experto) · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 67'), n)
-    subtitle(it, 'La prescripción de antidepresivos en el TB ha superado siempre a la de litio; los ensayos posteriores a 2004 no muestran beneficio añadido.')
+    it = new_page('Antidepresivos en el trastorno bipolar: cifras fechadas, 2001–2024', 'PARTE %s  ·  MODULADORES · ANTIDEPRESIVOS' % part,
+                  tag_ok('E · P256 (2007), P1337 (2007), P257 (2011), P258 (2008), P1338 (2022), P1339 (2024), P212 | E (experto) · L04 (2001), L03 (2019), P244 (2003) | H · P245 (2020) | relación con p. 67'), n)
+    subtitle(it, 'La prescripción de antidepresivos en el TB ha superado siempre a la de litio; desde 2007, ensayos y metaanálisis hallan, como mucho, un beneficio añadido pequeño.')
     t0, t1 = 128.0, 560.0
     panel(it, 50, t0, 690, t1, 'Cronología', accent=RED)
     top = t0 + 46
@@ -472,13 +472,20 @@ def adghaemi(n, part):
             ('2004', OCHRE, 'Metaanálisis favorable a los antidepresivos, con viraje similar al placebo (3,8 frente a 4,7 %).', 'P212'),
             ('2007', RED, 'STEP-BD, 26 semanas: recuperación duradera 23,5 % con antidepresivo añadido frente a 27,3 % con placebo (p = 0,40); '
                         'viraje similar.', 'P256'),
+            ('2007', RED, 'STEP-BD, 335 depresiones con dos o más síntomas maníacos: el antidepresivo añadido no acortó la recuperación y se '
+                        'asoció a más síntomas maníacos a los 3 meses (cohorte).', 'P1337'),
             ('2008', RED, 'Mantenimiento (7 ECA, 350 pacientes): frente a estabilizador solo, RR de nueva depresión 0,84 y de manía 1,37, ambos sin '
                         'significación.', 'P258'),
             ('2011', RED, 'Metaanálisis de 15 estudios (2.373 pacientes): antidepresivos no superiores al placebo ni al tratamiento estándar; viraje '
                         'no aumentado.', 'P257'),
-            ('2019', GRAY, 'Uso en EE. UU.: antidepresivos en torno al 50 % de los pacientes con TB; litio en torno al 10 %.', 'L03, cap. 19')]
+            ('2019', GRAY, 'Uso en EE. UU.: antidepresivos en torno al 50 % de los pacientes con TB; litio en torno al 10 %.', 'L03, cap. 19'),
+            ('2022', RED, '19 ECA, antidepresivo añadido frente a estabilizador o antipsicótico solo: respuesta RR 1,10 (0,98–1,23); DME −0,13 '
+                        '(−0,24 a −0,02), sin relevancia clínica; viraje RR 0,97 (0,68–1,39).', 'P1338'),
+            ('2024', OCHRE, 'Metaanálisis actualizado: respuesta RR 1,12 (1,01–1,25; I² 55 %) y DME −0,20; efecto pequeño, con '
+                          'heterogeneidad y sesgos posibles según los propios autores.', 'P1339')]
     for yr, col, body, ref in rows:
-        top = trow(it, 68, 672, top, yr, col, body, ref, size=10.8, lead=15) + 18
+        top = trow(it, 68, 672, top, yr, col, body, ref, size=9.8, lead=12.6) + 2
+    assert top < 560, ('adghaemi', top)
     panel(it, 701, t0, 1141, t1, 'Hipomanía asociada a antidepresivos (P245)', accent=OCHRE)
     para(it, 719, t0 + 54, 'Cinco modelos explicativos (Gill, Bayes y Parker, 2020):', 404, size=10.6, lead=14.6, color=INK)
     for k, s in enumerate(['evento iatrogénico transitorio', '«bipolar III» específico', 'conversión a TB', 'aceleración de un TB',

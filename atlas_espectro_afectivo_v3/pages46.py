@@ -737,6 +737,8 @@ OPEN8 = [
         'ansiedad» (13,9 %). Su síndrome metabólico (29,5 %) queda bajo el 37,3 % del metaanálisis bipolar (P671, 2013).'),
     (3, 'Ciclación rápida en STEP-BD. En el único ensayo aleatorizado, continuar el antidepresivo triplicó las depresiones de los '
         'cicladores rápidos (1,29 frente a 0,42 al año; P705, 2010; P858, 2015).'),
+    (2, 'Antidepresivo añadido en la fase aguda. En 19 ECA, respuesta RR 1,10 (0,98–1,23) y viraje RR 0,97 (P1338, 2022); un '
+        'metaanálisis posterior halló RR 1,12 (1,01–1,25), con heterogeneidad (P1339, 2024).'),
 ]
 
 
@@ -963,6 +965,7 @@ MAP11 = [
     [('Leer la evidencia', BLUE, [(113, 'Moduladores y tratamiento: capa separada', 'I'),
                                   (114, 'Intervenciones psicosociales: línea y evidencia', 'F · E · I'),
                                   ('psytrials1', 'Ensayos de psicoeducación y TCC', 'E · I'),
+                                  ('psico22', 'Psicoeducación y adherencia, 2019–2022', 'E · I'),
                                   ('psytrials2', 'Ensayos de IPSRT y terapia familiar', 'E · I'),
                                   ('srtpract', 'Ritmos sociales en la práctica, 1997–2024', 'E · I'),
                                   ('nicepsy', 'La polémica NICE y la red de 2017', 'E · H · I'),
@@ -983,7 +986,8 @@ MAP11 = [
                                 (121, 'Primera línea según la población', 'F · I'),
                                 (122, 'Guía de la BAP, 2016', 'F · E'),
                                 (123, 'Guía RANZCP, 2020', 'F · H · I'),
-                                ('guidemetro', 'Mapa de metro de las guías, 2002–2026', 'F · E · G')]),
+                                ('guidemetro', 'Mapa de metro de las guías, 2002–2026', 'F · E · G'),
+                                ('guias25', 'Corea, Veteranos de EE. UU. e India, 2022–2025', 'E · I')]),
      ('Integrar', NAVY, [(124, 'Antes de elegir: un mapa de preguntas', 'I')])],
 ]
 
@@ -1035,12 +1039,14 @@ OPEN11 = [
         'extrapola a los no respondedores (D05, D08, D11, D12).'),
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
+    (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),    (2, 'Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022).'),
+    (1, 'Luz y rTMS: la guía VA/DoD de 2023 las sugiere como añadidos en la depresión bipolar, con recomendación débil (P1362).'),
 ]
 
 
 def chap11cover(n, part):
     return _cover(n, part, '11', 'Leer la evidencia y las guías',
-                  'Veinticinco láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
+                  'Veintisiete láminas sobre la psicoterapia y la cronoterapia con sus ensayos, y sobre cómo se lee un ensayo, una ficha técnica y una guía antes de los fármacos.',
                   '¿Cómo se pasa de un ensayo a una recomendación, y por qué las guías no siempre coinciden?',
                   'Esta capa no prescribe. Ordena las preguntas que preceden a cualquier elección: fase, objetivo, polo a prevenir, '
                   'evidencia, autorización, exposición y seguridad.', IDEAS11, MAP11, 124)
@@ -1069,7 +1075,8 @@ MAP12 = [
                            (129, 'Depresión bipolar: qué separa del placebo', 'E · F · I'),
                            ('depresstrials', 'Depresión bipolar: ensayos frente a placebo y litio', 'E · G'),
                            ('fk_dep', 'Depresión bipolar: grados según Fountoulakis (2015)', 'E · I'),
-                           ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I')]),
+                           ('nma69', 'Redes: manía 2022 y depresión 2024', 'E · I'),
+                           ('redes26', 'Redes por dosis de 2026: depresión, mixtos y manía', 'E · I')]),
      ('Cursos ilustrativos', OCHRE, [(134, 'Curso 17 · Mantenimiento con litio: antes y después', 'G · E · I'),
                                      (135, 'Curso 18 · Lamotrigina: titulación y prevención depresiva', 'G · E · I'),
                                      ('ltgstab', 'Lamotrigina y anticonvulsivos: qué es un eutimizante', 'E · I')])],
@@ -1128,6 +1135,7 @@ PROP12 = [
         'centro, y bloqueos 5-HT2A, muscarínico, D2/D3, α1 y D1 alrededor; la recaptación de serotonina no distingue a los eficaces (P322, 2012; P328, 2015).'),
 ]
 OPEN12 = [
+    (2, 'Nutracéuticos: en 28 ECA, ninguno superó al placebo en la depresión bipolar; certeza baja o muy baja (P1367, 2026).'),
     (4, 'Validez del índice. En 653 pacientes italianos, el índice medio de lo prescrito no difirió según la polaridad '
         'predominante, salvo con el criterio menos estricto; los autores piden estudios prospectivos (P90, 2021).'),
     (3, 'NNT de mantenimiento. En los diseños de retirada enriquecidos la recaída con placebo es alta (80,1 % en Tohen 2006), lo '
@@ -1136,12 +1144,15 @@ OPEN12 = [
     (3, 'Escalas. YMRS y MRS no son intercambiables, y el cambio bruto de dos ensayos pivotales no se compara entre sí (D01–D13).'),
     (6, 'Riesgo de viraje. La graduación de 2014 lo marca para desipramina, imipramina y venlafaxina en la depresión aguda y para imipramina y '
         'perfenazina en el mantenimiento, y no para bupropión, escitalopram ni paroxetina (L14).'),
+    (2, 'Redes por dosis de 2026. En la depresión bipolar, lamotrigina, quetiapina XR y lumateperona superaron al placebo en la '
+        'puntuación y ninguno en la respuesta (P1342); con rasgos mixtos, lurasidona y lumateperona (P1344). A menor calidad, '
+        'mayor efecto.'),
 ]
 
 
 def chap12cover(n, part):
     return _cover(n, part, '12', 'Eficacia por fase',
-                  'Veinte láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
+                  'Veintiuna láminas sobre cuánto separan los fármacos del placebo en la manía, en la depresión y en la prevención, con los grados de evidencia de 2014 y un modelo de dianas.',
                   '¿Qué fármaco funciona en qué fase, cuánto, y qué polo previene?',
                   'La eficacia se lee por fase y por polo. Un antimaníaco no es por ello antidepresivo, y un fármaco que previene '
                   'recaídas no protege por igual de la manía y de la depresión.', IDEAS12, MAP12, 135)
@@ -1168,11 +1179,13 @@ MAP13 = [
      ('Vigilar', OCHRE, [(140, 'Monitorización: qué se controla y cuándo', 'F · I'),
                          (141, 'Seguridad: alertas por fármaco y carga motora', 'E · I'),
                          ('adherence', 'Adherencia al litio: cifras y motivos', 'E · I'),
+                         ('lai26', 'Antipsicóticos inyectables de liberación prolongada', 'E · H · I'),
                          ('lithcreat', 'Litio, productividad y creatividad', 'E · I')])],
     [('Seguridad y elección', GREEN, [(142, 'Seguridad, tolerabilidad y viraje por fármaco', 'F · I'),
                                       (143, 'Antipsicóticos en depresión bipolar: NNT y juicio de experto', 'E · H'),
                                       (144, 'Carga metabólica y endocrina comparada', 'E · F · I'),
                                       ('metab4', 'Peso de cuatro antipsicóticos nuevos, 2012', 'E · I'),
+                                      ('metab24', 'Metabolismo en red: 41 ensayos del TB, 2024', 'E · I'),
                                       (145, 'Seguridad reproductiva, anticoncepción y periparto', 'F · E · I')]),
      ('Integrar', NAVY, [(146, 'Fichas sintéticas por fármaco · 1', 'F · E'),
                          (147, 'Fichas sintéticas por fármaco · 2', 'F · E'),
@@ -1227,12 +1240,13 @@ OPEN13 = [
         'directos (D07).'),
     (1, 'Exposición paterna al valproato. El PRAC concluyó en junio de 2026 que los estudios son inconsistentes y la causalidad '
         'incierta, y mantuvo las medidas de 2024 (D02).'),
+    (4, 'Inyectables frente a orales: RR 0,46–0,63 en estudios observacionales, con GRADE bajo (P1352, 2026).'),
 ]
 
 
 def chap13cover(n, part):
     return _cover(n, part, '13', 'Exposición y seguridad',
-                  'Diecisiete láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
+                  'Diecinueve láminas sobre receptores, exposición, interacciones, monitorización, seguridad y adherencia, con las fichas sintéticas y la hoja de caso.',
                   '¿Qué determina la exposición al fármaco y qué riesgos condicionan su elección?',
                   'Afinidad, ocupación y concentración son capas distintas. La seguridad se lee como alerta dominante por fármaco y '
                   'como carga acumulada en el mantenimiento, no como un porcentaje de ensayo trasladado a cada persona.',
@@ -1257,7 +1271,7 @@ MAP14 = [
      ('Litio', RED, [('lithhist', 'Litio: del urato a la profilaxis, 1800–1976', 'E · I'),
                      (('lidose', 'lithrev22'), 'Litemia por polo, 2022', 'E · I'),
                      (('lithtime', 'lithprax'), 'De Cade a los ensayos pragmáticos', 'E · F · G · H · I'),
-                     (('lithcirc', 'liearly'), 'Cronotipo, inicio precoz y riñón', 'E · H · I')]),
+                     (('lithcirc', 'lit26'), 'Cronotipo, riñón y cognición', 'E · H · I')]),
      ('Antiepilépticos', OCHRE, [(('valtime', 'valed'), 'Valproato: de Pope a EURAP; PRAC', 'E · F · G · H · I'),
                                  (('cbztime', 'cbzed'), 'Carbamazepina: de Okuma a Equetro', 'E · F · G · H · I'),
                                  (('lamotime', 'lamoed'), 'Lamotrigina: de 1999 a CEQUEL', 'E · F · G · H · I'),
@@ -1336,13 +1350,13 @@ OPEN14 = [
     (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
         'P607–P623).'),
     (2, 'Prevención depresiva del litio. La revisión de 2022 la considera no aclarada en monoterapia (P854, E2), y la opinión de expertos la da por supuesta (P855, 2022, E6). Prevalece la revisión.'),
-    (4, 'Riñón. Con litio a largo plazo, el 15,3 % desarrolló enfermedad renal crónica de grado 3 o más; sin enfermedad renal, el filtrado se recuperó al suspenderlo, y con ella no (P864, 2025). La comorbilidad pesa tanto como el litio.'),
+    (4, 'Riñón. Con litio a largo plazo, el 15,3 % desarrolló enfermedad renal crónica de grado 3 o más; sin enfermedad renal, el filtrado se recuperó al suspenderlo, y con ella no (P864, 2025). En mayores, HR 2,07 con litemias altas (P1353, 2026).'),
 ]
 
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Cien láminas: asenapina (dos), litio (diez), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
+                  'Ciento una láminas: asenapina (dos), litio (once), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
                   'cuatro láminas y una de orígenes.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
@@ -1452,8 +1466,9 @@ MAP16 = [
     [('Resistencia', OCHRE, [(158, 'Resistencia al tratamiento: definiciones y niveles', 'F · H · E · G'),
                              (159, 'Estrategias en resistencia: combinación y clozapina', 'E · H'),
                              ('trbd69', 'Definición CINP 2020 y fármacos añadidos', 'F · E'),
+                             ('trbd22', 'Ensayos con dos fracasos previos, 2022', 'E · I'),
                              ('jadtrd', 'Resistencia y diátesis bipolar, 2005', 'E · I'),
-                             ('ketabd', 'Ketamina en la depresión bipolar, 2023', 'E · I'),
+                             ('ketabd', 'Ketamina en la depresión bipolar, 2023–2024', 'E · I'),
                              ('tecbd', 'TEC en la depresión resistente y en la manía', 'E · I'),
                              ('eskbd', 'Esketamina: solo datos de práctica real', 'E · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H'),
@@ -1515,7 +1530,9 @@ OPEN16 = [
         'transversal, sin inferencia causal (P111, 2026).'),
     (5, 'Cifras antiguas. El 18,9 % de suicidio y los 3,2 frente a 0,37 eventos por 100 pacientes-año proceden de series no '
         'aleatorizadas y no estiman el mismo parámetro que los ECA (P260, 2000) [δ].'),
-    (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023).'),
+    (2, 'Ketamina en la depresión bipolar. Intravenosa y añadida al eutimizante, respuesta del 48 % frente al 5 % con placebo en 8 estudios con 235 pacientes, y viraje en el 2 % (P868, 2023); en la práctica real, el 30 %. Faltan ensayos de mantenimiento; la vía oral no separa el TB (P869, 2023). Una metarrevisión de 44 ECA da certeza baja y no separa el TB (P1341, 2024).'),
+    (3, 'Resistencia con criterio estricto. Con dos fracasos previos solo hay doce ECA pequeños: pramipexol, 67 % frente a 20 %, y '
+        'modafinilo, 43,9 % frente a 22,7 %; la TEC aumentó la respuesta, no la remisión (P1340, 2022).'),
     (4, 'Esketamina en la depresión bipolar: ningún ECA; cohortes con respuesta parecida a la unipolar y viraje sobre todo en el '
         'mantenimiento (P878–P881). La mayor cohorte está discutida (P882, 2026).'),
 ]
@@ -1523,7 +1540,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Veinte láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Veintiuna láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
