@@ -157,8 +157,8 @@ def pki(k):
 
 def asenareceptors(n, part):
     it = new_page('Asenapina: origen, receptorama y depresión', 'PARTE %s  ·  MONOGRAFÍA · ASENAPINA II' % part,
-                  tag_ok('E · P309–P311, P316–P318, P321, P322, P324–P327 | F · N7 (fuente única de Ki), N10 | H · L03, L07–L11 | H · predicción por afinidad | I · Ki ≠ efecto'), n)
-    subtitle(it, 'El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); ningún ensayo ha confirmado ese efecto.')
+                  tag_ok('E · P309–P311, P316–P318, P321, P322, P324–P327, P1376 | F · N7 (fuente única de Ki), N10 | H · L03, L07–L11 | H · predicción por afinidad | I · Ki ≠ efecto'), n)
+    subtitle(it, 'El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); en la clínica solo lo apoya un subgrupo de 9 pacientes (2020).')
     # ---- origen
     t0, t1 = 128.0, 336.0
     panel(it, 50, t0, 470, t1, 'Origen estructural', accent=PURPLE)
@@ -220,8 +220,9 @@ def asenareceptors(n, part):
     t3 = 560.0
     _tq = card_row(it, [
         dict(title='Depresión bipolar en monoterapia', pill='E', body=[
-            'No consta ningún ensayo publicado. El único registrado (NCT01807741, 8 semanas frente a placebo) incluyó a 51 de los 86 pacientes '
-            'previstos y se interrumpió en 2017 sin resultados. CANMAT 2018 solo la admite añadida, en tercera línea y con nivel 4 (P91).']),
+            'NCT01807741 (8 semanas frente a placebo) se interrumpió en 2017 sin resultados. De un ensayo de 8 semanas cortado por el promotor '
+            'se publicó un subgrupo de 9 pacientes (P1376, 2020): MADRS −19,8 con asenapina (n 4) frente a −3,8 con placebo (n 5), d ≈ 1,8; '
+            'efecto clínico muy grande, con muestra mínima y tratamiento previo mantenido (E5). CANMAT 2018: tercera línea, añadida (P91).']),
         dict(title='Síntomas depresivos dentro de la manía', pill='E', body=[
             'Dos análisis post hoc de los ensayos de manía mostraron menor MADRS con asenapina en mixtos (P316, 2011; P318, 2015). Son exploratorios '
             'y financiados por el fabricante; los propios autores advierten que no se extrapolan a la depresión no mixta (P318). En adición a litio o '
@@ -233,8 +234,8 @@ def asenareceptors(n, part):
         t3, X3, where='asenadep', bsize=10.3, lead=14.2)
     tq = _tq
     note(it, 50, tq + 12, 1141, 'Qué prevalece',
-         ['Lectura (I) de las dos láminas: la banda separa tres planos que suelen mezclarse. Para la manía y la prevención, los ensayos (P312, P313, P321) y la red P83 '
-          'prevalecen sobre cualquier opinión. Para la depresión no hay ensayo positivo; la expectativa antidepresiva es una hipótesis mecanicista (H) que '
+         ['Lectura (I): la banda separa tres planos. Para la manía y la prevención, los ensayos (P312, P313, P321) y la red P83 '
+          'prevalecen sobre cualquier opinión. Para la depresión solo hay un subgrupo de 9 pacientes con efecto grande (P1376); la expectativa antidepresiva es una hipótesis mecanicista (H) que '
           'los manuales formulan desde 2008, que la 5.ª edición de Stahl retira en 2021 y que la Prescriber\'s Guide del mismo año conserva.'], kind='info', where='asenatime')
     return it
 

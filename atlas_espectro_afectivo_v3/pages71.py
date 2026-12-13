@@ -240,7 +240,7 @@ def metab4(n, part):
 # ================================================================== LITIO · cronotipo y ritmo circadiano
 def lithcirc(n, part):
     it = new_page('Litio, cronotipo y ritmo circadiano', 'PARTE %s  ·  LITIO · RITMO' % part,
-                  tag_ok(f'E · P584 (2017), P585 (2019), P586 (2021) | relación con pp. {pg_new("rhythms")}, '
+                  tag_ok(f'E · P584 (2017), P585 (2019), P586 (2021) | H · P1371 (revisión narrativa, 2019) | relación con pp. {pg_new("rhythms")}, '
                          f'{pg_new("lidose")} y {pg_new("lithfile")}'), n)
     subtitle(it, 'El cronotipo vespertino es frecuente en el trastorno bipolar; en 2019, los que respondían al litio eran más '
                  'matutinos, pero el efecto del litio sobre el ritmo sigue sin demostrarse (2021).')
@@ -250,7 +250,7 @@ def lithcirc(n, part):
         x, w = 68, 504
         b = para(tmp, x, t0 + 56, 'Revisión sistemática de Melo y colaboradores (2017): 42 estudios con 3.432 pacientes.', w, size=S,
                  lead=LD, color=NAVY, font='Roboto-Medium') + 4
-        return _bul(tmp, x, b, w, [
+        b = _bul(tmp, x, b, w, [
             'El ritmo biológico está alterado incluso en pacientes sin tratamiento previo y con independencia del estado de '
             'ánimo.',
             'Los perfiles diarios de melatonina y cortisol indican una fase retrasada.',
@@ -260,7 +260,17 @@ def lithcirc(n, part):
             'contradictoria, y el único estudio en la manía no halló asociación.',
             'Los efectos de la psicoeducación y del litio sobre el ritmo apenas se han estudiado y no mostraron mejoría de sus '
             'parámetros; la genética es incipiente.'], PURPLE)
-    tl = _boxed(it, L[0], t0, L[1], 'Cronotipo y ritmo en el trastorno bipolar (P584)', PURPLE, left)
+        tmp.append(line_top(x, b + 8, x + w, b + 8, stroke=LINE, lw=0.6))
+        b = para(tmp, x, b + 30, 'Revisión narrativa de Gold y Kinrys (2019, P1371): fármacos con diana circadiana', w, size=S,
+                 lead=LD, color=NAVY, font='Roboto-Medium') + 4
+        return _bul(tmp, x, b, w, [
+            'Litio: una revisión de 95 estudios le atribuye un retraso de la fase de sueño y vigilia y más regularidad de las '
+            'actividades diarias; casi ningún estudio lo ha probado contra la disfunción circadiana como objetivo.',
+            'Agomelatina (agonista MT1 y MT2) añadida a litio o valproato: dos estudios abiertos con respuesta alta y virajes, y '
+            'un ensayo aleatorizado (172 frente a 172) sin diferencias con placebo a las 8 semanas.',
+            'Ramelteón: menos recaídas en un ensayo de 83 pacientes eutímicos con insomnio; sin diferencias en otro de 318.'],
+            PURPLE)
+    tl = _boxed(it, L[0], t0, L[1], 'Cronotipo y ritmo en el trastorno bipolar (P584, P1371)', PURPLE, left)
 
     def right(tmp):
         x, w = 619, 504

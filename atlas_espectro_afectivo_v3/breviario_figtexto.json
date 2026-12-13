@@ -1,5 +1,5 @@
 {
- "16": {
+ "17": {
   "titulo": "Línea histórica del concepto, de Kraepelin al DSM-5-TR",
   "texto": [
    "La lámina dispone ocho hitos sobre una línea temporal. Se lee como un vaivén entre la amplitud de Kraepelin y la precisión de las categorías operativas."
@@ -57,14 +57,14 @@
    1.2
   ]
  },
- "17": {
+ "18": {
   "titulo": "Dos maneras de representar la misma población",
   "texto": [
    "El panel superior dibuja el <b>modelo categorial</b>: dos poblaciones con una «zona de rareza» entre ellas, donde casi no hay casos. El inferior dibuja el <b>modelo dimensional</b>: una sola curva continua de menos a más síntomas, cortada por un umbral convencional que es una decisión y no una frontera natural.",
    "Las curvas son ilustrativas y no están ajustadas a datos (G). La lámina las pone junto a la revisión taxométrica de Haslam y colaboradores (P73): de 311 hallazgos, el 38,9 % publicado era taxónico, pero la estimación corregida por calidad bajó al 14 %, y los trastornos del ánimo no ofrecieron pruebas convincentes de taxón. Por eso el atlas dibuja continuos con umbrales formales encima (P72, P73)."
   ]
  },
- "27": {
+ "28": {
   "titulo": "Las tres fases de la manía (Carlson y Goodwin, 1973)",
   "texto": [
    "En la serie de Carlson y Goodwin (20 pacientes, 1973; L13), la manía escala de la euforia a la irritabilidad y al pánico. La actividad crece de forma continua, pero la psicosis aparece de golpe. La fase III se distingue mal, en apariencia, de otras psicosis agudas."
@@ -102,7 +102,7 @@
    2
   ]
  },
- "50": {
+ "74": {
   "titulo": "Prevalencias acumuladas en la cohorte de Zúrich",
   "texto": [
    "Angst y colaboradores siguieron durante 20 años una cohorte comunitaria de adultos jóvenes en Zúrich (P78). Las prevalencias acumuladas del espectro depresivo y del bipolar suave casi se igualan, en torno a una cuarta parte de la cohorte.",
@@ -147,7 +147,7 @@
    1.3
   ]
  },
- "60": {
+ "84": {
   "titulo": "Escalera bipolar de 0 a VI (P206, tabla 3)",
   "texto": [
    "Una propuesta ampliada del espectro ordena once tipos según su anclaje: psicosis, episodio, temperamento, fármaco o sustancia, y cerebro. Ninguno de los tipos es categoría oficial ni tiene criterios validados (propuesta de autor, H)."
@@ -220,14 +220,14 @@
    1.3
   ]
  },
- "85": {
+ "129": {
   "titulo": "El modelo ACE: tres dominios, dos direcciones",
   "texto": [
    "Malhi y colaboradores proponen describir cada trastorno del ánimo en tres dominios: <b>actividad</b> (A), <b>cognición</b> (C) y <b>emoción</b> (E). Cada uno puede ir, por separado, hacia la inhibición o hacia la excitación, y cambiar a lo largo del tiempo (P75, P76).",
    "El triángulo de la lámina solo agrupa los dominios; no representa magnitudes ni distancias (G). La equivalencia con Weygandt es una lectura del atlas (I): actividad corresponde a conducta, cognición a pensamiento y emoción a ánimo. Weygandt ya había descrito en 1899 estados mixtos por combinación de esos tres planos (P74)."
   ]
  },
- "86": {
+ "130": {
   "titulo": "Mapa de los modelos y lugar del atlas",
   "texto": [
    "La lámina sitúa los modelos en dos ejes: de categorial a dimensional (horizontal) y de estado a curso (vertical). Las posiciones son aproximadas y discutibles; el mapa no mide distancias (G, I)."
@@ -244,7 +244,7 @@
     "categorial, estado"
    ],
    [
-    "Kraepelin (p. 16)",
+    "Kraepelin (p. 17)",
     "Enfermedad unitaria",
     "categorial, curso"
    ],
@@ -285,7 +285,7 @@
    2
   ]
  },
- "104": {
+ "150": {
   "titulo": "Las seis formas mixtas de Kraepelin (tabla 2–13)",
   "texto": [
    "Kraepelin separó ánimo, actividad y pensamiento. Cuando los tres no van en el mismo polo, el estado es mixto. Dos dominios con dos polos dan ocho combinaciones; las dos concordantes son la manía y la depresión, y las seis restantes son las formas mixtas (L13). En la tabla, M es polo maníaco y D polo depresivo."
@@ -349,21 +349,21 @@
    3.2
   ]
  },
- "105": {
+ "151": {
   "titulo": "Estados mixtos en ACE: ocho combinaciones",
   "texto": [
    "Con dos direcciones (inhibición o excitación) en cada uno de los tres dominios hay ocho combinaciones. Una es la depresión (los tres inhibidos), otra la manía (los tres excitados), y las seis restantes son mezclas. Es una combinatoria derivada por el atlas de la descripción del modelo; los autores no publican esa tabla ni nombran las seis formas (G).",
    "Leídas así, las formas mixtas dejan de ser una rareza y pasan a ser combinaciones esperables: cualquier dominio puede ir «fuera de sincronía» con los demás (P76)."
   ]
  },
- "105.2": {
+ "151.2": {
   "titulo": "Una transición en la que los dominios cambian a destiempo",
   "texto": [
    "El segundo gráfico dibuja tres curvas que pasan de la inhibición a la excitación: primero la actividad, después la emoción y por último la cognición. El tramo en el que unos dominios ya han cruzado y otros todavía no es la <b>ventana mixta</b>.",
-   "Es un esquema (G), sin escala temporal. Enlaza la mixticidad con la ciclación ultrarrápida y con los virajes emergentes con el tratamiento (pp. 101, 163 y 220)."
+   "Es un esquema (G), sin escala temporal. Enlaza la mixticidad con la ciclación ultrarrápida y con los virajes emergentes con el tratamiento (pp. 147, 245 y 470)."
   ]
  },
- "133": {
+ "194": {
   "titulo": "Depresión bipolar frente a unipolar: qué rasgos las distinguen",
   "texto": [
    "La tabla 1–3 del libro de 2007 (L13) reúne estudios de 1959 a 2006 que compararon ambos grupos. El atlas cuenta cuántos estudios apoyan cada rasgo. Son diferencias de grupo, no signos individuales: ningún rasgo aislado decide la polaridad.",
@@ -426,7 +426,7 @@
    1
   ]
  },
- "139": {
+ "214": {
   "titulo": "Latencias del diagnóstico bipolar (2022)",
   "texto": [
    "El metaanálisis de Scott y colaboradores (2022; 59 estudios, más de 40.000 personas; P222) da tres medianas. Situadas sobre la edad, muestran que el trastorno suele empezar entre los 15 y los 25 años y que el tratamiento recomendado llega entre los 25 y los 35: de seis a siete años de demora."
@@ -455,28 +455,28 @@
   ],
   "nota": "El inicio psicótico o maníaco y los servicios de intervención temprana acortan la latencia. Veinte años antes, Ghaemi, Ko y Goodwin (2002; P223) habían encontrado unos 7 años en el TB I y 12 en el TB II o no especificado, en una muestra clínica de un centro; las dos fuentes miden intervalos distintos y no permiten afirmar que la demora haya disminuido."
  },
- "159": {
+ "241": {
   "titulo": "Curso 05a · Bipolar II sin fases mixtas",
   "texto": [
    "La carta vital (G, calibrada) dibuja diez años semana a semana con las proporciones de P01 (tablas 3 y 4, 2003), reescaladas sin las semanas cicladas o mixtas: el 53,3 % de las semanas en el polo depresivo, el 1,3 % en el de elevación y el 45,4 % sin síntomas, unas 37 semanas deprimidas por cada semana elevada. La depresión mayor dura una mediana de 13 semanas, el intervalo libre mediano es de 42 semanas y el primer episodio fue depresivo en el 63,4 % (P178, 2003).",
-   "<b>Lectura clínica</b> (I). El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía, breve y egosintónica, apenas deja huella en la carta: hay que buscarla con un informante y fecharla. La variante con fases mixtas está en la p. 160 del atlas."
+   "<b>Lectura clínica</b> (I). El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía, breve y egosintónica, apenas deja huella en la carta: hay que buscarla con un informante y fecharla. La variante con fases mixtas está en la p. 242 del atlas."
   ]
  },
- "161": {
+ "243": {
   "titulo": "Curso 06a · Bipolar I sin fases mixtas",
   "texto": [
    "La carta vital (G, calibrada) dibuja diez años semana a semana con las proporciones de P01, reescaladas sin las semanas cicladas o mixtas (6 %): el 56,9 % de las semanas sin síntomas, el 32,7 % en el polo depresivo y el 10,4 % en el de elevación, unas 3 semanas deprimidas por cada semana elevada. La depresión mayor dura una mediana de 12 semanas y la manía, de 6; el intervalo libre mediano es de 50 semanas (P178, 2003).",
-   "<b>Lectura clínica</b> (I). Basta una manía para el diagnóstico, pero el tiempo enfermo es sobre todo depresivo y subumbral. El objetivo del mantenimiento no es solo prevenir la manía: es reducir las semanas deprimidas y el residuo entre episodios (p. 187 del atlas). La variante con fases mixtas está en la p. 162."
+   "<b>Lectura clínica</b> (I). Basta una manía para el diagnóstico, pero el tiempo enfermo es sobre todo depresivo y subumbral. El objetivo del mantenimiento no es solo prevenir la manía: es reducir las semanas deprimidas y el residuo entre episodios (p. 342 del atlas). La variante con fases mixtas está en la p. 244."
   ]
  },
- "163": {
+ "245": {
   "titulo": "Curso 07 · Ciclación rápida",
   "texto": [
    "La carta vital (G) cubre doce meses, una barra por semana, con seis episodios: cinco alcanzan el umbral y uno es menor, y dos se suceden por viraje directo de polaridad. Un carril inferior marca el antidepresivo mantenido, que en el STEP-BD se asoció a 3,14 frente a 1,17 episodios al año (P858, 2015); otro, lo que se revisa antes de aceptar el especificador.",
-   "<b>Lectura clínica</b> (I). Es un especificador del curso, no un diagnóstico: cuatro o más episodios en doce meses, separados por remisión o por cambio de polaridad, y a menudo una fase transitoria (P11, 2008). Antes de aceptarlo se revisan antidepresivos, función tiroidea, sustancias y adherencia. La evidencia y el tratamiento están en las pp. 179–182 del atlas; la resistencia, en el curso 27 (p. 475)."
+   "<b>Lectura clínica</b> (I). Es un especificador del curso, no un diagnóstico: cuatro o más episodios en doce meses, separados por remisión o por cambio de polaridad, y a menudo una fase transitoria (P11, 2008). Antes de aceptarlo se revisan antidepresivos, función tiroidea, sustancias y adherencia. La evidencia y el tratamiento están en las pp. 299–300 y 309–310 del atlas; la resistencia, en el curso 27 (p. 812)."
   ]
  },
- "170": {
+ "259": {
   "titulo": "Curso semanal a veinte años: bipolar I frente a bipolar II",
   "texto": [
    "Con valoraciones semanales durante trece años de media (estudio naturalista del NIMH; P01), el bipolar II resulta más crónico y casi siempre depresivo, y el bipolar I más grave y polimorfo."
@@ -530,7 +530,7 @@
   ],
   "nota": "Razón de semanas depresivas a maníacas o hipomaníacas: 3 a 1 en el bipolar I y 37 a 1 en el II. Los síntomas menores y subsindrómicos fueron unas tres veces más frecuentes que los sindrómicos; solo difirió el nivel menor (p = 0,036). El resumen del artículo da 59,1 % y 1,9 % para el bipolar II; la tabla y el texto, 51,9 % y 1,4 %. En la serie de 86 pacientes bipolar II de P13: 50,3 % de semanas depresivas y 1,3 % hipomaníacas."
  },
- "207": {
+ "435": {
   "titulo": "Estadiaje tridimensional MNF del consenso ISBD",
   "texto": [
    "El grupo de trabajo de la ISBD propone puntuar por separado tres dimensiones, cada una con cinco estadios (0–4), en cualquier combinación (P182). Es una notación de consenso sin validar (F/H)."
@@ -581,7 +581,7 @@
   ],
   "nota": "M0 y M1a–c solo se aplican a personas con riesgo familiar. F se valora fuera del episodio agudo. Ejemplos del consenso: M3a–N0–F0, o M4–N3–F4."
  },
- "208": {
+ "436": {
   "titulo": "Estadificación: cinco modelos alineados por fase",
   "texto": [
    "La tabla 15.2 de L14 (2015) alinea cinco modelos de estadificación (2007–2014). Coinciden en los extremos, el riesgo y la fase tardía, y difieren en el pródromo y en cuántos escalones tiene la recurrencia."
@@ -654,7 +654,7 @@
   ],
   "nota": "La tabla atribuye el estadio 3b de Berk tanto a la fase temprana como a la media y no recoge un 3a; Kapczinski no tiene pródromo, y Cosci y Fava no tienen fase de riesgo."
  },
- "216": {
+ "464": {
   "titulo": "Viraje con antidepresivos: lo que miden ensayos y observación",
   "texto": [
    "La tasa de viraje depende del diseño. En los ensayos breves apenas difiere del placebo; en la observación clínica es mucho mayor. Los ensayos excluyen la ciclación rápida y los estados mixtos y casi todos combinan el antidepresivo con un antimaníaco."
@@ -711,14 +711,14 @@
   ],
   "nota": "Cronología del ensayo de tres fármacos: 2001, análisis intermedio, 14 % agrupado (P214); 2003, 9,1 % agrupado (P215); 2006, cifras por fármaco solo en L02. P216 da la razón viraje completo frente a hipomanía breve: venlafaxina 3,60, sertralina 1,67, bupropión 0,85."
  },
- "227": {
+ "477": {
   "titulo": "Curso 14 · Periparto",
   "texto": [
    "La carta vital (G) recorre 80 semanas, una barra por semana, con el parto en la semana 40: embarazo estable, una manía con psicosis en las dos primeras semanas del posparto y una depresión posterior. Los carriles inferiores marcan los días con psicosis y la pérdida de sueño, propuesta como vía final común hacia la manía (H · P53).",
-   "<b>Lectura clínica</b> (I). En el metaanálisis de Wesseloo (P41, 2016), el 35 % de las mujeres de alto riesgo recayó en el posparto; con trastorno bipolar recayó el 66 % de las que no tomaron profilaxis durante el embarazo, frente al 23 % de las que la mantuvieron. La psicosis posparto es una urgencia; el plan se pacta antes del parto (P40). La ventana formal del periparto depende del sistema de clasificación (p. 226 del atlas)."
+   "<b>Lectura clínica</b> (I). En el metaanálisis de Wesseloo (P41, 2016), el 35 % de las mujeres de alto riesgo recayó en el posparto; con trastorno bipolar recayó el 66 % de las que no tomaron profilaxis durante el embarazo, frente al 23 % de las que la mantuvieron. La psicosis posparto es una urgencia; el plan se pacta antes del parto (P40). La ventana formal del periparto depende del sistema de clasificación (p. 476 del atlas)."
   ]
  },
- "237": {
+ "487": {
   "titulo": "Estrés de minorías: riesgos frente a personas heterosexuales",
   "texto": [
    "La revisión sistemática con metaanálisis de P68 (214.344 participantes heterosexuales y 11.971 no heterosexuales) encontró riesgos relativos de 1,54 a 2,58 para depresión y trastornos de ansiedad a 12 meses o en la vida. La lámina destaca tres estimaciones. Solo uno de los estudios cumplió los cuatro criterios de calidad."
@@ -752,7 +752,7 @@
   ],
   "nota": "El modelo de Meyer atribuye ese exceso al estrés social de minoría, no a la orientación (P67). No se localizaron datos específicos de trastorno bipolar en personas LGTB que cumplieran los criterios del atlas."
  },
- "243": {
+ "493": {
   "titulo": "Infancia y adolescencia: prevalencia y el ensayo TEAM",
   "texto": [
    "<b>Prevalencia comunitaria</b> (P93): 1,8 % (IC 95 % 1,1–3,0) en 12 estudios con 16.222 jóvenes de 7 a 21 años. No hubo diferencias entre EE. UU. y otros países ni aumento con el tiempo; las definiciones amplias (bipolar no especificado) dieron las cifras más altas.",
@@ -782,7 +782,7 @@
   ],
   "nota": "La risperidona superó a litio y a divalproato (p menor que 0,001); litio y divalproato no difirieron. Niveles medios: litio 1,09 mEq/L, valproato 113,6 µg/mL; dosis media de risperidona 2,57 mg. El precio metabólico fue mayor con risperidona."
  },
- "253": {
+ "504": {
   "titulo": "Mortalidad por todas las causas y por causa específica (2023)",
   "texto": [
    "Metaanálisis de 57 estudios con 678.353 personas con TB (P860, 2023). La mortalidad total duplica la de la población general, el suicidio la multiplica por casi doce y las causas naturales también cuentan."
@@ -831,7 +831,7 @@
   ],
   "nota": "Esperanza de vida (P895, 2022): 66,9 años en total, 70,5 en mujeres y 64,6 en hombres; 12,9 años de vida potencial perdidos, repartidos casi a partes iguales entre causas naturales y no naturales. Enfermedad renal crónica (P896, 2026): prevalencia del 15 % (6–26 %) en los estudios solo de TB."
  },
- "258": {
+ "509": {
   "titulo": "Heredabilidad y arquitectura genética",
   "texto": [
    "En las familias suecas (P104), la heredabilidad estimada fue del 58 %; con SNP comunes (P105), del 17–29 %. La diferencia entre ambas cifras es la heredabilidad que los SNP comunes no capturan (I). Una segunda estimación sueca con gemelos dio 60,4 % (P714).",
@@ -839,7 +839,7 @@
   ],
   "nota": "Una heredabilidad del 58 % no significa que el 58 % del riesgo de una persona sea genético, ni que exista un test diagnóstico."
  },
- "260": {
+ "511": {
   "titulo": "Correlación genética entre trastornos (SNP comunes, P105)",
   "texto": [
    "Con SNP comunes de cinco trastornos, la genética del bipolar se solapa sobre todo con la de la esquizofrenia y con la de la depresión mayor. Autismo y TDAH apenas se correlacionan con el bipolar con esta metodología."
@@ -896,7 +896,7 @@
   ],
   "nota": "n. s.: no significativa. Los SNP explicaron el 17–29 % de la varianza de la susceptibilidad; la enfermedad de Crohn, control negativo, no se correlacionó con ninguno. En las familias suecas el orden se invierte: el bipolar se correlaciona más con la depresión (0,62) que con la esquizofrenia (0,44); las cifras miden cosas distintas (P104, P105)."
  },
- "283": {
+ "613": {
   "titulo": "El termómetro de discrepancia: el litio en la depresión bipolar aguda",
   "texto": [
    "Cuando las fuentes chocan, el atlas las coloca en la escala E1–E7 y dice cuál prevalece y por qué. Cinco reglas: manda el nivel más alto; a igual nivel, lo más reciente; la pregunta decide (para la eficacia aguda pesa el dato de eficacia, no la línea de una guía que integra también seguridad y prevención); la opinión se rotula como tal; en modelos y consensos financiados la regla se relaja si se declara.",
@@ -935,7 +935,7 @@
    4
   ]
  },
- "291": {
+ "621": {
   "titulo": "Posición en las guías por fase: CANMAT/ISBD 2023",
   "texto": [
    "Las líneas de una guía integran eficacia, seguridad y experiencia; leerlas por fase evita trasladar una recomendación aguda al mantenimiento. «Sin línea» significa que la guía no recoge una posición en esa casilla, no que la desaconseje."
@@ -1063,7 +1063,7 @@
   ],
   "nota": "Guion: sin línea en CANMAT/ISBD 2023. NICE CG185 nombra pocas opciones por fase y prioriza el litio a largo plazo; su ausencia de la lista no equivale a una recomendación en contra."
  },
- "296": {
+ "626": {
   "titulo": "Mapa de metro de las guías, 2002–2026",
   "texto": [
    "Siete organismos, una línea cada uno y una estación por edición. Los números marcan las ediciones en las que la fuente documenta que un fármaco sube o baja de línea. El mapa muestra solo los cambios que la fuente fecha y describe; los niveles de cada guía no son comparables entre organismos (I)."
@@ -1107,7 +1107,7 @@
    6
   ]
  },
- "301": {
+ "633": {
   "titulo": "Manía aguda: magnitud comparada (P83)",
   "texto": [
    "En el metaanálisis en red de Cipriani (68 ensayos, 16.073 participantes, 3 semanas; P83), todos los antimaníacos estudiados superaron al placebo, pero con magnitudes distintas. Los antipsicóticos agrupados superaron a los estabilizadores. Lamotrigina, gabapentina y topiramato no superaron al placebo."
@@ -1164,7 +1164,7 @@
   ],
   "nota": "Valores negativos favorecen al fármaco. La misma red encontró que olanzapina, risperidona y quetiapina tuvieron menos abandonos que el litio y que el placebo."
  },
- "305": {
+ "637": {
   "titulo": "Depresión bipolar: qué separa del placebo",
   "texto": [
    "Pocas moléculas superan al placebo en la depresión bipolar, y varias eficaces en la manía fracasan aquí. El panel izquierdo da la respuesta (MADRS reducida al menos a la mitad) en el ensayo de registro de cada dosier; el derecho, la diferencia en la MADRS frente a placebo en la red de P85, financiada por el fabricante de la lurasidona."
@@ -1213,7 +1213,7 @@
   ],
   "nota": "Respuestas en los ensayos de registro: olanzapina-fluoxetina 56,1 % (olanzapina sola 39 %); quetiapina 300 mg 57,6 %; lurasidona 53 % y 46,2 %; ziprasidona 53 %, sin separarse en el objetivo primario; carbamazepina 63,8 % en un ensayo pequeño (124 personas en tres brazos). En la red más amplia (P84), olanzapina-fluoxetina, quetiapina, olanzapina, lurasidona, lumateperona, cariprazina y lamotrigina superaron al placebo."
  },
- "311": {
+ "644": {
   "titulo": "Mantenimiento: qué polo previene cada fármaco",
   "texto": [
    "La pregunta preventiva útil no es si un fármaco previene, sino qué polo previene y en qué población estabilizada. La red de Kishi (41 ECA, 9.821 participantes, 70,5 semanas de media; P87) marca dónde hubo superioridad frente a placebo en monoterapia. Un hueco indica que no se demostró, no que no haya efecto."
@@ -1304,9 +1304,9 @@
    0.9,
    1.1
   ],
-  "nota": "En los ensayos de los dosieres (HR o RR por polo; menor que 1 favorece al fármaco): quetiapina, ensayo 144, 0,29 para cualquier episodio; aripiprazol, Keck 2007, 0,35 para la manía y 0,81 para la depresión; litio, Severus, 0,52 para la manía y 0,78 para la depresión (P88). Todos son diseños enriquecidos o síntesis de ellos (p. 278 del atlas)."
+  "nota": "En los ensayos de los dosieres (HR o RR por polo; menor que 1 favorece al fármaco): quetiapina, ensayo 144, 0,29 para cualquier episodio; aripiprazol, Keck 2007, 0,35 para la manía y 0,81 para la depresión; litio, Severus, 0,52 para la manía y 0,78 para la depresión (P88). Todos son diseños enriquecidos o síntesis de ellos (p. 650 del atlas)."
  },
- "312": {
+ "645": {
   "titulo": "Índice de polaridad de los tratamientos de mantenimiento (P89)",
   "texto": [
    "Popovic y colaboradores definen el índice como el cociente entre el NNT para prevenir la depresión y el NNT para prevenir la manía, en ensayos aleatorizados, doble ciego, de al menos 24 semanas frente a placebo. Por encima de 1, el perfil preventivo es más antimaníaco; por debajo, más antidepresivo."
@@ -1351,7 +1351,7 @@
   ],
   "nota": "Valproato y oxcarbazepina no se calcularon de forma fiable por el fracaso de sus ensayos de mantenimiento. En 653 pacientes italianos con curso bien caracterizado, el índice medio de los tratamientos prescritos no difirió entre polaridad predominante maníaca, depresiva o ausente (P90)."
  },
- "326": {
+ "659": {
   "titulo": "Ocupación D2 estriatal medida por PET",
   "texto": [
    "La ocupación depende de la dosis, de la hora de la medida y de la semivida; los rangos proceden de poblaciones no bipolares. En Kapur 2000, con haloperidol, más del 65 % se asoció a respuesta, más del 72 % a hiperprolactinemia y más del 78 % a síntomas extrapiramidales [D13 · P1]. Esos umbrales no son objetivos para la manía."
@@ -1419,7 +1419,7 @@
    1.2
   ]
  },
- "331": {
+ "664": {
   "titulo": "Seguridad, tolerabilidad y viraje por fármaco (P91, tabla 24)",
   "texto": [
    "La tabla 24 de CANMAT/ISBD 2018 (P91) gradúa el impacto de cada fármaco en la elección del tratamiento: escaso (–), menor (+), moderado (++) o importante (+++). El riesgo de viraje se concentra en antidepresivos y estimulantes; la carga de seguridad, en clozapina, olanzapina y haloperidol."
@@ -1590,7 +1590,7 @@
   ],
   "nota": "nc: no conocido. Los antidepresivos en monoterapia no se recomiendan en el bipolar I. Extracto de la tabla; la lámina completa recoge 28 fármacos."
  },
- "333": {
+ "666": {
   "titulo": "Carga metabólica: cambio de peso en la depresión bipolar",
   "texto": [
    "El aumento de peso es el efecto adverso que más condiciona la adherencia y el riesgo cardiovascular en el mantenimiento. En ensayos de 6–8 semanas sigue un gradiente claro: olanzapina, quetiapina y cariprazina por encima del placebo; lurasidona y aripiprazol con intervalos que incluyen 0."
@@ -1627,7 +1627,7 @@
   ],
   "nota": "Red financiada por el fabricante de la lurasidona (P85). Fuera de los ensayos, la prevalencia de síndrome metabólico en el trastorno bipolar fue del 37,3 % en 37 publicaciones con 6.983 pacientes, del 45,3 % con antipsicóticos y del 32,4 % sin ellos (P671)."
  },
- "346": {
+ "681": {
   "titulo": "Litio: del urato a la profilaxis, 1800–1976",
   "texto": [
    "El litio pasó por la gota y la neurología antes de llegar a la manía en 1949; la medida de la litemia y el ensayo de Schou lo hicieron utilizable (L14)."
@@ -1695,7 +1695,7 @@
    6
   ]
  },
- "347": {
+ "682": {
   "titulo": "Litemia y prevención: depresión frente a manía (2022)",
   "texto": [
    "El metaanálisis dosis-respuesta de Hsu y colaboradores (2022; seis ECA, 975 pacientes, búsqueda hasta enero de 2021; P561) estimó la odds ratio de recurrencia según la litemia con splines cúbicos restringidos.",
@@ -1730,28 +1730,28 @@
   ],
   "nota": "La WFSBP de 2013 (P557) ya señalaba que la prevención de la depresión es la parte menos resuelta del litio; este metaanálisis sugiere que parte de esa diferencia puede depender de la litemia alcanzada. El consenso ISBD/IGSLi recomienda 0,60–0,80 mmol/L en el adulto estándar (P728)."
  },
- "452": {
+ "788": {
   "titulo": "Curso 19 · Quetiapina: depresión aguda y continuación",
   "texto": [
    "La carta vital (G) parte de un episodio depresivo: con quetiapina 300 mg, la depresión baja durante la fase aguda de 8 semanas y queda subumbral en la continuación, con un rebrote breve. La trayectoria gris es el placebo, más lento. Los carriles inferiores marcan la sedación, alta al empezar, y el peso, que sube despacio (+1,17 kg frente a placebo en 6–8 semanas; P85, 2021). En BOLDER I respondió el 57,6 % frente al 36,1 %; en la continuación, el HR fue de 0,43 para la recaída depresiva y de 0,75 para la maníaca, con un intervalo que incluye 1.",
    "<b>Lectura clínica</b> (I). Es una de las opciones autorizadas en España para la depresión del TB I y del TB II (CIMA). La continuación protegió sobre todo frente a la recaída depresiva. La sedación inicial, el peso y la glucemia (≥ 126 mg/dL en el 10,7 % frente al 4,6 % en el mantenimiento; N19) orientan la vigilancia."
   ]
  },
- "453": {
+ "789": {
   "titulo": "Curso 20 · Litio en la depresión bipolar aguda: efecto incierto",
   "texto": [
    "La carta vital (G) muestra un episodio depresivo prolongado. Tras el inicio del litio, la litemia sube hasta una meseta cercana a la media alcanzada en el ensayo (0,61 mEq/L), pero la depresión apenas baja más que la trayectoria del placebo, dibujada en gris. En EMBOLDEN I la MADRS bajó 13,60 puntos con litio frente a 11,81 con placebo (p = 0,123); RR de respuesta 1,18 [0,99–1,41].",
-   "<b>Lectura clínica</b> (I). En EMBOLDEN I el litio no se separó del placebo. CANMAT/ISBD lo mantiene en primera línea por el conjunto de las fases (P91, 2018) y la BAP califica de decepcionante su eficacia aguda (P300, 2016); el termómetro de la p. 283 ordena esa discrepancia. En la revisión de 2022 solo mostró efecto combinado (P854)."
+   "<b>Lectura clínica</b> (I). En EMBOLDEN I el litio no se separó del placebo. CANMAT/ISBD lo mantiene en primera línea por el conjunto de las fases (P91, 2018) y la BAP califica de decepcionante su eficacia aguda (P300, 2016); el termómetro de la p. 613 ordena esa discrepancia. En la revisión de 2022 solo mostró efecto combinado (P854)."
   ]
  },
- "461": {
+ "797": {
   "titulo": "Curso 29 · Quetiapina: manía aguda y mantenimiento tras responder",
   "texto": [
    "La carta vital (G) dibuja dos años: una manía que cede en las tres semanas del ensayo y un mantenimiento sin recurrencias mientras se mantiene la quetiapina; la rama gris, retirada a placebo, recae en los dos polos. En monoterapia, la respuesta a 21 días fue del 53,3 % frente al 27,4 % (P354, 2005); añadida a litio o valproato tras responder, el riesgo de cualquier episodio bajó con HR de 0,28 y 0,32 (P358, 2008; P359, 2009).",
-   "<b>Lectura clínica</b> (I). La prevención se demostró en quien ya había respondido a la quetiapina en la fase aguda (ensayos 126, 127 y 144). Ese diseño enriquecido no se extiende a quien empieza el fármaco en eutimia, y el ensayo 144 no compara de forma neutral con el litio (P362, 2011). La cariprazina (p. 460) separó en la manía, pero no en el mantenimiento (P583, 2024)."
+   "<b>Lectura clínica</b> (I). La prevención se demostró en quien ya había respondido a la quetiapina en la fase aguda (ensayos 126, 127 y 144). Ese diseño enriquecido no se extiende a quien empieza el fármaco en eutimia, y el ensayo 144 no compara de forma neutral con el litio (P362, 2011). La cariprazina (p. 796) separó en la manía, pero no en el mantenimiento (P583, 2024)."
   ]
  },
- "479": {
+ "816": {
   "titulo": "Suicidio en el trastorno bipolar: fase, momento y letalidad",
   "texto": [
    "El suicidio bipolar se concentra en la fase depresiva o mixta, alrededor del ingreso y del alta, y con fármacos de alta letalidad a mano.",
@@ -1786,7 +1786,7 @@
   ],
   "nota": "Dosis letales en 34 muertes por autointoxicación (serie canadiense citada por P91; categorías no excluyentes): antipsicóticos 32 %, opioides 29 %, benzodiacepinas 27 %, carbamazepina 21 %, difenhidramina 15 %, litio 3 %."
  },
- "482": {
+ "819": {
   "titulo": "Litio y suicidio: qué dicen ensayos y registros",
   "texto": [
    "La señal antisuicida del litio es robusta en los metaanálisis y en los registros, pero no se reprodujo al añadirlo en una población de alto riesgo."
@@ -1845,7 +1845,7 @@
   ],
   "nota": "P100: 48 ECA, 6.674 participantes. P102: 51.535 personas en Suecia, 2005–2013, 10.648 eventos. P101: 519 veteranos tras un evento reciente, con litemias bajas; detenido por futilidad. P111: 585 pacientes de 12–45 años, diseño transversal, con confusión por indicación no excluible."
  },
- "487": {
+ "824": {
   "titulo": "Cronograma de riesgo y plan de seguridad",
   "texto": [
    "El riesgo suicida no es constante: se concentra en estados y periodos reconocibles, y el plan de seguridad debe anticiparlos. La lámina ordena cinco periodos de mayor riesgo; el orden y la anchura son ilustrativos y en la clínica se superponen (G)."
@@ -1865,7 +1865,7 @@
    ],
    [
     "Alta hospitalaria",
-    "Pico de riesgo tras el alta (p. 472)"
+    "Pico de riesgo tras el alta (p. 816)"
    ],
    [
     "Seis meses tras una visita a urgencias",

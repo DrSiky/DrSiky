@@ -17,7 +17,7 @@ def kato22(n, part):
     _sync()
     return _lamina(
         n, part, 'Mecanismos de los antibipolares: el modelo de Kato (2022)', 'MECANISMO · MODELO',
-        'E6 · P856 (comentario «Insights», 2022) | H · modelo neurobiológico del autor | I · estado asignado por el atlas | relación con pp. %d y %d'
+        'E6 · P856 (comentario «Insights», 2022) | H · modelo neurobiológico del autor | H · P1368 (2017) y P1370 (2020), revisiones narrativas | I · estado asignado por el atlas | relación con pp. %d y %d'
         % (pg_old(136), pg_new('dopamine')),
         'Kato propone que cada familia de fármacos actúa sobre una capa distinta de un mismo circuito: calcio intracelular, excitabilidad neuronal y serotonina en los '
         'circuitos emocionales.',
@@ -30,11 +30,15 @@ def kato22(n, part):
          ('Implicación terapéutica', 'Si el modelo es cierto, combinar tratamientos que actúan en capas distintas (polifarmacia racional) podría quedar validado.'),
          ('Estado', 'Propuesta: integra hallazgos genéticos, de neuronas derivadas de células pluripotentes y de modelos animales, sin prueba clínica directa.',
           ESTADO['Propuesta'])],
-        'Qué hace cada tratamiento, según el modelo (P856)',
+        'Qué hace cada tratamiento (P856, con P1368 y P1370)',
         [('Tratamiento', 524), ('Mecanismo propuesto y apoyo citado', 676), ('Estado', 1050)],
         [['Litio',
           'Inhibe la inositol monofosfatasa (IMPasa) y modera la elevación del calcio intracelular. El ebselen, otro inhibidor de la IMPasa, mostró efecto antimaníaco '
           'en un ensayo de fase 2a. En neuronas de pacientes, normalizó la hiperexcitabilidad solo en las de respondedores.',
+          'Parcial'],
+         ['Litio · otras vías (P1368)',
+          'Revisión de 2017: inhibición directa de la GSK-3β, aumento del BDNF, efecto antioxidante y antiapoptótico. En neuroimagen, más volumen de '
+          'sustancia gris e integridad de la blanca en tratados, aunque otros estudios no hallan efecto. Ninguna vía basta para explicar la clínica.',
           'Parcial'],
          ['Antiepilépticos',
           'Valproato, lamotrigina y carbamazepina comparten la inhibición de canales iónicos y reducirían la excitabilidad; el valproato tiene otros mecanismos '
@@ -43,6 +47,10 @@ def kato22(n, part):
          ['Antipsicóticos',
           'El efecto antimaníaco se atribuye al antagonismo D2. Los que tienen efecto en la depresión bipolar (quetiapina, lurasidona, cariprazina, olanzapina, '
           'lumateperona) comparten antagonismo 5-HT2 y 5-HT7, y se usan a dosis menores.',
+          'Propuesta'],
+         ['Cariprazina · D3 (P1370)',
+          'Agonista parcial D3, D2 y 5-HT1A: su afinidad por D3 supera la de la propia dopamina. El agonismo D3 presináptico liberaría dopamina en la '
+          'corteza prefrontal (hipótesis del efecto antianhedónico). Metabolito con semivida de 1 a 3 semanas; 1,5 mg/d en la depresión, 3–6 en la manía.',
           'Propuesta'],
          ['TCC',
           'Normalizaría el sesgo del equilibrio entre emoción y cognición.',
