@@ -824,7 +824,7 @@ OPEN9 = [
         'con episodios definidos (P92, 2012).'),
     (3, 'Tolerancia en mayores: abandono alto en los dos brazos del GERI-BD a las nueve semanas (P94, 2017).'),
     (4, 'DMDD en la práctica: del 0,06 al 0,67 % en Medicaid de Kentucky, 2012–2017 (P1379, 2020); antipsicóticos en el '
-        '58,9 % con TB y en el 51,0 % con DMDD (P1380, 2022).'),
+        '58,9 % con DMDD y en el 51,0 % con TB (P1380, 2022).'),
 ]
 
 
@@ -1299,7 +1299,8 @@ MAP14 = [
      ('Antidepresivos', TEAL, [(('ssritime', 'ssried'), 'ISRS: seis fármacos y viraje', 'E · F · G · H · I'),
                                (('buptime', 'buped'), 'Bupropión: series y viraje', 'E · F · G · H · I'),
                                (('venltime', 'venled'), 'Venlafaxina: TB II y viraje', 'E · F · G · H · I'),
-                               ('dxmbd', 'Dextrometorfano: memantina y Auvelity', 'E · F · H · I')])],
+                               ('dxmbd', 'Dextrometorfano: memantina y Auvelity', 'E · F · H · I'),
+                               ('offlab26', 'Sin indicación en el TB: agomelatina y otros', 'E · F · I')])],
 ]
 
 IDEAS14 = [
@@ -1360,8 +1361,8 @@ OPEN14 = [
 
 def chap14cover(n, part):
     return _cover(n, part, '14', 'Monografías farmacológicas',
-                  'Ciento una láminas: asenapina (dos), litio (once), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
-                  'cuatro láminas y una de orígenes.',
+                  'Ciento dos láminas: asenapina (dos), litio (once), cariprazina (cinco), lumateperona, dextrometorfano, veinte monografías de '
+                  'cuatro láminas, una de orígenes y una de fármacos sin indicación en el TB.',
                   '¿Qué se ha probado de un fármaco, qué se ha autorizado y qué se dice de él, cada cosa con su fecha?',
                   'La monografía separa tres carriles que suelen mezclarse: los ensayos, las fichas y guías, y el discurso de los '
                   'manuales. El receptorama procede de una sola fuente, la ficha de la FDA.', IDEAS14, MAP14, 127)
@@ -1475,6 +1476,7 @@ MAP16 = [
                              ('ketabd', 'Ketamina en la depresión bipolar, 2023–2024', 'E · I'),
                              ('tecbd', 'TEC en la depresión resistente y en la manía', 'E · I'),
                              ('eskbd', 'Esketamina: solo datos de práctica real', 'E · I'),
+                             ('antiinf26', 'Antiinflamatorios añadidos, 2008–2023', 'E · H · I'),
                              (160, 'Curso 27 · Ciclación rápida y resistencia: de la combinación a la clozapina', 'G · E · H'),
                              ('nc33', 'Curso 33 · TEC en la depresión bipolar resistente', 'G · E'),
                              ('nc34', 'Curso 34 · Ketamina intravenosa añadida', 'G · E')]),
@@ -1544,7 +1546,7 @@ OPEN16 = [
 
 def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
-                  'Veintiuna láminas sobre la resistencia al tratamiento, el riesgo suicida como capa transversal y el litio frente al suicidio.',
+                  'Veintidós láminas sobre la resistencia al tratamiento, los coadyuvantes, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
                   'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
                   'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
