@@ -170,6 +170,7 @@ P159.aplicar([P105, P106, P107, P108, P109, P110, P111, P112, P113, P114, P115, 
 import pages102 as P102   # v4.5: correcciones de la revisión del cap. 1 sobre el texto compuesto
 import pages101 as P101   # v4.3: cartas vitales de todos los cursos (sustitución in situ y variantes con fases mixtas)
 import pages95 as P95
+import indices as IDX   # v5.17: índices y rutas de lectura tras la bibliografía
 import pages96 as P96   # lote 73: glosario y portada clara   # lote 73: síntesis ampliada lámina a lámina
 import pages80 as P80   # lote 58: monográfico JAD 2005 de Akiskal
 from refs41 import REFS41
@@ -295,11 +296,11 @@ from refs169 import REFS169   # v5.14: P1376
 from refs170 import REFS170   # v5.15: P1377–P1381, L30
 from refs171 import REFS171   # v5.16: P1382–P1400, N79
 import annex313 as AX
-AX.VERSION = 'v5.16'
-AX.FECHA = '15 diciembre 2026'
+AX.VERSION = 'v5.17'
+AX.FECHA = '19 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  15 DIC 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  19 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -1081,18 +1082,19 @@ def build(src, out):
     rows.append(('%d–%d' % (METHOD, CATEND), 'Método, fuentes normativas y catálogo de dosieres', None))
     rows.append(('%d–%d' % (AX0, AXEND), 'Anexo · Fichas técnicas', 'trece monoterapias bipolares del Atlas Glífico'))
     rows.append(('%d–%d' % (BIBCOV, GRAND), 'Bibliografía verificada', 'P###, N## y L##, con DOI y enlace a PubMed'))
+    rows.append(('IDXRANGE', 'Índices y rutas de lectura', 'rutas, ordinal, materias, fármacos, estudios y autores'))   # v5.17
     hd = [x for x in it2 if x['k'] == 'text' and x['text'] == 'ESTRUCTURA PROGRESIVA EN QUINCE PARTES']
     assert len(hd) == 1
     hd[0]['text'] = 'DIECISÉIS CAPÍTULOS, UN APÉNDICE Y UN ANEXO'
     for k, (num, ttl, desc) in enumerate(rows):
-        bs = 352.0 + 20.6 * k
+        bs = 352.0 + min(20.6, 412.0 / (len(rows) - 1)) * k
         it2.append(text(54.0, bs, num, 'Roboto-Bold', 14, b.TEAL))
         it2.append(text(160.0, bs, ttl, 'Roboto-Medium', 13.5, b.NAVY))
         if desc:
             x0 = 160.0 + sw(ttl, 'Roboto-Medium', 13.5) + 12
             it2.append(text(x0, bs, desc, 'Roboto-Regular', 11, b.GRAY))
             assert x0 + sw(desc, 'Roboto-Regular', 11.5) < 1138, (ttl, desc)
-        it2.append(line_top(51.0, bs + 7.0, 1140.0, bs + 7.0, stroke=b.LINE, lw=0.7))
+        it2.append(line_top(51.0, bs + 6.5, 1140.0, bs + 6.5, stroke=b.LINE, lw=0.7))
 
     # método
     m = pages[METHOD]
@@ -1282,6 +1284,34 @@ def build(src, out):
         for y in drop:
             items.remove(y)
     assert used == {a for a, _ in PUB} | {'SVG'}, set(a for a, _ in PUB) - used
+    # v5.17: índices y rutas de lectura, calculados sobre el texto definitivo (después de la limpieza publicable)
+    ipages, iint, imarks, (IDX0, IDXEND), IRNG, ISTAT = IDX.build_indices(pages, dict(
+        LAST=LAST, GRAND=GRAND, CH=[(a_, t_) for a_, t_, _ in CH], CHR=CHR, METHOD=METHOD, DOSS0=DOSS0, CATEND=CATEND,
+        AX0=AX0, AXEND=AXEND, BIBCOV=BIBCOV, AXR=AXR, DOSS=[(d[0], d[1]) for d in B.DOSSIERS],
+        refs=[list(r) for r in B.REFS[:2] + REST], old1=old[1]))
+    pages.update(ipages)
+    for _n, _l in iint.items():
+        INTERNAL.setdefault(_n, []).extend(_l)
+    _hit = [x for x in pages[2] if x['k'] == 'text' and x['text'] == 'IDXRANGE']
+    assert len(_hit) == 1
+    _hit[0]['text'] = '%d–%d' % (IDX0, IDXEND)
+    _bs = H - _hit[0]['y']
+    for _x in pages[2]:
+        if _x['k'] == 'text' and abs((H - _x['y']) - _bs) < 0.3:
+            INTERNAL.setdefault(2, []).append(((51.0, _x['y'] - 5, 1140.0, _x['y'] + 13), 'PG%d' % IDX0))
+    _ra, _rz = IRNG['Rutas de lectura']
+    _ia = IRNG['Índice ordinal de láminas'][0]
+    _g = ('Para leer un tema de principio a fin: veinte rutas de lectura (pp. %d–%d). Índices ordinal, de materias, de fármacos, '
+          'de estudios y escalas y de autores: pp. %d–%d.' % (_ra, _rz, _ia, IDXEND))
+    assert sw(_g, 'Roboto-Medium', 11) < 1090
+    pages[3].append(text(51.0, 778.0, _g, 'Roboto-Medium', 11, b.TEAL))
+    INTERNAL.setdefault(3, []).append(((51.0, b.Y(778.0) - 4, 51.0 + sw(_g, 'Roboto-Medium', 11), b.Y(778.0) + 11), 'PG%d' % _ra))
+    print('índices', IDX0, '–', IDXEND, IRNG, ISTAT)
+    for _n, _t, _l in imarks:
+        marks.setdefault(_n, []).append((_t, _l))
+    if os.environ.get('INDEXDUMP'):   # volcado de trabajo para los índices
+        import pickle
+        pickle.dump(dict(pages={n: [dict(x) for x in pages[n] if x['k'] == 'text'] for n in range(1, LAST + 1)}, CH=[(a, t) for a, t, _ in CH], CHR=CHR, refs=[list(r) for r in B.REFS[:2] + REST], LAST=LAST, METHOD=METHOD, AX=(AX0, AXEND), BIB=(BIBCOV, GRAND), entries={n: P95._entry(pages[n]) for n in range(1, LAST + 1)}), open(os.environ['INDEXDUMP'], 'wb'))
     # lote 78: datos del breviario (después de la limpieza de texto)
     if os.environ.get('BREVDUMP'):
         import json
@@ -1313,10 +1343,11 @@ def build(src, out):
             json.dump(dict(chapters=chaps, refs=refs, method=METHOD, annex=(AX0, AXEND), bib=(BIBCOV, GRAND), last=LAST),
                       f, ensure_ascii=False, indent=1)
     # lote 77: la portada clara es la p. 1; la original oscura, reescrita, cierra el libro como contraportada
-    back = P96.back_cover(old[1], LAST, AX0, AXEND, BIBCOV, GRAND)
+    back = P96.back_cover(old[1], LAST, AX0, AXEND, BIBCOV, GRAND, (IDX0, IDXEND))
     pages[1] = P96.light_cover(pages[1], '', '')
-    for n in range(1, GRAND + 1):
+    for n in range(1, IDXEND + 1):
         draw_page(c, pages[n])
+        c.bookmarkPage('PG%d' % n)
         if n in covers:
             c.bookmarkPage(covers[n])
         if n == AX0:
