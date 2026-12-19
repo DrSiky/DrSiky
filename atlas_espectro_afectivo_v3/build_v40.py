@@ -1301,11 +1301,19 @@ def build(src, out):
             INTERNAL.setdefault(2, []).append(((51.0, _x['y'] - 5, 1140.0, _x['y'] + 13), 'PG%d' % IDX0))
     _ra, _rz = IRNG['Rutas de lectura']
     _ia = IRNG['Índice ordinal de láminas'][0]
-    _g = ('Para leer un tema de principio a fin: veinte rutas de lectura (pp. %d–%d). Índices ordinal, de materias, de fármacos, '
-          'de estudios y escalas y de autores: pp. %d–%d.' % (_ra, _rz, _ia, IDXEND))
-    assert sw(_g, 'Roboto-Medium', 11) < 1090
-    pages[3].append(text(51.0, 778.0, _g, 'Roboto-Medium', 11, b.TEAL))
-    INTERNAL.setdefault(3, []).append(((51.0, b.Y(778.0) - 4, 51.0 + sw(_g, 'Roboto-Medium', 11), b.Y(778.0) + 11), 'PG%d' % _ra))
+    # remisión en la línea de la entradilla de la guía de lectura, alineada a la derecha (el pie de la página queda libre)
+    _lead = [x for x in pages[3] if x['k'] == 'text' and x['text'].startswith('Veinte preguntas')][0]
+    _g1 = 'Rutas de lectura: pp. %d–%d' % (_ra, _rz)
+    _g2 = 'Índices: pp. %d–%d' % (_ia, IDXEND)
+    _sep = '   ·   '
+    _w1, _ws, _w2 = (sw(t, 'Roboto-Medium', 11) for t in (_g1, _sep, _g2))
+    _x0 = 1140.0 - (_w1 + _ws + _w2)
+    assert _lead['x'] + sw(_lead['text'], _lead['font'], _lead['size']) + 30 < _x0
+    _yb = _lead['y']
+    for _t, _xx in ((_g1, _x0), (_sep, _x0 + _w1), (_g2, _x0 + _w1 + _ws)):
+        pages[3].append(dict(k='text', x=_xx, y=_yb, font='Roboto-Medium', size=11, fill=b.TEAL, alpha=1.0, text=_t))
+    INTERNAL.setdefault(3, []).append(((_x0, _yb - 4, _x0 + _w1, _yb + 11), 'PG%d' % _ra))
+    INTERNAL.setdefault(3, []).append(((_x0 + _w1 + _ws, _yb - 4, 1140.0, _yb + 11), 'PG%d' % _ia))
     print('índices', IDX0, '–', IDXEND, IRNG, ISTAT)
     for _n, _t, _l in imarks:
         marks.setdefault(_n, []).append((_t, _l))
