@@ -11,7 +11,8 @@ from pages162 import FR
 from pages163 import P_list
 from pages164 import P_matrix3
 from pages167 import P_span, P_lines
-from layout31 import PURPLE, TEAL, NAVY, RED, OCHRE, BLUE, GRAY  # noqa: F401
+from layout31 import PURPLE, TEAL, NAVY, RED, OCHRE, BLUE, GRAY, INK, LINE, text, line_top  # noqa: F401
+from pages41 import para
 
 P100 = [0, 25, 50, 75, 100]
 
@@ -165,10 +166,32 @@ def _fig_mizu13(it, x0, t0, x1, t1, cap, ext):
             ('Manía tras retirada', 'Ambos ejes: cae la carga y empeora la plasticidad.', NAVY)]
     y = P_list(it, x0, x1, t0 + 2, 'Fenómenos clínicos en los dos ejes: plasticidad y carga (P1137)', rows, lw=140,
                gap=4.0)
-    return note(it, x0, y + 2, 'AD: antidepresivo. Según la hipótesis, un deterioro moderado de la plasticidad produce '
+    y = note(it, x0, y + 2, 'AD: antidepresivo. Según la hipótesis, un deterioro moderado de la plasticidad produce '
                 'depresión y uno mayor, manía; la carga sobre la neurotransmisión decide además la polaridad (la '
                 'anfetamina activa, la reserpina deprime). Si el deterioro ya ha pasado el fondo de la depresión, el '
                 'antidepresivo provoca el viraje. Hipótesis con apoyo preclínico, sin prueba en pacientes.', x1)
+    # v5.19: la plasticidad en la depresión mayor (Page et al. 2024)
+    y += 16
+    it.append(text(x0, y, 'La plasticidad en la depresión mayor, más allá del déficit de serotonina (P1415, 2024)', 'Roboto-Bold',
+                   10.4, NAVY))
+    c1, c2 = x0 + 72, x0 + 72 + (x1 - x0 - 72) * 0.5
+    y += 15
+    it.append(text(c1, y, 'Qué se altera', 'Roboto-Bold', 8.8, GRAY))
+    it.append(text(c2, y, 'Qué cambia con los antidepresivos', 'Roboto-Bold', 8.8, GRAY))
+    y += 5
+    for lab, a, b in (
+            ('Conducta', 'Sesgo negativo y menos flexibilidad cognitiva y emocional.',
+             'Los ISRS reducen el sesgo; el cambio empieza en la primera semana.'),
+            ('Redes', 'Menos volumen prefrontal e hipocámpico, y menos conexión entre ambos, accumbens y amígdala.',
+             'Los ISRS aumentan la actividad del accumbens y su conexión con la corteza prefrontal.'),
+            ('Sinapsis', 'Menos señal BDNF-TrkB; en roedores con estrés, menos espinas dendríticas.',
+             'Sube el BDNF; en roedores se recuperan las sinapsis del hipocampo.')):
+        it.append(line_top(x0, y, x1, y, stroke=LINE, lw=0.5))
+        it.append(text(x0, y + 13, lab, 'Roboto-Medium', 9.0, TEAL))
+        ya = para(it, c1, y + 13, a, c2 - c1 - 14, size=8.8, lead=11.6, color=INK)
+        yb = para(it, c2, y + 13, b, x1 - c2, size=8.8, lead=11.6, color=INK)
+        y = max(ya, yb) - 3
+    return y
 
 
 rehacer('mizu13', _fig_mizu13, 'La manía como extensión de la depresión: dos ejes (P1137)')

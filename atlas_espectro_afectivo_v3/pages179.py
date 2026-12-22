@@ -364,14 +364,55 @@ def _fig_amar(it, x0, t0, x1, t1):
     return y + 6
 
 
+# v5.19: heredabilidad según la definición de caso (Cai et al. 2020)
+_CAI = [('Consultó a su médico', 'laxa', 113262, 14, 0.81, OCHRE), ('Consultó a un psiquiatra', 'laxa', 36286, 13, 1.18, OCHRE),
+        ('Diagnóstico autodeclarado', 'laxa', 19805, 11, 0.85, OCHRE),
+        ('Depresión mayor, criterios DSM-5', 'estricta', 16301, 26, 2.15, NAVY),
+        ('Depresión mayor recurrente', 'estricta', 10302, 32, 2.56, NAVY)]
+
+
+def _panel_cai(it):
+    x0, x1, t0, t1 = 50, 1141, 666, 788
+    it.append(rect_top(x0, t0, x1, t1, 8, fill=WHITE, stroke=LINE, lw=0.8))
+    it.append(rect_top(x0, t0, x0 + 5, t1, 2, fill=OCHRE, stroke=None, lw=0))
+    it.append(text(x0 + 18, t0 + 20, 'Cuánto cambia la genética según quién cuenta como caso (P1414, 2020)', 'Roboto-Bold', 11.5, NAVY))
+    y = para(it, x0 + 18, t0 + 38,
+             'Cinco definiciones de depresión en UK Biobank. Con una o pocas preguntas, la heredabilidad por SNP cae a la '
+             'mitad, y no porque entren casos más leves: en las simulaciones la explica mejor la mezcla con personas sin '
+             'depresión mayor o con otros trastornos. La definición laxa y la estricta se correlacionan en 0,81 ± 0,03, no en '
+             '1. Un GWAS de depresión amplia gana muestra a costa de especificidad, y sus loci no son por fuerza propios de '
+             'la depresión mayor (I).', 470, size=9.2, lead=12.6, color=GRAY)
+    g0, g1 = 850, 1070
+    X = _scale(g0, g1, 0, 40)
+    it.append(text(585, t0 + 19, 'Definición de caso', 'Roboto-Bold', 8.4, GRAY))
+    _rtext(it, 830, t0 + 19, 'casos', 'Roboto-Bold', 8.4, GRAY)
+    it.append(text(g0, t0 + 19, 'heredabilidad por SNP (% ± EE)', 'Roboto-Bold', 8.4, GRAY))
+    for v in (0, 10, 20, 30, 40):
+        it.append(line_top(X(v), t0 + 25, X(v), t0 + 107, stroke=LINE, lw=0.5))
+        ctext(it, X(v), t0 + 117, str(v), 'Roboto-Regular', 7.4, GRAY)
+    y = t0 + 35
+    for lab, _k, nn, h, se, col in _CAI:
+        it.append(text(585, y + 3, lab, 'Roboto-Medium', 8.6, col))
+        _rtext(it, 830, y + 3, '{:,}'.format(nn).replace(',', '.'), 'Roboto-Regular', 8.4, INK)
+        _whisk(it, X, y, h - se, h + se, col, lw=1.2)
+        dot(it, X(h), y, 4.0, col)
+        it.append(text(X(h + se) + 7, y + 3, str(h), 'Roboto-Bold', 8.6, col))
+        y += 16
+    return it
+
+
 def aman20(n, part):
+    return _panel_cai(_aman20(n, part))
+
+
+def _aman20(n, part):
     _sync()
     return _lamf(
         n, part, 'Depresión amplia: correlaciones y loci compartidos (2020)', TAGD,
         _rel('E · P1249 (metaanálisis de GWAS de depresión amplia combinado con los de depresión mayor, TB y '
-             'esquizofrenia; replicación en UK Biobank)', 'rich22', 'zhan23'),
-        'La depresión definida en sentido amplio comparte la mitad de su base genética con el TB y la esquizofrenia; '
-        'analizarla junto a ellos descubrió ocho loci nuevos para la depresión.',
+             'esquizofrenia; replicación en UK Biobank), P1414 (cinco definiciones de caso, 2020)', 'rich22', 'zhan23'),
+        'La depresión en sentido amplio se correlaciona en el genoma con el TB (0,53) y la esquizofrenia (0,57); cuanto '
+        'más laxa es su definición, menos específica es la señal.',
         'GWAS bivariantes de la depresión amplia (P1249)',
         [('Diseño', 'Cuatro GWAS bivariantes combinaron el metaanálisis de depresión amplia con los de depresión '
                     'mayor autodeclarada, depresión mayor recurrente, TB y esquizofrenia.'),

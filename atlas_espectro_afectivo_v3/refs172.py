@@ -34,4 +34,12 @@ REFS172 = [
      'Kenneth S Kendler, Virginia Justis', 'Schizophr Bull. 2024;50(4):944-954.', '10.1093/schbul/sbad156', '37992246'),
     ('P1413', 'The origin of our modern concept of mania in texts from 1780 to 1900.',
      'Kenneth S Kendler', 'Mol Psychiatry. 2020;25(9):1975-1985.', '10.1038/s41380-020-0657-0', '32034292'),
+    # v5.19: definición de la depresión en los GWAS y marco de la neuroplasticidad (texto completo)
+    ('P1414', 'Minimal phenotyping yields genome-wide association signals of low specificity for major depression.',
+     'Na Cai, Joana A Revez, Mark J Adams, Till F M Andlauer, Gerome Breen, et al.', 'Nat Genet. 2020;52(4):437-447.',
+     '10.1038/s41588-020-0594-5', '32231276'),
+    ('P1415', 'Beyond the serotonin deficit hypothesis: communicating a neuroplasticity framework of major depressive '
+              'disorder.',
+     'Chloe E Page, C Neill Epperson, Andrew M Novick, Korrina A Duffy, Scott M Thompson',
+     'Mol Psychiatry. 2024;29(12):3802-3813.', '10.1038/s41380-024-02625-2', '38816586'),
 ]
