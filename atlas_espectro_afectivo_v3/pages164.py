@@ -171,7 +171,23 @@ def _fig_kraepcrit(it, x0, t0, x1, t1, cap, ext):
              ('parte de la amencia', NAVY), ('las coloraciones leves del ánimo', NAVY)]
     y = P_chips2(it, x0, x1, y + 4, 'Lo que Kraepelin reunió en la locura maníaco-depresiva, más amplia que el TB actual',
                  chips)
-    return note(it, x0, y + 2, 'En rojo, la separación entre formas bipolares y monopolares, que sigue vigente.', x1)
+    y = note(it, x0, y + 2, 'En rojo, la separación entre formas bipolares y monopolares, que sigue vigente.', x1)
+    # v5.18: rediagnóstico de las fichas de Kraepelin (P138)
+    y += 22
+    it.append(text(x0, y, 'Las fichas de Kraepelin con diagnóstico moderno, CATEGO y CIE-9 (P138, 2005)', 'Roboto-Bold', 10.4, NAVY))
+    a0, a1 = x0 + 150, x1 - 6
+    for k, (lab, segs) in enumerate((('Maníaco-depresiva', [(98, 'maníaco-depresiva, 98 %', PURPLE), (2, '', GRAY)]),
+                                     ('Demencia precoz', [(69, 'esquizofrenia, 69 %', NAVY), (31, 'maníaco-depresiva, 31 %', PURPLE)]))):
+        yy = y + 14 + k * 30
+        it.append(text(x0, yy + 14, lab, 'Roboto-Medium', 9.2, INK))
+        xx = a0
+        for v, s, c in segs:
+            xe = xx + v / 100.0 * (a1 - a0)
+            it.append(rect_top(xx, yy, xe - 1.5, yy + 21, 2, fill=c, stroke=None, lw=0))
+            if s:
+                it.append(text(xx + 8, yy + 14, s, 'Roboto-Medium', 9.0, WHITE))
+            xx = xe
+    return y + 82
 
 
 rehacer('kraepcrit', _fig_kraepcrit, 'Kraepelin y sus críticos, de Kahlbaum a Leonhard (P953)')

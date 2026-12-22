@@ -1646,7 +1646,7 @@ MAP1 = [
                                    ('aredoc', 'AREDOC: criterios con datos de pacientes', 'E · I'),
                                    ('adhypo', 'Hipomanía con antidepresivos', 'E · I'),
                                    ('ogasdsm', 'El DSM-5 revisado: logros y huecos', 'E · I'),
-                                   (('melanch', 'parkmel17'), 'La melancolía como trastorno propio', 'E · I')]),
+                                   (('melanch', 'depman17'), 'Melancolía: propuesta e historia', 'E · I · H')]),
      ('Historia, nosología y fenomenología', PURPLE, [(6, 'Línea histórica del concepto', 'E · H'),
                                        (7, 'Categorías y dimensiones: validez, utilidad y continuidad', 'E · I · G'),
                                        (24, 'Fenomenología más allá de los criterios', 'E · F')]),
@@ -1663,7 +1663,7 @@ MAP1 = [
                               ('prodman', 'Pródromo y riesgo de manía', 'E · I')])],
     [('Clínica clásica (Goodwin y Jamison)', RED, [('maniamood', 'Manía: síntomas afectivos y cognitivos', 'E · I'),
                                                    ('maniabehav', 'Manía: actividad, conducta y psicosis', 'E · I'),
-                                                   ('maniastages', 'Las tres fases de la manía (1973)', 'E · I'),
+                                                   (('maniastages', 'maniman18'), 'Manía: fases y manuales clásicos', 'E · I'),
                                                    (('bpdepsx', 'perlis09'), 'Depresión bipolar: síntomas, subtipos y estabilidad', 'E · I')]),
      ('Estructura factorial de la manía', RED, [('martino20', 'Doce estudios factoriales (2020)', 'E · I'),
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
@@ -1716,6 +1716,7 @@ EST1 = [
         'acelerado (P917, 2004; P918, 2008).'),
 ]
 PROP1 = [
+    (6, 'Habría dos depresiones, la melancólica y la que no lo es, y la depresión mayor de 1980 las confundiría (P1404, 2007).'),
     (6, 'La melancolía sería un desacoplamiento temporal entre organismo y entorno (P64, 2001).'),
     (6, 'La depresión perdería la capacidad interpersonal de la que depende la empatía mutua; análisis filosófico (P66, 2014).'),
     (6, 'Cada síntoma depresivo tendría un opuesto maníaco, y casi cualquier combinación sería posible (P206, 2008).'),
@@ -1739,7 +1740,7 @@ OPEN1 = [
 
 def chap1cover(n, part):
     return _cover(n, part, '1', 'Gramática, historia y fenomenología',
-                  'Cincuenta y seis láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
+                  'Cincuenta y nueve láminas: criterios e historia, melancolía, concepto, matriz fenomenológica, clínica, estructura y formas de la manía, psicosis, depresión bipolar y mundo vivido.',
                   '¿Con qué reglas se nombra un cuadro afectivo, y qué queda fuera de ellas?',
                   'Los criterios formales son la gramática común y se leen sistema por sistema. La fenomenología describe lo que '
                   'esos criterios no codifican, y la geometría del atlas ordena la lectura sin medir distancias.',
@@ -1760,7 +1761,7 @@ def chap1synth(n, part):
 MAP2 = [
     [('Propuestas y cifras', PURPLE, [(8, 'El espectro: cuatro propuestas y sus límites', 'H · E · I'),
                                       ('hist2', 'Historia: de la manía y la melancolía al espectro', 'H · I'),
-                                      (('kraepcrit', 'klerman81'), 'Kraepelin y sus críticos; el espectro de Klerman', 'H · E'),
+                                      (('kraepcrit', 'klerman81'), 'Kraepelin: críticos y ediciones; Klerman', 'H · E'),
                                       ('subthr99', 'Lo subumbral: Pisa, Zúrich y Seattle', 'H · E · I'),
                                       ('angst98', 'Hipomanía breve en Zúrich: validadores', 'E · I'),
                                       ('subm3y', 'Manía subumbral en la población: NEMESIS-2', 'E · I'),
@@ -1829,7 +1830,7 @@ EST2 = [
         'según L14, 2015).'),
 ]
 PROP2 = [
-    (6, 'Un retorno parcial al concepto amplio de Kraepelin, con subtipos bipolares I a IV (P77, 1999).'),
+    (6, 'Un retorno parcial al concepto amplio de Kraepelin (P138, 2005), con subtipos I a IV (P77, 1999).'),
     (6, 'Una hipomanía sin duración mínima si hay tres de siete síntomas, con la hiperactividad en el criterio principal '
         '(P78, 2003).'),
     (6, 'Una escalera bipolar de 0 (esquizofrenia) a VI (bipolaridad en el marco de la demencia), con tipos intermedios por temperamento y sustancia (P206, 2008).'),
@@ -1853,7 +1854,7 @@ OPEN2 = [
 
 def chap2cover(n, part):
     return _cover(n, part, '2', 'El espectro bipolar',
-                  'Cincuenta y cuatro láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
+                  'Cincuenta y cinco láminas: historia y propuestas del espectro, lo subumbral, objeciones y prevalencias, entrevistas, carga depresiva, temperamento, TB I frente a TB II, vida diaria y contrapolaridad.',
                   '¿Dónde empieza la bipolaridad entre la normalidad y el bipolar I?',
                   'El territorio intermedio existe, pero su anchura cambia con la definición de hipomanía. Las cifras epidemiológicas '
                   'y las propuestas de tipos se leen por separado.', IDEAS2, MAP2, 12)

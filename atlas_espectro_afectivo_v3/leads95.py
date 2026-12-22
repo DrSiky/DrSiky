@@ -18,6 +18,21 @@ LEADS = {
         'En 2013 el DSM-5 separó los trastornos bipolares de los depresivos y sustituyó el episodio mixto por el especificador «con '
         'características mixtas», con tres síntomas del polo opuesto. La CIE-10 mantenía un solo capítulo, un episodio mixto de dos '
         'semanas que abarca parte de la ciclación ultrarrápida y el bipolar II solo como término de inclusión de F31.8 (L14).',
+    'De la melancolía como delirio parcial al trastorno del ánimo (1780–1883)':
+        'Hasta Esquirol (1838) la melancolía fue un delirio limitado; Guislain (1852) describió la forma sin delirio y, desde '
+        'Griesinger (1861), el ánimo pasó a ser lo primario y el delirio, su consecuencia comprensible (P1401, 2020). Para Shorter, la '
+        'depresión mayor de 1980 funde dos depresiones que la tradición separaba (P1404, 2007).',
+    'Los síntomas de la depresión en los manuales de 1880 a 1960 frente al DSM':
+        'Los textos de 1880–1900 y los de 1900–1960 describen el mismo síndrome, con 12,4 síntomas de media; solo cambian con '
+        'seguridad el apetito y el habla (P1406, 2017). Volición, habla, ansiedad, síntomas físicos y despersonalización no están '
+        'entre los criterios del DSM (P1405, 2016).',
+    'Los síntomas de la manía en los manuales de 1880 a 1960 frente al DSM':
+        'La manía ya estaba descrita antes de 1900: ánimo elevado, hiperactividad y aceleración mental, con 15,9 síntomas de media '
+        'frente a 17,0 en 1900–1960 (P1407, 2018). El primer Kraepelin (1883) recoge 21 de los 22 síntomas.',
+    'La locura maníaco-depresiva, edición a edición (1883–1927)':
+        'La categoría se formó por absorción: formas periódicas y buena parte del Wahnsinn en 1896, nombre propio en 1899 y '
+        'melancolía involutiva en 1913, tras el seguimiento de Dreyfus (P138, 2005; P1409, 2020). En 1921 Kraepelin admitía en ella '
+        'síntomas de primer rango y catatonía (P1410, 2021).',
     'Línea histórica del concepto':
         'Del concepto amplio de Kraepelin se pasó a la división bipolar/unipolar del DSM-III (1980), que siguió a Leonhard. El '
         'espectro regresó con el espectro blando de Akiskal (1987), la depresión mixta de Koukopoulos (1992) y los umbrales de '
