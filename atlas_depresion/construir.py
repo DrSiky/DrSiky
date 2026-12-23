@@ -10,6 +10,7 @@ from laminas_melancolia import core, cortisol, expediente, respuesta, sintesis4,
 from laminas_psicotica import agudo, frecuencia, mifepristona, recaida, riesgos, sintesis5
 from laminas_persistente import cbasp, cronicas, cronicofarmaco, diezanos, sintesis6, subafectiva
 from laminas_mixta import ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7
+from laminas_bordes import bajoumbral, desmoralizacion, doceanos, prolongado, sintesis8, subumbral
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
@@ -18,7 +19,8 @@ LAMINAS = [guia,
            core, transicion, cortisol, respuesta, expediente, sintesis4,
            frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5,
            cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6,
-           ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7]
+           ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7,
+           subumbral, doceanos, bajoumbral, desmoralizacion, prolongado, sintesis8]
 
 
 def referencias(c, n):
@@ -31,7 +33,7 @@ def referencias(c, n):
             filas.append((r['clave'], '%s [%s]' % (r['txt'], d), r['url']))
             continue
         r = L.REFS[et]
-        aut = ', '.join(re.sub(r'\b[A-ZÑ]{4,}\b', lambda m: m.group().title(), a) for a in r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
+        aut = ', '.join(re.sub(r'^[A-ZÑ]{4,}\b', lambda m: m.group().title(), a) for a in r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
         filas.append((r['clave'], ('%s. %s %s. %s;%s%s:%s.%s PMID %s. [%s]' % (
             aut, r['titulo'], r['revista'], r['anyo'], r['vol'], '(%s)' % r['num'] if r['num'] else '', r['pags'], ' doi:%s.' % r['doi'] if r['doi'] else '',
             r['pmid'], d)).replace(':. doi', '. doi'),

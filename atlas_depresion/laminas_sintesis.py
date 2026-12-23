@@ -77,6 +77,7 @@ def guia(c, n):
     h.t(a, b, 'Siglas', NEG, 12.6, VINO)
     b += 22
     for k, s in [('APA', 'American Psychiatric Association'), ('CANMAT', 'guía canadiense de tratamiento'),
+                 ('CBASP', 'psicoterapia para la depresión crónica'),
                  ('CIE', 'clasificación de enfermedades de la OMS'), ('CORE', 'escala de signos psicomotores, 18 ítems'),
                  ('DSM', 'manual diagnóstico de la APA'), ('DST', 'prueba de supresión con dexametasona'),
                  ('ECA', 'encuesta de Estados Unidos, años ochenta'),
@@ -86,13 +87,14 @@ def guia(c, n):
                  ('NESARC', 'encuesta de Estados Unidos sobre alcohol'),
                  ('NESDA', 'cohorte holandesa de depresión y ansiedad'),
                  ('OMS', 'Organización Mundial de la Salud'),
-                 ('OR', 'razón de posibilidades (odds ratio)'), ('QIDS', 'inventario rápido de síntomas depresivos'),
+                 ('OR', 'razón de posibilidades (odds ratio)'), ('PANDA', 'ensayo de sertralina en atención primaria'),
+                 ('QIDS', 'inventario rápido de síntomas depresivos'),
                  ('RR', 'riesgo relativo'), ('SNP', 'polimorfismo de un solo nucleótido'),
                  ('STAR*D', 'ensayo de tratamiento por pasos, 2006'), ('STOP-PD', 'ensayos en depresión psicótica'),
                  ('TEC', 'terapia electroconvulsiva')]:
         h.t(a, b, k, NEG, 11.2, CIRUELA)
         h.t(a + 74, b, s, REG, 11.4, TINTA, maxw=w - 100)
-        b += 16.6
+        b += 15.2
     b += 14
     h.t(a, b, 'Cuatro palabras que no son sinónimas', NEG, 12.6, VINO)
     b += 18

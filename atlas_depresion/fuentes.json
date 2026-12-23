@@ -4469,5 +4469,491 @@
   "vol": "27",
   "num": "5",
   "pags": "347-357"
+ },
+ "Zhang 2023": {
+  "clave": "U206",
+  "pmid": "35156595",
+  "doi": "10.1017/S0033291722000241",
+  "autores": [
+   "Zhang R",
+   "Peng X",
+   "Song X",
+   "Long J",
+   "Wang C",
+   "Zhang C",
+   "Huang R",
+   "Lee TMC"
+  ],
+  "titulo": "The prevalence and risk of developing major depression among individuals with subthreshold depression in the general population.",
+  "revista": "Psychol Med",
+  "anyo": "2023",
+  "vol": "53",
+  "num": "8",
+  "pags": "3611-3620"
+ },
+ "Lee 2019": {
+  "clave": "U207",
+  "pmid": "29530112",
+  "doi": "10.1017/S0033291718000557",
+  "autores": [
+   "Lee YY",
+   "Stockings EA",
+   "Harris MG",
+   "Doi SAR",
+   "Page IS",
+   "Davidson SK",
+   "Barendregt JJ"
+  ],
+  "titulo": "The risk of developing major depression among individuals with subthreshold depression: a systematic review and meta-analysis of longitudinal cohort studies.",
+  "revista": "Psychol Med",
+  "anyo": "2019",
+  "vol": "49",
+  "num": "1",
+  "pags": "92-102"
+ },
+ "Ayuso-Mateos 2010": {
+  "clave": "U208",
+  "pmid": "20435961",
+  "doi": "10.1192/bjp.bp.109.071191",
+  "autores": [
+   "Ayuso-Mateos JL",
+   "Nuevo R",
+   "Verdes E",
+   "Naidoo N",
+   "Chatterji S"
+  ],
+  "titulo": "From depressive symptoms to depressive disorders: the relevance of thresholds.",
+  "revista": "Br J Psychiatry",
+  "anyo": "2010",
+  "vol": "196",
+  "num": "5",
+  "pags": "365-71"
+ },
+ "Cuijpers 2013": {
+  "clave": "U209",
+  "pmid": "23284149",
+  "doi": "10.1192/bjp.bp.112.112169",
+  "autores": [
+   "Cuijpers P",
+   "Vogelzangs N",
+   "Twisk J",
+   "Kleiboer A",
+   "Li J",
+   "Penninx BW"
+  ],
+  "titulo": "Differential mortality rates in major and subthreshold depression: meta-analysis of studies that measured both.",
+  "revista": "Br J Psychiatry",
+  "anyo": "2013",
+  "vol": "202",
+  "num": "1",
+  "pags": "22-7"
+ },
+ "Conradi 2011": {
+  "clave": "U210",
+  "pmid": "20932356",
+  "doi": "10.1017/S0033291710001911",
+  "autores": [
+   "Conradi HJ",
+   "Ormel J",
+   "de Jonge P"
+  ],
+  "titulo": "Presence of individual (residual) symptoms during depressive episodes and periods of remission: a 3-year prospective study.",
+  "revista": "Psychol Med",
+  "anyo": "2011",
+  "vol": "41",
+  "num": "6",
+  "pags": "1165-74"
+ },
+ "Paykel 1995": {
+  "clave": "U211",
+  "pmid": "8637947",
+  "doi": "10.1017/s0033291700033146",
+  "autores": [
+   "Paykel ES",
+   "Ramana R",
+   "Cooper Z",
+   "Hayhurst H",
+   "Kerr J",
+   "Barocka A"
+  ],
+  "titulo": "Residual symptoms after partial remission: an important outcome in depression.",
+  "revista": "Psychol Med",
+  "anyo": "1995",
+  "vol": "25",
+  "num": "6",
+  "pags": "1171-80"
+ },
+ "Paykel 1999": {
+  "clave": "U212",
+  "pmid": "12884889",
+  "doi": "10.1001/archpsyc.56.9.829",
+  "autores": [
+   "Paykel ES",
+   "Scott J",
+   "Teasdale JD",
+   "Johnson AL",
+   "Garland A",
+   "Moore R",
+   "Jenaway A",
+   "Cornwall PL",
+   "Hayhurst H",
+   "Abbott R",
+   "Pope M"
+  ],
+  "titulo": "Prevention of relapse in residual depression by cognitive therapy: a controlled trial.",
+  "revista": "Arch Gen Psychiatry",
+  "anyo": "1999",
+  "vol": "56",
+  "num": "9",
+  "pags": "829-35"
+ },
+ "Fava 2004": {
+  "clave": "U213",
+  "pmid": "15465985",
+  "doi": "10.1176/ajp.161.10.1872",
+  "autores": [
+   "Fava GA",
+   "Ruini C",
+   "Rafanelli C",
+   "Finos L",
+   "Conti S",
+   "Grandi S"
+  ],
+  "titulo": "Six-year outcome of cognitive behavior therapy for prevention of recurrent depression.",
+  "revista": "Am J Psychiatry",
+  "anyo": "2004",
+  "vol": "161",
+  "num": "10",
+  "pags": "1872-6"
+ },
+ "Barbui 2011": {
+  "clave": "U214",
+  "pmid": "21200071",
+  "doi": "10.1192/bjp.bp.109.076448",
+  "autores": [
+   "Barbui C",
+   "Cipriani A",
+   "Patel V",
+   "Ayuso-Mateos JL",
+   "van Ommeren M"
+  ],
+  "titulo": "Efficacy of antidepressants and benzodiazepines in minor depression: systematic review and meta-analysis.",
+  "revista": "Br J Psychiatry",
+  "anyo": "2011",
+  "vol": "198",
+  "num": "1",
+  "pags": "11-6, sup 1"
+ },
+ "Buntrock 2024": {
+  "clave": "U215",
+  "pmid": "39572120",
+  "doi": "10.1016/S2215-0366(24)00316-X",
+  "autores": [
+   "Buntrock C",
+   "Harrer M",
+   "Sprenger AA",
+   "Illing S",
+   "Sakata M",
+   "Furukawa TA",
+   "Ebert DD",
+   "Cuijpers P",
+   "IPD-PrevDep Consortium"
+  ],
+  "titulo": "Psychological interventions to prevent the onset of major depression in adults: a systematic review and individual participant data meta-analysis.",
+  "revista": "Lancet Psychiatry",
+  "anyo": "2024",
+  "vol": "11",
+  "num": "12",
+  "pags": "990-1001"
+ },
+ "Lewis 2019": {
+  "clave": "U216",
+  "pmid": "31543474",
+  "doi": "10.1016/S2215-0366(19)30366-9",
+  "autores": [
+   "Lewis G",
+   "Duffy L",
+   "Ades A",
+   "Amos R",
+   "Araya R",
+   "Brabyn S",
+   "Button KS",
+   "Churchill R",
+   "Derrick C",
+   "Dowrick C",
+   "Gilbody S",
+   "Fawsitt C",
+   "Hollingworth W",
+   "Jones V",
+   "Kendrick T",
+   "Kessler D",
+   "Kounali D",
+   "Khan N",
+   "Lanham P",
+   "Pervin J",
+   "Peters TJ",
+   "Riozzie D",
+   "Salaminios G",
+   "Thomas L",
+   "Welton NJ",
+   "Wiles N",
+   "Woodhouse R",
+   "Lewis G"
+  ],
+  "titulo": "The clinical effectiveness of sertraline in primary care and the role of depression severity and duration (PANDA): a pragmatic, double-blind, placebo-controlled randomised trial.",
+  "revista": "Lancet Psychiatry",
+  "anyo": "2019",
+  "vol": "6",
+  "num": "11",
+  "pags": "903-914"
+ },
+ "Fournier 2010": {
+  "clave": "U217",
+  "pmid": "20051569",
+  "doi": "10.1001/jama.2009.1943",
+  "autores": [
+   "Fournier JC",
+   "DeRubeis RJ",
+   "Hollon SD",
+   "Dimidjian S",
+   "Amsterdam JD",
+   "Shelton RC",
+   "Fawcett J"
+  ],
+  "titulo": "Antidepressant drug effects and depression severity: a patient-level meta-analysis.",
+  "revista": "JAMA",
+  "anyo": "2010",
+  "vol": "303",
+  "num": "1",
+  "pags": "47-53"
+ },
+ "Barkow 2004": {
+  "clave": "U218",
+  "pmid": "15023500",
+  "doi": "10.1016/S0165-0327(02)00343-9",
+  "autores": [
+   "Barkow K",
+   "Heun R",
+   "Wittchen HU",
+   "Bedirhan Ustün T",
+   "Gänsicke M",
+   "Maier W"
+  ],
+  "titulo": "Mixed anxiety-depression in a 1 year follow-up study: shift to other diagnoses or remission?",
+  "revista": "J Affect Disord",
+  "anyo": "2004",
+  "vol": "79",
+  "num": "1-3",
+  "pags": "235-9"
+ },
+ "Zimmerman 2013": {
+  "clave": "U219",
+  "pmid": "23759450",
+  "doi": "10.4088/JCP.12m08053",
+  "autores": [
+   "Zimmerman M",
+   "Martinez JH",
+   "Dalrymple K",
+   "Chelminski I",
+   "Young D"
+  ],
+  "titulo": "\"Subthreshold\" depression: is the distinction between depressive disorder not otherwise specified and adjustment disorder valid?",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2013",
+  "vol": "74",
+  "num": "5",
+  "pags": "470-6"
+ },
+ "O'Donnell 2018": {
+  "clave": "U220",
+  "pmid": "29958336",
+  "doi": "10.1002/jts.22295",
+  "autores": [
+   "O'Donnell ML",
+   "Metcalf O",
+   "Watson L",
+   "Phelps A",
+   "Varker T"
+  ],
+  "titulo": "A Systematic Review of Psychological and Pharmacological Treatments for Adjustment Disorder in Adults.",
+  "revista": "J Trauma Stress",
+  "anyo": "2018",
+  "vol": "31",
+  "num": "3",
+  "pags": "321-331"
+ },
+ "Lundorff 2017": {
+  "clave": "U221",
+  "pmid": "28167398",
+  "doi": "10.1016/j.jad.2017.01.030",
+  "autores": [
+   "Lundorff M",
+   "Holmgren H",
+   "Zachariae R",
+   "Farver-Vestergaard I",
+   "O'Connor M"
+  ],
+  "titulo": "Prevalence of prolonged grief disorder in adult bereavement: A systematic review and meta-analysis.",
+  "revista": "J Affect Disord",
+  "anyo": "2017",
+  "vol": "212",
+  "num": "",
+  "pags": "138-149"
+ },
+ "Djelantik 2020": {
+  "clave": "U222",
+  "pmid": "32090736",
+  "doi": "10.1016/j.jad.2020.01.034",
+  "autores": [
+   "Djelantik AAAMJ",
+   "Smid GE",
+   "Mroz A",
+   "Kleber RJ",
+   "Boelen PA"
+  ],
+  "titulo": "The prevalence of prolonged grief disorder in bereaved individuals following unnatural losses: Systematic review and meta regression analysis.",
+  "revista": "J Affect Disord",
+  "anyo": "2020",
+  "vol": "265",
+  "num": "",
+  "pags": "146-156"
+ },
+ "Shear 2016": {
+  "clave": "U223",
+  "pmid": "27276373",
+  "doi": "10.1001/jamapsychiatry.2016.0892",
+  "autores": [
+   "Shear MK",
+   "Reynolds CF 3rd",
+   "Simon NM",
+   "Zisook S",
+   "Wang Y",
+   "Mauro C",
+   "Duan N",
+   "Lebowitz B",
+   "Skritskaya N"
+  ],
+  "titulo": "Optimizing Treatment of Complicated Grief: A Randomized Clinical Trial.",
+  "revista": "JAMA Psychiatry",
+  "anyo": "2016",
+  "vol": "73",
+  "num": "7",
+  "pags": "685-94"
+ },
+ "Johannsen 2019": {
+  "clave": "U224",
+  "pmid": "31029856",
+  "doi": "10.1016/j.jad.2019.04.065",
+  "autores": [
+   "Johannsen M",
+   "Damholdt MF",
+   "Zachariae R",
+   "Lundorff M",
+   "Farver-Vestergaard I",
+   "O'Connor M"
+  ],
+  "titulo": "Psychological interventions for grief in adults: A systematic review and meta-analysis of randomized controlled trials.",
+  "revista": "J Affect Disord",
+  "anyo": "2019",
+  "vol": "253",
+  "num": "",
+  "pags": "69-86"
+ },
+ "Bryant 2024": {
+  "clave": "U225",
+  "pmid": "38656428",
+  "doi": "10.1001/jamapsychiatry.2024.0432",
+  "autores": [
+   "Bryant RA",
+   "Azevedo S",
+   "Yadav S",
+   "Cahill C",
+   "Kenny L",
+   "Maccallum F",
+   "Tran J",
+   "Choi-Christou J",
+   "Rawson N",
+   "Tockar J",
+   "Garber B",
+   "Keyan D",
+   "Dawson KS"
+  ],
+  "titulo": "Cognitive Behavior Therapy vs Mindfulness in Treatment of Prolonged Grief Disorder: A Randomized Clinical Trial.",
+  "revista": "JAMA Psychiatry",
+  "anyo": "2024",
+  "vol": "81",
+  "num": "7",
+  "pags": "646-654"
+ },
+ "Mangelli 2005": {
+  "clave": "U226",
+  "pmid": "15766307",
+  "doi": "10.4088/jcp.v66n0317",
+  "autores": [
+   "Mangelli L",
+   "Fava GA",
+   "Grandi S",
+   "Grassi L",
+   "Ottolini F",
+   "Porcelli P",
+   "Rafanelli C",
+   "Rigatelli M",
+   "Sonino N"
+  ],
+  "titulo": "Assessing demoralization and depression in the setting of medical disease.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2005",
+  "vol": "66",
+  "num": "3",
+  "pags": "391-4"
+ },
+ "Robinson 2015": {
+  "clave": "U227",
+  "pmid": "25131888",
+  "doi": "10.1016/j.jpainsymman.2014.07.008",
+  "autores": [
+   "Robinson S",
+   "Kissane DW",
+   "Brooker J",
+   "Burney S"
+  ],
+  "titulo": "A systematic review of the demoralization syndrome in individuals with progressive disease and cancer: a decade of research.",
+  "revista": "J Pain Symptom Manage",
+  "anyo": "2015",
+  "vol": "49",
+  "num": "3",
+  "pags": "595-610"
+ },
+ "Clarke 2002": {
+  "clave": "U228",
+  "pmid": "12406115",
+  "doi": "10.1046/j.1440-1614.2002.01086.x",
+  "autores": [
+   "Clarke DM",
+   "Kissane DW"
+  ],
+  "titulo": "Demoralization: its phenomenology and importance.",
+  "revista": "Aust N Z J Psychiatry",
+  "anyo": "2002",
+  "vol": "36",
+  "num": "6",
+  "pags": "733-42"
+ },
+ "Tecuta 2015": {
+  "clave": "U229",
+  "pmid": "25032712",
+  "doi": "10.1017/S0033291714001597",
+  "autores": [
+   "Tecuta L",
+   "Tomba E",
+   "Grandi S",
+   "Fava GA"
+  ],
+  "titulo": "Demoralization: a systematic review on its clinical characterization.",
+  "revista": "Psychol Med",
+  "anyo": "2015",
+  "vol": "45",
+  "num": "4",
+  "pags": "673-91"
  }
 }
