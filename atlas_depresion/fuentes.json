@@ -9557,5 +9557,27 @@
   "vol": "58",
   "num": "1",
   "pags": "19-36"
+ },
+ "Modell 2005": {
+  "clave": "U424",
+  "pmid": "16271314",
+  "doi": "10.1016/j.biopsych.2005.07.021",
+  "autores": [
+   "Modell JG",
+   "Rosenthal NE",
+   "Harriett AE",
+   "Krishen A",
+   "Asgharian A",
+   "Foster VJ",
+   "Metz A",
+   "Rockett CB",
+   "Wightman DS"
+  ],
+  "titulo": "Seasonal affective disorder and its prevention by anticipatory treatment with bupropion XL.",
+  "revista": "Biol Psychiatry",
+  "anyo": "2005",
+  "vol": "58",
+  "num": "8",
+  "pags": "658-67"
  }
 }

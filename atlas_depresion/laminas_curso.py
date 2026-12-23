@@ -1,6 +1,6 @@
 """Capítulo 14, episodio, recurrencia y cronicidad: frecuencia, duración, recurrencia, síntomas residuales, progresión, conversión, suicidio y buen desenlace.
 
-Todas las fuentes de este capítulo se citan por su resumen. En Judd 1998b, el resumen da «68 frente a 23 semanas» para la recaída en depresión mayor, cifra que contradice su propia
+A texto completo: Eaton 2008, Hasin 2018, Wakefield 2013, Moffitt 2010, Spijker 2002, Hardeveld 2013 y Nordentoft 2011. El resto se cita por su resumen. En Judd 1998b, el resumen da «68 frente a 23 semanas» para la recaída en depresión mayor, cifra que contradice su propia
 frase («más de tres veces antes») y el orden de los demás datos: en la lámina solo se usan la frase y las medianas de cualquier episodio, 33 y 184 semanas."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
@@ -67,7 +67,7 @@ def poblacion(c, n):
     h.parrafo(M0 + 18, 586, an, 'Tres de cada cuatro personas con depresión alguna vez en la vida (72,1 %%) tuvieron además otro trastorno, y la depresión rara vez fue el primero (%s).' % k3, MED, 11.2, 15.6, TINTA, 2)
     h.columna(XT, T0, M1, T1, [
         ('No comparables del todo', 'Entre las dos encuestas cambian el manual, la entrevista y la regla del duelo. La diferencia no demuestra que la depresión haya aumentado.'),
-        ('El olvido', 'En la cohorte de Dunedin, la prevalencia hasta los 32 años duplicó la de las encuestas retrospectivas (%s). La gente olvida episodios.' % mo),
+        ('El olvido', 'Entre los 18 y los 32 años, el 41,4 %% de la cohorte de Dunedin cumplió criterios. Las encuestas retrospectivas dan del 16,9 al 19 %% (%s). La gente olvida episodios.' % mo),
         ('Qué significa que sea común', 'Si casi cualquiera puede cumplir criterios alguna vez, el diagnóstico de vida informa poco. Informan más el número, la duración y la forma '
          'de los episodios.'),
         ('Quién la tiene', 'El riesgo del último año fue el doble en mujeres, triple entre los 18 y los 29 años y mayor con ingresos bajos (%s).' % ha),
@@ -108,8 +108,8 @@ def duracion(c, n):
         h.t(222 + v * 28 + 10, y + 5, tx, NEG, 13, col)
     h.t(M0 + 18, 612, 'La caída puede deberse a que los más leves se recuperan primero, y no a que el tiempo empeore la enfermedad.', REG, 10.6, GRIS)
     h.columna(XT, T0, M1, T1, [
-        ('Tres o seis meses', 'La mediana fue de 3 meses en el primer estudio holandés, de 6 en el segundo y de 12 semanas en Baltimore (%s, %s, %s). Cambian la entrevista y la '
-         'década.' % (sp, th, ea)),
+        ('Tres o seis meses', 'La mediana fue de 3 meses en el primer estudio holandés y de 6 en el segundo (%s, %s). En Baltimore fue de 12 semanas, y de 20 en el primer episodio '
+         '(%s).' % (sp, th, ea)),
         ('La cola larga', 'Casi un 20 %% seguía enfermo a los dos años y un 12 %%, a los tres o a los cinco (%s, %s, %s).' % (sp, th, ke)),
         ('Quién tarda más', 'Quien está más grave y quien ya tenía distimia o ansiedad. Tomar fármacos se asoció a episodios largos, probablemente porque los reciben los más enfermos '
          '(%s, %s).' % (sp, th)),
@@ -117,7 +117,7 @@ def duracion(c, n):
         ('Bajar un escalón', 'Con síntomas ya atenuados, la recuperación en la semana siguiente fue 18 veces más probable que con el cuadro completo (%s).' % ke)])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La mayoría de los episodios remite en un año. Casi uno de cada cinco supera los dos años, y uno de cada ocho, los tres.'),
-        ('Qué no demuestra', 'Límite', 'El curso sin tratamiento. En estas cohortes muchos pacientes estaban tratados, y no hay un grupo aleatorizado sin tratar.'),
+        ('Qué no demuestra', 'Límite', 'Que tratarse dé igual. En Países Bajos, tratados y no tratados tardaron parecido (%s), pero nadie los asignó al azar.' % sp),
         ('Para la consulta', 'Orientación', 'Al paciente se le puede decir que lo más probable es que mejore en meses. Eso no justifica esperar: la falta de respuesta se revisa en '
          'semanas, no al final del episodio.')])
     c.showPage()
@@ -152,8 +152,8 @@ def recurrir(c, n):
         ('El sesgo de Berkson', 'Al hospital llegan los que recaen. Su curva describe a los pacientes del hospital, no a la enfermedad.'),
         ('Lo que mejor predice', 'El número de episodios anteriores y los síntomas que quedan. El sexo, el estado civil y la clase social no lo hacen de forma consistente '
          '(%s).' % h0),
-        ('También cuenta la vida', 'En la población, la edad joven, un último episodio grave, la infancia difícil y los problemas persistentes adelantaron la recurrencia '
-         '(%s).' % h3),
+        ('También cuenta la vida', 'En la población, la edad joven, un último episodio grave, la infancia difícil y los problemas persistentes adelantaron la recurrencia. '
+         'A diez años recayó el 3,4 %% sin ninguno de los cinco predictores y el 56,5 %% con tres (%s).' % h3),
         ('El tiempo protege', 'Cuanto más dura la recuperación, menor es el riesgo de recaer (%s). Pero no llega a cero.' % so),
         ('El conjunto', 'En la comunidad y en atención primaria, del 35 al 60 %% se recupera de forma estable y del 10 al 17 %% sigue un curso crónico (%s).' % st)])
     h.conclusiones(TC, 778, [
@@ -247,7 +247,7 @@ def progresion(c, n):
         ('Los registros lo apoyan', 'Entre 20.350 personas ingresadas por primera vez, la recurrencia aumentó con cada episodio, en el unipolar y en el bipolar. Con los años, las dos tasas '
          'se igualaron (%s).' % k8),
         ('La comunidad no', 'En los 92 primeros episodios de Baltimore, el curso fue estable del primero a los siguientes (%s).' % ea),
-        ('La trampa estadística', 'Quien nace más vulnerable tiene más episodios. Comparar a quien lleva seis con quien lleva uno compara personas distintas, no etapas.'),
+        ('La trampa estadística', 'Quien nace más vulnerable tiene más episodios. Comparar a quien lleva seis con quien lleva uno compara personas distintas, no etapas (%s).' % ea),
         ('El umbral', 'El golpe que desencadena el episodio pierde peso hasta el noveno (%s; %s). Es el argumento más fuerte a favor del cambio dentro de la persona.' % (k0, p('acontecimiento'))),
         ('No hay ritmo propio', 'En una misma persona, el tiempo entre recurrencias fue muy variable (%s).' % so)])
     h.conclusiones(TC, 778, [
@@ -314,7 +314,7 @@ def suicidio(c, n):
     h.columna(XT, T0, M1, T1, [
         ('De dónde salió el 15 %', 'De contar qué parte de los muertos había muerto por suicidio, en vez de qué parte de los enfermos. En los jóvenes, que mueren poco de otra cosa, la cifra se infla '
          '(BO).'.replace('BO', bo)),
-        ('El registro danés', 'Tras el primer contacto con psiquiatría, el riesgo absoluto en hombres con depresión unipolar fue del 6,67 %%, frente al 0,72 %% de la población (%s).' % no),
+        ('El registro danés', 'Tras el primer contacto con psiquiatría, el riesgo absoluto en hombres con depresión unipolar fue del 6,67 %%, frente al 0,72 %% de la población. En mujeres, del 3,77 %% frente al 0,26 %% (%s).' % no),
         ('La autolesión', 'Haberse autolesionado duplicó el riesgo en el registro (%s). El intento previo es el factor más fuerte en la revisión (%s).' % (no, ha)),
         ('Anhedonia', 'Se asoció a las ideas suicidas también al controlar la depresión (%s; %s).' % (st, p('anhedonia'))),
         ('Otras láminas', 'La edad y el antidepresivo se tratan en la %s. El litio y el suicidio, en las pp. 827 a 830 del Atlas clínico-geométrico.' % p('suicidioedad'))])
@@ -355,7 +355,7 @@ def buenfinal(c, n):
         ('Una muestra sin filtro', 'Son vecinos de Baltimore que enfermaron durante el estudio. No llegaron por ingreso ni por consulta, y eso evita el sesgo de los hospitales (%s).' % ea),
         ('Una muestra pequeña', 'Fueron 92 casos. Los porcentajes tienen un margen amplio, y pocos rasgos anunciaron el desenlace.'),
         ('El silencio sobre los curados', 'Una relectura de la epidemiología concluye que el carácter crónico está sobrestimado, y que apenas se ha investigado a quien queda bien (%s).' % ro),
-        ('Quién podría ser', 'Los episodios breves y sin complicaciones recurrieron poco: 3,4 %% al año (%s; %s).' % (wa, p('umbral'))),
+        ('Quién podría ser', 'Los episodios breves y sin complicaciones recurrieron poco: 3,4 %% al año, frente al 14,6 %% del resto (%s; %s).' % (wa, p('umbral'))),
         ('Lo que mide la palabra', 'No recaer no equivale a vivir bien. Se propone medir también el buen funcionamiento, más allá de los síntomas (%s).' % ro)])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'Cerca de la mitad de los primeros episodios de la comunidad no se repite. Uno de cada seis o siete se cronifica.'),

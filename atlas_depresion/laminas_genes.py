@@ -1,6 +1,6 @@
 """Capítulo 13, de los genes al acontecimiento: herencia, gen candidato, genoma, acontecimientos, maltrato, serotonina, biotipos e imagen.
 
-A texto completo: Risch 2009, Karg 2011, Border 2019, Kendler 2018b, Drysdale 2017, Tozzi 2024, Moncrieff 2023 y Jauhar 2023. Del resto solo se usa el resumen. Las cifras de
+A texto completo: Risch 2009, Karg 2011, Border 2019, Kendler 2018b, Drysdale 2017, Tozzi 2024, Moncrieff 2023, Jauhar 2023 y Nelson 2017. Del resto solo se usa el resumen. Las cifras de
 Ruhé 2007 y de Culverhouse 2018 por análisis proceden de la tabla de Moncrieff 2023."""
 import math
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
@@ -211,17 +211,18 @@ def maltrato(c, n):
              'Casi la mitad de los adultos deprimidos refiere maltrato en la infancia. Su depresión empieza antes, se cronifica más y responde peor.',
              'E · %s (184 estudios, 2017; E2), %s (192 muestras, 68.830 personas, 2020; E2), %s (24 estudios, 15.485, 2024; E2), %s (2019; E4), %s (681 pacientes crónicos, 2003; análisis '
              'secundario de ensayo, E4), %s (2012; E2)' % (ne, hu, ba, bo, nm, nn))
-    h.panel(M0, T0, XF, T1, 'Riesgo de depresión en el adulto (OR)')
-    _bosque(h, 300, 280, 200, 36, [('Maltrato, estimación menor', ne, 2.66, 2.38, 2.98, VINO), ('Maltrato, estimación mayor', ne, 3.73, 2.88, 4.83, VINO)], .9, 5.5, (1, 2, 5), 1)
-    h.linea(M0 + 18, 286, XF - 18, 286)
-    h.t(M0 + 18, 308, 'Lo que consta y lo que se recuerda: cualquier psicopatología (OR; %s)' % ba, NEG, 12.4, CIRUELA)
-    _bosque(h, 300, 280, 342, 33, [('Recordado por el adulto', 'sin ajustar', 2.21, 1.94, 2.42, CIRUELA), ('Registrado en su momento', 'sin ajustar', 1.56, 1.39, 1.76, AZUL),
+    h.panel(M0, T0, XF, T1, 'Riesgo de depresión en el adulto según la forma de maltrato (OR; %s)' % ne)
+    _bosque(h, 300, 280, 190, 20, [('Abuso emocional', '', 3.73, 2.88, 4.83, VINO), ('Negligencia emocional', '', 3.54, 2.48, 5.04, VINO), ('Abuso físico', '', 2.68, 2.29, 3.12, OCRE),
+                                   ('Abuso sexual', '', 2.66, 2.38, 2.98, OCRE), ('Negligencia física', '', 2.45, 1.63, 3.68, OCRE)], .9, 5.5, (1, 2, 5), 1)
+    h.linea(M0 + 18, 306, XF - 18, 306)
+    h.t(M0 + 18, 327, 'Lo que consta y lo que se recuerda: cualquier psicopatología (OR; %s)' % ba, NEG, 12.4, CIRUELA)
+    _bosque(h, 300, 280, 356, 31, [('Recordado por el adulto', 'sin ajustar', 2.21, 1.94, 2.42, CIRUELA), ('Registrado en su momento', 'sin ajustar', 1.56, 1.39, 1.76, AZUL),
                                    ('Recordado por el adulto', 'ajustado por lo registrado', 2.14, 1.90, 2.42, CIRUELA), ('Registrado en su momento', 'ajustado por lo recordado', 1.27, 1.13, 1.41, AZUL)],
             .9, 5.5, (1, 2, 5), 1)
     h.linea(M0 + 18, 486, XF - 18, 486)
     h.t(M0 + 18, 508, 'Qué cambia en la depresión del adulto maltratado (%s)' % ne, NEG, 12.4, CIRUELA)
     w = (XF - M0 - 36 - 24) / 3
-    for i, (a, b, col) in enumerate([('Empieza antes', 'Inicio más precoz que en quien no fue maltratado.', OCRE), ('Dura más', 'El doble de probable que sea crónica o resistente al tratamiento.', VINO),
+    for i, (a, b, col) in enumerate([('Empieza antes', 'Unos cuatro años antes que en quien no fue maltratado.', OCRE), ('Dura más', 'El doble de probable que sea crónica. También responde peor al tratamiento (OR 1,90).', VINO),
                                      ('Es más grave', 'Sobre todo tras maltrato emocional: insultos, desprecio o abandono afectivo.', CIRUELA)]):
         x = M0 + 18 + i * (w + 12)
         h.caja(x, 522, x + w, 610, mezcla(col, .11), r=6)

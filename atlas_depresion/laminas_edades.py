@@ -1,7 +1,7 @@
 """Capítulo 10, edades de la vida: inicio en la niñez y la adolescencia, tratamiento en jóvenes, conducta suicida y edad, inicio tardío y
 depresión vascular, frontera con la demencia y tratamiento en mayores.
 
-A texto completo: Solmi 2022, Hetrick 2021, Stone 2009, Aizenstein 2016, Lenze 2023, Coupland 2011. El resto se cita por su resumen."""
+A texto completo: Solmi 2022, Hetrick 2021, Stone 2009, Aizenstein 2016, Lenze 2023, Coupland 2011, Hegeman 2012 y Banerjee 2011. El resto se cita por su resumen."""
 import math
 
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,

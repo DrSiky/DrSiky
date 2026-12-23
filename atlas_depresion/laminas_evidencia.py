@@ -1,6 +1,6 @@
 """Capítulo 15, cómo leer la evidencia: magnitud, publicación, escalas, gravedad, distribución, dosis, STAR*D, mantenimiento, retirada y desprescripción.
 
-Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
+Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
 El resto se cita por su resumen. El recuento de los 74 ensayos antiguos sigue el resumen de Turner 2008."""
 import math
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)

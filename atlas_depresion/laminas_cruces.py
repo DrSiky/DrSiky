@@ -1,6 +1,6 @@
 """Capítulo 12, lo que cruza todas las formas: dimensiones, anhedonia, psicomotricidad, cognición, sueño, estacionalidad y experiencia vivida.
 
-A texto completo: Halahakoon 2020, Uher 2012, Baune 2018 y Stanghellini 2023. De Fusar-Poli 2023, Nussbaumer-Streit 2021, Gartlehner 2019 y Cheng 2019 solo se usa
+A texto completo: Halahakoon 2020, Uher 2012, Baune 2018, Stanghellini 2023, Semkovska 2019 y Badenoch 2026. De Fusar-Poli 2023, Nussbaumer-Streit 2021, Gartlehner 2019 y Cheng 2019 solo se usa
 el resumen, igual que del resto. CIE-11: OMS 2026, pp. 42 y 207."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_edades import _par
@@ -257,13 +257,13 @@ def sueno(c, n):
 
 
 def estacional(c, n):
-    ro, pj, nu, ga, ze, mg, lo, la = (cita(x, n) for x in ('Rosenthal 1984', 'Pjrek 2020', 'Nussbaumer-Streit 2021', 'Gartlehner 2019', 'Zelinski 2026', 'Magnusson 2000', 'LoBello 2019',
+    ro, pj, nu, ga, md, ze, mg, lo, la = (cita(x, n) for x in ('Rosenthal 1984', 'Pjrek 2020', 'Nussbaumer-Streit 2021', 'Gartlehner 2019', 'Modell 2005', 'Zelinski 2026', 'Magnusson 2000', 'LoBello 2019',
                                                           'Lam 2016'))
     h = Hoja(c, n, CAP, 'Depresión estacional: rara con entrevista, frecuente en los cuestionarios',
              'La luz y el bupropión tienen ensayos a favor. La relación con la latitud y con la luz del día se discute desde que se describió el síndrome.',
-             'E · %s (29 pacientes, 1984; E5), %s (19 ensayos, 2020; E2), %s (Cochrane, 2021; E2), %s (Cochrane, tres ensayos, 1.100 personas, 2019; E2), %s (Islandia, 1.384, 2026; E4), '
-             '%s (revisión, 2000; E2), %s (encuesta, 2019; E4), %s (122, 2016; E3)' % (ro, pj, nu, ga, ze, mg, lo, la))
-    h.panel(M0, T0, XF, T1, 'Bupropión desde el otoño, estando bien: recurrencia en tres ensayos (%s)' % ga)
+             'E · %s (1984; E5), %s (19 ensayos, 2020; E2), %s (Cochrane, 2021; E2), %s (Cochrane, 2019; E2), %s (sus tres ensayos, 1.042, 2005; E3), %s (Islandia, 1.384, 2026; E4), '
+             '%s (revisión, 2000; E2), %s (encuesta, 2019; E4), %s (122, 2016; E3)' % (ro, pj, nu, ga, md, ze, mg, lo, la))
+    h.panel(M0, T0, XF, T1, 'Bupropión desde el otoño, estando bien: recurrencia en tres ensayos (%s)' % md)
     for i, (a, b) in enumerate([(19, 30), (13, 21), (16, 31)]):
         x = M0 + 40 + i * 150
         for k, (v, col) in enumerate(((a, SALVIA), (b, GRIS))):
@@ -275,8 +275,8 @@ def estacional(c, n):
     h.t(527, 210, 'bupropión de liberación prolongada', MED, 11, TINTA)
     h.punto(516, 226, 5.5, GRIS)
     h.t(527, 230, 'placebo', MED, 11, TINTA)
-    h.parrafo(510, 256, XF - 18 - 510, 'RR 0,56 (IC 95 %: 0,44 a 0,72). Si recae el 30 % cada año, hay que tratar a ocho personas para evitar un episodio. Aumentan las cefaleas, '
-              'el insomnio y las náuseas.', REG, 11.2, 15.4, TINTA, 6)
+    h.parrafo(510, 256, XF - 18 - 510, 'RR 0,56 (IC 95 %%: 0,44 a 0,72). Si recae el 30 %% cada año, hay que tratar a ocho personas para evitar un episodio. Aumentan las cefaleas, '
+              'el insomnio y las náuseas (%s).' % ga, REG, 11.2, 15.4, TINTA, 6)
     h.linea(M0 + 18, 358, XF - 18, 358)
     h.t(M0 + 18, 379, 'Tratar el episodio: respuesta (RR)', NEG, 12.4, CIRUELA)
     _bosque(h, 300, 270, 406, 25, [('Luz intensa frente a luz tenue (%s)' % pj, '', 1.42, 1.08, 1.85, OCRE), ('Fluoxetina frente a placebo (%s)' % nu, '', 1.62, .92, 2.83, GRIS),

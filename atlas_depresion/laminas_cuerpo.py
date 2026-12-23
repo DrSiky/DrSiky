@@ -1,7 +1,7 @@
 """Capítulo 11, cuerpo y sustancias: depresión en la enfermedad médica y su tratamiento, inflamación de bajo grado, antiinflamatorios, depresión
 inducida, alcohol, y metanfetamina y chemsex.
 
-A texto completo: Raison 2013, Osimo 2019, Íncera-Fernández 2021, OMS 2026 (pp. 411, 412, 542 y 543). El resto se cita por su resumen."""
+A texto completo: Raison 2013, Osimo 2019, Íncera-Fernández 2021, Pettinati 2010 (resultados), OMS 2026 (pp. 411, 412, 542 y 543). El resto se cita por su resumen."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_edades import _par
 from laminas_mixta import _pal
@@ -313,7 +313,7 @@ def alcohol(c, n):
          '(%s).' % ag),
         ('Con otras drogas', 'En dependencia de cualquier sustancia, el efecto sobre la depresión fue de 0,38. Donde el ánimo mejoró más, bajó también el consumo, aunque pocos '
          'dejaron del todo la sustancia (%s).' % nu),
-        ('Las dos a la vez', 'Con sertralina y naltrexona, el 83,3 %% no estaba deprimido al final. La diferencia rozó la significación (%s).' % pe),
+        ('Las dos a la vez', 'Con sertralina y naltrexona, el 83,3 %% no estaba deprimido al final. La diferencia rozó la significación, fijada en 0,01 (p = 0,014) (%s).' % pe),
         ('El cannabis', 'El riesgo individual es de moderado a bajo. Importa porque son muchos los adolescentes expuestos (%s).' % go)])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La mejoría de la depresión no arrastra la abstinencia. Cada trastorno necesita su tratamiento, y pueden darse juntos.'),
