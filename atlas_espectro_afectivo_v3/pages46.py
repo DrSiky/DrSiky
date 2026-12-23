@@ -769,6 +769,8 @@ MAP9 = [
                      (100, 'Curso 15: inicio en la adolescencia', 'G · E · I'),
                      ('kidmania', 'Manía infantil: síntomas y paso desde la depresión', 'E · I'),
                      ('dmddhist', 'Manía infantil: de la folie circulaire al DMDD', 'H · E'),
+                     ('dxyouth23', 'Diagnóstico juvenil en la práctica, 2012–2023', 'E · H · I'),
+                     ('pdm3bp', 'Experiencia subjetiva de la bipolaridad juvenil (PDM-3)', 'H · I'),
                      ('kidcomorb', 'Comorbilidad en siete muestras pediátricas', 'E · I'),
                      ('kidtx', 'Fármacos en la manía pediátrica, 2007', 'F · E'),
                      (101, 'Edad avanzada: manía en mayores de 60 años', 'E · I'),
@@ -812,21 +814,23 @@ PROP9 = [
         '(P95, 2018; P41, 2016). Es la conclusión de los autores, no una pauta.'),
     (5, 'Con lactancia y litio, una litemia alta al nacer predijo litemias mayores en el lactante; los autores aconsejan '
         'controlarlo pronto (P109, 2023; 25 díadas).'),
+    (6, 'Explorar la experiencia subjetiva del joven, no solo los criterios (L30, 2026).'),
 ]
 OPEN9 = [
-    (4, 'Risperidona en el embarazo. Mostró un aumento pequeño de malformaciones (RR ajustado 1,26) que requiere más estudio '
-        '(P96, 2016).'),
-    (4, 'Malformaciones cardiacas con litio. En las seis cohortes de P95 no fueron significativas, aOR 1,54 (0,64–3,70); en la '
-        'cohorte de Medicaid, mayor, sí: RR 1,65 (1,02–2,68), con gradiente por dosis (P712, 2017).'),
-    (3, 'Generalización del TEAM. Una muestra con ciclación diaria casi universal y psicosis en tres de cada cuatro no representa '
-        'al adolescente con episodios definidos (P92, 2012).'),
-    (3, 'Tolerancia en mayores. El abandono a las nueve semanas fue alto en los dos brazos del GERI-BD (P94, 2017).'),
+    (4, 'Risperidona en el embarazo: RR ajustado de malformaciones de 1,26, pendiente de confirmar (P96, 2016).'),
+    (4, 'Malformaciones cardiacas con litio: aOR 1,54 (0,64–3,70) en las seis cohortes de P95; en Medicaid, RR 1,65 '
+        '(1,02–2,68), con gradiente por dosis (P712, 2017).'),
+    (3, 'Generalización del TEAM: ciclación diaria casi universal y psicosis en tres de cada cuatro; no representa al joven '
+        'con episodios definidos (P92, 2012).'),
+    (3, 'Tolerancia en mayores: abandono alto en los dos brazos del GERI-BD a las nueve semanas (P94, 2017).'),
+    (4, 'DMDD en la práctica: del 0,06 al 0,67 % en Medicaid de Kentucky, 2012–2017 (P1379, 2020); antipsicóticos en el '
+        '58,9 % con TB y en el 51,0 % con DMDD (P1380, 2022).'),
 ]
 
 
 def chap9cover(n, part):
     return _cover(n, part, '9', 'Poblaciones especiales',
-                  'Trece láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
+                  'Quince láminas sobre la infancia, la edad avanzada, el embarazo y la comorbilidad médica.',
                   '¿Qué cambia en el fenotipo, en la evidencia y en la seguridad del tratamiento según la edad, el embarazo o la '
                   'comorbilidad médica?',
                   'Los ensayos de adultos excluyen o infrarrepresentan a estos grupos. Cada lámina dice de qué población procede su dato '
