@@ -2290,5 +2290,336 @@
   "vol": "392",
   "num": "10161",
   "pags": "2299-2312"
+ },
+ "Fried 2015": {
+  "clave": "U100",
+  "pmid": "25852621",
+  "doi": "10.3389/fpsyg.2015.00309",
+  "autores": [
+   "Fried EI"
+  ],
+  "titulo": "Problematic assumptions have slowed down depression research: why symptoms, not syndromes are the way forward.",
+  "revista": "Front Psychol",
+  "anyo": "2015",
+  "vol": "6",
+  "num": "",
+  "pags": "309"
+ },
+ "Reed 2018": {
+  "clave": "U101",
+  "pmid": "29856568",
+  "doi": "10.1002/wps.20524",
+  "autores": [
+   "Reed GM",
+   "Sharan P",
+   "Rebello TJ",
+   "Keeley JW",
+   "Elena Medina-Mora M",
+   "Gureje O",
+   "Luis Ayuso-Mateos J",
+   "Kanba S",
+   "Khoury B",
+   "Kogan CS",
+   "Krasnov VN",
+   "Maj M",
+   "de Jesus Mari J",
+   "Stein DJ",
+   "Zhao M",
+   "Akiyama T",
+   "Andrews HF",
+   "Asevedo E",
+   "Cheour M",
+   "Domínguez-Martínez T",
+   "El-Khoury J",
+   "Fiorillo A",
+   "Grenier J",
+   "Gupta N",
+   "Kola L",
+   "Kulygina M",
+   "Leal-Leturia I",
+   "Luciano M",
+   "Lusu B",
+   "Nicolas J",
+   "Martínez-López I",
+   "Matsumoto C",
+   "Umukoro Onofa L",
+   "Paterniti S",
+   "Purnima S",
+   "Robles R",
+   "Sahu MK",
+   "Sibeko G",
+   "Zhong N",
+   "First MB",
+   "Gaebel W",
+   "Lovell AM",
+   "Maruta T",
+   "Roberts MC",
+   "Pike KM"
+  ],
+  "titulo": "The ICD-11 developmental field study of reliability of diagnoses of high-burden mental disorders: results among adult patients in mental health settings of 13 countries.",
+  "revista": "World Psychiatry",
+  "anyo": "2018",
+  "vol": "17",
+  "num": "2",
+  "pags": "174-186"
+ },
+ "Boberg 2026": {
+  "clave": "U102",
+  "pmid": "42591784",
+  "doi": "10.3389/fpsyt.2026.1891625",
+  "autores": [
+   "Boberg M",
+   "Henriksen MG",
+   "Berge J",
+   "Fascendini N",
+   "Jandl M",
+   "Karakuła-Juchnowicz H",
+   "Madeira L",
+   "Rossi Grauenfels D",
+   "Soloey-Nilsen H",
+   "Giurgiuca A",
+   "Studart I",
+   "Messas G",
+   "Ojeda Uribe T",
+   "Varela L",
+   "Corral R",
+   "Cermolacce M",
+   "Gozé T",
+   "Franzen L",
+   "Borgwardt S",
+   "Huarcaya-Victoria J",
+   "Karkala K",
+   "Mazaliauskiene R",
+   "Eberhard J",
+   "Schmidt T",
+   "Micoulaud-Franchi JA",
+   "Skodlar B",
+   "Nordgaard J"
+  ],
+  "titulo": "Reliability of psychiatric diagnoses in the 21(st) century.",
+  "revista": "Front Psychiatry",
+  "anyo": "2026",
+  "vol": "17",
+  "num": "",
+  "pags": "1891625"
+ },
+ "Nemeroff 2013": {
+  "clave": "U103",
+  "pmid": "24229007",
+  "doi": "10.1186/1741-7015-11-202",
+  "autores": [
+   "Nemeroff CB",
+   "Weinberger D",
+   "Rutter M",
+   "MacMillan HL",
+   "Bryant RA",
+   "Wessely S",
+   "Stein DJ",
+   "Pariante CM",
+   "Seemüller F",
+   "Berk M",
+   "Malhi GS",
+   "Preisig M",
+   "Brüne M",
+   "Lysaker P"
+  ],
+  "titulo": "DSM-5: a collection of psychiatrist views on the changes, controversies, and future directions.",
+  "revista": "BMC Med",
+  "anyo": "2013",
+  "vol": "11",
+  "num": "",
+  "pags": "202"
+ },
+ "Surís 2016": {
+  "clave": "U104",
+  "pmid": "26797641",
+  "doi": "10.3390/bs6010005",
+  "autores": [
+   "Surís A",
+   "Holliday R",
+   "North CS"
+  ],
+  "titulo": "The Evolution of the Classification of Psychiatric Disorders.",
+  "revista": "Behav Sci (Basel)",
+  "anyo": "2016",
+  "vol": "6",
+  "num": "1",
+  "pags": ""
+ },
+ "Paksarian 2013": {
+  "clave": "U105",
+  "pmid": "26229212",
+  "doi": "10.3928/00485713-20130605-08",
+  "autores": [
+   "Paksarian D",
+   "Mojtabai R"
+  ],
+  "titulo": "Distinguishing Bereavement from Depression in DSM-5: Evidence from Longitudinal Epidemiologic Surveys.",
+  "revista": "Psychiatr Ann",
+  "anyo": "2013",
+  "vol": "43",
+  "num": "6",
+  "pags": "276-282"
+ },
+ "Wakefield 2012a": {
+  "clave": "U106",
+  "pmid": "22652610",
+  "doi": "10.1097/NMD.0b013e318248213f",
+  "autores": [
+   "Wakefield JC",
+   "Schmitz MF"
+  ],
+  "titulo": "Recurrence of depression after bereavement-related depression: evidence for the validity of DSM-IV bereavement exclusion from the Epidemiologic Catchment Area Study.",
+  "revista": "J Nerv Ment Dis",
+  "anyo": "2012",
+  "vol": "200",
+  "num": "6",
+  "pags": "480-5"
+ },
+ "Wakefield 2012b": {
+  "clave": "U107",
+  "pmid": "22294996",
+  "doi": "10.1016/j.wpsyc.2012.01.002",
+  "autores": [
+   "Wakefield JC",
+   "First MB"
+  ],
+  "titulo": "Validity of the bereavement exclusion to major depression: does the empirical evidence support the proposal to eliminate the exclusion in DSM-5?",
+  "revista": "World Psychiatry",
+  "anyo": "2012",
+  "vol": "11",
+  "num": "1",
+  "pags": "3-10"
+ },
+ "Wakefield 2013": {
+  "clave": "U108",
+  "pmid": "23471801",
+  "doi": "10.1002/wps.20015",
+  "autores": [
+   "Wakefield JC",
+   "Schmitz MF"
+  ],
+  "titulo": "When does depression become a disorder? Using recurrence rates to evaluate the validity of proposed changes in major depression diagnostic thresholds.",
+  "revista": "World Psychiatry",
+  "anyo": "2013",
+  "vol": "12",
+  "num": "1",
+  "pags": "44-52"
+ },
+ "Kendler 2008": {
+  "clave": "U109",
+  "pmid": "18708488",
+  "doi": "10.1176/appi.ajp.2008.07111757",
+  "autores": [
+   "Kendler KS",
+   "Myers J",
+   "Zisook S"
+  ],
+  "titulo": "Does bereavement-related major depression differ from major depression associated with other stressful life events?",
+  "revista": "Am J Psychiatry",
+  "anyo": "2008",
+  "vol": "165",
+  "num": "11",
+  "pags": "1449-55"
+ },
+ "Kendler 2010": {
+  "clave": "U110",
+  "pmid": "20008944",
+  "doi": "10.1176/appi.ajp.2009.09081155",
+  "autores": [
+   "Kendler KS",
+   "Muñoz RA",
+   "Murphy G"
+  ],
+  "titulo": "The development of the Feighner criteria: a historical perspective.",
+  "revista": "Am J Psychiatry",
+  "anyo": "2010",
+  "vol": "167",
+  "num": "2",
+  "pags": "134-42"
+ },
+ "Kendler 2018": {
+  "clave": "U111",
+  "pmid": "29554991",
+  "doi": "10.1017/S0033291718000533",
+  "autores": [
+   "Kendler KS"
+  ],
+  "titulo": "Historical precedents for the DSM-III bereavement exclusion criteria for major depression.",
+  "revista": "Psychol Med",
+  "anyo": "2018",
+  "vol": "48",
+  "num": "16",
+  "pags": "2794-2803"
+ },
+ "Kiloh 1977": {
+  "clave": "U112",
+  "pmid": "336020",
+  "doi": "10.3109/00048677709159553",
+  "autores": [
+   "Kiloh LG",
+   "Garside RF"
+  ],
+  "titulo": "Depression: a multivariate study of Sir Aubrey Lewis's data on melancholia.",
+  "revista": "Aust N Z J Psychiatry",
+  "anyo": "1977",
+  "vol": "11",
+  "num": "3",
+  "pags": "149-56"
+ },
+ "Carroll 1981": {
+  "clave": "U113",
+  "pmid": "7458567",
+  "doi": "10.1001/archpsyc.1981.01780260017001",
+  "autores": [
+   "Carroll BJ",
+   "Feinberg M",
+   "Greden JF",
+   "Tarika J",
+   "Albala AA",
+   "Haskett RF",
+   "James NM",
+   "Kronfol Z",
+   "Lohr N",
+   "Steiner M",
+   "de Vigne JP",
+   "Young E"
+  ],
+  "titulo": "A specific laboratory test for the diagnosis of melancholia. Standardization, validation, and clinical utility.",
+  "revista": "Arch Gen Psychiatry",
+  "anyo": "1981",
+  "vol": "38",
+  "num": "1",
+  "pags": "15-22"
+ },
+ "Kendell 1976": {
+  "clave": "U114",
+  "pmid": "938800",
+  "doi": "10.1192/bjp.129.1.15",
+  "autores": [
+   "Kendell RE"
+  ],
+  "titulo": "The classification of depressions: a review of contemporary confusion.",
+  "revista": "Br J Psychiatry",
+  "anyo": "1976",
+  "vol": "129",
+  "num": "",
+  "pags": "15-28"
+ },
+ "Carney 1965": {
+  "clave": "U115",
+  "pmid": "14337413",
+  "doi": "10.1192/bjp.111.477.659",
+  "autores": [
+   "CARNEY MW",
+   "ROTH M",
+   "GARSIDE RF"
+  ],
+  "titulo": "THE DIAGNOSIS OF DEPRESSIVE SYNDROMES AND THE PREDICTION OF E.C.T. RESPONSE.",
+  "revista": "Br J Psychiatry",
+  "anyo": "1965",
+  "vol": "111",
+  "num": "",
+  "pags": "659-74"
  }
 }

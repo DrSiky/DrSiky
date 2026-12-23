@@ -1,10 +1,10 @@
-"""Parte I, la categoría (capítulos 1 a 3): cinco láminas.
+"""Parte I, la categoría (capítulos 1 a 3): combinaciones, criterios, depresión neurótica, perfiles y clases.
 
 Las cifras proceden del texto completo (Zimmerman, Akiskal, Fried y Nesse, van Loo) o del resumen de PubMed (Fried 2017,
 Kessing, Ghaemi, Parker). Los valores derivados por resta o división se señalan en
 la propia lámina."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
-                    REG, MED, NEG)
+                    REG, MED, NEG, PAG)
 
 XF, XT = 772, 796          # borde derecho de la figura y borde izquierdo de la prosa
 T0, T1, TC = 136, 628, 650  # panel y franja de conclusiones
@@ -74,7 +74,7 @@ def combinaciones(c, n):
          'defecto de aplicación, sino una consecuencia de la definición.'),
         ('Qué no demuestra', 'Límite', 'Que haya 170 enfermedades. Una misma causa puede dar cuadros variados, y dos cuadros iguales '
          'pueden tener causas distintas.'),
-        ('Para la consulta', 'Lectura del autor', 'El diagnóstico informa de que se supera un umbral. Falta describir qué síntomas '
+        ('Para la consulta', 'Orientación', 'El diagnóstico informa de que se supera un umbral. Falta describir qué síntomas '
          'dominan, desde cuándo y en qué persona.')])
     c.showPage()
 
@@ -127,7 +127,7 @@ def criterios(c, n):
          'culpa, la psicomotricidad y las ideas de muerte.'),
         ('Qué no demuestra', 'Límite', 'Que haya un salto entre formas. Parte del aumento es aritmético, porque quien cumple ocho de '
          'nueve criterios solo puede carecer de uno.'),
-        ('Para la consulta', 'Lectura del autor', 'La inhibición observable, la culpa y las ideas de muerte orientan más que el total. '
+        ('Para la consulta', 'Orientación', 'La inhibición observable, la culpa y las ideas de muerte orientan más que el total. '
          'Hay que buscarlas aunque la suma ya esté completa.')])
     c.showPage()
 
@@ -195,7 +195,7 @@ def neurotica(c, n):
          'diagnóstico afectivo del carácter en dos ejes.'),
         ('Qué se discute', 'E4 y E6', 'Ghaemi propone recuperar el término para cuadros leves o moderados y ansiosos (%s). El registro '
          'danés no lo apoya: el diagnóstico fue poco estable, aunque con más reingresos que el endógeno (%s).' % (g, k)),
-        ('Para la consulta', 'Lectura del autor', 'Una depresión comprensible exige la misma búsqueda de hipomanía, consumo, enfermedad '
+        ('Para la consulta', 'Orientación', 'Una depresión comprensible exige la misma búsqueda de hipomanía, consumo, enfermedad '
          'médica y estilo de carácter que cualquier otra.')])
     c.showPage()
 
@@ -254,17 +254,16 @@ def perfiles(c, n):
          'hipersomnia y agitación de inhibición. Es una simplificación que tiende a reducir el número de perfiles (%s).' % f),
         ('Un grupo sin centro', 'El perfil más común reunía al 1,8 %% de la muestra. Era además el de quienes puntuaban bajo en todo; el '
          'segundo tenía todos los síntomas salvo la hipersomnia y las ideas suicidas (%s).' % f),
-        ('Por qué aquí hay más que en la consulta', 'En la p. 1 se contaron 170 combinaciones. La diferencia está en el grano: allí se '
-         'combinan criterios, con un mínimo de cinco; aquí, síntomas, sin umbral (%s, %s).' % (z, f)),
-        ('Escalas que miden otra cosa', 'Siete escalas de depresión de uso común reúnen 52 síntomas distintos y su solapamiento medio '
-         'es de 0,36, donde 1 sería la coincidencia plena. El 40 %% de los síntomas aparece en una sola escala '
-         '(%s).' % f2)])
+        ('Por qué aquí hay más que en la consulta', 'En la p. %d se contaron 170 combinaciones. La diferencia está en el grano: allí se '
+         'combinan criterios, con un mínimo de cinco; aquí, síntomas, sin umbral (%s, %s).' % (PAG['combinaciones'], z, f)),
+        ('Tampoco hay una sola escala', 'Los instrumentos que miden la depresión discrepan en lo que preguntan. Siete escalas de uso '
+         'común reúnen 52 síntomas y se solapan poco (%s; p. %d).' % (f2, PAG['escalas']))])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'Los participantes de un gran ensayo no formaban un grupo homogéneo. La puntuación total borra '
          'diferencias que podrían importar para la respuesta.'),
         ('Qué no demuestra', 'Límite', 'Que cada perfil responda a un tratamiento propio. Es una hipótesis que necesita ensayos por '
          'síntomas o por formas clínicas.'),
-        ('Para la consulta', 'Lectura del autor', 'Conviene registrar los síntomas uno a uno, y no solo la suma, y repetir siempre la '
+        ('Para la consulta', 'Orientación', 'Conviene registrar los síntomas uno a uno, y no solo la suma, y repetir siempre la '
          'misma escala en el mismo paciente.')])
     c.showPage()
 
@@ -341,9 +340,7 @@ def clases(c, n):
          'repetidos hasta 2012.'),
         ('Qué no demuestra', 'Límite', 'Que las formas no existan. Los signos observables, el curso y la biología no entraban en los '
          'análisis, y lo que no se mide no puede aparecer.'),
-        ('Para la consulta', 'Lectura del autor', 'La melancolía, la psicosis o la atipicidad se buscan explorando. No surgen de un '
+        ('Para la consulta', 'Orientación', 'La melancolía, la psicosis o la atipicidad se buscan explorando. No surgen de un '
          'cuestionario de síntomas comunes.')])
     c.showPage()
 
-
-LAMINAS = [combinaciones, criterios, neurotica, perfiles, clases]

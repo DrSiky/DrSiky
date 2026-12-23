@@ -29,6 +29,14 @@ REG, MED, NEG, LIG = 'Roboto-Regular', 'Roboto-Medium', 'Roboto-Bold', 'Roboto-L
 AVISOS = []
 REFS = json.load(open(os.path.join(os.path.dirname(__file__), 'fuentes.json'), encoding='utf-8'))
 USADAS = {}
+PAG = {}  # nombre de la lámina -> página
+NORMAS = {  # manuales y clasificaciones, sin registro en PubMed
+    'APA 2022': dict(clave='N01', txt='American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5.ª ed., '
+                     'texto revisado (DSM-5-TR). Washington: APA; 2022.', url='https://doi.org/10.1176/appi.books.9780890425787'),
+    'OMS 2026': dict(clave='N02', txt='Organización Mundial de la Salud. CIE-11: Descripciones clínicas y requisitos diagnósticos para los '
+                     'trastornos mentales, del comportamiento y del neurodesarrollo. Edición española de J. L. Ayuso Mateos. Editorial '
+                     'Médica Panamericana; 2026 (original en inglés, 2024). ISBN 978-84-1106-594-8.',
+                     url='https://iris.who.int/handle/10665/375767')}
 
 
 def registrar():
@@ -41,7 +49,7 @@ def cita(et, pag):
     USADAS.setdefault(et, [])
     if pag not in USADAS[et]:
         USADAS[et].append(pag)
-    return REFS[et]['clave']
+    return NORMAS[et]['clave'] if et in NORMAS else REFS[et]['clave']
 
 
 def ancho(s, f, t):

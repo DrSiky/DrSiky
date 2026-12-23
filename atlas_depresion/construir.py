@@ -1,33 +1,58 @@
-"""Compila el cuaderno: python3 construir.py salida.pdf"""
+"""Compila la obra: python3 construir.py salida.pdf"""
+import re
 import sys
 
 import lienzo as L
-from laminas_categoria import LAMINAS
+from laminas_categoria import clases, combinaciones, criterios, neurotica, perfiles
+from laminas_criterio import duelo, escalas, fiabilidad, manuales, separar, umbral
+from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
+
+LAMINAS = [guia,
+           combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
+           separar, neurotica, sintesis2,
+           perfiles, escalas, clases, sintesis3]
 
 
 def referencias(c, n):
-    h = L.Hoja(c, n, 'BIBLIOGRAFÍA', 'Fuentes de estas láminas',
-               'Cada clave remite a un artículo original comprobado en PubMed. Entre corchetes, las páginas en que se cita.',
-               'E1 guía  ·  E2 metaanálisis o revisión sistemática  ·  E3 ensayo  ·  E4 cohorte, transversal o post hoc  ·  E5 serie '
-               '·  E6 opinión de experto  ·  E7 preclínico')
-    b = 152
-    for et, pags in sorted(L.USADAS.items(), key=lambda kv: L.REFS[kv[0]]['clave']):
-        if not pags:
+    """Bibliografía a dos columnas; añade páginas hasta agotar las fuentes citadas."""
+    filas = []
+    for et, pags in L.USADAS.items():
+        d = ', '.join(map(str, sorted(pags)))
+        if et in L.NORMAS:
+            r = L.NORMAS[et]
+            filas.append((r['clave'], '%s [%s]' % (r['txt'], d), r['url']))
             continue
         r = L.REFS[et]
-        aut = ', '.join(r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
-        s = '%s. %s %s. %s;%s%s:%s. doi:%s. PMID %s. [%s]' % (
+        aut = ', '.join(re.sub(r'\b[A-ZÑ]{4,}\b', lambda m: m.group().title(), a) for a in r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
+        filas.append((r['clave'], ('%s. %s %s. %s;%s%s:%s. doi:%s. PMID %s. [%s]' % (
             aut, r['titulo'], r['revista'], r['anyo'], r['vol'], '(%s)' % r['num'] if r['num'] else '', r['pags'], r['doi'],
-            r['pmid'], ', '.join(map(str, pags)))
-        h.t(L.M0, b, r['clave'], L.NEG, 11.5, L.VINO)
-        b1 = h.parrafo(L.M0 + 52, b, L.M1 - L.M0 - 52, s, L.REG, 11.5, 16)
-        c.linkURL('https://doi.org/' + r['doi'], (L.M0, L.H - b1 + 8, L.M1, L.H - b + 12), relative=0)
-        b = b1 + 10
+            r['pmid'], d)).replace(':. doi', '. doi'), 'https://doi.org/' + r['doi']))
+    filas.sort()
+    w = (L.M1 - L.M0 - 30) / 2
+    h, col, b = None, 0, 0
+    for k, s, url in filas:
+        lineas = L.partir(s, L.REG, 11, w - 46)
+        if h is None or b + 15 * len(lineas) > 782:
+            if h is not None and col == 0:
+                col, b = 1, 150
+            else:
+                if h is not None:
+                    c.showPage()
+                    n += 1
+                h = L.Hoja(c, n, 'BIBLIOGRAFÍA', 'Fuentes', 'Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se '
+                           'cita cada fuente.', '')
+                col, b = 0, 150
+        x = L.M0 + col * (w + 30)
+        h.t(x, b, k, L.NEG, 11, L.VINO)
+        b1 = h.parrafo(x + 46, b, w - 46, s, L.REG, 11, 15)
+        c.linkURL(url, (x, L.H - b1 + 8, x + w, L.H - b + 12), relative=0)
+        b = b1 + 9
     c.showPage()
 
 
 def main(ruta):
     c = L.nuevo(ruta, 'El espectro depresivo mayor')
+    L.PAG.update({f.__name__: i + 1 for i, f in enumerate(LAMINAS)})
     for i, f in enumerate(LAMINAS):
         f(c, i + 1)
     referencias(c, len(LAMINAS) + 1)
