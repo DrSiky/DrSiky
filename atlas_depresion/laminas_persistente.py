@@ -1,6 +1,6 @@
 """Capítulo 6, depresión persistente: formas de curso, diez años, distimia subafectiva, fármacos y psicoterapia.
 
-A texto completo: Blanco 2010, Machmutow 2019, Kocsis 2009. El resto se cita por su resumen."""
+A texto completo: Garyfallos 1999, El-Mallakh 2011, Meister 2016, Blanco 2010, Machmutow 2019, Kocsis 2009. El resto se cita por su resumen."""
 import math
 
 from lienzo import (H, Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
@@ -189,8 +189,8 @@ def subafectiva(c, n):
          'enfermedad afectiva y al fármaco (%s).' % a3),
         ('Qué dicen las familias', 'Entre los parientes de distímicos hay más depresión mayor que en los controles, y más distimia que entre los '
          'parientes de deprimidos episódicos. Está unida a la depresión y tiene algo propio (%s).' % k5),
-        ('La personalidad', 'Los trastornos de la personalidad son más frecuentes en la distimia que en la depresión episódica, sobre todo si empezó pronto '
-         '(%s). Eso no aclara cuál fue primero.' % ga)])
+        ('La personalidad', 'Tenía algún trastorno de la personalidad el 70 %% de los distímicos y el 41 %% de los deprimidos mayores; el límite, el 28 y el 6 %%. '
+         'Con inicio temprano fue el 83 %%, y con inicio tardío, el 54 %% (%s). No aclara cuál fue primero.' % ga)])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La distimia pertenece a la familia de la depresión mayor. La división de Akiskal acierta en la clínica y '
          'falla en la familia y la infancia.'),

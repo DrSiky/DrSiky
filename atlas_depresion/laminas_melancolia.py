@@ -1,6 +1,6 @@
 """Capítulo 4, melancolía: signo psicomotor, estabilidad, eje del cortisol, tratamiento y autonomía.
 
-A texto completo: Tamada 2021, Lamers 2012, Gili 2012, Parker 2010 y Lam 2024. El resto se cita por su resumen."""
+A texto completo: Fink 2007, Milaneschi 2016, Juruena 2018, van Diermen 2018, Tamada 2021, Lamers 2012, Gili 2012, Parker 2010 y Lam 2024. El resto se cita por su resumen."""
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -360,7 +360,7 @@ def expediente(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'E2 y E4', 'La melancolía del DSM se confunde en gran parte con la gravedad. Eso cuestiona la lista de síntomas, no '
          'necesariamente la idea.'),
-        ('Qué se discute', 'E6', 'Parker y Fink piden un diagnóstico propio, definido por signos y curso (%s). Tondo ve un estado dependiente de la '
+        ('Qué se discute', 'E6', 'Parker y Fink piden un diagnóstico propio, definido por signos; Fink añade el cortisol y el sueño (%s). Tondo ve un estado dependiente de la '
          'gravedad y conserva el especificador (%s).' % (r('Parker 2010', 'Fink 2007'), r('Tondo 2020'))),
         ('Para la consulta', 'Orientación', 'Escribir «con características melancólicas» exige haber observado la inhibición o la agitación y haber '
          'preguntado por la reactividad. La gravedad se anota aparte.')])

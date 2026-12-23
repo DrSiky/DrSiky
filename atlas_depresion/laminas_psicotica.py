@@ -1,6 +1,6 @@
 """Capítulo 5, depresión psicótica: frecuencia, riesgos y curso, tratamiento agudo, recaída y mifepristona.
 
-A texto completo: Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014 y Gournellis 2018, también."""
+A texto completo: Kruizinga 2021, Flint 2019, Voineskos 2020, Farahani 2012, Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014 y Gournellis 2018, también."""
 import math
 
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
@@ -256,8 +256,8 @@ def recaida(c, n):
          'dejó de ser significativa (%s). El mayor de ellos sí la demuestra.' % a),
         ('Qué anuncia la recaída', 'El número de episodios previos, los síntomas residuales y la alteración psicomotora (%s). Una '
          'puntuación CORE más alta predijo también menos remisión con estos fármacos (%s).' % (f3, f2)),
-        ('El coste en la corteza', 'En los que siguieron bien, la olanzapina adelgazó la corteza de ambos hemisferios frente al placebo. También '
-         'la adelgazó recaer sin ella (%s). Los autores defienden el fármaco durante la enfermedad activa.' % v)])
+        ('El coste en la corteza', 'En los que siguieron bien, la olanzapina adelgazó la corteza de ambos hemisferios frente al placebo. En un '
+         'análisis posterior, también la adelgazó recaer sin ella (%s). Los autores defienden el fármaco durante la enfermedad activa.' % v)])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E3', 'Retirar la olanzapina a los dos meses de la remisión aumenta mucho la recaída en los ocho o nueve meses '
          'siguientes.'),

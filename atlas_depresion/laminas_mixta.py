@@ -1,7 +1,7 @@
 """Capítulo 7, depresión ansiosa, atípica y mixta: pronóstico, inhibidores de la monoaminooxidasa, perfil inmunometabólico,
 criterios de la depresión mixta y ensayos.
 
-A texto completo: Durgam 2025, Penninx 2025, Park 2026. El resto se cita por su resumen."""
+A texto completo: Koukopoulos 2007, Sani 2014 y 2018, Tsai 2017, Swann 2017, Durgam 2025, Penninx 2025, Park 2026. El resto se cita por su resumen."""
 import math
 
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
@@ -241,15 +241,16 @@ def mixtacriterio(c, n):
     for i, (nom, v) in enumerate([('Agitación psíquica o tensión', 97), ('Sin inhibición', 82), ('Sufrimiento dramático o llanto', 53),
                                   ('Locuacidad', 49), ('Pensamiento acelerado', 48)]):
         _pal(h, 586, 118, 100, 396 + i * 28, nom, v, VINO)
-    h.parrafo(404, 550, 350, 'Criterios de Koukopoulos en la consulta (%s). En la mitad, el cuadro mixto se asoció a un antidepresivo, sin que el '
-              'diseño permita atribuirle la causa.' % s4, REG, 10.6, 14.4, GRIS, 4)
+    h.parrafo(404, 550, 350, 'Pacientes de Roma con tres o más de ocho síntomas (%s): 124 bipolares, 72 con depresión mayor y 23 en su primer '
+              'episodio. En la mitad, el cuadro se asoció a un antidepresivo, sin que el diseño permita atribuirle la causa.' % s4,
+              REG, 10.6, 14.4, GRIS, 5)
     h.columna(XT, T0, M1, T1, [
         ('La discrepancia', 'Koukopoulos llamó a los criterios del DSM-5 una despedida de la depresión mixta. Exigen los síntomas menos frecuentes de ese '
          'estado (%s).' % k4),
         ('Cuánto hay según el DSM-5', 'El 11,6 % de los episodios depresivos en el metaanálisis (NA). En población, el 15,5 % de las depresiones mayores '
          '(HA). En 3.000 mujeres coreanas, el 4,6 % (PK).'.replace('NA', na).replace('HA', ha).replace('PK', pk)),
-        ('Cuánto según Koukopoulos', 'Un tercio de 1.026 depresiones en su centro de Roma (%s). Su grupo elaboró después una escala, con dos dimensiones: ira y '
-         'excitación psicomotora (%s).' % (k7, sa)),
+        ('Cuánto según Koukopoulos', 'Un tercio de 1.026 depresiones en su centro de Roma, y el 30 %% de las 355 unipolares (%s). Su grupo elaboró después '
+         'una escala, con dos dimensiones: ira y excitación psicomotora (%s).' % (k7, sa)),
         ('¿Sigue siendo unipolar?', 'Entre los agitados, tener dos síntomas maníacos se asoció a familiares con trastorno bipolar I y a más ideas de suicidio '
          '(%s). Umbrales y bipolaridad: Atlas, pp. 160 y 164–166.' % mj)])
     h.conclusiones(TC, 778, [
@@ -308,7 +309,7 @@ def mixtaensayos(c, n):
          'la lumateperona se ha probado a la vez en depresión unipolar y bipolar (%s).' % xi),
         ('Qué dicen las guías', 'CANMAT sitúa la lurasidona en segunda línea para la depresión mayor con rasgos mixtos (%s).' % la),
         ('La advertencia de Roma', 'Koukopoulos sostuvo que el antidepresivo agrava estos cuadros, y prefería neurolépticos, anticonvulsivos o terapia '
-         'electroconvulsiva (K7). En su grupo, la mitad de los casos se asoció a un antidepresivo (S4).'.replace('K7', k7).replace('S4', s4)),
+         'electroconvulsiva (K7). En su serie de 2014, con más de la mitad de bipolares, el 51 % de los casos se asoció a un antidepresivo (S4).'.replace('K7', k7).replace('S4', s4)),
         ('Cómo pesarla', 'Son series sin asignación al azar y sin comparador. La asociación es plausible, y la causalidad no está probada: el estado '
          'mixto pudo ser también el motivo de tratar.')])
     h.conclusiones(TC, 778, [

@@ -1,7 +1,7 @@
 """Capítulo 8, los bordes: depresión subumbral, semanas con síntomas, qué hacer por debajo del umbral, desmoralización y
 trastorno de adaptación, y duelo prolongado.
 
-A texto completo: Zhang 2023, Barbui 2011, Shear 2016. El resto se cita por su resumen."""
+A texto completo: Judd 1998, Conradi 2011, Ayuso-Mateos 2010, Zhang 2023, Barbui 2011, Shear 2016. El resto se cita por su resumen."""
 import math
 
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
@@ -75,9 +75,9 @@ def subumbral(c, n):
 def doceanos(c, n):
     j8, j0, pa, co = (cita(x, n) for x in ('Judd 1998', 'Judd 2000', 'Paykel 1995', 'Conradi 2011'))
     h = Hoja(c, n, CAP, 'Doce años, semana a semana',
-             'Seguidos cada semana, los deprimidos pasaron más de la mitad del tiempo con síntomas. Casi tres cuartas partes de ese tiempo transcurrieron '
+             'Seguidos semana a semana hasta doce años, los deprimidos pasaron más de la mitad del tiempo con síntomas. Casi tres cuartas partes de ese tiempo transcurrieron '
              'por debajo del umbral mayor.',
-             'E · %s (431 pacientes, 12 años, 1998; E4), %s (96 pacientes tras el primer episodio, 2000; E4), %s (60 remitidos, 1995; E4), %s (267 pacientes '
+             'E · %s (431 pacientes, hasta 12 años, 1998; E4), %s (96 pacientes tras el primer episodio, 2000; E4), %s (60 remitidos, 1995; E4), %s (267 pacientes '
              'de atención primaria, 2011; E4)' % (j8, j0, pa, co))
     h.panel(M0, T0, XF, T1, 'De cada cien semanas de seguimiento (%s)' % j8)
     seq = [(15, VINO, 'depresión mayor'), (27, OCRE, 'menor o distimia'), (17, mezcla(OCRE, .45), 'subumbral'), (41, SALVIA, 'sin síntomas')]
@@ -95,6 +95,7 @@ def doceanos(c, n):
     h.t(M0 + 18, 343, 'Semanas con síntomas según los antecedentes', NEG, 12.8, CIRUELA)
     for i, (nom, v) in enumerate([('Primer episodio', 46), ('Depresión recurrente', 65), ('Depresión doble', 72)]):
         _pal(h, 190, 140, 100, 368 + i * 30, nom, v, VINO)
+    h.parrafo(M0 + 18, 460, 340, 'Cifras del resumen. La tabla 4 da 46, 61 y 67 %.', REG, 10.6, 14.4, GRIS, 2)
     h.t(412, 343, 'Recaída según el residuo tras remitir (%s)' % pa, NEG, 12.8, CIRUELA)
     for i, (nom, v, col, s) in enumerate([('Con síntomas residuales', 76, VINO, '13 de 17'), ('Sin ellos', 25, SALVIA, '10 de 40')]):
         _pal(h, 572, 90, 100, 368 + i * 34, nom, v, col)
@@ -111,8 +112,10 @@ def doceanos(c, n):
         h.t(x0 + an * a / 100 - 8, y + 4, '%d a %d %%' % (a, b), NEG, 11.6, col, 'd')
     h.t(M0 + 18, 598, 'Son los tres síntomas dominantes: dificultad para pensar o concentrarse, falta de energía y problemas de sueño.', REG, 11, TINTA)
     h.columna(XT, T0, M1, T1, [
-        ('Un cuadro que se mueve', 'El nivel cambió 1,8 veces al año. Nueve de cada diez pacientes pasaron por tres o cuatro niveles. Para los autores son '
-         'grados de una sola enfermedad (%s).' % j8),
+        ('Un cuadro que se mueve', 'El nivel cambió 1,8 veces al año. Entre 385 pacientes con dos años o más de '
+         'seguimiento, el 88 %% pasó por tres o cuatro niveles. Un 22,6 %% no tuvo ni una semana libre de síntomas (%s).' % j8),
+        ('Qué seguimiento fue', 'Duró 8,7 años de media, y el 45 %% completó los doce. En las semanas de depresión mayor, solo en el 61 %% se tomaba un '
+         'antidepresivo: el curso descrito no refleja un tratamiento continuo (%s).' % j8),
         ('Tras el primer episodio', 'Quienes conservaron síntomas leves recayeron antes, tuvieron más episodios y menos semanas libres durante doce '
          'años. Eran 26, frente a 70 sin síntomas (%s).' % j0),
         ('Qué los anuncia', 'Aparecen más cuanto más grave fue el episodio. En ese estudio no dependieron de la duración previa, de la distimia ni de una '
@@ -340,7 +343,7 @@ def sintesis8(c, n):
         ('Establecido', [
             ('El 11 % de la población tiene depresión subumbral, y su riesgo de depresión mayor se multiplica por dos o tres.', 'Empírica · E2 · %s · %s' % (
                 r('Zhang 2023', 'Lee 2019'), p('subumbral'))),
-            ('Tras una depresión mayor, el 59 % de las semanas de doce años transcurre con síntomas, casi siempre por debajo del umbral mayor.',
+            ('Tras una depresión mayor, el 59 % de las semanas de seguimiento transcurre con síntomas, casi siempre por debajo del umbral mayor.',
              'Empírica · E4 · %s · %s' % (r('Judd 1998'), p('doceanos'))),
             ('Los síntomas residuales anuncian la recaída: 76 % frente a 25 %.', 'Empírica · E4 · %s · %s' % (
                 r('Paykel 1995', 'Judd 2000'), p('doceanos'))),
