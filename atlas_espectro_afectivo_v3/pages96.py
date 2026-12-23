@@ -143,7 +143,7 @@ def light_cover(items, sub_old, sub_new):
     return out
 
 
-def back_cover(cover, last, ax0, axend, bib0, grand):
+def back_cover(cover, last, ax0, axend, bib0, grand, idx=None):
     """Lote 77: la portada original oscura, reescrita como contraportada (sin folio)."""
     import annex313 as AX
     it = AX._base(cover)
@@ -157,7 +157,8 @@ def back_cover(cover, last, ax0, axend, bib0, grand):
         'de lo establecido, lo propuesto y lo abierto. Cada lámina declara el tipo de sus afirmaciones, su nivel de evidencia (E1–E7) '
         'y sus fuentes, y separa lo que dice la fuente de lo que interpreta el atlas.' % last,
         'Anexo con las fichas técnicas de trece monoterapias bipolares del Atlas Glífico (pp. %d–%d) y bibliografía verificada en '
-        'PubMed y en las agencias reguladoras (pp. %d–%d).' % (ax0, axend, bib0, grand),
+        'PubMed y en las agencias reguladoras (pp. %d–%d)%s.' % (ax0, axend, bib0, grand,
+                                                                 '' if not idx else '; rutas de lectura e índices ordinal, de materias, de fármacos, de estudios y de autores (pp. %d–%d)' % idx),
         'Las formas geométricas son conceptuales: no son frecuencias poblacionales, pronósticos ni dosis, y no están calibradas para '
         'el caso individual.',
     ]
