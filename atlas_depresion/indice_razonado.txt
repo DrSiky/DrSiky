@@ -1,0 +1,67 @@
+La depresión mayor es una categoría sin teoría: exige cinco síntomas de nueve y no pregunta de dónde vienen. Bajo ese nombre conviven formas de origen, curso y respuesta distintos que se solapan sin fundirse. De ahí la imagen de la quimera, un cuerpo hecho de partes de procedencia diversa. El cuaderno separa esas partes, muestra dónde se cruzan y valora con qué grado de evidencia se sostiene cada una.
+
+## Alcance
+
+**Entra.** Las depresiones sin manía ni hipomanía: la categoría de los manuales, sus formas clínicas, los contextos en que aparecen, las dimensiones que las recorren, su biología, su curso y su tratamiento.
+
+**No se repite.** Lo que ya tiene lámina en el *Atlas clínico-geométrico del espectro afectivo* se cita por su página y no se vuelve a dibujar. La historia se trata dentro de cada tema y sin capítulo propio.
+
+**La frontera.** Una parte de estas depresiones termina siendo bipolar. El cuaderno da la señal de alarma y remite al atlas para el diagnóstico diferencial.
+
+**Extensión orientativa.** Dieciséis capítulos y entre 120 y 150 láminas, con guía de lectura, glosario, síntesis por capítulo, bibliografía e índices.
+
+## Capítulos
+
+### Parte I. La categoría
+
+**1. Una categoría sin teoría.** Criterios del DSM-5-TR y la CIE-11, origen del umbral de cinco síntomas, fiabilidad entre clínicos y supresión de la exclusión por duelo. *Figuras:* combinaciones diagnósticas posibles y observadas; coeficientes kappa; duelo frente a otras pérdidas. *Anclaje:* {Zimmerman 2015}, {Regier 2013}, {Wakefield 2007}, {Zisook 2012}. *Atlas:* p. 18.
+
+**2. De las dos depresiones a una.** Endógena y reactiva, psicótica y neurótica, y la fusión de 1980. Destino de los pacientes que recibían el diagnóstico de depresión neurótica y propuesta de recuperarlo. *Figuras:* seguimiento de cien depresiones neuróticas; estabilidad de los tres diagnósticos clásicos. *Anclaje:* {Kiloh 1963}, {Akiskal 1978}, {Kessing 2004}, {Shorter 2007}, {Ghaemi 2008}. *Atlas:* pp. 15–17.
+
+**3. Heterogeneidad.** Perfiles sintomáticos, escalas que no miden lo mismo, búsqueda estadística de subtipos y consecuencias de definir el caso con pocas preguntas. *Figuras:* perfiles únicos en STAR*D; cincuenta y dos síntomas en siete escalas; clases latentes. *Anclaje:* {Fried y Nesse 2015a}, {Fried y Nesse 2015b}, {Fried 2017}, {van Loo 2012}, {Østergaard 2011}, {Cai 2020}. *Atlas:* p. 536.
+
+### Parte II. Las formas
+
+**4. Melancolía.** Signos frente a síntomas, psicomotricidad, eje hipotálamo-hipofisario, y defensa y crítica de su autonomía. *Figuras:* medida CORE; melancólica frente a atípica por marcador. *Anclaje:* {Parker 1994}, {Fink 2007}, {Parker 2010}, {Lamers 2013}, {Gold 2002}. *Atlas:* pp. 15, 16 y 62.
+
+**5. Depresión psicótica.** Frecuencia, congruencia afectiva, desenlace, paso a trastorno bipolar y tratamiento combinado. *Figuras:* gráfico de bosque de la revisión Cochrane; curva de recaída con y sin olanzapina. *Anclaje:* {Jääskeläinen 2018}, {Østergaard 2014}, {Nietola 2018}, {Flint 2019}, {Kruizinga 2021}. *Atlas:* p. 234.
+
+**6. Distimia, depresión persistente y depresión doble.** Distimia subafectiva y depresión caracterológica, diez años de curso y tratamiento de la cronicidad. *Figuras:* trayectorias a diez años; psicoterapia CBASP, fármaco o ambos. *Anclaje:* {Akiskal 1980}, {Akiskal 1983}, {Klein 2006}, {Rhebergen 2009}, {Schramm 2020}, {Keller 2000}, {Furukawa 2016}, {von Wolff 2013}.
+
+**7. Ansiosa, atípica y mixta.** Tres especificadores de peso desigual y la depresión agitada como posible estado mixto. *Figuras:* remisión con y sin ansiedad; perfil inmunometabólico; ensayo de lurasidona. *Anclaje:* {Fava 2008}, {Milaneschi 2017}, {Koukopoulos 1999}, {Sani 2018}, {Suppes 2016}. *Atlas:* pp. 113–116, 160 y 164–166.
+
+**8. Los bordes.** Depresión subumbral, reactiva, duelo prolongado y desmoralización: dónde termina la enfermedad y empieza la respuesta comprensible. *Figuras:* tiempo con síntomas en doce años; criterios del duelo prolongado. *Anclaje:* {Judd 1998}, {Judd 2000}, {Prigerson 2021}, {Killikelly 2025}, {Wakefield 2007}. *Atlas:* p. 349.
+
+### Parte III. Los contextos
+
+**9. Sexo y vida reproductiva.** Diferencia entre mujeres y hombres por edad, trastorno disfórico premenstrual, depresión perinatal y perimenopausia. *Figuras:* razón de posibilidades por edad; ensayos de brexanolona y zuranolona. *Anclaje:* {Salk 2017}, {Woody 2017}, {Jespersen 2024}, {Vigod 2025}, {Meltzer-Brody 2018}, {Deligiannidis 2023}.
+
+**10. Edades de la vida.** Infancia y adolescencia, inicio tardío, depresión vascular y frontera con la demencia. *Figuras:* tratamiento en mayores con resistencia. *Anclaje:* {Alexopoulos 1997}, {Lenze 2023}. *Atlas:* pp. 426–432.
+
+**11. Cuerpo y sustancias.** Depresión en la enfermedad médica, inflamación de bajo grado, alcohol, estimulantes y chemsex. *Figuras:* proporción con proteína C reactiva elevada; ensayo de infliximab. *Anclaje:* {Osimo 2019}, {Raison 2013}.
+
+### Parte IV. Las dimensiones
+
+**12. Lo que cruza todas las formas.** Anhedonia, inhibición y agitación, cognición, sueño, estacionalidad y experiencia vivida, incluidos los cuatro prototipos fenomenológicos de Stanghellini. *Figuras:* mapa de los prototipos; matriz de dimensiones por formas. *Anclaje:* {Pizzagalli 2022}, {Fusar-Poli 2023}, {Stanghellini 2023}, {Rosenthal 1984}, {Kendler 2016}. *Atlas:* pp. 60–61, 304–305 y 358.
+
+### Parte V. Causas y mecanismos
+
+**13. De los genes al acontecimiento.** Heredabilidad, estudios genómicos, caída de los genes candidatos, acontecimientos vitales, controversia de la serotonina y biotipos cerebrales con sus réplicas. *Figuras:* del gen candidato al genoma completo; réplica de los biotipos; serotonina, afirmación y respuesta. *Anclaje:* {Sullivan 2000}, {Howard 2019}, {PGC 2025}, {Caspi 2003}, {Border 2019}, {Kendler 1999}, {Drysdale 2017}, {Dinga 2019}, {Tozzi 2024}, {Winter 2022}, {Moncrieff 2023}, {Jauhar 2023}. *Atlas:* pp. 516–536 y 565–573.
+
+### Parte VI. El curso
+
+**14. Episodio, recurrencia y cronicidad.** Duración, recuperación, recurrencia, conversión bipolar y suicidio. *Figuras:* curva de recuperación en población general; veintitrés años de seguimiento; riesgo por episodio. *Anclaje:* {Kessler 2003}, {Hasin 2018}, {Spijker 2002}, {Eaton 2008}, {Solomon 2000}, {Angst 2005}. *Atlas:* pp. 105, 173 y 261.
+
+### Parte VII. El tratamiento
+
+**15. Cómo leer la evidencia.** Magnitud del efecto, gravedad inicial, escalas, dosis, STAR*D y su reanálisis, mantenimiento y retirada. *Figuras:* veintiún antidepresivos frente a placebo; distribución de la respuesta en la FDA; remisión por pasos, dos lecturas. *Anclaje:* {Cipriani 2018}, {Munkholm 2019}, {Kirsch 2008}, {Stone 2022}, {Hieronymus 2016}, {Furukawa 2019}, {Rush 2006}, {Pigott 2023}, {Lewis 2021}, {Henssler 2024}.
+
+**16. Fármacos y psicoterapia, forma por forma.** Guías, monografías que faltan en el atlas (tricíclicos, IMAO, mirtazapina, trazodona, vortioxetina, agomelatina, duloxetina, esketamina), psicoterapias, resistencia y acción rápida. Las de venlafaxina, bupropión, ISRS, quetiapina, aripiprazol, brexpiprazol, litio y hormona tiroidea remiten al atlas. *Figuras:* bandas temporales y receptoramas; esketamina frente a quetiapina; litio frente a quetiapina. *Anclaje:* {Lam 2024}, {McIntyre 2023}, {Popova 2019}, {Reif 2023}, {Cleare 2025}, {Carhart-Harris 2021}, {Goodwin 2022}, {Cuijpers 2020a}, {Cuijpers 2020b}, {Lam 2016}. *Atlas:* pp. 687–786.
+
+## Orden de trabajo
+
+Los capítulos 1 a 3 van primero porque definen el objeto y no dependen del título. Después siguen las formas (4 a 8), el curso (14) y el tratamiento (15 y 16). Los contextos, las dimensiones y la biología cierran la obra.
+
+## Fuentes
+
+El Drive contiene unos 690 títulos sobre depresión, que se leerán a texto completo capítulo a capítulo. Las referencias enlazadas aquí se han comprobado en PubMed; la lista crecerá con cada capítulo.
