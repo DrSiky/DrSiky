@@ -76,20 +76,24 @@ def guia(c, n):
     b += 14
     h.t(a, b, 'Siglas', NEG, 12.6, VINO)
     b += 22
-    for k, s in [('APA', 'American Psychiatric Association'), ('CIE', 'clasificación de enfermedades de la OMS'),
+    for k, s in [('APA', 'American Psychiatric Association'), ('CANMAT', 'guía canadiense de tratamiento'),
+                 ('CIE', 'clasificación de enfermedades de la OMS'), ('CORE', 'escala de signos psicomotores, 18 ítems'),
                  ('DSM', 'manual diagnóstico de la APA'), ('DST', 'prueba de supresión con dexametasona'),
-                 ('ECA', 'Epidemiologic Catchment Area, estudio'), ('', 'de población de Estados Unidos'),
+                 ('ECA', 'encuesta de Estados Unidos, años ochenta'),
+                 ('HR', 'razón de riesgos instantáneos (hazard ratio)'),
                  ('HRSD', 'escala de Hamilton para la depresión'), ('IC 95 %', 'intervalo de confianza del 95 %'),
                  ('kappa', 'acuerdo corregido por el azar: 0, azar; 1, total'),
-                 ('NESARC', 'encuesta de Estados Unidos sobre alcohol'), ('', 'y trastornos asociados'),
+                 ('NESARC', 'encuesta de Estados Unidos sobre alcohol'),
+                 ('NESDA', 'cohorte holandesa de depresión y ansiedad'),
                  ('OMS', 'Organización Mundial de la Salud'),
                  ('OR', 'razón de posibilidades (odds ratio)'), ('QIDS', 'inventario rápido de síntomas depresivos'),
-                 ('SNP', 'polimorfismo de un solo nucleótido'), ('STAR*D', 'ensayo de tratamiento por pasos, 2006')]:
-
+                 ('RR', 'riesgo relativo'), ('SNP', 'polimorfismo de un solo nucleótido'),
+                 ('STAR*D', 'ensayo de tratamiento por pasos, 2006'), ('STOP-PD', 'ensayos en depresión psicótica'),
+                 ('TEC', 'terapia electroconvulsiva')]:
         h.t(a, b, k, NEG, 11.2, CIRUELA)
         h.t(a + 74, b, s, REG, 11.4, TINTA, maxw=w - 100)
-        b += 20
-    b += 16
+        b += 16.6
+    b += 14
     h.t(a, b, 'Cuatro palabras que no son sinónimas', NEG, 12.6, VINO)
     b += 18
     for k, s in [('Síntoma', 'lo que la persona refiere.'), ('Signo', 'lo que el clínico observa.'),

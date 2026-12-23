@@ -6,11 +6,15 @@ import lienzo as L
 from laminas_categoria import clases, combinaciones, criterios, neurotica, perfiles
 from laminas_criterio import duelo, escalas, fiabilidad, manuales, separar, umbral
 from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
+from laminas_melancolia import core, cortisol, expediente, respuesta, sintesis4, transicion
+from laminas_psicotica import agudo, frecuencia, mifepristona, recaida, riesgos, sintesis5
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
            separar, neurotica, sintesis2,
-           perfiles, escalas, clases, sintesis3]
+           perfiles, escalas, clases, sintesis3,
+           core, transicion, cortisol, respuesta, expediente, sintesis4,
+           frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5]
 
 
 def referencias(c, n):

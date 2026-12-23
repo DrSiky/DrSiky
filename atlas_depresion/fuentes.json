@@ -2621,5 +2621,900 @@
   "vol": "111",
   "num": "",
   "pags": "659-74"
+ },
+ "Tamada 2021": {
+  "clave": "U116",
+  "pmid": "33907403",
+  "doi": "10.2147/NDT.S300233",
+  "autores": [
+   "Tamada Y",
+   "Inoue T",
+   "Sekine A",
+   "Toda H",
+   "Takeshima M",
+   "Sasaki M",
+   "Shindome K",
+   "Morita W",
+   "Kuyama N",
+   "Ohmae S"
+  ],
+  "titulo": "Identifying Subjective Symptoms Associated with Psychomotor Disturbance in Melancholia: A Multiple Regression Analysis Study.",
+  "revista": "Neuropsychiatr Dis Treat",
+  "anyo": "2021",
+  "vol": "17",
+  "num": "",
+  "pags": "1105-1114"
+ },
+ "Tamada 2024": {
+  "clave": "U117",
+  "pmid": "39403071",
+  "doi": "10.1002/pcn5.70022",
+  "autores": [
+   "Tamada Y",
+   "Inoue T",
+   "Sekine A",
+   "Toda H",
+   "Takeshima M",
+   "Sasaki M",
+   "Fujimura Y",
+   "Ohmae S"
+  ],
+  "titulo": "Comparison of depression with anxious distress and melancholic depression from the perspective of psychomotor disturbance.",
+  "revista": "PCN Rep",
+  "anyo": "2024",
+  "vol": "3",
+  "num": "4",
+  "pags": "e70022"
+ },
+ "Martino 2019": {
+  "clave": "U118",
+  "pmid": "31464990",
+  "doi": "10.1097/NMD.0000000000001090",
+  "autores": [
+   "Martino DJ",
+   "Szmulewicz AG",
+   "Valerio MP",
+   "Parker G"
+  ],
+  "titulo": "Melancholia: An Attempt at Definition Based on a Review of Empirical Data.",
+  "revista": "J Nerv Ment Dis",
+  "anyo": "2019",
+  "vol": "207",
+  "num": "9",
+  "pags": "792-798"
+ },
+ "Rhebergen 2012": {
+  "clave": "U119",
+  "pmid": "22884009",
+  "doi": "10.1016/j.jad.2012.03.043",
+  "autores": [
+   "Rhebergen D",
+   "Arts DL",
+   "Comijs H",
+   "Beekman AT",
+   "Terwee CB",
+   "Parker G",
+   "Stek ML"
+  ],
+  "titulo": "Psychometric properties of the dutch version of the core measure of melancholia.",
+  "revista": "J Affect Disord",
+  "anyo": "2012",
+  "vol": "142",
+  "num": "1-3",
+  "pags": "343-6"
+ },
+ "Parker 2017": {
+  "clave": "U120",
+  "pmid": "27721186",
+  "doi": "10.1016/j.jad.2016.09.029",
+  "autores": [
+   "Parker G",
+   "McCraw S"
+  ],
+  "titulo": "The properties and utility of the CORE measure of melancholia.",
+  "revista": "J Affect Disord",
+  "anyo": "2017",
+  "vol": "207",
+  "num": "",
+  "pags": "128-135"
+ },
+ "Lamers 2012": {
+  "clave": "U121",
+  "pmid": "22340131",
+  "doi": "10.1017/S0033291712000141",
+  "autores": [
+   "Lamers F",
+   "Rhebergen D",
+   "Merikangas KR",
+   "de Jonge P",
+   "Beekman AT",
+   "Penninx BW"
+  ],
+  "titulo": "Stability and transitions of depressive subtypes over a 2-year follow-up.",
+  "revista": "Psychol Med",
+  "anyo": "2012",
+  "vol": "42",
+  "num": "10",
+  "pags": "2083-93"
+ },
+ "Veltman 2020": {
+  "clave": "U122",
+  "pmid": "32090771",
+  "doi": "10.1016/j.jad.2020.01.049",
+  "autores": [
+   "Veltman E",
+   "Kok A",
+   "Lamers F",
+   "Stek M",
+   "van der Mast R",
+   "Rhebergen D"
+  ],
+  "titulo": "Stability and transition of depression subtypes in late life.",
+  "revista": "J Affect Disord",
+  "anyo": "2020",
+  "vol": "265",
+  "num": "",
+  "pags": "445-452"
+ },
+ "Nelson 1997": {
+  "clave": "U123",
+  "pmid": "9356556",
+  "doi": "10.1176/ajp.154.11.1497",
+  "autores": [
+   "Nelson JC",
+   "Davis JM"
+  ],
+  "titulo": "DST studies in psychotic depression: a meta-analysis.",
+  "revista": "Am J Psychiatry",
+  "anyo": "1997",
+  "vol": "154",
+  "num": "11",
+  "pags": "1497-503"
+ },
+ "Stetler 2011": {
+  "clave": "U124",
+  "pmid": "21257974",
+  "doi": "10.1097/PSY.0b013e31820ad12b",
+  "autores": [
+   "Stetler C",
+   "Miller GE"
+  ],
+  "titulo": "Depression and hypothalamic-pituitary-adrenal activation: a quantitative summary of four decades of research.",
+  "revista": "Psychosom Med",
+  "anyo": "2011",
+  "vol": "73",
+  "num": "2",
+  "pags": "114-26"
+ },
+ "Juruena 2018": {
+  "clave": "U125",
+  "pmid": "29150144",
+  "doi": "10.1016/j.jad.2017.09.052",
+  "autores": [
+   "Juruena MF",
+   "Bocharova M",
+   "Agustini B",
+   "Young AH"
+  ],
+  "titulo": "Atypical depression and non-atypical depression: Is HPA axis function a biomarker? A systematic review.",
+  "revista": "J Affect Disord",
+  "anyo": "2018",
+  "vol": "233",
+  "num": "",
+  "pags": "45-67"
+ },
+ "Milaneschi 2016": {
+  "clave": "U126",
+  "pmid": "26122587",
+  "doi": "10.1038/mp.2015.86",
+  "autores": [
+   "Milaneschi Y",
+   "Lamers F",
+   "Peyrot WJ",
+   "Abdellaoui A",
+   "Willemsen G",
+   "Hottenga JJ",
+   "Jansen R",
+   "Mbarek H",
+   "Dehghan A",
+   "Lu C",
+   "CHARGE inflammation working group",
+   "Boomsma DI",
+   "Penninx BW"
+  ],
+  "titulo": "Polygenic dissection of major depression clinical heterogeneity.",
+  "revista": "Mol Psychiatry",
+  "anyo": "2016",
+  "vol": "21",
+  "num": "4",
+  "pags": "516-22"
+ },
+ "Yang 2018": {
+  "clave": "U127",
+  "pmid": "29935756",
+  "doi": "10.1016/j.jpsychores.2018.05.008",
+  "autores": [
+   "Yang C",
+   "Tiemessen KM",
+   "Bosker FJ",
+   "Wardenaar KJ",
+   "Lie J",
+   "Schoevers RA"
+  ],
+  "titulo": "Interleukin, tumor necrosis factor-α and C-reactive protein profiles in melancholic and non-melancholic depression: A systematic review.",
+  "revista": "J Psychosom Res",
+  "anyo": "2018",
+  "vol": "111",
+  "num": "",
+  "pags": "58-68"
+ },
+ "Undurraga 2020": {
+  "clave": "U128",
+  "pmid": "32900262",
+  "doi": "10.1177/0269881120953983",
+  "autores": [
+   "Undurraga J",
+   "Vázquez GH",
+   "Tondo L",
+   "Baldessarini RJ"
+  ],
+  "titulo": "Antidepressant responses in direct comparisons of melancholic and non-melancholic depression.",
+  "revista": "J Psychopharmacol",
+  "anyo": "2020",
+  "vol": "34",
+  "num": "12",
+  "pags": "1335-1341"
+ },
+ "Valerio 2018": {
+  "clave": "U129",
+  "pmid": "29702301",
+  "doi": "10.1016/j.psychres.2018.03.088",
+  "autores": [
+   "Valerio MP",
+   "Szmulewicz AG",
+   "Martino DJ"
+  ],
+  "titulo": "A quantitative review on outcome-to-antidepressants in melancholic unipolar depression.",
+  "revista": "Psychiatry Res",
+  "anyo": "2018",
+  "vol": "265",
+  "num": "",
+  "pags": "100-110"
+ },
+ "Valerio 2020": {
+  "clave": "U130",
+  "pmid": "33002936",
+  "doi": "10.1097/NMD.0000000000001212",
+  "autores": [
+   "Valerio MP",
+   "Blasco B",
+   "Tagni F",
+   "Szmulewicz AG",
+   "Martino DJ"
+  ],
+  "titulo": "Personality Disturbances in Melancholic and Nonmelancholic Unipolar Major Depression: A Systematic Review and Meta-Analysis.",
+  "revista": "J Nerv Ment Dis",
+  "anyo": "2020",
+  "vol": "208",
+  "num": "10",
+  "pags": "810-817"
+ },
+ "McGrath 2008": {
+  "clave": "U131",
+  "pmid": "19026268",
+  "doi": "10.4088/jcp.v69n1201",
+  "autores": [
+   "McGrath PJ",
+   "Khan AY",
+   "Trivedi MH",
+   "Stewart JW",
+   "Morris DW",
+   "Wisniewski SR",
+   "Miyahara S",
+   "Nierenberg AA",
+   "Fava M",
+   "Rush AJ"
+  ],
+  "titulo": "Response to a selective serotonin reuptake inhibitor (citalopram) in major depressive disorder with melancholic features: a STAR*D report.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2008",
+  "vol": "69",
+  "num": "12",
+  "pags": "1847-55"
+ },
+ "Cuijpers 2017": {
+  "clave": "U132",
+  "pmid": "27921338",
+  "doi": "10.1002/da.22580",
+  "autores": [
+   "Cuijpers P",
+   "Weitz E",
+   "Lamers F",
+   "Penninx BW",
+   "Twisk J",
+   "DeRubeis RJ",
+   "Dimidjian S",
+   "Dunlop BW",
+   "Jarrett RB",
+   "Segal ZV",
+   "Hollon SD"
+  ],
+  "titulo": "Melancholic and atypical depression as predictor and moderator of outcome in cognitive behavior therapy and pharmacotherapy for adult depression.",
+  "revista": "Depress Anxiety",
+  "anyo": "2017",
+  "vol": "34",
+  "num": "3",
+  "pags": "246-256"
+ },
+ "Parker 2013": {
+  "clave": "U133",
+  "pmid": "23240706",
+  "doi": "10.1111/acps.12049",
+  "autores": [
+   "Parker G",
+   "Blanch B",
+   "Paterson A",
+   "Hadzi-Pavlovic D",
+   "Sheppard E",
+   "Manicavasagar V",
+   "Synnott H",
+   "Graham RK",
+   "Friend P",
+   "Gilfillan D",
+   "Perich T"
+  ],
+  "titulo": "The superiority of antidepressant medication to cognitive behavior therapy in melancholic depressed patients: a 12-week single-blind randomized study.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2013",
+  "vol": "128",
+  "num": "4",
+  "pags": "271-81"
+ },
+ "van Diermen 2018": {
+  "clave": "U134",
+  "pmid": "29436330",
+  "doi": "10.1192/bjp.2017.28",
+  "autores": [
+   "van Diermen L",
+   "van den Ameele S",
+   "Kamperman AM",
+   "Sabbe BCG",
+   "Vermeulen T",
+   "Schrijvers D",
+   "Birkenhäger TK"
+  ],
+  "titulo": "Prediction of electroconvulsive therapy response and remission in major depression: meta-analysis.",
+  "revista": "Br J Psychiatry",
+  "anyo": "2018",
+  "vol": "212",
+  "num": "2",
+  "pags": "71-80"
+ },
+ "van Diermen 2019": {
+  "clave": "U135",
+  "pmid": "31382133",
+  "doi": "10.1016/j.jpsychires.2019.07.009",
+  "autores": [
+   "van Diermen L",
+   "Vanmarcke S",
+   "Walther S",
+   "Moens H",
+   "Veltman E",
+   "Fransen E",
+   "Sabbe B",
+   "van der Mast R",
+   "Birkenhäger T",
+   "Schrijvers D"
+  ],
+  "titulo": "Can psychomotor disturbance predict ect outcome in depression?",
+  "revista": "J Psychiatr Res",
+  "anyo": "2019",
+  "vol": "117",
+  "num": "",
+  "pags": "122-128"
+ },
+ "Veltman 2019": {
+  "clave": "U136",
+  "pmid": "31764445",
+  "doi": "10.1097/YCT.0000000000000579",
+  "autores": [
+   "Veltman EM",
+   "de Boer A",
+   "Dols A",
+   "van Exel E",
+   "Stek ML",
+   "Sienaert P",
+   "Bouckaert F",
+   "van der Mast R",
+   "Rhebergen D"
+  ],
+  "titulo": "Melancholia as Predictor of Electroconvulsive Therapy Outcome in Later Life.",
+  "revista": "J ECT",
+  "anyo": "2019",
+  "vol": "35",
+  "num": "4",
+  "pags": "231-237"
+ },
+ "Tondo 2020": {
+  "clave": "U137",
+  "pmid": "32217259",
+  "doi": "10.1016/j.jad.2020.01.139",
+  "autores": [
+   "Tondo L",
+   "Vázquez GH",
+   "Baldessarini RJ"
+  ],
+  "titulo": "Melancholic versus Nonmelancholic Major Depression Compared.",
+  "revista": "J Affect Disord",
+  "anyo": "2020",
+  "vol": "266",
+  "num": "",
+  "pags": "760-765"
+ },
+ "Gili 2012": {
+  "clave": "U138",
+  "pmid": "23110213",
+  "doi": "10.1371/journal.pone.0048200",
+  "autores": [
+   "Gili M",
+   "Roca M",
+   "Armengol S",
+   "Asensio D",
+   "Garcia-Campayo J",
+   "Parker G"
+  ],
+  "titulo": "Clinical patterns and treatment outcome in patients with melancholic, atypical and non-melancholic depressions.",
+  "revista": "PLoS One",
+  "anyo": "2012",
+  "vol": "7",
+  "num": "10",
+  "pags": "e48200"
+ },
+ "Ohayon 2002": {
+  "clave": "U139",
+  "pmid": "12411219",
+  "doi": "10.1176/appi.ajp.159.11.1855",
+  "autores": [
+   "Ohayon MM",
+   "Schatzberg AF"
+  ],
+  "titulo": "Prevalence of depressive episodes with psychotic features in the general population.",
+  "revista": "Am J Psychiatry",
+  "anyo": "2002",
+  "vol": "159",
+  "num": "11",
+  "pags": "1855-61"
+ },
+ "Maj 2007": {
+  "clave": "U140",
+  "pmid": "17915981",
+  "doi": "10.4088/jcp.v68n0913",
+  "autores": [
+   "Maj M",
+   "Pirozzi R",
+   "Magliano L",
+   "Fiorillo A",
+   "Bartoli L"
+  ],
+  "titulo": "Phenomenology and prognostic significance of delusions in major depressive disorder: a 10-year prospective follow-up study.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2007",
+  "vol": "68",
+  "num": "9",
+  "pags": "1411-7"
+ },
+ "Gournellis 2018a": {
+  "clave": "U141",
+  "pmid": "29178463",
+  "doi": "10.1111/acps.12826",
+  "autores": [
+   "Gournellis R",
+   "Tournikioti K",
+   "Touloumi G",
+   "Thomadakis C",
+   "Michalopoulou PG",
+   "Christodoulou C",
+   "Papadopoulou A",
+   "Douzenis A"
+  ],
+  "titulo": "Psychotic (delusional) depression and suicidal attempts: a systematic review and meta-analysis.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2018",
+  "vol": "137",
+  "num": "1",
+  "pags": "18-29"
+ },
+ "Gournellis 2018b": {
+  "clave": "U142",
+  "pmid": "30258483",
+  "doi": "10.1186/s12991-018-0207-1",
+  "autores": [
+   "Gournellis R",
+   "Tournikioti K",
+   "Touloumi G",
+   "Thomadakis C",
+   "Michalopoulou PG",
+   "Michopoulos I",
+   "Christodoulou C",
+   "Papadopoulou A",
+   "Douzenis A"
+  ],
+  "titulo": "Psychotic (delusional) depression and completed suicide: a systematic review and meta-analysis.",
+  "revista": "Ann Gen Psychiatry",
+  "anyo": "2018",
+  "vol": "17",
+  "num": "",
+  "pags": "39"
+ },
+ "Leadholm 2014": {
+  "clave": "U143",
+  "pmid": "24388683",
+  "doi": "10.1016/j.jad.2013.12.003",
+  "autores": [
+   "Leadholm AK",
+   "Rothschild AJ",
+   "Nielsen J",
+   "Bech P",
+   "Ostergaard SD"
+  ],
+  "titulo": "Risk factors for suicide among 34,671 patients with psychotic and non-psychotic severe depression.",
+  "revista": "J Affect Disord",
+  "anyo": "2014",
+  "vol": "156",
+  "num": "",
+  "pags": "119-25"
+ },
+ "Chan 2025": {
+  "clave": "U144",
+  "pmid": "40948054",
+  "doi": "10.1002/wps.21354",
+  "autores": [
+   "Chan JKN",
+   "Solmi M",
+   "Lo HKY",
+   "Chan MWY",
+   "Choo LLT",
+   "Lai ETH",
+   "Wong CSM",
+   "Correll CU",
+   "Chang WC"
+  ],
+  "titulo": "All-cause and cause-specific mortality in people with depression: a large-scale systematic review and meta-analysis of relative risk and aggravating or attenuating factors, including antidepressant treatment.",
+  "revista": "World Psychiatry",
+  "anyo": "2025",
+  "vol": "24",
+  "num": "3",
+  "pags": "404-421"
+ },
+ "Musliner 2018": {
+  "clave": "U145",
+  "pmid": "29498031",
+  "doi": "10.1111/acps.12869",
+  "autores": [
+   "Musliner KL",
+   "Østergaard SD"
+  ],
+  "titulo": "Patterns and predictors of conversion to bipolar disorder in 91 587 individuals diagnosed with unipolar depression.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2018",
+  "vol": "137",
+  "num": "5",
+  "pags": "422-432"
+ },
+ "Petrides 2001": {
+  "clave": "U146",
+  "pmid": "11731725",
+  "doi": "10.1097/00124509-200112000-00003",
+  "autores": [
+   "Petrides G",
+   "Fink M",
+   "Husain MM",
+   "Knapp RG",
+   "Rush AJ",
+   "Mueller M",
+   "Rummans TA",
+   "O'Connor KM",
+   "Rasmussen KG Jr",
+   "Bernstein HJ",
+   "Biggs M",
+   "Bailine SH",
+   "Kellner CH"
+  ],
+  "titulo": "ECT remission rates in psychotic versus nonpsychotic depressed patients: a report from CORE.",
+  "revista": "J ECT",
+  "anyo": "2001",
+  "vol": "17",
+  "num": "4",
+  "pags": "244-53"
+ },
+ "Oliva 2024": {
+  "clave": "U147",
+  "pmid": "38360024",
+  "doi": "10.1016/S2215-0366(24)00006-3",
+  "autores": [
+   "Oliva V",
+   "Possidente C",
+   "De Prisco M",
+   "Fico G",
+   "Anmella G",
+   "Hidalgo-Mazzei D",
+   "Murru A",
+   "Fanelli G",
+   "Fabbri C",
+   "Fornaro M",
+   "de Bartolomeis A",
+   "Solmi M",
+   "Radua J",
+   "Vieta E",
+   "Serretti A"
+  ],
+  "titulo": "Pharmacological treatments for psychotic depression: a systematic review and network meta-analysis.",
+  "revista": "Lancet Psychiatry",
+  "anyo": "2024",
+  "vol": "11",
+  "num": "3",
+  "pags": "210-220"
+ },
+ "Meyers 2009": {
+  "clave": "U148",
+  "pmid": "19652123",
+  "doi": "10.1001/archgenpsychiatry.2009.79",
+  "autores": [
+   "Meyers BS",
+   "Flint AJ",
+   "Rothschild AJ",
+   "Mulsant BH",
+   "Whyte EM",
+   "Peasley-Miklus C",
+   "Papademetriou E",
+   "Leon AC",
+   "Heo M",
+   "STOP-PD Group"
+  ],
+  "titulo": "A double-blind randomized controlled trial of olanzapine plus sertraline vs olanzapine plus placebo for psychotic depression: the study of pharmacotherapy of psychotic depression (STOP-PD).",
+  "revista": "Arch Gen Psychiatry",
+  "anyo": "2009",
+  "vol": "66",
+  "num": "8",
+  "pags": "838-47"
+ },
+ "Wijkstra 2010": {
+  "clave": "U149",
+  "pmid": "19694628",
+  "doi": "10.1111/j.1600-0447.2009.01464.x",
+  "autores": [
+   "Wijkstra J",
+   "Burger H",
+   "van den Broek WW",
+   "Birkenhäger TK",
+   "Janzing JG",
+   "Boks MP",
+   "Bruijn JA",
+   "van der Loos ML",
+   "Breteler LM",
+   "Ramaekers GM",
+   "Verkes RJ",
+   "Nolen WA"
+  ],
+  "titulo": "Treatment of unipolar psychotic depression: a randomized, double-blind study comparing imipramine, venlafaxine, and venlafaxine plus quetiapine.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2010",
+  "vol": "121",
+  "num": "3",
+  "pags": "190-200"
+ },
+ "Farahani 2012": {
+  "clave": "U150",
+  "pmid": "22579147",
+  "doi": "10.4088/JCP.11r07324",
+  "autores": [
+   "Farahani A",
+   "Correll CU"
+  ],
+  "titulo": "Are antipsychotics or antidepressants needed for psychotic depression? A systematic review and meta-analysis of trials comparing antidepressant or antipsychotic monotherapy with combination treatment.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2012",
+  "vol": "73",
+  "num": "4",
+  "pags": "486-96"
+ },
+ "Al-Wandi 2022": {
+  "clave": "U151",
+  "pmid": "34665684",
+  "doi": "10.1080/08039488.2021.1990997",
+  "autores": [
+   "Al-Wandi A",
+   "Holmberg C",
+   "Landén M",
+   "Nordenskjöld A"
+  ],
+  "titulo": "A systematic review and meta-analysis of maintenance treatment for psychotic depression.",
+  "revista": "Nord J Psychiatry",
+  "anyo": "2022",
+  "vol": "76",
+  "num": "6",
+  "pags": "442-450"
+ },
+ "Flint 2022": {
+  "clave": "U152",
+  "pmid": "33766150",
+  "doi": "10.1017/S0033291721000805",
+  "autores": [
+   "Flint AJ",
+   "Bingham KS",
+   "Neufeld NH",
+   "Alexopoulos GS",
+   "Mulsant BH",
+   "Rothschild AJ",
+   "Whyte EM",
+   "Voineskos AN",
+   "Marino P",
+   "Meyers BS",
+   "STOP-PD II Study Group"
+  ],
+  "titulo": "Association between psychomotor disturbance and treatment outcome in psychotic depression: a STOP-PD II report.",
+  "revista": "Psychol Med",
+  "anyo": "2022",
+  "vol": "52",
+  "num": "16",
+  "pags": "3957-3963"
+ },
+ "Flint 2023": {
+  "clave": "U153",
+  "pmid": "36535116",
+  "doi": "10.1016/j.jpsychires.2022.12.011",
+  "autores": [
+   "Flint AJ",
+   "Bingham KS",
+   "Alexopoulos GS",
+   "Marino P",
+   "Mulsant BH",
+   "Neufeld NH",
+   "Rothschild AJ",
+   "Voineskos AN",
+   "Whyte EM",
+   "Meyers BS",
+   "STOP-PD II Study Group"
+  ],
+  "titulo": "Predictors of relapse of psychotic depression: Findings from the STOP-PD II randomized clinical trial.",
+  "revista": "J Psychiatr Res",
+  "anyo": "2023",
+  "vol": "157",
+  "num": "",
+  "pags": "285-290"
+ },
+ "Voineskos 2020": {
+  "clave": "U154",
+  "pmid": "32101271",
+  "doi": "10.1001/jamapsychiatry.2020.0036",
+  "autores": [
+   "Voineskos AN",
+   "Mulsant BH",
+   "Dickie EW",
+   "Neufeld NH",
+   "Rothschild AJ",
+   "Whyte EM",
+   "Meyers BS",
+   "Alexopoulos GS",
+   "Hoptman MJ",
+   "Lerch JP",
+   "Flint AJ"
+  ],
+  "titulo": "Effects of Antipsychotic Medication on Brain Structure in Patients With Major Depressive Disorder and Psychotic Features: Neuroimaging Findings in the Context of a Randomized Placebo-Controlled Clinical Trial.",
+  "revista": "JAMA Psychiatry",
+  "anyo": "2020",
+  "vol": "77",
+  "num": "7",
+  "pags": "674-683"
+ },
+ "Flores 2006": {
+  "clave": "U155",
+  "pmid": "16160710",
+  "doi": "10.1038/sj.npp.1300884",
+  "autores": [
+   "Flores BH",
+   "Kenna H",
+   "Keller J",
+   "Solvason HB",
+   "Schatzberg AF"
+  ],
+  "titulo": "Clinical and biological effects of mifepristone treatment for psychotic depression.",
+  "revista": "Neuropsychopharmacology",
+  "anyo": "2006",
+  "vol": "31",
+  "num": "3",
+  "pags": "628-36"
+ },
+ "Blasey 2011": {
+  "clave": "U156",
+  "pmid": "21694614",
+  "doi": "10.1097/JCP.0b013e3182239191",
+  "autores": [
+   "Blasey CM",
+   "Block TS",
+   "Belanoff JK",
+   "Roe RL"
+  ],
+  "titulo": "Efficacy and safety of mifepristone for the treatment of psychotic depression.",
+  "revista": "J Clin Psychopharmacol",
+  "anyo": "2011",
+  "vol": "31",
+  "num": "4",
+  "pags": "436-40"
+ },
+ "Block 2017": {
+  "clave": "U157",
+  "pmid": "28708736",
+  "doi": "10.1097/JCP.0000000000000744",
+  "autores": [
+   "Block T",
+   "Petrides G",
+   "Kushner H",
+   "Kalin N",
+   "Belanoff J",
+   "Schatzberg A"
+  ],
+  "titulo": "Mifepristone Plasma Level and Glucocorticoid Receptor Antagonism Associated With Response in Patients With Psychotic Depression.",
+  "revista": "J Clin Psychopharmacol",
+  "anyo": "2017",
+  "vol": "37",
+  "num": "5",
+  "pags": "505-511"
+ },
+ "Block 2018": {
+  "clave": "U158",
+  "pmid": "29523415",
+  "doi": "10.1016/j.biopsych.2018.01.008",
+  "autores": [
+   "Block TS",
+   "Kushner H",
+   "Kalin N",
+   "Nelson C",
+   "Belanoff J",
+   "Schatzberg A"
+  ],
+  "titulo": "Combined Analysis of Mifepristone for Psychotic Depression: Plasma Levels Associated With Clinical Response.",
+  "revista": "Biol Psychiatry",
+  "anyo": "2018",
+  "vol": "84",
+  "num": "1",
+  "pags": "46-54"
+ },
+ "Zaninotto 2016": {
+  "clave": "U159",
+  "pmid": "27156095",
+  "doi": "10.1016/j.jad.2016.04.039",
+  "autores": [
+   "Zaninotto L",
+   "Solmi M",
+   "Veronese N",
+   "Guglielmo R",
+   "Ioime L",
+   "Camardese G",
+   "Serretti A"
+  ],
+  "titulo": "A meta-analysis of cognitive performance in melancholic versus non-melancholic unipolar depression.",
+  "revista": "J Affect Disord",
+  "anyo": "2016",
+  "vol": "201",
+  "num": "",
+  "pags": "15-24"
+ },
+ "Ribeiro 1993": {
+  "clave": "U160",
+  "pmid": "8214170",
+  "doi": "10.1176/ajp.150.11.1618",
+  "autores": [
+   "Ribeiro SC",
+   "Tandon R",
+   "Grunhaus L",
+   "Greden JF"
+  ],
+  "titulo": "The DST as a predictor of outcome in depression: a meta-analysis.",
+  "revista": "Am J Psychiatry",
+  "anyo": "1993",
+  "vol": "150",
+  "num": "11",
+  "pags": "1618-29"
  }
 }
