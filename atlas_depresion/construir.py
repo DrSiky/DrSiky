@@ -14,6 +14,7 @@ from laminas_bordes import bajoumbral, desmoralizacion, doceanos, prolongado, si
 from laminas_reproductiva import diferencia, embarazo, perimenopausia, perinatal, posparto, premenstrual, sintesis9
 from laminas_edades import demencia, inicio, jovenes, mayores, sintesis10, suicidioedad, vascular
 from laminas_cuerpo import alcohol, antiinflamatorio, chemsex, cuerpotrata, inducida, inflamacion, medica, sintesis11
+from laminas_evidencia import dejar, dosis, estrella, gravedadini, hamilton, magnitud, mantener, publicacion, retirar, sintesis15, trimodal
 from laminas_curso import buenfinal, conversion, duracion, poblacion, progresion, recurrir, residuo, sintesis14, suicidio
 from laminas_genes import herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13
 from laminas_cruces import anhedonia, cognicion, estacional, psicomotor, sintesis12, sueno, transversal, vivida
@@ -32,7 +33,8 @@ LAMINAS = [guia,
            medica, cuerpotrata, inflamacion, antiinflamatorio, inducida, alcohol, chemsex, sintesis11,
            transversal, anhedonia, psicomotor, cognicion, sueno, estacional, vivida, sintesis12,
            herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13,
-           poblacion, duracion, recurrir, residuo, progresion, conversion, suicidio, buenfinal, sintesis14]
+           poblacion, duracion, recurrir, residuo, progresion, conversion, suicidio, buenfinal, sintesis14,
+           magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, sintesis15]
 
 
 def referencias(c, n):

@@ -8658,5 +8658,218 @@
   "vol": "152-154",
   "num": "",
   "pags": "65-75"
+ },
+ "Furukawa 2018b": {
+  "clave": "U385",
+  "pmid": "29611870",
+  "doi": "10.1111/acps.12886",
+  "autores": [
+   "Furukawa TA",
+   "Maruo K",
+   "Noma H",
+   "Tanaka S",
+   "Imai H",
+   "Shinohara K",
+   "Ikeda K",
+   "Yamawaki S",
+   "Levine SZ",
+   "Goldberg Y",
+   "Leucht S",
+   "Cipriani A"
+  ],
+  "titulo": "Initial severity of major depression and efficacy of new generation antidepressants: individual participant data meta-analysis.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2018",
+  "vol": "137",
+  "num": "6",
+  "pags": "450-458"
+ },
+ "Hieronymus 2019": {
+  "clave": "U386",
+  "pmid": "31303567",
+  "doi": "10.1016/S2215-0366(19)30216-0",
+  "autores": [
+   "Hieronymus F",
+   "Lisinski A",
+   "Nilsson S",
+   "Eriksson E"
+  ],
+  "titulo": "Influence of baseline severity on the effects of SSRIs in depression: an item-based, patient-level post-hoc analysis.",
+  "revista": "Lancet Psychiatry",
+  "anyo": "2019",
+  "vol": "6",
+  "num": "9",
+  "pags": "745-752"
+ },
+ "Turner 2008": {
+  "clave": "U387",
+  "pmid": "18199864",
+  "doi": "10.1056/NEJMsa065779",
+  "autores": [
+   "Turner EH",
+   "Matthews AM",
+   "Linardatos E",
+   "Tell RA",
+   "Rosenthal R"
+  ],
+  "titulo": "Selective publication of antidepressant trials and its influence on apparent efficacy.",
+  "revista": "N Engl J Med",
+  "anyo": "2008",
+  "vol": "358",
+  "num": "3",
+  "pags": "252-60"
+ },
+ "Turner 2022": {
+  "clave": "U388",
+  "pmid": "35045113",
+  "doi": "10.1371/journal.pmed.1003886",
+  "autores": [
+   "Turner EH",
+   "Cipriani A",
+   "Furukawa TA",
+   "Salanti G",
+   "de Vries YA"
+  ],
+  "titulo": "Selective publication of antidepressant trials and its influence on apparent efficacy: Updated comparisons and meta-analyses of newer versus older trials.",
+  "revista": "PLoS Med",
+  "anyo": "2022",
+  "vol": "19",
+  "num": "1",
+  "pags": "e1003886"
+ },
+ "Hengartner 2022": {
+  "clave": "U389",
+  "pmid": "33593736",
+  "doi": "10.1136/bmjebm-2020-111600",
+  "autores": [
+   "Hengartner MP",
+   "Plöderl M"
+  ],
+  "titulo": "Estimates of the minimal important difference to evaluate the clinical significance of antidepressants in the acute treatment of moderate-to-severe depression.",
+  "revista": "BMJ Evid Based Med",
+  "anyo": "2022",
+  "vol": "27",
+  "num": "2",
+  "pags": "69-73"
+ },
+ "Leucht 2013": {
+  "clave": "U390",
+  "pmid": "23357658",
+  "doi": "10.1016/j.jad.2012.12.001",
+  "autores": [
+   "Leucht S",
+   "Fennema H",
+   "Engel R",
+   "Kaspers-Janssen M",
+   "Lepping P",
+   "Szegedi A"
+  ],
+  "titulo": "What does the HAMD mean?",
+  "revista": "J Affect Disord",
+  "anyo": "2013",
+  "vol": "148",
+  "num": "2-3",
+  "pags": "243-8"
+ },
+ "Geddes 2003": {
+  "clave": "U391",
+  "pmid": "12606176",
+  "doi": "10.1016/S0140-6736(03)12599-8",
+  "autores": [
+   "Geddes JR",
+   "Carney SM",
+   "Davies C",
+   "Furukawa TA",
+   "Kupfer DJ",
+   "Frank E",
+   "Goodwin GM"
+  ],
+  "titulo": "Relapse prevention with antidepressant drug treatment in depressive disorders: a systematic review.",
+  "revista": "Lancet",
+  "anyo": "2003",
+  "vol": "361",
+  "num": "9358",
+  "pags": "653-61"
+ },
+ "Kato 2021": {
+  "clave": "U392",
+  "pmid": "32704061",
+  "doi": "10.1038/s41380-020-0843-0",
+  "autores": [
+   "Kato M",
+   "Hori H",
+   "Inoue T",
+   "Iga J",
+   "Iwata M",
+   "Inagaki T",
+   "Shinohara K",
+   "Imai H",
+   "Murata A",
+   "Mishima K",
+   "Tajika A"
+  ],
+  "titulo": "Discontinuation of antidepressants after remission with antidepressant medication in major depressive disorder: a systematic review and meta-analysis.",
+  "revista": "Mol Psychiatry",
+  "anyo": "2021",
+  "vol": "26",
+  "num": "1",
+  "pags": "118-133"
+ },
+ "Kalfas 2025": {
+  "clave": "U393",
+  "pmid": "40632531",
+  "doi": "10.1001/jamapsychiatry.2025.1362",
+  "autores": [
+   "Kalfas M",
+   "Tsapekos D",
+   "Butler M",
+   "McCutcheon RA",
+   "Pillinger T",
+   "Strawbridge R",
+   "Bhat BB",
+   "Haddad PM",
+   "Cowen PJ",
+   "Howes OD",
+   "Joyce DW",
+   "Nutt DJ",
+   "Baldwin DS",
+   "Pariante CM",
+   "Lewis G",
+   "Young AH",
+   "Lewis G",
+   "Hayes JF",
+   "Jauhar S"
+  ],
+  "titulo": "Incidence and Nature of Antidepressant Discontinuation Symptoms: A Systematic Review and Meta-Analysis.",
+  "revista": "JAMA Psychiatry",
+  "anyo": "2025",
+  "vol": "82",
+  "num": "9",
+  "pags": "896-904"
+ },
+ "Zaccoletti 2026": {
+  "clave": "U394",
+  "pmid": "41386898",
+  "doi": "10.1016/S2215-0366(25)00330-X",
+  "autores": [
+   "Zaccoletti D",
+   "Mosconi C",
+   "Gastaldon C",
+   "Benedetti L",
+   "Gottardi C",
+   "Papola D",
+   "Ponzi O",
+   "Purgato M",
+   "Naudet F",
+   "Cristea IA",
+   "Barbui C",
+   "Ostuzzi G"
+  ],
+  "titulo": "Comparison of antidepressant deprescribing strategies in individuals with clinically remitted depression: a systematic review and network meta-analysis.",
+  "revista": "Lancet Psychiatry",
+  "anyo": "2026",
+  "vol": "13",
+  "num": "1",
+  "pags": "24-36"
  }
 }
