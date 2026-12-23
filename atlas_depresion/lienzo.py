@@ -36,7 +36,12 @@ NORMAS = {  # manuales y clasificaciones, sin registro en PubMed
     'OMS 2026': dict(clave='N02', txt='Organización Mundial de la Salud. CIE-11: Descripciones clínicas y requisitos diagnósticos para los '
                      'trastornos mentales, del comportamiento y del neurodesarrollo. Edición española de J. L. Ayuso Mateos. Editorial '
                      'Médica Panamericana; 2026 (original en inglés, 2024). ISBN 978-84-1106-594-8.',
-                     url='https://iris.who.int/handle/10665/375767')}
+                     url='https://iris.who.int/handle/10665/375767'),
+    'EMA 2025': dict(clave='N03', txt='European Medicines Agency. Zurzuvae (zuranolona), EPAR, EMEA/H/C/006488. Autorización de 17 de septiembre de 2025.',
+                     url='https://www.ema.europa.eu/en/medicines/human/EPAR/zurzuvae'),
+    'FDA 2025': dict(clave='N04', txt='Food and Drug Administration. Retirada de la autorización de Zulresso (brexanolona) a petición del titular. Federal Register '
+                     '2025;90(49), documento 2025-04101, 14 de marzo de 2025.',
+                     url='https://www.govinfo.gov/content/pkg/FR-2025-03-14/html/2025-04101.htm')}
 
 
 def registrar():

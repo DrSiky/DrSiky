@@ -11,6 +11,7 @@ from laminas_psicotica import agudo, frecuencia, mifepristona, recaida, riesgos,
 from laminas_persistente import cbasp, cronicas, cronicofarmaco, diezanos, sintesis6, subafectiva
 from laminas_mixta import ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7
 from laminas_bordes import bajoumbral, desmoralizacion, doceanos, prolongado, sintesis8, subumbral
+from laminas_reproductiva import diferencia, embarazo, perimenopausia, perinatal, posparto, premenstrual, sintesis9
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
@@ -20,7 +21,8 @@ LAMINAS = [guia,
            frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5,
            cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6,
            ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7,
-           subumbral, doceanos, bajoumbral, desmoralizacion, prolongado, sintesis8]
+           subumbral, doceanos, bajoumbral, desmoralizacion, prolongado, sintesis8,
+           diferencia, premenstrual, perinatal, embarazo, posparto, perimenopausia, sintesis9]
 
 
 def referencias(c, n):

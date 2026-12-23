@@ -68,7 +68,7 @@ def guia(c, n):
         h.aviso('guía, columna 2: %.0f' % b)
     a = X[2] + 18
     b = 186
-    for k, s in [('U001', 'artículo comprobado en PubMed'), ('N01', 'manual o clasificación oficial'),
+    for k, s in [('U001', 'artículo comprobado en PubMed'), ('N01', 'manual, clasificación o agencia reguladora'),
                  ('[Ø]  [ø]', 'fuente no localizada'), ('[∆]  [δ]', 'referencia no verificada')]:
         h.t(a, b, k, NEG, 11.6, CIRUELA)
         h.t(a + 74, b, s, REG, 12, TINTA)
@@ -79,10 +79,12 @@ def guia(c, n):
     for k, s in [('APA', 'American Psychiatric Association'), ('CANMAT', 'guía canadiense de tratamiento'),
                  ('CBASP', 'psicoterapia para la depresión crónica'),
                  ('CIE', 'clasificación de enfermedades de la OMS'), ('CORE', 'escala de signos psicomotores, 18 ítems'),
+                 ('DME', 'diferencia de medias estandarizada'),
                  ('DSM', 'manual diagnóstico de la APA'), ('DST', 'prueba de supresión con dexametasona'),
                  ('ECA', 'encuesta de Estados Unidos, años ochenta'),
                  ('HR', 'razón de riesgos instantáneos (hazard ratio)'),
                  ('HRSD', 'escala de Hamilton para la depresión'), ('IC 95 %', 'intervalo de confianza del 95 %'),
+                 ('ISRS', 'inhibidores de la recaptación de serotonina'),
                  ('kappa', 'acuerdo corregido por el azar: 0, azar; 1, total'),
                  ('NESARC', 'encuesta de Estados Unidos sobre alcohol'),
                  ('NESDA', 'cohorte holandesa de depresión y ansiedad'),
@@ -91,10 +93,11 @@ def guia(c, n):
                  ('QIDS', 'inventario rápido de síntomas depresivos'),
                  ('RR', 'riesgo relativo'), ('SNP', 'polimorfismo de un solo nucleótido'),
                  ('STAR*D', 'ensayo de tratamiento por pasos, 2006'), ('STOP-PD', 'ensayos en depresión psicótica'),
+                 ('SWAN', 'cohorte de Estados Unidos sobre la menopausia'),
                  ('TEC', 'terapia electroconvulsiva')]:
         h.t(a, b, k, NEG, 11.2, CIRUELA)
         h.t(a + 74, b, s, REG, 11.4, TINTA, maxw=w - 100)
-        b += 15.2
+        b += 13.6
     b += 14
     h.t(a, b, 'Cuatro palabras que no son sinónimas', NEG, 12.6, VINO)
     b += 18
