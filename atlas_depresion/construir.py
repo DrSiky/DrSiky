@@ -8,13 +8,15 @@ from laminas_criterio import duelo, escalas, fiabilidad, manuales, separar, umbr
 from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
 from laminas_melancolia import core, cortisol, expediente, respuesta, sintesis4, transicion
 from laminas_psicotica import agudo, frecuencia, mifepristona, recaida, riesgos, sintesis5
+from laminas_persistente import cbasp, cronicas, cronicofarmaco, diezanos, sintesis6, subafectiva
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
            separar, neurotica, sintesis2,
            perfiles, escalas, clases, sintesis3,
            core, transicion, cortisol, respuesta, expediente, sintesis4,
-           frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5]
+           frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5,
+           cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6]
 
 
 def referencias(c, n):
@@ -28,9 +30,10 @@ def referencias(c, n):
             continue
         r = L.REFS[et]
         aut = ', '.join(re.sub(r'\b[A-ZÑ]{4,}\b', lambda m: m.group().title(), a) for a in r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
-        filas.append((r['clave'], ('%s. %s %s. %s;%s%s:%s. doi:%s. PMID %s. [%s]' % (
-            aut, r['titulo'], r['revista'], r['anyo'], r['vol'], '(%s)' % r['num'] if r['num'] else '', r['pags'], r['doi'],
-            r['pmid'], d)).replace(':. doi', '. doi'), 'https://doi.org/' + r['doi']))
+        filas.append((r['clave'], ('%s. %s %s. %s;%s%s:%s.%s PMID %s. [%s]' % (
+            aut, r['titulo'], r['revista'], r['anyo'], r['vol'], '(%s)' % r['num'] if r['num'] else '', r['pags'], ' doi:%s.' % r['doi'] if r['doi'] else '',
+            r['pmid'], d)).replace(':. doi', '. doi'),
+            'https://doi.org/' + r['doi'] if r['doi'] else 'https://pubmed.ncbi.nlm.nih.gov/%s/' % r['pmid']))
     filas.sort()
     w = (L.M1 - L.M0 - 30) / 2
     h, col, b = None, 0, 0
