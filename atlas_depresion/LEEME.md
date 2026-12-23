@@ -1,4 +1,4 @@
-# Cuaderno de la depresión
+# El espectro depresivo mayor
 
 Obra complementaria del atlas clínico-geométrico del espectro afectivo, dedicada a las depresiones no maniacodepresivas.
 

@@ -13,7 +13,7 @@ from reportlab.pdfgen import canvas
 W, H = 1191, 842
 M0, M1 = 48, 1143
 FUENTES_TTF = '/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/'
-OBRA = 'CUADERNO DE LA DEPRESIÓN'
+OBRA = 'EL ESPECTRO DEPRESIVO MAYOR'
 AUTOR = 'FERNANDO JOSÉ SEGOVIA VERA'
 FECHA = '23 DIC 2026'
 

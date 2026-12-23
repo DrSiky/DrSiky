@@ -27,7 +27,7 @@ def referencias(c, n):
 
 
 def main(ruta):
-    c = L.nuevo(ruta, 'Cuaderno de la depresión')
+    c = L.nuevo(ruta, 'El espectro depresivo mayor')
     for i, f in enumerate(LAMINAS):
         f(c, i + 1)
     referencias(c, len(LAMINAS) + 1)
