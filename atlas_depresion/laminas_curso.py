@@ -222,7 +222,7 @@ def progresion(c, n):
              'E4), %s (2.395 gemelas, 2000; E4)' % (so, k8, ka, ea, k0))
     h.panel(M0, T0, XF, T1, 'Riesgo de recurrir respecto a quien ha recurrido una vez (cálculo a partir de %s)' % so)
     X = lambda i: 120 + i * 118
-    Y = lambda v: 420 - (v - 1) * 160 - 24
+    Y = lambda v: 420 - v * 93
     h.linea(80, 420, XF - 18, 420, GRIS, 1.1)
     for i in range(6):
         v = 1.16 ** i

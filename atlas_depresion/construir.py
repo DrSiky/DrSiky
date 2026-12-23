@@ -1,8 +1,11 @@
 """Compila la obra: python3 construir.py salida.pdf"""
+import os
 import re
 import sys
 
 import lienzo as L
+import laminas_marco as M
+from laminas_marco import contraportada, indice1, indice2, materias, portada
 from laminas_categoria import clases, combinaciones, criterios, neurotica, perfiles
 from laminas_criterio import duelo, escalas, fiabilidad, manuales, separar, umbral
 from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
@@ -15,11 +18,13 @@ from laminas_reproductiva import diferencia, embarazo, perimenopausia, perinatal
 from laminas_edades import demencia, inicio, jovenes, mayores, sintesis10, suicidioedad, vascular
 from laminas_cuerpo import alcohol, antiinflamatorio, chemsex, cuerpotrata, inducida, inflamacion, medica, sintesis11
 from laminas_evidencia import dejar, dosis, estrella, gravedadini, hamilton, magnitud, mantener, publicacion, retirar, sintesis15, trimodal
+from laminas_tratamiento import (agomelatina, anadir, cabeza, costes, duloxetina, eleccion, esketamina, imao, matriz, mirtazapina, psilocibina, sintesis16,
+                                 terapias, trazodona, triciclicos, tricensayos, vortioxetina)
 from laminas_curso import buenfinal, conversion, duracion, poblacion, progresion, recurrir, residuo, sintesis14, suicidio
 from laminas_genes import herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13
 from laminas_cruces import anhedonia, cognicion, estacional, psicomotor, sintesis12, sueno, transversal, vivida
 
-LAMINAS = [guia,
+LAMINAS = [portada, guia, indice1, indice2,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
            separar, neurotica, sintesis2,
            perfiles, escalas, clases, sintesis3,
@@ -34,7 +39,10 @@ LAMINAS = [guia,
            transversal, anhedonia, psicomotor, cognicion, sueno, estacional, vivida, sintesis12,
            herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13,
            poblacion, duracion, recurrir, residuo, progresion, conversion, suicidio, buenfinal, sintesis14,
-           magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, sintesis15]
+           magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, sintesis15,
+           eleccion, matriz, costes, triciclicos, tricensayos, imao, mirtazapina, trazodona, vortioxetina, agomelatina, duloxetina, esketamina, terapias, anadir,
+           cabeza, psilocibina, sintesis16,
+           materias]
 
 
 def referencias(c, n):
@@ -50,7 +58,7 @@ def referencias(c, n):
         aut = ', '.join(re.sub(r'^[A-ZÑ]{4,}\b', lambda m: m.group().title(), a) for a in r['autores'][:3]) + (', et al' if len(r['autores']) > 3 else '')
         filas.append((r['clave'], ('%s. %s %s. %s;%s%s:%s.%s PMID %s. [%s]' % (
             aut, r['titulo'], r['revista'], r['anyo'], r['vol'], '(%s)' % r['num'] if r['num'] else '', r['pags'], ' doi:%s.' % r['doi'] if r['doi'] else '',
-            r['pmid'], d)).replace(':. doi', '. doi'),
+            r['pmid'], d)).replace(':. doi', '. doi').replace(';. doi', '. doi'),
             'https://doi.org/' + r['doi'] if r['doi'] else 'https://pubmed.ncbi.nlm.nih.gov/%s/' % r['pmid']))
     filas.sort()
     w = (L.M1 - L.M0 - 30) / 2
@@ -73,15 +81,41 @@ def referencias(c, n):
         c.linkURL(url, (x, L.H - b1 + 8, x + w, L.H - b + 12), relative=0)
         b = b1 + 9
     c.showPage()
+    return n + 1
+
+
+def componer(ruta):
+    L.USADAS.clear()
+    L.AVISOS.clear()
+    c = L.nuevo(ruta, 'El espectro depresivo mayor')
+    for i, f in enumerate(LAMINAS):
+        f(c, i + 1)
+    contraportada(c, referencias(c, len(LAMINAS) + 1))
+    c.save()
 
 
 def main(ruta):
-    c = L.nuevo(ruta, 'El espectro depresivo mayor')
+    """Dos pasadas: la primera reúne títulos y textos para los índices."""
     L.PAG.update({f.__name__: i + 1 for i, f in enumerate(LAMINAS)})
-    for i, f in enumerate(LAMINAS):
-        f(c, i + 1)
-    referencias(c, len(LAMINAS) + 1)
-    c.save()
+    titulos, textos, hoja, t = [], {}, L.Hoja.__init__, L.Hoja.t
+
+    def inicio(self, c, num, parte, titulo, entradilla, fuentes):
+        titulos.append((num, parte, titulo))
+        hoja(self, c, num, parte, titulo, entradilla, fuentes)
+
+    def escribir(self, x, base, s, *a, **k):
+        if self.num <= L.PAG['sintesis16'] and self.num > L.PAG['indice2'] and base != 32:
+            textos[self.num] = textos.get(self.num, '') + ' ' + s.lower()
+        return t(self, x, base, s, *a, **k)
+
+    L.Hoja.__init__, L.Hoja.t = inicio, escribir
+    try:
+        componer(os.devnull)
+    finally:
+        L.Hoja.__init__, L.Hoja.t = hoja, t
+    M.TITULOS[:] = [q for q in titulos if q[0] in textos]
+    M.TEXTO.update(textos)
+    componer(ruta)
     if L.AVISOS:
         print('\n'.join(L.AVISOS))
         sys.exit(1)

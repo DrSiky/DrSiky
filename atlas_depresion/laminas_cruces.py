@@ -339,7 +339,7 @@ def vivida(c, n):
         ('El melancólico', 'Se sobrecarga de tareas que no sabe aplazar, queda en deuda consigo mismo y enferma de culpa. Es la figura clásica de Tellenbach: Atlas '
          'clínico-geométrico, p. 62.'),
         ('El del rendimiento', 'Si ser es producir, fracasar es dejar de ser. No predomina la culpa, sino el agotamiento y la quiebra del proyecto (%s).' % st),
-        ('El de la intensidad', 'Vive la distancia como abandono y se deprime en forma de vacío. Es la frontera con la personalidad límite (%s).' % p('bajoumbral')),
+        ('El de la intensidad', 'Vive la distancia como abandono y se deprime en forma de vacío. Es la frontera con la personalidad límite (%s).' % p('subafectiva')),
         ('El neurótico', 'Su depresión es crónica y menos llamativa, y puede minar toda la existencia (%s). Se acerca a la %s.' % (st, p('neurotica')))])
     h.conclusiones(TC, 778, [
         ('Qué aporta', 'Fenomenológica · E6', 'Un vocabulario para lo que las escalas no preguntan: qué sentido se ha roto, cómo pesa el cuerpo y qué ha pasado con el tiempo.'),

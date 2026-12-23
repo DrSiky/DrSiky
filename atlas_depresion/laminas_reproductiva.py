@@ -23,7 +23,7 @@ def _bosque(h, x0, an, y0, paso, filas, lo, hi, marcas, ref, log=True, d=2, xt=X
     yb = base or y0 + paso * (len(filas) - 1) + 18
     for q in marcas:
         h.linea(X(q), y0 - 16, X(q), yb, GRIS if q == ref else mezcla(HUMO, .5), 1.1 if q == ref else .7)
-        h.t(X(q), yb + 15, coma(q, 0 if q % 1 == 0 else 1), REG, 9.8, GRIS, 'c')
+        h.t(X(q), yb + 15, ('%g' % q).replace('.', ',').replace('-', '−'), REG, 9.8, GRIS, 'c')
     for i, (nom, det, v, a, b, col) in enumerate(filas):
         y = y0 + i * paso
         h.t(x0 - 14, y + (1 if det else 4), nom, MED, 11.2, TINTA, 'd')
