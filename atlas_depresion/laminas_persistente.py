@@ -347,7 +347,9 @@ def sintesis6(c, n):
             ('Los antidepresivos superan al placebo en la distimia, con un riesgo relativo de 1,75.', 'Respaldada por ensayo · E2 · %s · %s' % (
                 r('Levkovitz 2011'), p('cronicofarmaco'))),
             ('Fármaco y CBASP combinados superan a cada uno por separado cuando se inician juntos.', 'Respaldada por ensayo · E2 · %s · %s' % (
-                r('Furukawa 2018', 'Keller 2000'), p('cbasp')))]),
+                r('Furukawa 2018', 'Keller 2000'), p('cbasp'))),
+            ('El maltrato en la infancia duplica la probabilidad de una depresión recurrente o persistente.', 'Empírica · E2 · %s · %s' % (
+                r('Nanni 2012'), p('diezanos')))]),
         ('En discusión', [
             ('Si el DSM-5 acertó al fundir distimia y depresión mayor crónica. Comparten riesgos y curso, pero la CIE-11 las mantiene separadas.',
              'E4 y E6 · %s · %s' % (r('Schramm 2020', 'Rhebergen 2009'), p('cronicas'))),
@@ -356,7 +358,9 @@ def sintesis6(c, n):
             ('Si CBASP aporta algo específico. Aventajó a la terapia de apoyo a corto plazo y perdió la ventaja a los dos años.',
              'E3 · %s · %s' % (r('Schramm 2017', 'Schramm 2019'), p('cbasp'))),
             ('Si la mitad de los casos evoluciona bien. NESDA lo sugiere a dos años; el seguimiento de diez años, no.',
-             'E4 · %s frente a %s · %s' % (r('Rhebergen 2012b'), r('Klein 2006'), p('diezanos')))]),
+             'E4 · %s frente a %s · %s' % (r('Rhebergen 2012b'), r('Klein 2006'), p('diezanos'))),
+            ('Si la depresión doble responde peor al fármaco. Lo sugiere una comparación entre estudios.', 'E2 · %s · %s' % (
+                r('May 2020'), p('cronicofarmaco')))]),
         ('Abierto', [
             ('Cuánto debe durar el antidepresivo. La ventaja sobre el placebo desaparece en los ensayos con bajo riesgo de sesgo.',
              'E2 · %s · %s' % (r('Machmutow 2019'), p('cronicofarmaco'))),
@@ -365,5 +369,7 @@ def sintesis6(c, n):
             ('Si el maltrato infantil debe guiar la elección del tratamiento. Los datos son análisis posteriores.',
              'E4 · %s · %s' % (r('Nemeroff 2003', 'Goerigk 2024'), p('cbasp'))),
             ('Qué hacer cuando fracasa el primer tratamiento. Añadir psicoterapia breve no aumentó la remisión.', 'Respaldada por ensayo · E3 · %s · %s' % (
-                r('Kocsis 2009'), p('cbasp')))])],
+                r('Kocsis 2009'), p('cbasp'))),
+            ('Qué fue primero cuando coinciden distimia de inicio temprano y trastorno de la personalidad.', 'E4 · %s · %s' % (
+                r('Garyfallos 1999'), p('subafectiva')))])],
              'Resumen de las %s' % p('cronicas', 'diezanos', 'subafectiva', 'cronicofarmaco', 'cbasp'))

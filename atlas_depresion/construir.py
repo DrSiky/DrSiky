@@ -9,6 +9,7 @@ from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
 from laminas_melancolia import core, cortisol, expediente, respuesta, sintesis4, transicion
 from laminas_psicotica import agudo, frecuencia, mifepristona, recaida, riesgos, sintesis5
 from laminas_persistente import cbasp, cronicas, cronicofarmaco, diezanos, sintesis6, subafectiva
+from laminas_mixta import ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
@@ -16,7 +17,8 @@ LAMINAS = [guia,
            perfiles, escalas, clases, sintesis3,
            core, transicion, cortisol, respuesta, expediente, sintesis4,
            frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5,
-           cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6]
+           cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6,
+           ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7]
 
 
 def referencias(c, n):
