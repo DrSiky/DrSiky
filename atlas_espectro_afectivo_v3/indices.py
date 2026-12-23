@@ -258,6 +258,15 @@ def build_indices(pages, ctx):
         f.y += 4
         avail = BOT - f.y
         for maxl in (3, 2, 1):
+            if maxl == 1:   # v5.18: antes de dejar toda la ruta en una línea, recortar solo las entradas de cola más corta
+                full = [b.wrap(info[n]['lead'], 'Roboto-Regular', 9.5, f.cw - 92) for n in res]
+                for ll, n in sorted(zip(leads, res), key=lambda q: sw(q[0][-1], 'Roboto-Regular', 9.5) if len(q[0]) == 2 else 1e9):
+                    if need <= avail or len(ll) < 2:
+                        break
+                    ll[:] = [_cut(full[res.index(n)][0], f.cw - 92)]
+                    need -= 12
+                if need <= avail:
+                    break
             need = 0
             leads = []
             for n in res:

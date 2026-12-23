@@ -26,8 +26,8 @@ def kraepcrit(n, part):
     _sync()
     it = _lamina(
         n, part, 'La dicotomía de Kraepelin y sus críticos, de Kahlbaum a Leonhard', 'NOSOLOGÍA · HISTORIA',
-        'H · E · P953 (revisión, 2016) | I · el estado lo asigna el atlas | relación con pp. %d y %d'
-        % (pg_new('hist2'), pg_new('dsmhist')),
+        'H · E · P953 (revisión, 2016), P138 (2005) | I · el estado lo asigna el atlas | relación con pp. %d, %d y %d'
+        % (pg_new('hist2'), pg_new('dsmhist'), pg_new('kraepeds')),
         'La separación entre demencia precoz y locura maníaco-depresiva se discutió desde que se propuso; el propio Kraepelin '
         'dudó de ella, y los estudios modernos la apoyan solo en parte.',
         'Lo que resume la revisión (P953)',
@@ -39,7 +39,7 @@ def kraepcrit(n, part):
                           'sistemas cerebrales; Kleist (1953) y Leonhard (1979) separan las psicosis bipolares de las monopolares.'),
          ('Datos modernos', 'Una cohorte de 413 primeros ingresos seguidos diez años separó la psicosis limitada al episodio '
                             'afectivo de la no afectiva y no apoyó un esquizoafectivo propio, según P953.'),
-         ('Estado', 'Marco. Revisión histórica narrativa (E6); los estudios que cita no se han cotejado aquí en su original.',
+         ('Estado', 'Marco. Revisión histórica narrativa (E6): ordena el debate, no lo resuelve.',
           ESTADO['Marco'])],
         'Seis propuestas frente al modelo de Kraepelin (P953)',
         [('Autor (año)', 524), ('Propuesta', 690), ('Qué discute', 900)],
@@ -57,7 +57,8 @@ def kraepcrit(n, part):
             'coinciden con los diagnósticos; los criterios DSM dibujaban más bien un continuo de gravedad.']),
          dict(title='Lectura', pill='I', body=[
             'La crítica de Kleist y Leonhard sigue viva en la distinción entre bipolar y monopolar y en las psicosis cicloides; '
-            'el esquizoafectivo es el diagnóstico con peor acuerdo entre clínicos.'])],
+            'el esquizoafectivo es el diagnóstico con peor acuerdo entre clínicos. Cómo creció la categoría, edición a edición, p. %d.'
+            % pg_new('kraepeds')])],
         'kraepcrit')
     _note(it, 380, 'Dónde falla el acuerdo diagnóstico (según P953)', [
         'Con rasgos afectivos y psicóticos a la vez, los clínicos discrepan más, sepan o no el diagnóstico de la familia; el '

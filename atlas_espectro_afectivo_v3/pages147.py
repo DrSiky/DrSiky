@@ -233,7 +233,7 @@ def mizu13(n, part):
     _sync()
     it = _lamina(
         n, part, 'La manía como extensión de la depresión: plasticidad y carga (2013)', 'CURSO · VIRAJE VIII',
-        'H · P1137 (artículo de hipótesis con un experimento propio en ratas, Medical Hypotheses, 2013) | I · el estado lo '
+        'H · P1137 (artículo de hipótesis con un experimento propio en ratas, Medical Hypotheses, 2013), P1415 (revisión narrativa, 2024) | I · el estado lo '
         'asigna el atlas | relación con pp. %d y %d' % (pg_new('salv10b'), pg_old(77)),
         'Un grupo japonés propone que la manía no es el polo opuesto de la depresión, sino un deterioro mayor de la plasticidad '
         'neuronal, y que los antidepresivos viran al añadir carga.',
@@ -264,7 +264,8 @@ def mizu13(n, part):
             'tardía y la disforia agitada, y a la rara manía tras retirar un antidepresivo.']),
          dict(title='Lectura', pill='I', body=[
             'Es una hipótesis con apoyo preclínico indirecto y sin prueba en pacientes. Los modelos clásicos del paso entre '
-            'estados están en la p. %d.' % pg_old(77)])],
+            'estados están en la p. %d. El marco de 2024 trata solo la depresión mayor: que el BDNF baje en ambos polos '
+            'impide usarlo para distinguirlos.' % pg_old(77)])],
         'mizu13')
     _texto(it, 401, 'El experimento en ratas (P1137)',
            'Ratas Wistar macho, aisladas o en grupo desde las 3 semanas y con dieta pobre en zinc o normal desde las 4, durante '

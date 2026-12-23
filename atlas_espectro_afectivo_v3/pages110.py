@@ -84,8 +84,8 @@ def melanch(n, part):
     _sync()
     it = _lamina(
         n, part, 'La melancolía como trastorno propio: la propuesta de 2010 para el DSM-5', 'CRITERIOS · MELANCOLÍA',
-        'E · P963 (editorial de 17 autores, 2010) | I · el estado lo asigna el atlas | relación con pp. %d y %d'
-        % (pg_new('ogasdsm'), pg_new('dsmicd11')),
+        'E · P963 (editorial de 17 autores, 2010) | I · el estado lo asigna el atlas | relación con pp. %d, %d y %d'
+        % (pg_new('ogasdsm'), pg_new('dsmicd11'), pg_new('melan1780')),
         'Diecisiete autores, entre ellos Akiskal, Koukopoulos, Spitzer y Klein, pidieron separar la melancolía como trastorno del '
         'ánimo propio; el DSM-5 no lo adoptó.',
         'El argumento (P963)',
@@ -115,7 +115,8 @@ def melanch(n, part):
             'como calificador del episodio depresivo, no como trastorno.']),
          dict(title='Lectura', pill='I', body=[
             'Para el espectro afectivo, la propuesta corta en otra dirección: agrupa por la forma del episodio y no por la polaridad. '
-            'La agitación melancólica, además, se solapa con la depresión mixta que defendía Koukopoulos, uno de los firmantes.'])],
+            'La agitación melancólica se solapa con la depresión mixta de Koukopoulos, uno de los firmantes. Su historia, p. %d.'
+            % pg_new('melan1780')])],
         'melanch')
     _note(it, 380, 'Los tres marcadores biológicos que proponen (P963)',
           ['Hipercortisolemia: la no supresión en la prueba de dexametasona es frecuente en la melancolía y rara en las depresiones '

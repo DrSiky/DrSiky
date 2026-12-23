@@ -401,12 +401,13 @@ ESTUDIOS = [
 AUTORES_TEXTO = [
     ('Akiskal', r'Akiskal'), ('Angst', r'\bAngst\b'), ('Areteo de Capadocia', r'Areteo'), ('Baillarger', r'Baillarger'),
     ('Benazzi', r'Benazzi'), ('Binswanger', r'Binswanger'), ('Bleuler', r'Bleuler'), ('Cade', r'\bCade\b'),
-    ('Carlson y Goodwin', r'Carlson y Goodwin'), ('Esquirol', r'Esquirol'), ('Falret', r'Falret'), ('Fountoulakis', r'Fountoulakis'),
-    ('Fuchs', r'\bFuchs\b'), ('Ghaemi', r'Ghaemi'), ('Goodwin y Jamison', r'Goodwin y Jamison'), ('Griesinger', r'Griesinger'),
+    ('Carlson y Goodwin', r'Carlson y Goodwin'), ('Cullen', r'\bCullen\b'), ('Dreyfus', r'\bDreyfus\b'), ('Esquirol', r'Esquirol'), ('Falret', r'Falret'), ('Fountoulakis', r'Fountoulakis'),
+    ('Fuchs', r'\bFuchs\b'), ('Ghaemi', r'Ghaemi'), ('Goodwin y Jamison', r'Goodwin y Jamison'), ('Griesinger', r'Griesinger'), ('Guislain', r'Guislain'),
     ('Hipócrates', r'Hipócrates'), ('Jaspers', r'Jaspers'), ('Kahlbaum', r'Kahlbaum'), ('Klerman', r'Klerman'),
     ('Kleist', r'\bKleist\b'), ('Koukopoulos', r'Koukopoulos'), ('Kraepelin', r'Kraepelin'), ('Kretschmer', r'Kretschmer'),
     ('Leonhard', r'Leonhard'), ('Minkowski', r'Minkowski'), ('Okuma', r'\bOkuma\b'), ('Perris', r'\bPerris\b'),
     ('Phelps', r'\bPhelps\b'), ('Pinel', r'\bPinel\b'), ('Schneider, Kurt', r'Kurt Schneider|Schneider\b'), ('Schou', r'\bSchou\b'),
+    ('Shorter', r'\bShorter\b'),
     ('Stahl', r'\bStahl\b'), ('Tellenbach', r'Tellenbach'), ('Wernicke', r'Wernicke'),
 ]
 
@@ -416,7 +417,7 @@ RUTAS = [
      'Cómo se nombra hoy un cuadro bipolar: reglas formales del DSM y de la CIE, lo que dejan fuera, los instrumentos de cribado '
      'y la estabilidad del diagnóstico a lo largo del tiempo.',
      ['Gramática diagnóstica y límites', 'Precisiones temporales y terminológicas',
-      'Del DSM-I al DSM-5: cómo se definió el trastorno bipolar (1952–2013)',
+      'Los síntomas de la depresión en los manuales de 1880 a 1960 frente al DSM', 'Del DSM-I al DSM-5: cómo se definió el trastorno bipolar (1952–2013)',
       'Energía o actividad en el criterio A: cuántos diagnósticos se pierden',
       'Hipomanía con antidepresivos: ¿efecto adverso o bipolaridad? (2004)',
       'Categorías y dimensiones: validez, utilidad y continuidad', 'Caracterización clínica en dieciséis dominios',
@@ -425,8 +426,11 @@ RUTAS = [
     ('Historia del concepto',
      'De la melancolía y la manía clásicas a la dicotomía de Kraepelin, la separación unipolar-bipolar y las clasificaciones '
      'actuales; la dimensión histórica de cada tema se completa en sus propias láminas.',
-     ['Línea histórica del concepto', 'De la manía y la melancolía al espectro: historia de una controversia',
-      'La dicotomía de Kraepelin y sus críticos, de Kahlbaum a Leonhard', 'Las seis formas mixtas de Kraepelin',
+     ['De la melancolía como delirio parcial al trastorno del ánimo (1780–1883)',
+      'Línea histórica del concepto', 'De la manía y la melancolía al espectro: historia de una controversia',
+      'La dicotomía de Kraepelin y sus críticos, de Kahlbaum a Leonhard',
+      'La locura maníaco-depresiva, edición a edición (1883–1927)', 'Las seis formas mixtas de Kraepelin',
+
       'La manía de Kurt Schneider: Colonia, 1950–1979 (1988)', 'Monopolar, unipolar y bipolar: el cambio de diagnóstico (1978)',
       'Historia natural del TB: dos siglos de datos y la cohorte de Zúrich (2000)',
       'Del DSM-I al DSM-5: cómo se definió el trastorno bipolar (1952–2013)',
@@ -448,7 +452,8 @@ RUTAS = [
     ('La manía, de la clínica al tratamiento agudo',
      'Síntomas y estructura de la manía, sus formas psicóticas, delirantes, catatónicas y unipolares, su medida y la eficacia '
      'comparada de los tratamientos de la fase aguda.',
-     ['Manía: síntomas afectivos y cognitivos', 'Manía: actividad, conducta y psicosis',
+     ['Los síntomas de la manía en los manuales de 1880 a 1960 frente al DSM',
+      'Manía: síntomas afectivos y cognitivos', 'Manía: actividad, conducta y psicosis',
       'Las tres fases de la manía (Carlson y Goodwin, 1973)', 'La estructura de la manía en 12 estudios factoriales (2020)',
       'Manía psicótica: gravedad sin peor pronóstico (2001–2025)', 'Catatonía en la fase maníaca: 123 pacientes (1977)',
       'Manía delirante: concepto, historia y tratamiento (2012–2023)', 'Manía unipolar: historia, familia y mortalidad (2015)',
