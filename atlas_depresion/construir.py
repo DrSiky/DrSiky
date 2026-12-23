@@ -12,6 +12,7 @@ from laminas_persistente import cbasp, cronicas, cronicofarmaco, diezanos, sinte
 from laminas_mixta import ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7
 from laminas_bordes import bajoumbral, desmoralizacion, doceanos, prolongado, sintesis8, subumbral
 from laminas_reproductiva import diferencia, embarazo, perimenopausia, perinatal, posparto, premenstrual, sintesis9
+from laminas_edades import demencia, inicio, jovenes, mayores, sintesis10, suicidioedad, vascular
 
 LAMINAS = [guia,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
@@ -22,7 +23,8 @@ LAMINAS = [guia,
            cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6,
            ansiosa, atipica, inmunometabolica, mixtacriterio, mixtaensayos, sintesis7,
            subumbral, doceanos, bajoumbral, desmoralizacion, prolongado, sintesis8,
-           diferencia, premenstrual, perinatal, embarazo, posparto, perimenopausia, sintesis9]
+           diferencia, premenstrual, perinatal, embarazo, posparto, perimenopausia, sintesis9,
+           inicio, jovenes, suicidioedad, vascular, demencia, mayores, sintesis10]
 
 
 def referencias(c, n):
