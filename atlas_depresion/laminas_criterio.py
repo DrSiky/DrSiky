@@ -17,14 +17,14 @@ MANUALES = [
     ('Umbral', 'Cinco de nueve síntomas', 'Cinco de diez síntomas', 1),
     ('Síntoma obligado', 'Ánimo deprimido o pérdida de interés', 'Ánimo deprimido o pérdida de interés', 0),
     ('Duración', 'Dos semanas', 'Dos semanas', 0),
-    ('Síntoma propio', 'Ninguno', 'Desesperanza sobre el futuro', 1),
+    ('Síntoma propio', 'Ninguno: la desesperanza solo ilustra el ánimo deprimido', 'Desesperanza sobre el futuro', 1),
     ('Combinaciones posibles', '227', '545', 1),
     ('Repercusión', 'Malestar o deterioro significativos', 'Deterioro, o función mantenida con esfuerzo añadido', 1),
     ('Duelo', 'No excluye desde 2013; una nota pide juicio clínico', 'Excluye el duelo normal, con criterios para reconocer '
      'el episodio superpuesto', 1),
-    ('Síntomas maníacos', 'Especificador «con características mixtas»', 'Un episodio mixto impide el diagnóstico', 1),
+    ('Síntomas maníacos', 'Especificador mixto: tres síntomas o más', 'Un episodio mixto impide el diagnóstico', 1),
     ('Psicosis', 'Se especifica aparte de la gravedad', 'Solo en episodios moderados o graves', 1),
-    ('Melancolía', 'Especificador con lista de síntomas y mínimo', 'Calificador: «varios» de seis síntomas', 1),
+    ('Melancolía', 'Especificador: un síntoma de dos y tres de seis', 'Calificador: «varios» de seis síntomas', 1),
     ('Cronicidad de dos años', 'Trastorno depresivo persistente, que reúne distimia y episodio crónico',
      'Trastorno distímico, y calificador «persistente» para el episodio', 1),
     ('Ansiedad y depresión subumbrales', 'Sin categoría propia', 'Trastorno mixto de depresión y ansiedad (6A73)', 1)]
@@ -35,7 +35,7 @@ def manuales(c, n):
     h = Hoja(c, n, 'CAP. 1  ·  UNA CATEGORÍA SIN TEORÍA', 'Dos manuales, casi la misma depresión',
              'El DSM-5-TR y la CIE-11 comparten umbral, duración y síntomas cardinales. Se separan en el duelo, en lo mixto y en la '
              'manera de nombrar lo crónico.',
-             'F · %s (DSM-5-TR, 2022) y %s (CIE-11, edición española de 2026, págs. 188–192 y 215–224)  |  E · %s (2015; E4)  |  '
+             'F · %s (DSM-5-TR, 2022, págs. 183–184, 193–194 y 211–213) y %s (CIE-11, edición española de 2026, págs. 188–192 y 215–224)  |  E · %s (2015; E4)  |  '
              'Relación con la p. 10 del Atlas clínico-geométrico' % (a, b, z))
     h.panel(M0, T0, XF, T1, 'El episodio depresivo en los dos sistemas; en color, lo que difiere')
     xa, xb, w = 212, 494, 262

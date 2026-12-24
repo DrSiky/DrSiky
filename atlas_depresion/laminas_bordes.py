@@ -273,13 +273,13 @@ def desmoralizacion(c, n):
 
 
 def prolongado(c, n):
-    pr, ki, lu, dj, sh, jo, br, w = (cita(x, n) for x in ('Prigerson 2021', 'Killikelly 2025', 'Lundorff 2017', 'Djelantik 2020', 'Shear 2016',
-                                                          'Johannsen 2019', 'Bryant 2024', 'OMS 2026'))
+    pr, ki, lu, dj, sh, jo, br, w, ap = (cita(x, n) for x in ('Prigerson 2021', 'Killikelly 2025', 'Lundorff 2017', 'Djelantik 2020', 'Shear 2016',
+                                                          'Johannsen 2019', 'Bryant 2024', 'OMS 2026', 'APA 2022'))
     h = Hoja(c, n, CAP, 'Duelo prolongado: añoranza, no melancolía',
              'Entró en la CIE-11 y en el DSM-5-TR como trastorno propio. Mejora con una psicoterapia centrada en la pérdida, y el antidepresivo no añade '
              'nada al duelo.',
              'E · %s (395 pacientes, 2016; E3), %s (100, 2024; E3), %s (31 ensayos, 2019; E2), %s (14 estudios, 2017; E2), %s (25 estudios, 2020; E2), %s (672 '
-             'personas, 2021; E4)  |  F · %s (CIE-11)  |  %s (revisión, 2025; E6)' % (sh, br, jo, lu, dj, pr, w, ki))
+             'personas, 2021; E4)  |  F · %s (CIE-11) y %s (págs. 322–323)  |  %s (revisión, 2025; E6)' % (sh, br, jo, lu, dj, pr, w, ap, ki))
     h.panel(M0, T0, XF, T1, 'Respuesta a las 20 semanas según el tratamiento (%s)' % sh)
     x0, an = 330, 330
     for q in (0, 25, 50, 75, 100):
@@ -302,7 +302,7 @@ def prolongado(c, n):
     for i, f in enumerate([('Tema', 'la persona que murió', 'abarca muchas áreas de la vida'),
                            ('Afecto central', 'añoranza y dolor intenso', 'tristeza o pérdida de placer'),
                            ('Pensamiento', '«ha muerto una parte de mí»', '«no valgo nada»'),
-                           ('Tiempo', 'al menos 6 meses en la CIE-11 y 12 en el DSM-5-TR', 'dos semanas')]):
+                           ('Tiempo', 'al menos 6 meses en la CIE-11; en el DSM-5-TR, 12 (6 en menores)', 'dos semanas')]):
         if i % 2 == 0:
             h.caja(M0 + 10, y, 524, y + 38, mezcla(HUMO, .10))
         for j, ((x, w_), s) in enumerate(zip(cx, f)):
@@ -369,8 +369,8 @@ def sintesis8(c, n):
                 r('Buntrock 2024'), p('bajoumbral'))),
             ('Qué tratamiento sirve para el trastorno de adaptación. La calidad de las pruebas es baja o muy baja.', 'E2 · %s · %s' % (
                 r("O'Donnell 2018"), p('desmoralizacion'))),
-            ('Qué plazo separa el duelo del trastorno. La CIE-11 pide seis meses y el DSM-5-TR, doce.', 'F · %s · %s' % (
-                r('OMS 2026', 'Prigerson 2021'), p('prolongado'))),
+            ('Qué plazo separa el duelo del trastorno. La CIE-11 pide seis meses y el DSM-5-TR, doce en adultos.', 'F · %s · %s' % (
+                r('APA 2022', 'OMS 2026', 'Prigerson 2021'), p('prolongado'))),
             ('Si las benzodiacepinas aportan algo en la depresión menor. No hay ensayos frente a placebo.', 'E2 · %s · %s' % (
                 r('Barbui 2011'), p('bajoumbral'))),
             ('Si tratar la desmoralización cambia el pronóstico médico. Se asocia a peor evolución, y falta demostrar que corregirla ayude.',

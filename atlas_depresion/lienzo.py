@@ -15,7 +15,7 @@ M0, M1 = 48, 1143
 FUENTES_TTF = '/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/'
 OBRA = 'EL ESPECTRO DEPRESIVO MAYOR'
 AUTOR = 'FERNANDO JOSÉ SEGOVIA VERA'
-FECHA = '23 DIC 2026'
+FECHA = '24 DIC 2026'
 
 
 def _c(h):
