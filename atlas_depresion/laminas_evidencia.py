@@ -245,7 +245,7 @@ def trimodal(c, n):
 
 
 def dosis(c, n):
-    fu, ca = cita('Furukawa 2019', n), cita('Lam 2024', n)
+    fu, ca, hy = cita('Furukawa 2019', n), cita('Lam 2024', n), cita('Hayasaka 2015', n)
     h = Hoja(c, n, CAP, 'Subir la dosis rinde pronto cada vez menos',
              'El mejor equilibrio entre eficacia y abandono está en la mitad baja del intervalo autorizado. Por encima crecen sobre todo los efectos adversos.',
              'E · %s (metaanálisis de dosis y respuesta, 77 estudios de dosis fija, 19.364 pacientes, 2019; E2), %s (CANMAT, 2024; E1)' % (fu, ca))
@@ -269,14 +269,20 @@ def dosis(c, n):
         for q in qs:
             h.t(X(q), y + 44, '%d%s' % (q, ' mg' if q == mx else ''), REG, 10.2, GRIS, 'c' if q != mx else 'd')
     h.linea(M0 + 18, 440, XF - 18, 440)
-    h.t(M0 + 18, 462, 'Intervalos diarios de la guía canadiense, en miligramos (%s)' % ca, NEG, 12.4, CIRUELA)
+    h.t(M0 + 18, 458, 'Intervalo diario de la guía canadiense (%s) y dosis equivalente a 40 mg de fluoxetina (%s), en miligramos' % (ca, hy), NEG, 12.4, CIRUELA)
+    eq = {'Escitalopram': '18', 'Fluoxetina': '40', 'Fluvoxamina': '143', 'Paroxetina': '34', 'Sertralina': '99', 'Venlafaxina XR': '149', 'Mirtazapina': '51', 'Bupropión': '349',
+          'Agomelatina': '53', 'Amitriptilina': '122', 'Clomipramina': '116', 'Nortriptilina': '101', 'Trazodona': '401'}
+    for k in range(3):
+        h.t(M0 + 18 + k * 242 + 158, 475, 'intervalo', MED, 9.6, VINO, 'd')
+        h.t(M0 + 18 + k * 242 + 206, 475, 'equivale', MED, 9.6, AZUL, 'd')
     dr = [('Citalopram', '20–40'), ('Escitalopram', '10–20'), ('Fluoxetina', '20–60'), ('Fluvoxamina', '100–300'), ('Paroxetina', '20–50'), ('Sertralina', '50–200'),
           ('Venlafaxina XR', '75–225'), ('Desvenlafaxina', '50–100'), ('Duloxetina', '60–120'), ('Mirtazapina', '30–60'), ('Bupropión', '150–450'), ('Vortioxetina', '10–20'),
           ('Agomelatina', '25–50'), ('Amitriptilina', '75–300'), ('Clomipramina', '150–300'), ('Nortriptilina', '75–150'), ('Trazodona', '150–400'), ('Fenelzina', '45–90')]
     for k, (a, b) in enumerate(dr):
-        x, y = M0 + 18 + (k % 3) * 242, 486 + (k // 3) * 22.6
+        x, y = M0 + 18 + (k % 3) * 242, 493 + (k // 3) * 21.6
         h.t(x, y, a, MED, 11.6, TINTA)
-        h.t(x + 206, y, b, NEG, 11.6, VINO, 'd')
+        h.t(x + 158, y, b, NEG, 11.6, VINO, 'd')
+        h.t(x + 206, y, eq.get(a, '–'), NEG, 11.6, AZUL if a in eq else HUMO, 'd')
         h.linea(x, y + 6, x + 206, y + 6, mezcla(HUMO, .4), .6)
     h.columna(XT, T0, M1, T1, [
         ('Los ISRS', 'La eficacia sube hasta 20 o 40 mg de fluoxetina, o su equivalente. Después se aplana, mientras los abandonos por efectos adversos siguen subiendo con fuerza.'),
@@ -288,6 +294,8 @@ def dosis(c, n):
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'En la fase aguda, las dosis bajas del intervalo autorizado son las que mejor equilibran beneficio y tolerancia.'),
         ('Qué no demuestra', 'Límite', 'Que nadie necesite más. Quedan fuera los tricíclicos, los inhibidores de la monoaminooxidasa y las depresiones con enfermedad física grave.'),
         ('Para la consulta', 'Orientación', 'Antes de pasar de la zona óptima se comprueba que el fármaco se toma, que ha pasado tiempo suficiente y que no hay interacciones.')])
+    h.franja('Cómo se calcula una equivalencia', 'Hayasaka y colaboradores compararon las dosis medias alcanzadas en 83 ensayos doble ciego de dosis flexible, con 14.131 pacientes (%s). La certeza es baja en el escitalopram y la nortriptilina. '
+             'La equivalencia compara dosis, no eficacias, y no exime de ajustar al cambiar.' % hy, 'Respaldada por ensayo · E2', '%s (83 ensayos, 2015; E2)' % hy)
     c.showPage()
 
 

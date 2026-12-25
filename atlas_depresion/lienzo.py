@@ -15,7 +15,7 @@ M0, M1 = 48, 1143
 FUENTES_TTF = '/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/'
 OBRA = 'EL ESPECTRO DEPRESIVO MAYOR'
 AUTOR = 'FERNANDO JOSÉ SEGOVIA VERA'
-FECHA = '24 DIC 2026'
+FECHA = '25 DIC 2026'
 
 
 def _c(h):
@@ -37,6 +37,8 @@ NORMAS = {  # manuales y clasificaciones, sin registro en PubMed
                      'trastornos mentales, del comportamiento y del neurodesarrollo. Edición española de J. L. Ayuso Mateos. Editorial '
                      'Médica Panamericana; 2026 (original en inglés, 2024). ISBN 978-84-1106-594-8.',
                      url='https://iris.who.int/handle/10665/375767'),
+    'Andrews 1998': dict(clave='N28', txt='Andrews G, Slade T. Depression, dysthymia and substance use disorders: sources of dissonance between ICD-10 and DSM-IV. '
+                     'Int J Methods Psychiatr Res. 1998;7(2):116-120. doi:10.1002/mpr.40. Artículo sin registro en PubMed.', url='https://doi.org/10.1002/mpr.40'),
     'EMA 2025': dict(clave='N03', txt='European Medicines Agency. Zurzuvae (zuranolona), EPAR, EMEA/H/C/006488. Autorización de 17 de septiembre de 2025.',
                      url='https://www.ema.europa.eu/en/medicines/human/EPAR/zurzuvae'),
     'FDA 2025': dict(clave='N04', txt='Food and Drug Administration. Retirada de la autorización de Zulresso (brexanolona) a petición del titular. Federal Register '
@@ -137,7 +139,7 @@ class Hoja:
         self.linea(M0, 798, M1, 798)
         self.t(M0, 814, '%s  ·  %s' % (AUTOR, FECHA), MED, 9, GRIS)
         self.t(M1, 814, '%02d' % num, NEG, 10, CIRUELA, 'd')
-        self.t(M0, 790, fuentes, MED, 9, GRIS, maxw=M1 - M0)
+        self.finf = self.t(M0, 790, fuentes, MED, 9, GRIS, maxw=M1 - M0)
         c.bookmarkPage('P%d' % num)
         c.addOutlineEntry(titulo, 'P%d' % num, 0)
 
@@ -246,6 +248,17 @@ class Hoja:
             b = self.parrafo(x0, t0 + 40, x1 - x0, s, REG, 12.2, 17, GRIS)
             if b - 17 > t1:
                 self.aviso('conclusión «%s» baja %.0f pt de más' % (tit, b - 17 - t1))
+
+
+    def franja(self, titulo, texto, ev, fuente, t0=735):
+        """Nota a todo el ancho, entre las conclusiones y las fuentes: ladillo y etiqueta a la izquierda, texto a la derecha."""
+        self.t(self.finf, 790, '  |  ' + fuente, MED, 9, GRIS, maxw=M1 - self.finf)
+        self.caja(M0, t0, M1, 774, BLANCO, LINEA, r=5)
+        self.caja(M0, t0, M0 + 5, 774, VINO)
+        self.t(M0 + 16, t0 + 17, titulo, NEG, 12, VINO, maxw=200)
+        self.t(M0 + 16, t0 + 31, ev, MED, 9, SALVIA)
+        w = M1 - M0 - 236
+        self.parrafo(M0 + 224, t0 + 16.5, w, texto, REG, 11.2, 14.4, TINTA, 2)
 
 
 def nuevo(ruta, titulo):

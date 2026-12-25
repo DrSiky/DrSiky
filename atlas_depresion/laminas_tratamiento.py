@@ -105,6 +105,9 @@ def eleccion(c, n):
         ('Qué demuestra', 'Guía · E1', 'La elección inicial depende más de la gravedad, el riesgo y la preferencia que del nombre del fármaco.'),
         ('Qué no demuestra', 'Límite', 'Que el primer tratamiento sea el mejor para esa persona. Las guías ordenan medias de ensayos y excluyen a muchos pacientes reales.'),
         ('Para la consulta', 'Orientación', 'Antes de la primera receta se busca hipomanía, psicosis y riesgo suicida. Después se pregunta qué ha servido otras veces y qué efecto adverso no aceptaría.')])
+    ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
+    h.franja('No todas las guías coinciden', f'La de Australia y Nueva Zelanda empieza por el estilo de vida y la psicoterapia, y después elige entre escitalopram, venlafaxina, vortioxetina, agomelatina, mirtazapina, '
+             f'bupropión y amitriptilina ({ra}). Tanta diferencia sugiere que ninguna estrategia es claramente superior ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
     c.showPage()
 
 
@@ -514,6 +517,9 @@ def esketamina(c, n):
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'Alivia la depresión resistente en cuatro semanas, y continuar reduce las recaídas. El tamaño medio es moderado.'),
         ('Qué no demuestra', 'Límite', f'Que el paciente ignore lo que recibe: la disociación lo delata. Con 84 mg fijos y desde los 65 años, la diferencia no fue significativa ({em}).'),
         ('Para la consulta', 'Orientación', f'Se reserva a dos fracasos bien documentados. Antes se miden la tensión y se pregunta por aneurisma, psicosis y consumo. En bipolares, véase el Atlas, p. 818.')])
+    gi, = _k(n, 'Gill 2025')
+    h.franja('El óxido nitroso', f'De siete ensayos con 247 participantes, los tres de una sola inhalación al 50 % dieron 3,3 puntos menos de depresión a las 24 horas (IC 95 %: 1,6 a 5,1). A la semana la diferencia, de 1,5 puntos, ya no era '
+             f'significativa (−1,0 a 4,1). Es también un antagonista NMDA, aún en investigación ({gi}).', 'Respaldada por ensayo · E2', f'{gi} (7 ensayos, 2025; E2)')
     c.showPage()
 
 
@@ -575,6 +581,9 @@ def anadir(c, n):
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Un antipsicótico atípico, el litio o la hormona tiroidea mejoran la respuesta. Quetiapina, olanzapina, aripiprazol y litio se abandonan más que el placebo.'),
         ('Qué no demuestra', 'Límite', f'Que el orden de una red sea el orden real. Tampoco qué hacer después del segundo fracaso: en STAR*D la remisión cae a cada paso ({p("estrella")}).'),
         ('Para la consulta', 'Orientación', 'Quien respondió a medias pide añadir. Quien no notó nada pide cambiar. En ambos casos se fija una fecha para retirar lo que no sirvió.')])
+    ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
+    h.franja('El orden de los pasos', f'La guía de Australia y Nueva Zelanda propone subir la dosis, después añadir y por último cambiar, y repetir el ciclo con al menos tres antidepresivos antes de la TEC, que se adelanta si hay psicosis ({ra}). El '
+             f'seminario de The Lancet reserva añadir para la respuesta parcial y reconoce que en la práctica se cambia más a menudo ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
     c.showPage()
 
 

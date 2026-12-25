@@ -75,6 +75,9 @@ def manuales(c, n):
          'pacientes.'),
         ('Para la consulta', 'Orientación', 'En un informe conviene nombrar el manual y su edición, sobre todo si hay un duelo reciente, '
          'síntomas maníacos simultáneos o más de dos años de evolución.')])
+    an, li = cita('Andrews 1998', n), cita('Lopez Ibor 1994', n)
+    h.franja('Antes, el DSM-IV y la CIE-10', 'Con una misma entrevista a 1.504 personas, los dos manuales coincidieron casi siempre en la depresión (kappa 0,89) y en la distimia (0,93), y poco entre el '
+             'abuso de sustancias y el uso nocivo (0,44) (%s). López-Ibor ya había dado por equivalentes sus dos distimias (%s). La convergencia no es nueva.' % (an, li), 'Empírica · E4; experto · E6', '%s (1.504 personas, 1998; E4), %s (1994; E6)' % (an, li))
     c.showPage()
 
 
@@ -144,6 +147,9 @@ def fiabilidad(c, n):
          'limita la validez, pero no la mide.'),
         ('Para la consulta', 'Orientación', 'Una segunda entrevista, un informante y una entrevista semiestructurada aportan más seguridad que '
          'repetir un cuestionario, en especial si el informe tiene efectos legales.')])
+    sa = cita('Saunders 2021', n)
+    h.franja('El tiempo corrige una parte', 'En 493 pacientes ambulatorios, el juicio del clínico y la entrevista MINI coincidieron sobre la depresión mayor en el 63 % de los casos en la primera visita. Entre quienes '
+             'discrepaban, el 87 % coincidió en el seguimiento. Con el trastorno bipolar solo ocurrió en el 28 % ({}): el error inicial se corrige menos.'.format(sa), 'Empírica · E4', '%s (493 pacientes, 2021; E4)' % sa)
     c.showPage()
 
 

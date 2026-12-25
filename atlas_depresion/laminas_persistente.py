@@ -73,6 +73,9 @@ def cronicas(c, n):
          'dimensiones (%s).' % s),
         ('Para la consulta', 'Orientación', 'Ante un episodio mayor se pregunta cómo estaba la persona dos años antes. Una distimia previa '
          'pasa inadvertida si solo se explora el episodio.')])
+    be, ya = cita('Benazzi 1999', n), cita('Yang 2001', n)
+    h.franja('Separar los subtipos', 'En 257 pacientes ambulatorios, las formas crónicas del DSM-IV solo difirieron entre sí en la comorbilidad (%s). En otros 344, la distimia se distinguió por su menor gravedad, implícita '
+             'en su definición, y por una peor función (%s). Ninguno respaldó la división.' % (be, ya), 'Empírica · E4', '%s (1999; E4), %s (2001; E4)' % (be, ya))
     c.showPage()
 
 
@@ -198,6 +201,9 @@ def subafectiva(c, n):
          'manuales.'),
         ('Para la consulta', 'Orientación', 'Que alguien diga «siempre he sido así» no prueba que sea carácter. Merece un ensayo terapéutico y '
          'preguntar por hipomanía y por la familia.')])
+    a4 = cita('Akiskal 1994', n)
+    h.franja('El balance de 1994', 'Akiskal defendió que la distimia es un trastorno subafectivo que precede a los episodios mayores, a menudo en más de una década. Se apoyaba en la carga familiar, en alteraciones del sueño y '
+             'del eje tiroideo parecidas a las de la depresión mayor y en la respuesta a todas las clases de antidepresivos (%s).' % a4, 'Experto · E6', '%s (revisión, 1994; E6)' % a4)
     c.showPage()
 
 

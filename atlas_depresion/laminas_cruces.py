@@ -73,8 +73,8 @@ def anhedonia(c, n):
     h = Hoja(c, n, CAP, 'Anhedonia: predice peor respuesta y orienta hacia la dopamina',
              'Quien pierde el interés y la actividad remite menos con los antidepresivos habituales. El pramipexol añadido redujo los síntomas en la depresión resistente, con '
              'un coste en tolerancia.',
-             'E · %s (48 estudios, 2020; E2), %s (GENDEP, 811 pacientes, y STAR*D, 3.637, 2012; E4), %s (CAN-BIND-1, 188, 2020; E4), %s (187, 2025; E4), %s (PAX-D, 150, 2025; E3), %s '
-             '(aticaprant, 2024; E3), %s (15 estudios, 2018; E2)  |  H · %s (revisión, 2022; E6)' % (ha, u2, u0, u5, br, sc, du, pz))
+             'E · %s (48 estudios, 2020; E2), %s (4.448 pacientes, 2012; E4), %s (188, 2020; E4), %s (187, 2025; E4), %s (PAX-D, 150, 2025; E3), %s '
+             '(2024; E3), %s (15 estudios, 2018; E2)  |  H · %s (2022; E6)' % (ha, u2, u0, u5, br, sc, du, pz))
     h.panel(M0, T0, XF, T1, 'Qué falla en las tareas de recompensa (%s; DME entre controles y deprimidos)' % ha)
     _bosque(h, 270, 300, 194, 25, [('Conjunto', '1.767 pacientes', .3451, .209, .480, CIRUELA), ('Sesgo hacia la recompensa', '', .644, .270, 1.017, VINO),
                                    ('Aprendizaje por refuerzo', '', .352, .115, .588, VINO), ('Valoración de opciones', '', .309, .147, .471, VINO),
@@ -105,6 +105,9 @@ def anhedonia(c, n):
          'aripiprazol.'),
         ('Para la consulta', 'Orientación', 'Se pregunta por lo que apetece, no solo por lo que se disfruta. Con pramipexol se vigilan náuseas, sueño y conductas impulsivas, y antes '
          'se descarta bipolaridad.')])
+    pu, ish = cita('Pugh 2026', n), cita('Ishizaki 2011', n)
+    h.franja('Se alivia poco', 'Frente a controles inactivos, psicoterapias y antidepresivos la redujeron en 0,26 desviaciones (IC 95 %: 0,10 a 0,43; 22 ensayos). Frente al placebo la diferencia no fue significativa: 0,19 '
+             '(−0,11 a 0,49) ({}). En la apatía del mayor deprimido, los ISRS rinden menos y pueden agravarla, según una revisión ({}).'.format(pu, ish), 'Ensayo · E2; experto · E6', '%s (2026; E2), %s (2011; E6)' % (pu, ish))
     c.showPage()
 
 
@@ -211,12 +214,13 @@ def cognicion(c, n):
 
 
 def sueno(c, n):
+    be = cita('Berger 2003', n)
     ba, he, cn, cg, m8, m6, sa = (cita(x, n) for x in ('Baglioni 2011', 'Hertenstein 2019', 'Chen 2025', 'Cheng 2019', 'Manber 2008', 'Manber 2016', 'Savitz 2021'))
     h = Hoja(c, n, CAP, 'Sueño: el insomnio llega antes, y tratarlo puede prevenir',
              'El insomnio duplica el riesgo de una depresión posterior. En jóvenes con insomnio y síntomas leves, la terapia cognitiva por aplicación evitó casi la mitad de los '
              'casos nuevos.',
              'E · %s (21 estudios, 2011; E2), %s (13 estudios, 2019; E2), %s (708 jóvenes, 2025; E3), %s (658, 2019; E3), %s (30, 2008; E3), %s (TRIAD, 150, 2016; E3), %s (seltorexant, '
-             '2021; E3)' % (ba, he, cn, cg, m8, m6, sa))
+             '2021; E3), %s (revisión, 2003; E6)' % (ba, he, cn, cg, m8, m6, sa, be))
     h.panel(M0, T0, XF, T1, 'Qué anuncia el insomnio en estudios de seguimiento (OR)')
     _bosque(h, 270, 300, 192, 23, [('Depresión (%s)' % ba, '', 2.60, 1.98, 3.42, VINO), ('Depresión (%s)' % he, '', 2.83, 1.55, 5.17, VINO),
                                    ('Ansiedad (%s)' % he, '', 3.23, 1.52, 6.85, OCRE), ('Abuso de alcohol (%s)' % he, '', 1.35, 1.08, 1.67, GRIS),
@@ -245,6 +249,7 @@ def sueno(c, n):
         ('Dos veces más riesgo', 'Sin los estudios extremos, la razón de posibilidades es de 2,10 (IC 95 %%: 1,86 a 2,38). No todos los trabajos tuvieron en cuenta otras '
          'variables (%s).' % ba),
         ('Una segunda prueba', 'En adultos con insomnio y pocos síntomas depresivos, la terapia digital redujo a la mitad la depresión moderada o grave al año (%s).' % cg),
+        ('La huella en el REM', 'Más del 90 %% de los deprimidos se queja del sueño. El registro muestra menos sueño profundo y un REM que se adelanta y se alarga. Privar de sueño o adelantar el horario alivia los síntomas (%s).' % be),
         ('Una vía farmacológica', 'Seltorexant, 20 mg añadidos, bloquea el receptor de orexina 2. Con insomnio relevante redujo 4,9 puntos la MADRS frente a placebo (IC 90 %%: 0,8 '
          'a 9,0); sin él, 0,7 (%s).' % sa),
         ('Dormir de más', 'La hipersomnia orienta a la forma atípica (%s), a la estacional (%s) y a la bipolaridad.' % (p('atipica'), p('estacional')))])

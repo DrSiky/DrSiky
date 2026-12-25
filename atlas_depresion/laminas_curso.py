@@ -286,6 +286,9 @@ def conversion(c, n):
         ('Qué se discute', 'E2 frente a E4', 'Si el riesgo decrece o es constante. La revisión halla un descenso, y la cohorte de Zúrich, con enfermos más graves, no.'),
         ('Para la consulta', 'Orientación', 'La pregunta por la hipomanía se repite en cada episodio, también a un familiar. «Unipolar» es un diagnóstico provisional durante los '
          'primeros años.')])
+    mk = cita('Martin-Key 2021', n)
+    h.franja('Lo que ya estaba y no se vio', 'De 441 británicos con un diagnóstico de depresión mayor de los últimos cinco años, el 31 % cumplía criterios de trastorno bipolar en la entrevista CIDI ({}). La muestra se reclutó en línea y la CIDI no equivale a '
+             'un diagnóstico clínico: la cifra invita a volver a preguntar, no mide la prevalencia.'.format(mk), 'Empírica · E4', '%s (Delta, 924 personas, 2021; E4)' % mk)
     c.showPage()
 
 
