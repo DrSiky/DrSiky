@@ -152,6 +152,7 @@ import pages189 as P189   # v5.10: guías de 2022 a 2025 (P1359–P1363)
 import pages190 as P190   # v5.11: psicoeducación y adherencia; nutracéuticos (P1364–P1367)
 import pages191 as P191   # v5.15: diagnóstico juvenil en la práctica y PDM-3 (P1377–P1381, L30)
 import pages192 as P192   # v5.16: fuera de indicación en el TB y antiinflamatorios añadidos (P1382–P1400, N79)
+import pages194 as P194   # v5.20: paneles al pie de veinte láminas (P1416–P1437, L31)
 import pages193 as P193   # v5.18: historia de la melancolía, la manía y la locura maníaco-depresiva (P1401–P1413)
 import pages159 as P159   # v4.81: rediseño de las láminas con OR o HR (figura según el dato)
 import pages160 as P160   # v4.82: rediseño, OR/HR en ficha o tarjetas (I)
@@ -296,13 +297,14 @@ from refs168 import REFS168   # v5.13: P1372–P1375
 from refs169 import REFS169   # v5.14: P1376
 from refs170 import REFS170   # v5.15: P1377–P1381, L30
 from refs171 import REFS171   # v5.16: P1382–P1400, N79
+from refs173 import REFS173   # v5.20: P1416–P1437 y L31
 from refs172 import REFS172   # v5.18 y v5.19: P1401–P1415
 import annex313 as AX
-AX.VERSION = 'v5.19'
-AX.FECHA = '22 diciembre 2026'
+AX.VERSION = 'v5.20'
+AX.FECHA = '25 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  22 DIC 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  25 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia
@@ -818,7 +820,7 @@ AXEND = AX0 + len(AXSEQ) - 1
 BIBCOV = AXEND + 1                         # lote 77: portada clara de la bibliografía
 BIB0 = BIBCOV + 1                          # cuatro pliegos antiguos (P01–P20)
 NEWBIB0 = BIB0 + 4
-REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101 + REFS102 + REFS103 + REFS104 + REFS105 + REFS106 + REFS107 + REFS108 + REFS109 + REFS110 + REFS111 + REFS112 + REFS113 + REFS114 + REFS115 + REFS116 + REFS117 + REFS118 + REFS119 + REFS120 + REFS121 + REFS122 + REFS123 + REFS124 + REFS125 + REFS126 + REFS127 + REFS128 + REFS129 + REFS130 + REFS131 + REFS132 + REFS133 + REFS134 + REFS135 + REFS136 + REFS137 + REFS138 + REFS139 + REFS140 + REFS141 + REFS142 + REFS143 + REFS144 + REFS145 + REFS146 + REFS147 + REFS148 + REFS149 + REFS150 + REFS151 + REFS152 + REFS153 + REFS154 + REFS155 + REFS156 + REFS157 + REFS158 + REFS159 + REFS160 + REFS161 + REFS162 + REFS163 + REFS164 + REFS165 + REFS166 + REFS167 + REFS168 + REFS169 + REFS170 + REFS171 + REFS172
+REST = B.REFS[2:] + B.REFS32 + B.REFS33 + B.REFS34 + B.REFS37 + B.REFS38 + B.REFS39 + B.REFS40 + REFS41 + REFS42 + REFS43 + REFS44 + REFS45 + REFS47 + REFS49 + REFS56 + REFS57 + REFS58 + REFS59 + REFS60 + REFS61 + REFS62 + REFS63 + REFS64 + REFS65 + REFS66 + REFS67 + REFS68 + REFS69 + REFS70 + REFS72 + REFS73 + REFS74 + REFS75 + REFS76 + REFS77 + REFS78 + REFS79 + REFS80 + REFS81 + REFS82 + REFS83 + REFS84 + REFS85 + REFS86 + REFS87 + REFS88 + REFS89 + REFS90 + REFS91 + REFS92 + REFS93 + REFS94 + REFS95 + REFS96 + REFS97 + REFS98 + REFS99 + REFS100 + REFS101 + REFS102 + REFS103 + REFS104 + REFS105 + REFS106 + REFS107 + REFS108 + REFS109 + REFS110 + REFS111 + REFS112 + REFS113 + REFS114 + REFS115 + REFS116 + REFS117 + REFS118 + REFS119 + REFS120 + REFS121 + REFS122 + REFS123 + REFS124 + REFS125 + REFS126 + REFS127 + REFS128 + REFS129 + REFS130 + REFS131 + REFS132 + REFS133 + REFS134 + REFS135 + REFS136 + REFS137 + REFS138 + REFS139 + REFS140 + REFS141 + REFS142 + REFS143 + REFS144 + REFS145 + REFS146 + REFS147 + REFS148 + REFS149 + REFS150 + REFS151 + REFS152 + REFS153 + REFS154 + REFS155 + REFS156 + REFS157 + REFS158 + REFS159 + REFS160 + REFS161 + REFS162 + REFS163 + REFS164 + REFS165 + REFS166 + REFS167 + REFS168 + REFS169 + REFS170 + REFS171 + REFS172 + REFS173
 NCH = len(REST) // 5 + 1 + (1 if len(REST) % 5 >= 4 else 0)   # el último pliego deja sitio a la nota de cierre (máx. 3 fichas)
 GRAND = NEWBIB0 + NCH - 1
 DRE = re.compile(r'\bD(0[1-9]|1[0-3])\b')
@@ -995,6 +997,7 @@ def build(src, out):
     _hh[0]['text'] = _hh[0]['text'].replace('H · selección: no reconstruye toda la historia del concepto',
                                             'H · selección de hitos; antes de Kraepelin, p. %d; sus ediciones, p. %d' % (POS48['melan1780'], POS48['kraepeds']))
     P95.fill(pages, CHR)   # lote 73: síntesis ampliada, cuando ya existen todas las láminas
+    print('paneles', P194.apply(pages, POS48))   # v5.20
     # lote 73: nota al pie donde la leyenda de pastillas (E = hallazgo empírico) convive con los niveles E1–E7
     for n, items in pages.items():
         if any(x['k'] == 'text' and 'E hallazgo empírico' in x['text'] and (H - x['y']) < 120 for x in items):
@@ -1128,8 +1131,8 @@ def build(src, out):
 
     # bibliografía nueva y dosieres
     tag_src = next(x['text'] for x in old[133] if x['k'] == 'text' and x['text'].startswith('F criterio formal'))
-    bib_foot = ('Verificación en PubMed: P01–P327, del 28-10 al 29-11-2026; P328–P1415, al incorporarse; cotejo de todos los PMID, '
-                '15-12-2026. N##, fichas y normas; L01–L30, textos sin PubMed. Con PMID, enlace a PubMed.')
+    bib_foot = ('Verificación en PubMed: P01–P327, del 28-10 al 29-11-2026; P328–P1437, al incorporarse; cotejo de todos los PMID, '
+                '15-12-2026. N##, fichas y normas; L01–L31, textos sin PubMed. Con PMID, enlace a PubMed.')
     assert sw(bib_foot, 'Roboto-Medium', 10) < 1090, sw(bib_foot, 'Roboto-Medium', 10)
     for o in range(133, 137):
         for x in pages[F[o]]:
@@ -1149,9 +1152,9 @@ def build(src, out):
         if c == len(chunks) - 1:
             assert len(chunk) < 5
             top = 121.0 + 124.0 * len(chunk) + 8
-            note(itb, 51, top, 1141, 'Alcance de la verificación (28-oct a 22-dic-2026)',
-                 ['Se leyeron en PubMed los metadatos y resúmenes de P19–P1415 (P260 no está indexado [δ]); el 15-dic-2026 se cotejaron de nuevo todos los PMID (P1401–P1415, el 22-dic-2026), que existen y coinciden en título, primer autor y año. Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
-                  'basadas en textos completos aportados por el autor (pp. %s). L01–L30 son libros, capítulos, boletines o artículos de revistas filosóficas sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. Las N## son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
+            note(itb, 51, top, 1141, 'Alcance de la verificación (28-oct a 25-dic-2026)',
+                 ['Se leyeron en PubMed los metadatos y resúmenes de P19–P1437 (P260 no está indexado [δ]); el 15-dic-2026 se cotejaron de nuevo todos los PMID (P1401–P1437, al incorporarse), que existen y coinciden en título, primer autor y año. Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
+                  'basadas en textos completos aportados por el autor (pp. %s). L01–L31 son libros, capítulos, boletines o artículos de revistas filosóficas sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. Las N## son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
                   'P64, P66, P75–P77, P81 y P82 son trabajos teóricos o propuestas; P85 está financiado por un fabricante; P111 es transversal; P132, P140, P150, P154 y P158 carecen de resumen; P201 es una actualización de autores con conflictos declarados; P214 carece de DOI; P302 y P303 son documentos de consenso financiados por un fabricante. Las cifras D## proceden de los dosieres (anexo, pp. %d–%d); los NNT de las pp. %s son cálculos brutos del atlas. Las afirmaciones DSM-5-TR de la %s siguen sujetas al cotejo con N4.'
                   % (', '.join(R.compress(textos)), AX0, AXEND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
                  kind='info', where='bibcierre')
