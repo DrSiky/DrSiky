@@ -158,7 +158,7 @@ def pki(k):
 def asenareceptors(n, part):
     it = new_page('Asenapina: origen, receptorama y depresión', 'PARTE %s  ·  MONOGRAFÍA · ASENAPINA II' % part,
                   tag_ok('E · P309–P311, P316–P318, P321, P322, P324–P327, P1376 | F · N7 (fuente única de Ki), N10 | H · L03, L07–L11 | H · predicción por afinidad | I · Ki ≠ efecto'), n)
-    subtitle(it, 'El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); en la clínica solo lo apoya un subgrupo de 9 pacientes (2020).')
+    subtitle(it, 'El receptorama reúne las dianas antidepresivas de los manuales y las de la revisión de 2012 (P322); en la depresión no mixta, la clínica solo aporta un subgrupo de 9 pacientes (2020).')
     # ---- origen
     t0, t1 = 128.0, 336.0
     panel(it, 50, t0, 470, t1, 'Origen estructural', accent=PURPLE)
@@ -233,10 +233,9 @@ def asenareceptors(n, part):
             'dato secundario y de muestra enriquecida.'])],
         t3, X3, where='asenadep', bsize=10.3, lead=14.2)
     tq = _tq
-    note(it, 50, tq + 12, 1141, 'Qué prevalece',
-         ['Lectura (I): la banda separa tres planos. Para la manía y la prevención, los ensayos (P312, P313, P321) y la red P83 '
-          'prevalecen sobre cualquier opinión. Para la depresión solo hay un subgrupo de 9 pacientes con efecto grande (P1376); la expectativa antidepresiva es una hipótesis mecanicista (H) que '
-          'los manuales formulan desde 2008, que la 5.ª edición de Stahl retira en 2021 y que la Prescriber\'s Guide del mismo año conserva.'], kind='info', where='asenatime')
+    note(it, 50, tq + 6, 1141, 'Qué prevalece',
+         ['Lectura (I): para la manía y la prevención, los ensayos (P312, P313, P321) y la red P83 prevalecen sobre cualquier opinión. Para la '
+          'depresión solo hay un subgrupo de 9 pacientes (P1376); el resto es una hipótesis mecanicista (H) de los manuales desde 2008.'], kind='info', where='asenatime')
     return it
 
 

@@ -86,7 +86,7 @@ DISC = [
 def cloztime(n, part):
     it = new_page('Clozapina: la evidencia, de la esquizofrenia resistente a los registros', 'PARTE %s  ·  MONOGRAFÍA · CLOZAPINA I' % part,
                   tag_ok(f'E · P390–P400, P99, con año de publicación | I · un solo carril | relación con pp. {pg_new("clozguides")}, {pg_new("clozfile")} y {pg_new("ziptime")}'), n)
-    subtitle(it, 'Ningún ensayo con placebo en el trastorno bipolar: estudios abiertos en la manía resistente, un ensayo abierto '
+    subtitle(it, 'Ningún ensayo publicado con placebo en el trastorno bipolar: estudios abiertos en la manía resistente, un ensayo abierto '
                  'de un año y cohortes que la sitúan, en ingresos, junto al litio.')
     axis(it, 140)
     lane(it, 158, 790, 'Evidencia', 'Ensayos, revisiones y registros, por año de publicación. Cifras tal como las da cada '
@@ -187,7 +187,7 @@ def clozfile(n, part):
     t3 = 632.0
     tq = card_row(it, [
         dict(title='Eficacia solo abierta', pill='E · G', body=[
-            'No hay ensayo doble ciego con placebo en el trastorno bipolar. En la manía, series abiertas (P391, P394) y un '
+            'No hay ensayo doble ciego con placebo publicado en el trastorno bipolar: el del NIMH en la manía resistente, previsto para 42 pacientes, consta terminado en 2005 sin resultados (NCT00029458). En la manía, series abiertas (P391, P394) y un '
             'aleatorizado abierto de 3 semanas (P392); el metaanálisis reúne 202 pacientes (P398). El mantenimiento descansa en '
             '38 pacientes (P393) y en registros (P397, P400).']),
         dict(title='Suicidio fuera del TB', pill='E · F', body=[

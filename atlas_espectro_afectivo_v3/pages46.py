@@ -1099,11 +1099,11 @@ IDEAS12 = [
     ('1 · La manía tiene más opciones eficaces que la depresión',
      'En la red de Cipriani (68 ensayos, 16.073 participantes, 3 semanas), diez de los trece fármacos estudiados superaron al placebo, '
      'desde −0,56 del haloperidol hasta −0,20 del valproato y la ziprasidona; lamotrigina, gabapentina y topiramato no lo superaron '
-     '(P83, 2011).', 125),
+     '(P83, 2011). La red de 2022 suma cariprazina, paliperidona y tamoxifeno (P559), y un ensayo de 2024, la iloperidona (P1442).', 125),
     ('2 · En la depresión, pocas moléculas separan del placebo',
      'Con confianza moderada, olanzapina-fluoxetina, quetiapina, olanzapina, lurasidona, lumateperona, cariprazina y lamotrigina '
      'superaron al placebo, con DME de 0,41 a 0,16 (P84, 2023). Los ensayos de aripiprazol y de ziprasidona fueron negativos '
-     '(D09; D12).', 129),
+     '(D09; D12). En el bipolar II, los antipsicóticos que han superado al placebo son la quetiapina y la lumateperona (P1444, 2008; P266, 2021).', 129),
     ('3 · Prevenir no equivale a prevenir los dos polos',
      'El litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66), sin diferencias en la depresiva (P88, 2014). '
      'La lamotrigina previene la depresión (57 % frente a 45 % sin intervención al año), no la manía (D04).', 130),
@@ -1312,7 +1312,7 @@ IDEAS14 = [
      '(P353–P363). La lamotrigina previene la depresión, pero en la depresión aguda la monoterapia no separó del placebo '
      '(P341–P352).', 'quettime'),
     ('3 · Usar no es haber probado',
-     'La oxcarbazepina lleva cuarenta años sin un ensayo con placebo positivo en el TB (P365–P377); la clozapina no tiene ninguno '
+     'La oxcarbazepina lleva cuarenta años sin un ensayo con placebo positivo en el TB (P365–P377); la clozapina no tiene ninguno publicado '
      '(P390–P400). Tamoxifeno, pramipexol y hormona tiroidea se apoyan en ensayos pequeños o series, sin autorización en el TB.', 'oxctime'),
 ]
 
@@ -1335,7 +1335,7 @@ PROP14 = [
         '2010; L03, 2019). Dos análisis post hoc de mixtos son exploratorios (P316, P318).'),
     (6, 'Goodwin y Jamison llaman al litio «powerful antisuicide agent» (L13, 2007); los consensos italianos lo repiten (P302, '
         '2023; P303, 2025).'),
-    (5, 'Clozapina: sin ensayos con placebo; estudios abiertos en la manía resistente y cohortes que la sitúan junto al litio '
+    (5, 'Clozapina: sin ensayos publicados con placebo; estudios abiertos en la manía resistente y cohortes que la sitúan junto al litio '
         '(P390–P400; P99).'),
     (5, 'Hormona tiroidea: series abiertas de levotiroxina a dosis suprafisiológicas muy favorables, frente a un ECA fallido en '
         'la depresión; en la ciclación rápida, un ensayo de 32 pacientes favoreció a la levotiroxina y no a la T3 (P634, 2018).'),
@@ -1350,7 +1350,7 @@ OPEN14 = [
     (2, 'Litio y suicidio. En 48 ECA del ánimo, unipolares y bipolares, OR 0,13 (0,03–0,66), con pocos eventos (P100, 2013); el '
         'mayor ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
     (3, 'Oxcarbazepina: cuarenta años de uso; el único ensayo con placebo, en la manía juvenil, fue negativo (P365–P377).'),
-    (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol, sin publicar (P401–P409); el '
+    (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol (P1443, 2021); el '
         'mantenimiento con cariprazina no separó del placebo (P583, 2024).'),
     (3, 'Tamoxifeno y pramipexol: ensayos pequeños positivos, sin replicación amplia ni autorización en el TB (P588–P606; '
         'P607–P623).'),
@@ -1913,8 +1913,8 @@ EST3 = [
     (6, 'Sin corregir por el número de episodios, el ciclo parece acortarse aunque no lo haga (falacia de Slater, 1938, según L13).'),
     (4, 'En eutimia, ritmos de actividad menos estables (Jones 2005); sin supersensibilidad a la luz (Nurnberger 2000; según L13).'),
     (3, 'En 175 pacientes a dos años, la IPSRT no alargó el tiempo hasta la recaída frente a otras estrategias (Frank 2005, según L13).'),
-    (2, 'Diez de trece fármacos superan al placebo en la manía, de −0,56 (haloperidol) a −0,20 (valproato y ziprasidona); '
-        'gabapentina, lamotrigina y topiramato, no (P83, 2011).'),
+    (2, 'En la manía superan al placebo diez de trece fármacos en la red de 2011, de −0,56 (haloperidol) a −0,20 (valproato y ziprasidona) '
+        '(P83), y trece en la de 2022, que añade cariprazina, paliperidona y tamoxifeno (P559).'),
     (6, 'RDoC (NIMH, 2009) es un marco de investigación, no diagnóstico (P81, 2013).'),
 ]
 PROP3 = [

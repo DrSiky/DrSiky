@@ -648,7 +648,7 @@ SUB += [
 # Cipriani 2011 (P83) y Katz 2022 (P101): cotejados con los originales
 SUB += [
     ('Todos los antimaníacos estudiados superan al placebo, pero la magnitud varía;',
-     'Diez de los trece fármacos estudiados superan al placebo, con magnitud variable;', 1),
+     'En la red de 2011, diez de los trece fármacos estudiados superan al placebo, con magnitud variable;', 1),
     ('P101: 519 veteranos tras un evento reciente; detenido por futilidad.',
      'P101: 519 veteranos tras conducta suicida o ingreso para evitarla en los seis meses previos; futilidad.', 1),
     ('(ocre: confusión por indicación no excluible). Gris: intervalo que incluye 1.',

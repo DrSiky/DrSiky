@@ -41,7 +41,7 @@ EVID = [
     (2018.3, 'Metaanálisis de agonistas dopaminérgicos: añadido en la depresión mayor, remisión OR 1,52 (p = 0,05); sin '
              'datos en el trastorno bipolar.', 'P407'),
     (2019.0, 'Manía, dos ensayos de fase 3, 3 semanas: YMRS −12,3 frente a −10,7 (p = 0,10) y −10,6 frente a −10,8 '
-             '(p = 0,88). Acatisia 8,0 y 5,1 % frente a 2,4 y 1,2 %.', 'N32 · N33'),
+             '(p = 0,88). Acatisia 8,0 y 5,1 % frente a 2,4 y 1,2 %.', 'P1443 · N32 · N33'),
     (2019.3, 'Depresión bipolar, piloto abierto de 8 semanas, 21 pacientes, hasta 4 mg: baja la MADRS; la YMRS no '
              'cambia.', 'P408'),
     (2023.9, 'Agitación en la demencia de Alzheimer, 345 pacientes, 12 semanas: CMAI −5,32 frente al placebo; d = 0,35.',
@@ -68,9 +68,9 @@ DISC = [
 
 def brextime(n, part):
     it = new_page('Brexpiprazol: la evidencia, de la depresión mayor a la manía negativa', 'PARTE %s  ·  MONOGRAFÍA · BREXPIPRAZOL I' % part,
-                  tag_ok(f'E · P401–P409, N32–N33, con año de publicación o de cierre | I · un solo carril | relación con pp. {pg_new("brexguides")}, {pg_new("brexfile")} y {pg_new("cloztime")}'), n)
+                  tag_ok(f'E · P401–P409, P1443, N32–N33, con año de publicación o de cierre | I · un solo carril | relación con pp. {pg_new("brexguides")}, {pg_new("brexfile")} y {pg_new("cloztime")}'), n)
     subtitle(it, 'Eficaz en la esquizofrenia y añadido en la depresión mayor; en el trastorno bipolar, dos ensayos negativos en '
-                 'la manía, sin publicar, y un piloto abierto en la depresión.')
+                 'la manía y un piloto abierto en la depresión.')
     axis(it, 140)
     lane(it, 158, 790, 'Evidencia', 'Ensayos, revisiones y estudios preclínicos, por año. Cifras tal como las da cada fuente.',
          RED, EVID, width=196, size=9.1, lead=11.0)
@@ -96,7 +96,7 @@ KI = [  # receptor, Ki en nM (ficha FDA, 12.2)
 
 def brexfile(n, part):
     it = new_page('Brexpiprazol: la ficha, el receptorama y tres lecturas', 'PARTE %s  ·  MONOGRAFÍA · BREXPIPRAZOL III' % part,
-                  tag_ok('F · N30 (fuente única de la ficha y del receptorama), N29 | E · P401–P409, N32–N33 | I · una afinidad no es un efecto'), n)
+                  tag_ok('F · N30 (fuente única de la ficha y del receptorama), N29 | E · P401–P409, P1443, N32–N33 | I · una afinidad no es un efecto'), n)
     subtitle(it, 'La afinidad más alta es la 5-HT1A, por delante de la D2; ninguna de las dos fichas trata el trastorno '
                  'bipolar ni advierte del viraje.')
     t0, t1 = 128.0, 404.0
@@ -158,8 +158,8 @@ def brexfile(n, part):
     tq = card_row(it, [
         dict(title='Manía: dos ensayos negativos', pill='E · F', body=[
             'Los dos ensayos de fase 3 (333 y 322 participantes) no separaron del placebo en la YMRS a las 3 semanas y triplicaron '
-            'o cuadruplicaron la acatisia (N32, N33). No hay artículo publicado: la evidencia negativa solo está en el '
-            'registro de ensayos.']),
+            'o cuadruplicaron la acatisia (N32, N33). Se publicaron juntos en 2021: el efecto fue mayor en '
+            'quienes tenían menos conciencia de enfermedad (P1443).']),
         dict(title='Depresión: solo un piloto', pill='E · H', body=[
             'En la depresión bipolar solo hay 21 pacientes en abierto (P408). La extrapolación desde la depresión mayor, donde '
             'añadido es eficaz (P404, P405), no está probada en el trastorno bipolar y el viraje no se ha medido.']),

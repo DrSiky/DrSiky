@@ -299,10 +299,10 @@ from refs169 import REFS169   # v5.14: P1376
 from refs170 import REFS170   # v5.15: P1377–P1381, L30
 from refs171 import REFS171   # v5.16: P1382–P1400, N79
 from refs173 import REFS173   # v5.20: P1416–P1437 y L31
-from refs174 import REFS174   # v5.21: P1438–P1441
+from refs174 import REFS174   # v5.21 y v5.24: P1438–P1446
 from refs172 import REFS172   # v5.18 y v5.19: P1401–P1415
 import annex313 as AX
-AX.VERSION = 'v5.23'
+AX.VERSION = 'v5.24'
 AX.FECHA = '26 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
@@ -1133,7 +1133,7 @@ def build(src, out):
 
     # bibliografía nueva y dosieres
     tag_src = next(x['text'] for x in old[133] if x['k'] == 'text' and x['text'].startswith('F criterio formal'))
-    bib_foot = ('Verificación en PubMed: P01–P327, del 28-10 al 29-11-2026; P328–P1441, al incorporarse; cotejo de todos los PMID, '
+    bib_foot = ('Verificación en PubMed: P01–P327, del 28-10 al 29-11-2026; P328–P1446, al incorporarse; cotejo de todos los PMID, '
                 '15-12-2026. N##, fichas y normas; L01–L31, textos sin PubMed. Con PMID, enlace a PubMed.')
     assert sw(bib_foot, 'Roboto-Medium', 10) < 1090, sw(bib_foot, 'Roboto-Medium', 10)
     for o in range(133, 137):
@@ -1155,8 +1155,8 @@ def build(src, out):
             assert len(chunk) < 5
             top = 121.0 + 124.0 * len(chunk) + 8
             note(itb, 51, top, 1141, 'Alcance de la verificación (28-oct a 26-dic-2026)',
-                 ['Se leyeron en PubMed los metadatos y resúmenes de P19–P1441 (P260 no está indexado [δ]); el 15-dic-2026 se cotejaron de nuevo todos los PMID (P1401–P1441, al incorporarse), que existen y coinciden en título, primer autor y año. Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
-                  'basadas en textos completos aportados por el autor (pp. %s); las de P1438–P1441 (pp. 73 y 526) proceden de los resúmenes. L01–L31 son libros, capítulos, boletines o artículos de revistas filosóficas sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. Las N## son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
+                 ['Se leyeron en PubMed los metadatos y resúmenes de P19–P1446 (P260 no está indexado [δ]); el 15-dic-2026 se cotejaron de nuevo todos los PMID (P1401–P1446, al incorporarse), que existen y coinciden en título, primer autor y año. Las cifras que citan P## proceden de esos resúmenes, salvo en las páginas '
+                  'basadas en textos completos aportados por el autor (pp. %s); las de P1438–P1446 (pp. 73, 526, 639, 643 y 746) proceden de los resúmenes. L01–L31 son libros, capítulos, boletines o artículos de revistas filosóficas sin registro en PubMed; los juicios de Ghaemi, Stahl, Schatzberg, Goodwin y Jamison y Fountoulakis (L01, L03–L05, L07–L14) se citan como opinión de experto fechada. Las N## son fichas técnicas y documentos regulatorios (FDA, EMA, CIMA). P25 (Hamilton, 1960) no tiene resumen y P33 es un editorial; P53, '
                   'P64, P66, P75–P77, P81 y P82 son trabajos teóricos o propuestas; P85 está financiado por un fabricante; P111 es transversal; P132, P140, P150, P154 y P158 carecen de resumen; P201 es una actualización de autores con conflictos declarados; P214 carece de DOI; P302 y P303 son documentos de consenso financiados por un fabricante. Las cifras D## proceden de los dosieres (anexo, pp. %d–%d); los NNT de las pp. %s son cálculos brutos del atlas. Las afirmaciones DSM-5-TR de la %s siguen sujetas al cotejo con N4.'
                   % (', '.join(R.compress(textos)), AX0, AXEND, ', '.join(R.compress([R.NEW[74], R.NEW[75]])), R.P(22))],
                  kind='info', where='bibcierre')

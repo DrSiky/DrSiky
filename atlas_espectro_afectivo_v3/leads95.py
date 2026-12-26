@@ -329,7 +329,7 @@ LEADS = {
         'teórico (P844, 2014).',
     'Hipótesis dopaminérgica: de la anfetamina a la neuroimagen':
         'La hiperdopaminergia de la manía tiene apoyo farmacológico y de imagen; en la depresión los datos son inconsistentes y el '
-        'modelo homeostático es especulativo (P845, 2017). Diez de trece fármacos superan al placebo en la manía, de −0,56 a −0,20 (P83, 2011).',
+        'modelo homeostático es especulativo (P845, 2017). En la red de 2011, diez de trece fármacos superan al placebo en la manía (P83); en la de 2022, trece (P559).',
     'Matriz de modelos: tipo, pruebas y estado':
         'Once modelos: cinco parciales, tres propuestas, un marco y dos sin probar. Solo el factor p, el kindling y el ensayo de '
         'IPSRT descansan en datos longitudinales (P79–P82, P239–P242, P843–P845, L13).',
@@ -600,11 +600,11 @@ LEADS = {
     'Guía RANZCP 2020: acciones, elecciones y alternativas por fase': 'Estabilizadores primero en la depresión; olanzapina fuera por riesgo metabólico (P136, 2020).',
     'Mapa de metro de las guías, 2002–2026: ediciones y cambios de línea': 'Quince cambios fechados en siete organismos: la asenapina entra en primera línea en 2013 y la cariprazina en 2018, y en la depresión en 2023 (P323; P91; P201).',
     'Antes de elegir: un mapa de preguntas, no un algoritmo': 'Ocho preguntas antes de elegir, cada una con su página: de la fase a la seguridad.',
-    'Manía aguda: magnitud comparada': 'En la red de Cipriani, diez de trece fármacos superaron al placebo, del haloperidol (−0,56) al valproato y la ziprasidona (−0,20); lamotrigina, gabapentina y topiramato, no (P83, 2011).',
+    'Manía aguda: magnitud comparada': 'En 2011, diez de trece fármacos superaron al placebo, de −0,56 a −0,20; lamotrigina, gabapentina y topiramato, no (P83). Después se suman cariprazina, paliperidona y tamoxifeno (P559, 2022) e iloperidona (P1442, 2024).',
     'Fase aguda: número necesario a tratar': 'NNT brutos de 3,8 a 7,1 en la manía y de 3,4 a 25 en la depresión; en la red de P85, 5 con lurasidona y 12 con cariprazina (P85, 2021).',
     'Manía aguda: ensayos frente a placebo y respuesta': 'En 2007, nueve fármacos con ensayos frente a placebo en manía aguda; respondió el 49\xa0% con litio y el 25\xa0% con placebo; en 21 ensayos, placebo del 31,2\xa0% (P722, 2007).',
     'Manía aguda: grados de evidencia por fármaco según Fountoulakis (2015)': 'En 2014, trece fármacos con grado A en la manía; el grado global no informa de los dominios: el litio es A global y «No» en síntomas psicóticos (L14, 2015).',
-    'Depresión bipolar: qué separa del placebo': 'Siete opciones superan al placebo en la depresión bipolar, de olanzapina-fluoxetina (0,41) a lamotrigina (0,16) (P84, 2023); aripiprazol y ziprasidona, negativos.',
+    'Depresión bipolar: qué separa del placebo': 'Siete opciones superan al placebo en la depresión bipolar, de olanzapina-fluoxetina (0,41) a lamotrigina (0,16) (P84, 2023); aripiprazol y ziprasidona, negativos. En el bipolar II han superado al placebo quetiapina (P1444, 2008) y lumateperona (P266, 2021); en su forma mixta, también ziprasidona, en un ensayo pequeño (P254, 2012).',
     'Depresión bipolar: ensayos frente a placebo y litio': 'Hasta 2005, 31 ensayos con placebo (3.005 pacientes) en nueve fármacos (L13, 2007); en 2014, olanzapina-fluoxetina encabezó el efecto en 29 ECA (P723, 2014).',
     'Depresión bipolar aguda: grados de evidencia según Fountoulakis (2015)': 'En 2014, grado A en la depresión solo para fluoxetina, lurasidona, olanzapina-fluoxetina y quetiapina; litio en monoterapia aguda, «Neg» (L14, 2015).',
     'Metaanálisis en red: manía (2022) y depresión bipolar (2024)': 'Trece fármacos superaron al placebo en la manía (P559, 2022) y los cinco antipsicóticos aprobados por la FDA en la depresión; la lumateperona, no en remisión (P560, 2024).',
@@ -682,10 +682,10 @@ LEADS = {
     'Ziprasidona: la evidencia, de la manía a la réplica juvenil': 'Antimaníaca en monoterapia (escala de manía −11,1 frente a −5,6 en la réplica); negativa en la depresión bipolar y añadida en la manía.',
     'Ziprasidona: autorizaciones, guías y discurso (2001–2025)': 'Autorizada por la FDA en la manía y en el mantenimiento añadido; las guías la relegan por el QT, no por su eficacia.',
     'Ziprasidona: la ficha, el receptorama y tres discrepancias': 'QTc > 500 ms en 2 de 2.988 frente a 1 de 440; las fichas difieren en la edad, el mantenimiento y la interacción serotoninérgica.',
-    'Clozapina: la evidencia, de la esquizofrenia resistente a los registros': 'Sin ensayos con placebo en el TB: en la manía resistente, mejoría de la YMRS del 72\xa0% en un estudio abierto; en las cohortes, ingresa tan poco como con litio.',
+    'Clozapina: la evidencia, de la esquizofrenia resistente a los registros': 'Sin ensayos publicados con placebo en el TB: en la manía resistente, mejoría de la YMRS del 72\xa0% en un estudio abierto; en las cohortes, ingresa tan poco como con litio.',
     'Clozapina: autorizaciones, guías y discurso (1989–2026)': 'Autorizada solo en la esquizofrenia; en el TB, las guías la dejan para la resistencia, en tercera línea o más abajo.',
     'Clozapina: la ficha, el receptorama y tres discrepancias': 'Convulsiones en torno al 5\xa0% acumulado al año (61 de 1.743); fichas con el mismo techo de dosis y calendarios distintos para la neutropenia.',
-    'Brexpiprazol: la evidencia, de la depresión mayor a la manía negativa': 'Eficaz en la esquizofrenia y añadido en la depresión mayor; en la manía, dos ensayos negativos sin publicar.',
+    'Brexpiprazol: la evidencia, de la depresión mayor a la manía negativa': 'Eficaz en la esquizofrenia y añadido en la depresión mayor; en la manía, dos ensayos negativos (P1443, 2021).',
     'Brexpiprazol: autorizaciones y discurso (2015–2026)': 'La FDA lo autoriza en tres indicaciones y la EMA en una, ninguna bipolar; el discurso procede de revisiones posteriores a los manuales.',
     'Brexpiprazol: la ficha, el receptorama y tres lecturas': 'La afinidad más alta es la 5-HT1A, por delante de la D2; ninguna ficha trata el TB ni advierte del viraje.',
     'Cariprazina: de la manía aguda al mantenimiento, 2015–2024': 'Antimaníaca en dos ensayos de 3 semanas (2015); el mantenimiento de 2024 no separó del placebo: recaída del 17,9 frente al 19,7\xa0%.',
