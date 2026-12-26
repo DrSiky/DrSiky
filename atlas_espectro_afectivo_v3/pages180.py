@@ -126,7 +126,7 @@ def crad05(n, part):
         _rel('E · P1264 (revisión de estudios familiares, de gemelos, de ligamiento y de asociación; metaanálisis de '
              'ligamiento con 370 linajes de TB y 1.208 de esquizofrenia)', 'ivle08', 'pgc18'),
         'Antes del GWAS, la herencia del TB se apoyaba en familias y gemelos; el ligamiento daba regiones poco '
-        'consistentes y algunos genes ya apuntaban a una susceptibilidad compartida con la esquizofrenia.',
+        'consistentes y algunos genes apuntaban a un riesgo compartido con la esquizofrenia.',
         'Genética de las psicosis en 2005 (P1264)',
         [('Riesgo familiar', 'Un familiar de primer grado tiene un riesgo de TB del 5–10 % y un gemelo monocigótico del '
                              '40–70 %; los familiares también tienen dos o tres veces más depresión unipolar.'),
