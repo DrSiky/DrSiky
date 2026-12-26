@@ -408,19 +408,22 @@ def _clozapina(it):
     assert y < 765
 
 
-def apply(pages, pos):
+def componer(pages, pos, paneles, tope=713, piso=640):
+    """Compone cada panel en el hueco inferior de su lámina; tope: ordenada máxima admitida para el borde superior."""
     POS.update(pos)
     hechos = []
-    for clave, cab, col, ancho, tit, txt, fig in PANELES:
+    for clave, cab, col, ancho, tit, txt, fig in paneles:
         items = pages[pos[clave]]
         t0 = _low(items) + 9
-        assert 640 < t0 <= 713, (clave, t0)
+        assert piso < t0 <= tope, (clave, t0)
         it = []
         it.append(rect_top(X0, t0, X1, T1, 8, fill=WHITE, stroke=LINE, lw=0.8))
         it.append(rect_top(X0, t0, X0 + 5, T1, 2, fill=col, stroke=None, lw=0))
         it.append(text(X0 + 18, t0 + 17, tit, B, 11.2, NAVY))
         assert sw(tit, B, 11.2) < 1050
-        s = txt.replace('%(cidival)d', str(pos['cidival']))
+        s = txt
+        for k in ('cidival', 'twins', 'rg'):
+            s = s.replace('%%(%s)d' % k, str(pos.get(k)))
         aire = T1 - t0
         for size, lead in ((10.8, 14.6), (10.4, 14.0), (10.0, 13.4), (9.4, 12.8), (9.1, 12.2), (8.8, 11.6), (8.5, 11.1), (8.2, 10.6)):
             n = len(wrap(s, R, size, ancho))
@@ -432,8 +435,9 @@ def apply(pages, pos):
         fx = X0 + 18 + ancho + 36
         n0 = len(it)
         yf = t0 + (17 if sw(tit, B, 11.2) + X0 + 18 < fx - 12 else 30)
-        fig(it, fx, yf)
-        sub = it[n0:]
+        if fig:
+            fig(it, fx, yf)
+        sub = it[n0:] or it[-1:]
         lo = _low(sub)
         der = max(x['x'] + sw(x['text'], x['font'], x['size']) for x in sub if x['k'] == 'text')
         if lo > T1 - 3 or der > 1134:
@@ -441,6 +445,11 @@ def apply(pages, pos):
         items.extend(it)
         _cab(items, cab)
         hechos.append((clave, pos[clave], round(aire), size))
+    return hechos
+
+
+def apply(pages, pos):
+    hechos = componer(pages, pos, PANELES)
     _clozapina(pages[pos['clozed']])
     _cab(pages[pos['clozed']], 'E5 · P1434 (1998)')
     return hechos

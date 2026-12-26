@@ -32,11 +32,11 @@ def _rel(src, a, b):
     return '%s | I · el estado lo asigna el atlas | relación con pp. %d y %d' % (src, pg_new(a), pg_new(b))
 
 
-def _lamf(n, part, title, rt, tag, sub, ficha_title, ficha, fig_title, fig, cards, where, fs=11.0):
+def _lamf(n, part, title, rt, tag, sub, ficha_title, ficha, fig_title, fig, cards, where, fs=11.0, t1=556.0):
     """Ficha a la izquierda y figura a toda la altura del panel derecho (524–1123)."""
     it = new_page(title, 'PARTE %s  ·  %s' % (part, rt), tag_ok(tag), n)
     subtitle(it, sub)
-    t0, t1 = 128.0, 556.0
+    t0 = 128.0
     panel(it, 50, t0, 492, t1, ficha_title, accent=BLUE)
     _ficha(it, 68, 476, t0 + 52, ficha, fs=fs)
     panel(it, 506, t0, 1141, t1, fig_title, accent=PURPLE)

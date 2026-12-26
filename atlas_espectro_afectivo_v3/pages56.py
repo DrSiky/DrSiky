@@ -123,7 +123,7 @@ EVID = [
     (2014.9, 'Actualización, 7 ECA (1.580): RR 0,66; maníaca 0,52; depresiva 0,78 (0,59–1,03) con efectos aleatorios y 0,73 con fijos.', 'P88'),
     (2015.8, 'Pediatría, 7 a 17 años, n = 81: YMRS 5,5 puntos mejor que con placebo (0,5 a 10,5).', 'P339'),
     (2016.0, 'Bipolar CHOICE, 482 pacientes, 6 meses: litio y quetiapina sin diferencia; el litio se tolera mejor.', 'P340'),
-    (2022.0, 'VA, 519 veteranos tras conducta suicida: HR 1,10 (0,77–1,55); se detiene por futilidad, con litemias de 0,46–0,54.', 'P101'),
+    (2022.0, 'VA, 519 veteranos tras conducta suicida o ingreso para evitarla: HR 1,10 (0,77–1,55); futilidad; litemias de 0,46–0,54.', 'P101'),
 ]
 REG = [
     (1970.1, 'España: Plenur, autorizado el 10 de marzo según la ficha; el 28 de febrero según la ficha de registro de CIMA.', 'N11'),
@@ -258,8 +258,8 @@ def lithfile(n, part):
             '«strong choice» en 2007 (L13, pág. 751); Fountoulakis no halla datos a favor en 2015 (L14, pág. 530); CANMAT 2018 lo '
             'mantiene en primera línea (P91).']),
         dict(title='Suicidio', pill='E', body=[
-            'En 48 ECA, OR 0,13 (0,03–0,66) frente a placebo para el suicidio consumado (P100, 2013). El único ECA diseñado para ese '
-            'fin, añadido al tratamiento habitual tras un episodio suicida, se detuvo por futilidad: HR 1,10 (0,77–1,55) (P101, 2022). '
+            'En 48 ECA, OR 0,13 (0,03–0,66) frente a placebo para el suicidio consumado (P100, 2013). El mayor ECA diseñado para ese '
+            'fin, añadido al tratamiento habitual tras una conducta suicida o un ingreso para evitarla, se detuvo por futilidad: HR 1,10 (0,77–1,55) (P101, 2022). '
             'Población, litemia y desenlace no coinciden.']),
         dict(title='Prevención de la depresión', pill='E', body=[
             'En 2004, RR 0,72 (0,49–1,07), sin significación (P334). En 2014, con dos ensayos más, RR 0,78 (0,59–1,03) con efectos '

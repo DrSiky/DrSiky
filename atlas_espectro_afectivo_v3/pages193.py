@@ -341,14 +341,14 @@ def _fig_ked(it, x0, t0, x1, t1):
         return a0 + (k + 0.5) * cw
     for k, (r, yr, p, ps) in enumerate(EDS):
         if k % 2 == 0:
-            it.append(rect_top(a0 + k * cw, t0 - 6, a0 + (k + 1) * cw, t0 + 312, 0, fill=_mix(LINE, 0.28), stroke=None, lw=0))
+            it.append(rect_top(a0 + k * cw, t0 - 6, a0 + (k + 1) * cw, t0 + 320, 0, fill=_mix(LINE, 0.28), stroke=None, lw=0))
         ctext(it, C(k), t0 + 5, r, 'Roboto-Bold', 9.6, NAVY)
         ctext(it, C(k), t0 + 16, yr, 'Roboto-Regular', 8.0, GRAY)
     it.append(text(x0, t0 + 5, 'Edición', 'Roboto-Bold', 8.8, NAVY))
-    y0, h = t0 + 26, 28.0
-    lanes = ['Manía', 'Melancolía', 'Formas periódicas', 'Wahnsinn', 'Demencia precoz', 'Estados mixtos', 'Temperamentos']
+    y0, h = t0 + 26, 27.0
+    lanes = ['Modelo de Kirn', 'Manía', 'Melancolía', 'Formas periódicas', 'Wahnsinn', 'Demencia precoz', 'Estados mixtos', 'Temperamentos']
     ys = {}
-    step = 40.5
+    step = 36.5
     for i, s in enumerate(lanes):
         ys[s] = y0 + i * step
         it.append(text(x0, ys[s] + h / 2 + 3, s, 'Roboto-Medium', 8.6, INK))
@@ -360,6 +360,11 @@ def _fig_ked(it, x0, t0, x1, t1):
         for j, s in enumerate(lines):
             ctext(it, (L(a) + R(b)) / 2, base + j * 9.6, s, 'Roboto-Medium' if j == 0 else 'Roboto-Regular', size,
                   WHITE if solid else INK)
+    bar('Modelo de Kirn', 0, 0, ['lo sigue'], NAVY, size=8.6)
+    bar('Modelo de Kirn', 1, 3, ['lo cuestiona cada vez más'], NAVY, size=8.6)
+    bar('Modelo de Kirn', 4, 4, ['lo critica'], NAVY, size=8.6)
+    bar('Modelo de Kirn', 5, 5, ['rechaza sus', 'premisas'], NAVY, solid=True)
+    it.append(text(R(5) + 10, ys['Modelo de Kirn'] + h / 2 + 3, 'Kendler, 2027 (P1441)', 'Roboto-Regular', 8.2, GRAY))
     bar('Manía', 0, 3, ['categoría propia'], RED)
     bar('Melancolía', 0, 3, ['categoría propia'], BLUE)
     bar('Melancolía', 4, 6, ['involutiva, aparte', '(psicosis de la involución)'], BLUE)
@@ -396,7 +401,7 @@ def _fig_ked(it, x0, t0, x1, t1):
     it.append(text(C(4) + 8, yw - 3, 'la mayor parte, a las formas periódicas;', 'Roboto-Regular', 7.6, OCHRE))
     it.append(text(C(4) + 8, yw + 7, 'la crónica alucinatoria, a la demencia precoz', 'Roboto-Regular', 7.6, OCHRE))
     # páginas
-    yb = y0 + 7 * step + 30
+    yb = y0 + 8 * step + 30
     it.append(text(x0, yb - 4, 'Páginas', 'Roboto-Medium', 8.6, INK))
     for k, (r, yr, p, ps) in enumerate(EDS):
         hh = 26.0 * p / 3000.0
