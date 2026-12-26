@@ -302,7 +302,7 @@ from refs173 import REFS173   # v5.20: P1416–P1437 y L31
 from refs174 import REFS174   # v5.21: P1438–P1441
 from refs172 import REFS172   # v5.18 y v5.19: P1401–P1415
 import annex313 as AX
-AX.VERSION = 'v5.21'
+AX.VERSION = 'v5.22'
 AX.FECHA = '26 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 

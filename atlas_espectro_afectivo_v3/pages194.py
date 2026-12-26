@@ -408,14 +408,14 @@ def _clozapina(it):
     assert y < 765
 
 
-def componer(pages, pos, paneles, tope=713):
+def componer(pages, pos, paneles, tope=713, piso=640):
     """Compone cada panel en el hueco inferior de su lámina; tope: ordenada máxima admitida para el borde superior."""
     POS.update(pos)
     hechos = []
     for clave, cab, col, ancho, tit, txt, fig in paneles:
         items = pages[pos[clave]]
         t0 = _low(items) + 9
-        assert 640 < t0 <= tope, (clave, t0)
+        assert piso < t0 <= tope, (clave, t0)
         it = []
         it.append(rect_top(X0, t0, X1, T1, 8, fill=WHITE, stroke=LINE, lw=0.8))
         it.append(rect_top(X0, t0, X0 + 5, T1, 2, fill=col, stroke=None, lw=0))
@@ -435,8 +435,9 @@ def componer(pages, pos, paneles, tope=713):
         fx = X0 + 18 + ancho + 36
         n0 = len(it)
         yf = t0 + (17 if sw(tit, B, 11.2) + X0 + 18 < fx - 12 else 30)
-        fig(it, fx, yf)
-        sub = it[n0:]
+        if fig:
+            fig(it, fx, yf)
+        sub = it[n0:] or it[-1:]
         lo = _low(sub)
         der = max(x['x'] + sw(x['text'], x['font'], x['size']) for x in sub if x['k'] == 'text')
         if lo > T1 - 3 or der > 1134:

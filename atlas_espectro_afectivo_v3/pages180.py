@@ -80,7 +80,7 @@ def _fig_crad(it, x0, t0, x1, t1):
     _head(it, x0, t0 + 2, 'Riesgo de TB a lo largo de la vida según el parentesco con un caso (P1264)')
     g0, g1 = x0 + 170, x1 - 40
     X = _scale(g0, g1, 0, 80)
-    y = t0 + 22
+    y = t0 + 6
     ytop = y
     for lab, lo, hi in _RISK:
         y += 24
@@ -101,14 +101,13 @@ def _fig_crad(it, x0, t0, x1, t1):
     cw = (x1 - x0 - 20) / 3.0
     for k, (lab, col, regs, genes) in enumerate(_REG):
         cx0 = x0 + k * (cw + 10)
-        it.append(rect_top(cx0, y, cx0 + cw, y + 168, 6, fill=_mix(col, 0.06), stroke=col, lw=1.2))
+        it.append(rect_top(cx0, y, cx0 + cw, y + 142, 6, fill=_mix(col, 0.06), stroke=col, lw=1.2))
         ctext(it, cx0 + cw / 2, y + 18, lab, 'Roboto-Bold', 9.4, col)
         yy = y + 38
         it.append(text(cx0 + 10, yy, 'Regiones', 'Roboto-Bold', 7.8, GRAY))
-        for r in regs:
-            yy += 13
-            it.append(text(cx0 + 14, yy, r, 'Roboto-Regular', 8.4, INK))
-        yy += 20
+        for j, r in enumerate(regs):
+            it.append(text(cx0 + 14 + (j // 3) * 88, yy + 13 * (j % 3 + 1), r, 'Roboto-Regular', 8.8, INK))
+        yy += 39 + 20
         it.append(text(cx0 + 10, yy, 'Genes', 'Roboto-Bold', 7.8, GRAY))
         yy += 16
         xx = cx0 + 10
@@ -116,7 +115,7 @@ def _fig_crad(it, x0, t0, x1, t1):
             if xx + sw(g, 'Roboto-Medium', 8.0) + 12 > cx0 + cw - 6:
                 xx, yy = cx0 + 10, yy + 18
             xx = _chip(it, xx, yy, g, col, 8.0)
-    return y + 170
+    return y + 144
 
 
 def crad05(n, part):
@@ -148,7 +147,7 @@ def crad05(n, part):
          dict(title='Lectura', pill='I', body=[
             'El solapamiento medido con GWAS, en la p. %d; los genes candidatos frente a sus metaanálisis, en la '
             'lámina siguiente.' % pg_new('pgc18')])],
-        'crad05')
+        'crad05', t1=492.0)
 
 
 # ================================================================== BDNF, 5-HTT y HTR2A: candidatos frente a metaanálisis
