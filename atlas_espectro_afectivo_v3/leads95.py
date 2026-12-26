@@ -329,7 +329,7 @@ LEADS = {
         'teórico (P844, 2014).',
     'Hipótesis dopaminérgica: de la anfetamina a la neuroimagen':
         'La hiperdopaminergia de la manía tiene apoyo farmacológico y de imagen; en la depresión los datos son inconsistentes y el '
-        'modelo homeostático es especulativo (P845, 2017). Todos los antimaníacos superan al placebo, de −0,56 a −0,20 (Cipriani 2011).',
+        'modelo homeostático es especulativo (P845, 2017). Diez de trece fármacos superan al placebo en la manía, de −0,56 a −0,20 (P83, 2011).',
     'Matriz de modelos: tipo, pruebas y estado':
         'Once modelos: cinco parciales, tres propuestas, un marco y dos sin probar. Solo el factor p, el kindling y el ensayo de '
         'IPSRT descansan en datos longitudinales (P79–P82, P239–P242, P843–P845, L13).',
@@ -600,7 +600,7 @@ LEADS = {
     'Guía RANZCP 2020: acciones, elecciones y alternativas por fase': 'Estabilizadores primero en la depresión; olanzapina fuera por riesgo metabólico (P136, 2020).',
     'Mapa de metro de las guías, 2002–2026: ediciones y cambios de línea': 'Quince cambios fechados en siete organismos: la asenapina entra en primera línea en 2013 y la cariprazina en 2018, y en la depresión en 2023 (P323; P91; P201).',
     'Antes de elegir: un mapa de preguntas, no un algoritmo': 'Ocho preguntas antes de elegir, cada una con su página: de la fase a la seguridad.',
-    'Manía aguda: magnitud comparada': 'En la red de Cipriani, todos los antimaníacos superaron al placebo, del haloperidol (−0,56) al valproato (−0,20); lamotrigina, gabapentina y topiramato, no (P83, 2011).',
+    'Manía aguda: magnitud comparada': 'En la red de Cipriani, diez de trece fármacos superaron al placebo, del haloperidol (−0,56) al valproato y la ziprasidona (−0,20); lamotrigina, gabapentina y topiramato, no (P83, 2011).',
     'Fase aguda: número necesario a tratar': 'NNT brutos de 3,8 a 7,1 en la manía y de 3,4 a 25 en la depresión; en la red de P85, 5 con lurasidona y 12 con cariprazina (P85, 2021).',
     'Manía aguda: ensayos frente a placebo y respuesta': 'En 2007, nueve fármacos con ensayos frente a placebo en manía aguda; respondió el 49\xa0% con litio y el 25\xa0% con placebo; en 21 ensayos, placebo del 31,2\xa0% (P722, 2007).',
     'Manía aguda: grados de evidencia por fármaco según Fountoulakis (2015)': 'En 2014, trece fármacos con grado A en la manía; el grado global no informa de los dominios: el litio es A global y «No» en síntomas psicóticos (L14, 2015).',
@@ -642,7 +642,7 @@ LEADS = {
     'Litio: del urato a la profilaxis, 1800–1976': 'Del urato y la neurología a la manía (Cade, 1949); la litemia y los ensayos de Schou lo hicieron utilizable; autorizado en EE. UU. en 1970.',
     'Litemia y prevención: depresión frente a manía (2022)': 'En seis ensayos (975 pacientes), prevenir la depresión exigió 1,13 mmol/L y prevenir la manía, 0,60 (P561, 2022).',
     'Litio: revisión de los ensayos y opinión de expertos (2022)': 'Revisión de 2022 por fase y faceta clínica (P854) y opinión de expertos sobre su declive en los últimos 20 a 30 años (P855, 2022).',
-    'Litio: la evidencia, de Cade a los ensayos pragmáticos': 'Antimaníaco y preventivo de la manía; en 519 veteranos tras conducta suicida, HR 1,10 y ensayo detenido por futilidad, con litemias de 0,46–0,54 (P101, 2022).',
+    'Litio: la evidencia, de Cade a los ensayos pragmáticos': 'Antimaníaco y preventivo de la manía; en 519 veteranos tras una conducta suicida o un ingreso para evitarla, HR 1,10 y ensayo detenido por futilidad, con litemias de 0,46–0,54 (P101, 2022).',
     'Litio: autorizaciones, guías y discurso (1970–2025)': 'Fichas casi inmóviles en medio siglo; las guías lo mantienen en cabeza en todas las fases, y los manuales defienden más de lo que prueban los ensayos.',
     'Litio: la ficha, la litemia y tres discrepancias': 'FDA y AEMPS: mismo ion, distintas litemias; solo la FDA en mantenimiento y NICE tras una recaída coinciden en 0,8–1,0 mmol/L.',
     'El litio en la práctica: IGSLi (2019) y Kessing (2024)': 'IGSLi (2019): litemia valle a las 12 h, 0,50–0,80 mEq/L (0,4–0,6 por encima de los 60 años), y retirada en más de 15 días.',

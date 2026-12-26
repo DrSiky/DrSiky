@@ -1097,7 +1097,7 @@ MAP12 = [
 
 IDEAS12 = [
     ('1 · La manía tiene más opciones eficaces que la depresión',
-     'En la red de Cipriani (68 ensayos, 16.073 participantes, 3 semanas), todos los antimaníacos estudiados superaron al placebo, '
+     'En la red de Cipriani (68 ensayos, 16.073 participantes, 3 semanas), diez de los trece fármacos estudiados superaron al placebo, '
      'desde −0,56 del haloperidol hasta −0,20 del valproato y la ziprasidona; lamotrigina, gabapentina y topiramato no lo superaron '
      '(P83, 2011).', 125),
     ('2 · En la depresión, pocas moléculas separan del placebo',
@@ -1348,7 +1348,7 @@ OPEN14 = [
     (3, 'Asenapina en la depresión bipolar: NCT01807741 se interrumpió en 2017; un subgrupo de 9 pacientes dio MADRS −19,8 '
         'frente a −3,8 con placebo (P1376, 2020).'),
     (2, 'Litio y suicidio. En 48 ECA del ánimo, unipolares y bipolares, OR 0,13 (0,03–0,66), con pocos eventos (P100, 2013); el '
-        'único ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
+        'mayor ECA diseñado para ello se detuvo por futilidad (P101, 2022).'),
     (3, 'Oxcarbazepina: cuarenta años de uso; el único ensayo con placebo, en la manía juvenil, fue negativo (P365–P377).'),
     (3, 'Brexpiprazol y cariprazina: dos ensayos negativos en la manía con brexpiprazol, sin publicar (P401–P409); el '
         'mantenimiento con cariprazina no separó del placebo (P583, 2024).'),
@@ -1913,7 +1913,8 @@ EST3 = [
     (6, 'Sin corregir por el número de episodios, el ciclo parece acortarse aunque no lo haga (falacia de Slater, 1938, según L13).'),
     (4, 'En eutimia, ritmos de actividad menos estables (Jones 2005); sin supersensibilidad a la luz (Nurnberger 2000; según L13).'),
     (3, 'En 175 pacientes a dos años, la IPSRT no alargó el tiempo hasta la recaída frente a otras estrategias (Frank 2005, según L13).'),
-    (2, 'Todos los antimaníacos superan al placebo, de −0,56 (haloperidol) a −0,20 (valproato) (Cipriani 2011, en P845).'),
+    (2, 'Diez de trece fármacos superan al placebo en la manía, de −0,56 (haloperidol) a −0,20 (valproato y ziprasidona); '
+        'gabapentina, lamotrigina y topiramato, no (P83, 2011).'),
     (6, 'RDoC (NIMH, 2009) es un marco de investigación, no diagnóstico (P81, 2013).'),
 ]
 PROP3 = [

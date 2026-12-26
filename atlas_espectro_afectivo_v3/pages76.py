@@ -2350,7 +2350,7 @@ def add_litmort(items, n):
          'parecida. La tasa de suicidio bajó a medida que aumentaba el número de recetas, sin interacción con el sexo ni con '
          'la edad. Quienes compraban litio tenían más suicidio que la población general.'),
         ('Mismo límite', 'Compararse con quienes compraron una sola vez no elimina la confusión por adherencia y gravedad. El '
-         'único ensayo aleatorizado diseñado para ello (P101, 2022) se detuvo por futilidad; está en la p. %d.' % _sh(324)),
+         'mayor ensayo aleatorizado diseñado para ello (P101, 2022) se detuvo por futilidad; está en la p. %d.' % (_pg('lisuic17') - 1)),
     ), 'add_litmort')
 
 

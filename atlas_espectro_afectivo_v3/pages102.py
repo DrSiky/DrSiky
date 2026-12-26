@@ -645,6 +645,17 @@ SUB += [
 ]
 
 
+# Cipriani 2011 (P83) y Katz 2022 (P101): cotejados con los originales
+SUB += [
+    ('Todos los antimaníacos estudiados superan al placebo, pero la magnitud varía;',
+     'Diez de los trece fármacos estudiados superan al placebo, con magnitud variable;', 1),
+    ('P101: 519 veteranos tras un evento reciente; detenido por futilidad.',
+     'P101: 519 veteranos tras conducta suicida o ingreso para evitarla en los seis meses previos; futilidad.', 1),
+    ('(ocre: confusión por indicación no excluible). Gris: intervalo que incluye 1.',
+     '(ocre: confusión por indicación no excluible). Gris: intervalo que incluye 1. P101: 73 de los 127 primeros eventos fueron ingresos para evitar el suicidio.', 1),
+]
+
+
 KEYMAP = {'P262': 'P07', 'P549': 'P15', 'P676': 'P16', 'P892': 'P13', 'P602': 'P563', 'P619': 'P564', 'P620': 'P243'}
 
 
