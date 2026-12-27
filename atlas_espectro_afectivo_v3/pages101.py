@@ -521,7 +521,7 @@ def curso08(n, part=None):
     assert len(w) == 156, len(w)
     S = dict(
         title='Curso 08 · Mixticidad predominante',
-        tag='F · N4 (≥ 3 síntomas contrapolares) | E · L13 (2007), P179 (2012), P184 (2026), P224 (2018), P503 (2008), P142 (2021) | G · esquema',
+        tag='F · N4 (≥ 3 síntomas contrapolares) | E · L13 (2007), P179 (2012), P184 (2026), P224 (2018), P503 (2008), P142 (2021), P176 (2007) | G · esquema',
         sub='Depresiones con activación, un episodio mixto completo y una manía con síntomas depresivos: lo mixto nace casi siempre desde la depresión.',
         ptitle='Carta vital: 156 semanas, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=MIXC,
@@ -546,12 +546,12 @@ def curso08(n, part=None):
             ('Entrada y salida (P184, 2026)', '88,6 % de las entradas en lo mixto viene de la depresión y el 88,6 % vuelve a ella.'),
             ('Duración momentánea (P184)', 'ningún participante encadenó 14 días de estado mixto clínico.'),
             ('Intentos (P179)', 'durante el episodio, 38,9 % con síntomas maníacos frente a 11,8 % sin ellos.'),
-            ('Antidepresivos (P139, 1999)', 'en la serie romana, 173 de 346 depresiones mixtas empezaron con antidepresivo.'),
+            ('Fármacos (P176, 2007)', 'serie romana: 173 de 311 depresiones mixtas (56 %), asociadas a un fármaco, sobre todo antidepresivo.'),
             ('Guía (P142, 2021)', 'ningún fármaco alcanza la primera línea para los episodios con rasgos mixtos DSM-5.'),
         ]),
         cards=('El especificador exige al menos tres síntomas del polo contrario la mayoría de los días (N4). La duración relativa de las '
                'depresiones con activación sigue P179 (28 frente a 14,5 semanas) y su origen depresivo, P184.',
-               CARD_G + '. Las marcas de intento y la exposición antidepresiva ilustran asociaciones de grupo (P179, P139), no riesgos '
+               CARD_G + '. Las marcas de intento y la exposición antidepresiva ilustran asociaciones de grupo (P179, P176), no riesgos '
                'individuales.',
                'La coocurrencia de ambos polos es un rasgo fenomenológico; sin el umbral formal se describe, pero no se codifica. Las '
                'depresiones con activación duran más y concentran los intentos. Frecuencia y modelos: pp. %d–%d.' % (p(76), p(88))),
