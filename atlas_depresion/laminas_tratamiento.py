@@ -1,6 +1,6 @@
 """Capítulo 16, fármacos y psicoterapia, forma por forma: elección, costes, monografías, psicoterapias, potenciación y acción rápida.
 
-Leídos a texto completo: CANMAT 2024, Cipriani 2018, Cuijpers 2021, Gillman 2007, Kamp 2024, Taylor 2014, Mertens 2026, Rucker 2026 y las fichas
+Leídos a texto completo: CANMAT 2024, Cipriani 2018, Cuijpers 2021, Gillman 2007, Kamp 2024, Taylor 2014, Mertens 2026, Rucker 2026, Arnow 2015 y las fichas
 técnicas de la FDA, la EMA y la AEMPS. El resto se cita por su resumen. En las psicoterapias, las razones son las inversas de las publicadas, que
 comparaban el cuidado habitual con cada terapia. Las fichas de cada fármaco se leen por separado y sus discrepancias se señalan."""
 import math
@@ -99,7 +99,7 @@ def eleccion(c, n):
         ('Ventajas pequeñas', f'La guía da a ocho fármacos de cinco a diez puntos más de respuesta. Las diferencias se ven en la {p("magnitud")}.'),
         ('Qué cambia la elección', 'El dolor orienta a la duloxetina. La queja cognitiva, a la vortioxetina o el bupropión. El temor a la disfunción sexual, al bupropión, la mirtazapina o la '
          f'agomelatina, entre otros ({ca}).'),
-        ('Qué no la cambia', f'Los especificadores melancólico y atípico no tienen un fármaco recomendado. En su última revisión, CANMAT no halló pruebas nuevas para cambiarlo ({ca}).'),
+        ('Qué no la cambia', f'Los especificadores melancólico y atípico no tienen un fármaco recomendado. En su última revisión, CANMAT no halló pruebas nuevas para cambiarlo ({ca}). Los ensayos están en la {p("subtipos")}.'),
         ('Cuándo se revisa', f'Una mejoría del 20 % o más a las cuatro semanas anuncia respuesta. Sin ella, se ajusta el plan ({ca}).')])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Guía · E1', 'La elección inicial depende más de la gravedad, el riesgo y la preferencia que del nombre del fármaco.'),
@@ -150,6 +150,63 @@ def matriz(c, n):
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La forma cambia el tratamiento en la psicótica, la crónica, la mixta, la puerperal, la estacional y el duelo prolongado.'),
         ('Qué no demuestra', 'Límite', f'Que cada forma tenga su fármaco. CANMAT no da una recomendación específica para la melancólica ni la atípica ({ca}), y muchas filas descansan en uno o dos ensayos.'),
         ('Para la consulta', 'Orientación', 'Se nombra la forma antes de elegir el tratamiento. Si el primero falla, esta tabla dice qué diagnóstico conviene volver a mirar.')])
+    c.showPage()
+
+
+def subtipos(c, n):
+    ar, uh, ca = _k(n, 'Arnow 2015', 'Uher 2011', 'Lam 2024')
+    h = Hoja(c, n, CAP, 'El apellido no elige el antidepresivo',
+             'Melancólica, ansiosa y atípica se solapan en un tercio de los pacientes. En dos ensayos, ninguna orientó con firmeza la elección entre los fármacos comparados.',
+             f'E · {ar} (iSPOT-D, 1.008 pacientes, 2015; E3, análisis exploratorio, con datos de STAR*D), {uh} (GENDEP, 811 pacientes, 2011; E3, asignación aleatoria parcial), {ca} (CANMAT, 2024; E1)')
+    h.panel(M0, T0, XF, T1, f'Cuántos pacientes cumplen cada subtipo, y cuántos varios a la vez ({ar})')
+    xs, x0, an = (M0 + 58, M0 + 130, M0 + 202), 330, 330
+    for x, s, col in zip(xs, ('Melancólica', 'Ansiosa', 'Atípica'), (CIRUELA, AZUL, SALVIA)):
+        h.t(x, 184, s, NEG, 11, col, 'c')
+    h.punto(x0 + 6, 180, 5, VINO)
+    h.t(x0 + 16, 184, 'iSPOT-D (1.006)', NEG, 11, VINO)
+    h.punto(x0 + 136, 180, 5, HUMO)
+    h.t(x0 + 146, 184, 'STAR*D, primer paso (2.874)', NEG, 11, GRIS)
+    X = lambda v: x0 + an * v / 35
+    for i, (m, z, a, v, q) in enumerate([(0, 0, 0, 253, 958), (0, 0, 1, 153, 192), (0, 1, 0, 130, 817), (1, 0, 0, 107, 169), (0, 1, 1, 131, 232), (1, 0, 1, 71, 26), (1, 1, 0, 54, 390),
+                                         (1, 1, 1, 107, 90)]):
+        y = 211 + i * 31
+        on = [x for x, s in zip(xs, (m, z, a)) if s]
+        if len(on) > 1:
+            h.linea(on[0], y, on[-1], y, TINTA, 2)
+        for x, s, col in zip(xs, (m, z, a), (CIRUELA, AZUL, SALVIA)):
+            h.punto(x, y, 7, col if s else mezcla(HUMO, .35))
+        if not on:
+            h.t(x0 - 14, y + 4, 'ninguno', MED, 10.6, GRIS, 'd')
+        for dy, k, tot, col in ((-11, v, 1006, VINO), (1, q, 2874, HUMO)):
+            pc = 100 * k / tot
+            h.caja(x0, y + dy, X(pc), y + dy + 10, col, r=1.5)
+            h.t(X(pc) + 7, y + dy + 9, '%.0f %%' % pc, NEG if col == VINO else MED, 10.4, VINO if col == VINO else GRIS)
+    h.linea(M0 + 18, 456, XF - 18, 456)
+    h.t(M0 + 18, 477, f'Remisión a las ocho semanas en iSPOT-D ({ar})', NEG, 12.4, CIRUELA)
+    for i, (v, s) in enumerate((('40 %', 'sin ningún subtipo'), ('37 %', 'con uno o más'), ('34 %', 'con más de uno'))):
+        x = M0 + 18 + i * 108
+        h.t(x, 512, v, NEG, 24, VINO)
+        h.t(x, 530, s, REG, 10.8, TINTA)
+    h.parrafo(M0 + 18, 556, 310, 'Las diferencias no fueron significativas, y el subtipo no modificó el efecto de escitalopram, sertralina o venlafaxina.', REG, 11.4, 15.6, TINTA, 3)
+    xg = 400
+    h.linea(xg - 18, 468, xg - 18, T1 - 14)
+    h.t(xg, 477, f'Escitalopram o nortriptilina, en GENDEP ({uh})', NEG, 12.4, CIRUELA)
+    for i, (a, b, col) in enumerate((('Melancólica', 'Algo peor con escitalopram. La interacción con el fármaco no fue significativa en la medida principal.', CIRUELA),
+                                     ('Ansiosa', 'No predijo el resultado principal.', AZUL),
+                                     ('Atípica', 'Sin relación con el resultado de ninguno de los dos.', SALVIA))):
+        y = (499, 553, 584)[i]
+        h.t(xg, y, a, NEG, 11.6, col)
+        h.parrafo(xg + 82, y, XF - 18 - xg - 82, b, REG, 11.4, 15.6, TINTA, 3)
+    h.columna(XT, T0, M1, T1, [
+        ('Los subtipos no son cajones', f'En iSPOT-D, el 39 % de los pacientes tenía un solo subtipo, el 36 % más de uno y el 25 % ninguno ({ar}). Comparar uno con todos los demás mezcla a quienes comparten rasgos.'),
+        ('Qué se comparó', f'iSPOT-D asignó al azar tres fármacos parecidos, con dosis medias bajas: 12 mg de escitalopram, 61 de sertralina y 83 de venlafaxina. A esa dosis, la venlafaxina puede '
+         f'actuar solo como serotoninérgico ({ar}).'),
+        ('El tricíclico, aparte', f'GENDEP sí incluyó uno, pero solo 468 de los 811 pacientes se asignaron al azar ({uh}). La ventaja del tricíclico se discute en la {p("respuesta")}.'),
+        ('Lo que dice la guía', f'CANMAT no recomienda un fármaco propio para la melancólica ni para la atípica ({ca}).')])
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Ensayo · E3', 'Entre antidepresivos de primera línea, saber si la depresión es melancólica, ansiosa o atípica no ayuda a escoger uno.'),
+        ('Qué no demuestra', 'Límite', 'Que ningún subtipo importe. iSPOT-D no incluyó la forma psicótica, los IMAO ni la terapia electroconvulsiva, y duró ocho semanas.'),
+        ('Para la consulta', 'Orientación', 'Entre fármacos parecidos deciden los efectos adversos y la preferencia. Lo que cambia el plan es la psicosis, la mixticidad o la catatonia.')])
     c.showPage()
 
 
@@ -667,6 +724,7 @@ def sintesis16(c, n):
              'La elección empieza por la forma y la gravedad, sigue por lo que cada persona no quiere pagar en peso, sueño o sexo y termina con una fecha para decidir si sirve. Ningún paso de la escalera sustituye a revisar el diagnóstico.',
              [('Establecido', [
                  ('En la depresión leve se empieza por psicoterapia. En la grave se combina con fármaco.', f'E1 · {r("Lam 2024")} · {p("eleccion")}'),
+                 ('Ser melancólica, ansiosa o atípica no orienta entre los antidepresivos de primera línea.', f'E3 · {r("Arnow 2015")} · {p("subtipos")}'),
                  ('Los tricíclicos son eficaces, se toleran peor y son más peligrosos en sobredosis.', f'E2 · {r("Anderson 2000", "Kamp 2024")} · {p("tricensayos")}'),
                  ('Los IMAO superan al placebo, y su límite es la seguridad.', f'E2 · {r("Giménez-Palomo 2024")} · {p("imao")}'),
                  ('Casi todas las psicoterapias estructuradas ayudan en grado parecido.', f'E2 · {r("Cuijpers 2021")} · {p("terapias")}'),
@@ -674,7 +732,7 @@ def sintesis16(c, n):
                  ('La esketamina consigue más remisiones que la quetiapina en la depresión resistente.', f'E3 · {r("Reif 2023")} · {p("cabeza")}'),
                  ('Mirtazapina, trazodona, vortioxetina, agomelatina y duloxetina superan al placebo con razones de 1,51 a 1,89.', f'E2 · {r("Cipriani 2018")} · {p("mirtazapina", "trazodona", "vortioxetina", "agomelatina", "duloxetina")}')]),
               ('En discusión', [
-                  ('Si el tricíclico es mejor en el paciente ingresado o en el melancólico.', f'E2 · {r("Anderson 2000", "Undurraga 2020")} · {p("respuesta", "tricensayos")}'),
+                  ('Si el tricíclico es mejor en el paciente ingresado o en el melancólico.', f'E2 y E3 · {r("Anderson 2000", "Undurraga 2020", "Uher 2011")} · {p("respuesta", "subtipos", "tricensayos")}'),
                   ('Si la rapidez de la mirtazapina es efecto antidepresivo o mejor sueño.', f'E2 · {r("Watanabe 2011")} · {p("mirtazapina")}'),
                   ('Cuánto aporta la vortioxetina a la cognición, una vez descontado el ánimo.', f'Ficha · {r("EMA Brintellix")} · {p("vortioxetina")}'),
                   ('Si la duloxetina trata el dolor crónico sin depresión. Las agencias discrepan.', f'Ficha · {r("FDA duloxetina", "EMA Cymbalta")} · {p("duloxetina")}'),
@@ -688,5 +746,5 @@ def sintesis16(c, n):
                   ('Cómo cegar un ensayo con una sustancia que se nota en una hora.', p('esketamina', 'psilocibina')),
                   ('Qué hacer tras el segundo fracaso. Las redes ordenan opciones que casi nadie ha comparado de frente.', f'E2 · {r("Zhou 2015", "Guo 2024")} · {p("estrella", "anadir", "cabeza")}'),
                   ('Si la trazodona a dosis de hipnótico tiene algún efecto sobre la depresión.', p('trazodona'))])],
-             'Resumen de las %s' % p('eleccion', 'matriz', 'costes', 'triciclicos', 'tricensayos', 'imao', 'mirtazapina', 'trazodona', 'vortioxetina', 'agomelatina', 'duloxetina', 'esketamina', 'terapias', 'anadir',
+             'Resumen de las %s' % p('eleccion', 'matriz', 'subtipos', 'costes', 'triciclicos', 'tricensayos', 'imao', 'mirtazapina', 'trazodona', 'vortioxetina', 'agomelatina', 'duloxetina', 'esketamina', 'terapias', 'anadir',
                                      'cabeza', 'psilocibina'))

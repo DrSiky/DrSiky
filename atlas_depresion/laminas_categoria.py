@@ -1,10 +1,11 @@
 """Parte I, la categoría (capítulos 1 a 3): combinaciones, criterios, depresión neurótica, perfiles y clases.
 
 Las cifras proceden del texto completo (Zimmerman, Akiskal, Fried y Nesse, van Loo) o del resumen de PubMed (Fried 2017,
-Kessing, Ghaemi, Parker). Los valores derivados por resta o división se señalan en
+Kessing, Ghaemi, Parker, Kendler 1996, Sullivan). Los valores derivados por resta o división se señalan en
 la propia lámina."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG, PAG)
+from laminas_sintesis import p as pag
 
 XF, XT = 772, 796          # borde derecho de la figura y borde izquierdo de la prosa
 T0, T1, TC = 136, 628, 650  # panel y franja de conclusiones
@@ -334,7 +335,7 @@ def clases(c, n):
         ('Un instrumento pobre', 'Solo seis de los 34 análisis midieron los doce síntomas en sus dos direcciones. En la mayoría '
          'faltaban el aumento de peso y la hipersomnia, justo los que definirían una forma atípica (%s).' % v),
         ('La excepción que interesa', 'Las nueve diferencias ajenas a la gravedad afectan al peso, el sueño y la fatiga. Son pocas, '
-         'pero apuntan hacia la distinción entre melancólica y atípica que recogen los capítulos 4 y 7.')])
+         'pero apuntan a la distinción entre melancólica y atípica, que dos estudios de población sí encontraron (%s).' % pag('ejes'))])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'Con los síntomas de los manuales, los métodos estadísticos no han dado subtipos estables ni '
          'repetidos hasta 2012.'),
@@ -344,3 +345,54 @@ def clases(c, n):
          'cuestionario de síntomas comunes.')])
     c.showPage()
 
+
+def ejes(c, n):
+    k, s, v = cita('Kendler 1996', n), cita('Sullivan 1998', n), cita('van Loo 2012', n)
+    h = Hoja(c, n, 'CAP. 3  ·  HETEROGENEIDAD', 'Dos ejes en la población: cuánta depresión y en qué dirección',
+             'Al separar comer y dormir de más de comer y dormir de menos, dos estudios hallaron una depresión atípica junto a la típica, y no solo una más leve.',
+             'E · %s (1.029 parejas de gemelas, 1996; E4), %s (2.836 personas de la encuesta nacional de comorbilidad de Estados Unidos, 1998; E4)  |  %s (revisión sistemática, 2012; E2)' % (k, s, v))
+    h.panel(M0, T0, XF, T1, 'Las clases de cada estudio, ordenadas por gravedad y por dirección')
+    x0, x1, xm, y0, y1, ym = 176, XF - 18, 463, 200, 432, 316
+    for (a, b), (d, e), col in (((x0, xm), (y0, ym), VINO), ((xm, x1), (y0, ym), SALVIA), ((x0, xm), (ym, y1), VINO), ((xm, x1), (ym, y1), SALVIA)):
+        h.caja(a + 3, d + 3, b - 3, e - 3, mezcla(col, .16 if d == y0 else .07), r=6)
+    h.t((x0 + xm) / 2, 191, 'Típica: come y duerme menos', NEG, 12, VINO, 'c')
+    h.t((xm + x1) / 2, 191, 'Atípica: come y duerme más', NEG, 12, SALVIA, 'c')
+    h.t(x0 - 14, 255, 'Grave', NEG, 13, CIRUELA, 'd')
+    h.t(x0 - 14, 371, 'Leve', NEG, 13, CIRUELA, 'd')
+    for x, y, ken, sul in ((x0, y0, 'Típica grave', 'Típica grave'), (xm, y0, None, 'Atípica grave'), (x0, ym, 'Típica leve', 'Típica leve'), (xm, ym, 'Atípica', 'Atípica leve')):
+        for j, (et, nom, col) in enumerate((('Gemelas, 1996', ken, AZUL), ('Encuesta, 1998', sul, OCRE))):
+            yy = y + 38 + j * 44
+            if nom:
+                h.punto(x + 28, yy, 9, col)
+                h.t(x + 46, yy - 2, nom, NEG, 12.6, TINTA)
+                h.t(x + 46, yy + 13, et, REG, 10.6, GRIS)
+            else:
+                h.punto(x + 28, yy, 8.5, BLANCO, HUMO, 1.4)
+                h.t(x + 46, yy - 2, 'Sin clase propia', MED, 12, GRIS)
+                h.t(x + 46, yy + 13, et, REG, 10.6, GRIS)
+    h.t(M0 + 18, 452, 'El estudio de 1996 obtuvo siete clases, tres de ellas con importancia clínica. El de 1998 obtuvo seis, y estas cuatro cruzan los dos ejes.', REG, 10.8, GRIS,
+        maxw=XF - M0 - 36)
+    h.linea(M0 + 18, 466, XF - 18, 466)
+    h.t(M0 + 18, 487, 'Qué acompaña a cada eje en la encuesta nacional (%s)' % s, NEG, 12.6, CIRUELA)
+    for x, tit, col, tx in ((M0 + 18, 'La gravedad', VINO, 'Episodios más numerosos y más largos, peores consecuencias, más comorbilidad, y rasgos de personalidad y actitudes más desviados. Más '
+                             'trastornos por alcohol o drogas en los padres.'),
+                            (M0 + 18 + 350, 'La atipicidad', SALVIA, 'Menos consecuencias que la típica, más trastorno de conducta y fobia social, más dependencia interpersonal y menos autoestima. También más '
+                             'trastornos por alcohol o drogas en los padres.')):
+        h.caja(x, 499, x + 338, T1 - 14, mezcla(col, .09), r=6)
+        h.caja(x, 499, x + 5, T1 - 14, col)
+        h.t(x + 18, 521, tit, NEG, 13, col)
+        h.parrafo(x + 18, 541, 306, tx, REG, 11.6, 16, TINTA, 5)
+    h.columna(XT, T0, M1, T1, [
+        ('Preguntar en las dos direcciones', 'Los dos trabajos analizaron catorce síntomas del DSM-III-R desagregados. El primero usó los del último año en gemelas; el '
+         'segundo, los del peor episodio de la vida en ambos sexos (%s, %s).' % (k, s)),
+        ('Atípica no quiere decir grave', 'En las gemelas, la clase atípica igualó en gravedad a la típica leve. Se distinguía por comer y dormir más, por episodios cortos y '
+         'frecuentes y por la tendencia a la obesidad (%s).' % k),
+        ('El síndrome se repite', 'Quien recaía tendía a presentar el mismo síndrome. Las parejas con depresión lo compartían más de lo esperable por azar, y las '
+         'monocigóticas más que las dicigóticas (%s).' % k),
+        ('Por qué no contradice la revisión', 'En la revisión de 2012, casi todas las diferencias seguían la gravedad, pero la mayoría de los análisis no medía el aumento de peso ni la '
+         'hipersomnia (%s, %s).' % (v, pag('clases')))])
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Empírica · E4', 'En población general, la dirección del sueño y del apetito separa a los pacientes además de la gravedad, con apoyo del curso y de los gemelos.'),
+        ('Qué no demuestra', 'Límite', 'Que esta clase atípica sea la del DSM. Los autores de 1998 dicen que la correspondencia no se conoce, y ambos estudios son del mismo grupo.'),
+        ('Para la consulta', 'Orientación', 'Se pregunta si come y duerme de más o de menos, y no solo si han cambiado el apetito y el sueño.')])
+    c.showPage()

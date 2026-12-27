@@ -16,11 +16,11 @@ CAPS = {1: 'Una categoría sin teoría', 2: 'De las dos depresiones a una', 3: '
 FARMACOS = {'Agomelatina': 'agomelatina', 'Amitriptilina': 'amitriptilina', 'Antidepresivos (conjunto)': 'antidepresivos', 'Aripiprazol': 'aripiprazol', 'Brexanolona': 'brexanolona', 'Bupropión': 'bupropión',
             'Citalopram': r'(?<!es)citalopram', 'Clomipramina': '(?<!desmetil)clomipramina', 'Dextrometorfano': 'dextrometorfano', 'Duloxetina': 'duloxetina', 'Escitalopram': 'escitalopram', 'Esketamina': 'esketamina',
             'Estradiol': 'estradiol', 'Fenelzina': 'fenelzina', 'Fluoxetina': 'fluoxetina', 'Hormona tiroidea': 'tiroidea', 'IMAO': r'\bimao\b|monoaminooxidasa', 'Imipramina': 'imipramina', 'Infliximab': 'infliximab',
-            'ISRS': r'\bisrs\b', 'Ketamina': '(?<!es)ketamina', 'Litio': r'\blitio\b', 'Lumateperona': 'lumateperona', 'Lurasidona': 'lurasidona', 'Mifepristona': 'mifepristona', 'Mirtazapina': 'mirtazapina',
+            'ISRS': r'\bisrs\b', 'Ketamina': '(?<!es)ketamina', 'Litio': r'\blitio\b', 'Lorazepam': 'lorazepam', 'Lumateperona': 'lumateperona', 'Lurasidona': 'lurasidona', 'Mifepristona': 'mifepristona', 'Mirtazapina': 'mirtazapina',
             'Moclobemida': 'moclobemida', 'Nortriptilina': 'nortriptilina', 'Olanzapina': 'olanzapina', 'Paroxetina': 'paroxetina', 'Pramipexol': 'pramipexol', 'Psilocibina': 'psilocibina', 'Quetiapina': 'quetiapina',
             'Sertralina': 'sertralina', 'Tranilcipromina': 'tranilcipromina', 'Trazodona': 'trazodona', 'Tricíclicos': 'tricíclico', 'Venlafaxina': '(?<!des)venlafaxina', 'Vortioxetina': 'vortioxetina',
             'Zuranolona': 'zuranolona'}
-MATERIAS = {'Adolescencia': 'adolescen', 'Alcohol': 'alcohol', 'Anhedonia': 'anhedonia', 'Ansiedad': 'ansiedad', 'Bipolaridad, paso a': 'bipolar', 'CBASP': 'cbasp', 'Chemsex': 'chemsex',
+MATERIAS = {'Adolescencia': 'adolescen', 'Alcohol': 'alcohol', 'Anhedonia': 'anhedonia', 'Ansiedad': 'ansiedad', 'Bipolaridad, paso a': 'bipolar', 'Catatonia': 'cataton', 'CBASP': 'cbasp', 'Chemsex': 'chemsex',
             'Cognición': 'cognici|cognitivo residual|memoria', 'CORE, escala': r'\bcore\b', 'Cortisol': 'cortisol', 'Demencia': 'demencia', 'Desmoralización': 'desmoraliza', 'Distimia': 'distimi',
             'Duelo': 'duelo', 'Embarazo': 'embaraz', 'Enfermedad coronaria': 'coronari|infarto', 'Fiabilidad diagnóstica': r'\bkappa\b', 'Hamilton, escala de': 'hamilton', 'Heredabilidad': 'heredabilidad|gemelos',
             'Inflamación': 'inflama', 'Insomnio': 'insomnio', 'Maltrato': 'maltrato', 'Melancolía': 'melanc', 'Menopausia': 'menopaus', 'Mixtos, rasgos': 'mixt', 'Placebo': 'placebo', 'Posparto': 'posparto|puerper',

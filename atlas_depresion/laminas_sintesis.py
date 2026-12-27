@@ -261,6 +261,8 @@ def sintesis3(c, n):
         ('En discusión', [
             ('Si basta la gravedad. La estadística ordena a los pacientes de menos a más, pero solo seis de los 34 análisis midieron '
              'los síntomas en sus dos direcciones, incluidos el aumento de peso y la hipersomnia.', 'E2 · %s · %s' % (r('van Loo 2012'), p('clases'))),
+            ('Si la atipicidad es un eje propio. Dos estudios de población la separaron de la gravedad, uno de ellos con apoyo de los gemelos.',
+             'E4 · %s · %s' % (r('Kendler 1996', 'Sullivan 1998'), p('ejes'))),
             ('Si hay que abandonar la puntuación total. Los síntomas difieren en heredabilidad, factores de riesgo y efecto sobre la función, y '
              'la suma los iguala.', 'E6 · %s · %s' % (r('Fried y Nesse 2015b', 'Fried 2015'), p('escalas'))),
             ('Cuánto de lo que miden los ensayos es efecto adverso. Seis de los nueve criterios del DSM-5 pueden deberse también al '
@@ -279,4 +281,4 @@ def sintesis3(c, n):
             ('Qué escala elegir. El análisis de contenido no compara sensibilidad al cambio ni valor pronóstico, y esa comparación queda para el '
              'capítulo 15.', 'Laguna de estas fuentes · %s' % p('escalas'))])],
              'Resumen de las %s  |  Datos genéticos de %s, con lámina en la p. 536 del Atlas clínico-geométrico' % (
-                 p('perfiles', 'escalas', 'clases'), r('Cai 2020')))
+                 p('perfiles', 'escalas', 'clases', 'ejes'), r('Cai 2020')))

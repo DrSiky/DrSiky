@@ -1,6 +1,6 @@
 """Capítulo 12, lo que cruza todas las formas: dimensiones, anhedonia, psicomotricidad, cognición, sueño, estacionalidad y experiencia vivida.
 
-A texto completo: Halahakoon 2020, Uher 2012, Baune 2018, Stanghellini 2023, Semkovska 2019 y Badenoch 2026. De Fusar-Poli 2023, Nussbaumer-Streit 2021, Gartlehner 2019 y Cheng 2019 solo se usa
+A texto completo: Halahakoon 2020, Uher 2012, Baune 2018, Stanghellini 2023, Semkovska 2019, Badenoch 2026 y Rogers 2023 (definición, causas, exploración, prueba y tratamiento). De Fusar-Poli 2023, Nussbaumer-Streit 2021, Gartlehner 2019 y Cheng 2019 solo se usa
 el resumen, igual que del resto. CIE-11: OMS 2026, pp. 42 y 207."""
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_edades import _par
@@ -146,12 +146,70 @@ def psicomotor(c, n):
         ('¿Predice el tricíclico?', 'La revisión de 1997 lo afirmaba (%s). La de la CORE, veinte años después, considera insuficientes los estudios para decirlo (%s).' % (so, p7)),
         ('Lo que se perdió', 'Los tratados clásicos describían el habla lenta y la falta de voluntad. Los criterios del DSM no recogen ninguna de las dos (%s).' % ke),
         ('Inhibir no es apagar', 'La inhibición y la agitación pueden alternarse o coincidir. La CIE-11 admite cualquiera de las dos para la melancolía (%s).' % w),
-        ('Hasta la catatonia', 'La forma extrema cambia el tratamiento: lorazepam o terapia electroconvulsiva. Los signos se detallan en la %s.' % p('core'))])
+        ('Hasta la catatonia', 'La forma extrema cambia el tratamiento: lorazepam o terapia electroconvulsiva. Los signos y los pasos están en la %s.' % p('catatonia'))])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'Sentirse enlentecido es muy común en la depresión de atención primaria y señala a quienes irán peor.'),
         ('Qué no demuestra', 'Límite', 'Que la inhibición empeore por sí misma el pronóstico. Al ajustar por gravedad, el efecto se pierde.'),
         ('Para la consulta', 'Orientación', 'Se mira al paciente entrar, sentarse y contestar. El tiempo que tarda en responder aporta un dato que ningún cuestionario '
          'recoge.')])
+    c.showPage()
+
+
+def catatonia(c, n):
+    ro, = (cita(x, n) for x in ('Rogers 2023',))
+    h = Hoja(c, n, CAP, 'Catatonia: explorar los signos, probar con lorazepam y no esperar',
+             'Aparece en la depresión, la manía, la esquizofrenia y muchas enfermedades médicas. Bastan tres signos, y varios solo se ven si se provocan.',
+             'E · %s (guía de consenso de la Asociación Británica de Psicofarmacología, 2023; E1). La letra es el grado de la recomendación en la guía: de A, la más firme, a D; S, solo consenso' % ro)
+    h.panel(M0, T0, XF, T1, 'Los doce signos del DSM-5-TR, según cómo se buscan. El diagnóstico exige tres (B)')
+    w = (XF - M0 - 36 - 24) / 3
+    for i, (a, b, sg, col) in enumerate([
+            ('Se observan', 'antes, durante y después', ('Estupor', 'Agitación', 'Posturas', 'Manierismos', 'Estereotipias', 'Muecas'), AZUL),
+            ('Se provocan', 'hablando, pidiendo y gesticulando', ('Mutismo', 'Negativismo', 'Ecolalia', 'Ecopraxia'), VINO),
+            ('Se palpan', 'moviendo los miembros', ('Catalepsia', 'Flexibilidad cérea'), OCRE)]):
+        x = M0 + 18 + i * (w + 12)
+        h.caja(x, 176, x + w, 296, mezcla(col, .10), r=6)
+        h.caja(x, 176, x + 5, 296, col)
+        h.t(x + 16, 197, a, NEG, 13, col)
+        h.t(x + 16, 212, b, REG, 10.4, GRIS)
+        for j, s in enumerate(sg):
+            xx, yy = x + 21 + (j // 3) * 108, 234 + (j % 3) * 20
+            h.punto(xx, yy - 4, 4, col)
+            h.t(xx + 10, yy, s, MED, 11, TINTA)
+    # recorrido
+    h.t(M0 + 18, 322, 'Del signo al tratamiento', NEG, 13.5, CIRUELA)
+    pasos = [('1', 'Prueba de lorazepam', 'B', '1 o 2 mg intravenosos o intramusculares, o 2 mg orales. Se vuelve a puntuar a los 5, 15 o 30 minutos, según la vía. Es positiva si la '
+              'escala baja a la mitad.', SALVIA),
+             ('2', 'Lorazepam pautado', 'C', 'El ensayo es suficiente cuando cede el cuadro, aparecen efectos adversos o se llega al menos a 16 mg al día. No se retira de golpe.', AZUL),
+             ('3', 'Terapia electroconvulsiva', 'B', 'Si la benzodiacepina no logra la remisión. Bilateral y al menos dos veces por semana. Puede ir primero si la enfermedad de base responde a ella, '
+              'como la depresión.', VINO)]
+    for i, (k, a, g, b, col) in enumerate(pasos):
+        x = M0 + 18 + i * (w + 12)
+        h.caja(x, 334, x + w, 470, BLANCO, mezcla(col, .6), 1.4, r=6)
+        h.caja(x, 334, x + w, 362, col, r=6)
+        h.t(x + 12, 353, a, NEG, 12.4, BLANCO)
+        h.t(x + w - 12, 353, g, NEG, 12.4, BLANCO, 'd')
+        h.parrafo(x + 12, 381, w - 22, b, REG, 11.3, 15.6, TINTA, 6)
+    for k, (tit, g, tx, col) in enumerate([
+            ('Con fiebre e inestabilidad autonómica', 'C y D', 'Catatonia maligna. Se retira todo antagonista de la dopamina y se empieza con 8 mg de lorazepam al día, hasta un máximo de 24. Si en 48 a 72 horas no '
+             'responde o lo hace a medias, terapia electroconvulsiva una o dos veces al día.', CIRUELA),
+            ('El antipsicótico', 'C y S', 'Se evita si no hay un trastorno psicótico de base. Si lo hay, se valora el riesgo de síndrome neuroléptico maligno, se elige uno de segunda generación, se sube '
+             'despacio y se considera añadir una benzodiacepina.', OCRE)]):
+        y = 482 + k * 68
+        h.caja(M0 + 18, y, XF - 18, y + 60, mezcla(col, .09), r=6)
+        h.caja(M0 + 18, y, M0 + 23, y + 60, col)
+        h.parrafo(M0 + 34, y + 20, 150, tit, NEG, 12, 15, col, 2)
+        h.t(M0 + 34, y + 51, g, MED, 10, SALVIA)
+        h.parrafo(M0 + 196, y + 17, XF - 28 - M0 - 196, tx, REG, 11.2, 15, TINTA, 3)
+    h.columna(XT, T0, M1, T1, [
+        ('Con qué frecuencia', 'Un metaanálisis de 2018 la halló en el 9 % de los pacientes de salud mental (IC 95 %: 6,9 a 11,7). En los estudios de más de mil personas bajó al 2,3 % ({0}).'.format(ro)),
+        ('Buscar la causa', 'Hay una enfermedad médica asociada en cerca del 20 % de los casos, y en más de la mitad de los vistos en plantas médicas y quirúrgicas. La más común es la inflamación cerebral, '
+         'sobre todo la encefalitis ({0}).'.format(ro)),
+        ('Por qué importa en la depresión', 'El episodio agudo y los trastornos del ánimo son los que mejor responden al lorazepam. La esquizofrenia crónica responde peor ({0}).'.format(ro)),
+        ('Hablarle como si entendiera', 'Muchos pacientes comprenden lo que se dice y pueden recordarlo después. No colaborar no equivale a no querer ({0}).'.format(ro))])
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Guía · E1', 'Las series coinciden: responden entre el 66 y el 100 % con benzodiacepinas en los estudios occidentales, y entre el 59 y el 100 % con terapia electroconvulsiva.'),
+        ('Qué no demuestra', 'Límite', 'La eficacia frente a placebo. No hay ensayos de benzodiacepinas que la midan, y los de terapia electroconvulsiva se hicieron en psicosis primarias.'),
+        ('Para la consulta', 'Orientación', f'Ante un deprimido mudo o inmóvil se exploran estos signos antes de añadir el antipsicótico de la {p("agudo")}. No hace falta esperar a todas las pruebas para tratar.')])
     c.showPage()
 
 
@@ -366,6 +424,7 @@ def sintesis12(c, n):
                  ('El insomnio duplica el riesgo de una depresión posterior.', 'E2 · ' + r('Baglioni 2011', 'Hertenstein 2019')),
                  ('El bupropión previene la recurrencia estacional si se empieza antes del invierno.', 'E2 · ' + r('Gartlehner 2019')),
                  ('La luz intensa supera a la luz tenue en la depresión estacional.', 'E2 · ' + r('Pjrek 2020')),
+                 ('La catatonia se diagnostica con tres signos o más. Se trata con benzodiacepinas, terapia electroconvulsiva o ambas.', 'E1 · ' + r('Rogers 2023')),
                  ('La anhedonia se asocia a la ideación suicida más allá de la depresión.', 'E2 · ' + r('Ducasse 2018'))]),
               ('En discusión', [
                   ('Si la inhibición empeora el pronóstico o solo refleja la gravedad.', 'E2 · ' + r('Badenoch 2026')),
@@ -380,4 +439,4 @@ def sintesis12(c, n):
                   ('La prevención de la depresión al tratar el insomnio debe probarse en mayores y en quienes ya han tenido episodios.', 'E3 · ' + r('Chen 2025', 'Cheng 2019')),
                   ('El bloqueo de la orexina 2 parece útil solo con insomnio. Falta confirmarlo.', 'E3 · ' + r('Savitz 2021')),
                   ('Los prototipos vivenciales no se han medido ni ensayado.', 'E6 · ' + r('Stanghellini 2023'))])],
-             'Resumen de las %s' % p('transversal', 'anhedonia', 'psicomotor', 'cognicion', 'sueno', 'estacional', 'vivida'))
+             'Resumen de las %s' % p('transversal', 'anhedonia', 'psicomotor', 'catatonia', 'cognicion', 'sueno', 'estacional', 'vivida'))
