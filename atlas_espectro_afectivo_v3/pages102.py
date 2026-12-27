@@ -655,6 +655,14 @@ SUB += [
      '(ocre: confusión por indicación no excluible). Gris: intervalo que incluye 1. P101: 73 de los 127 primeros eventos fueron ingresos para evitar el suicidio.', 1),
 ]
 
+# Koukopoulos 2007 (P176): cotejado con el texto completo; 35 de las 346 se excluyeron por abuso de alcohol o drogas
+SUB += [
+    ('En la serie romana, de 346 depresiones mixtas, 173 comenzaron en asociación con antidepresivos.',
+     'En la serie romana (P176, 2007), 173 de 311 depresiones mixtas (56 %) se asociaron a un fármaco,', 1),
+    ('Los autores describen empeoramiento de la agitación y del insomnio con antidepresivos y proponen',
+     'casi siempre un antidepresivo. Los autores describen más agitación e insomnio con él y proponen', 1),
+]
+
 
 KEYMAP = {'P262': 'P07', 'P549': 'P15', 'P676': 'P16', 'P892': 'P13', 'P602': 'P563', 'P619': 'P564', 'P620': 'P243'}
 
