@@ -6,7 +6,7 @@ import sys
 import lienzo as L
 import laminas_marco as M
 from laminas_marco import contraportada, indice1, indice2, materias, portada
-from laminas_categoria import clases, combinaciones, criterios, neurotica, perfiles
+from laminas_categoria import clases, combinaciones, criterios, ejes, neurotica, perfiles
 from laminas_criterio import duelo, escalas, fiabilidad, manuales, separar, umbral
 from laminas_sintesis import guia, sintesis1, sintesis2, sintesis3
 from laminas_melancolia import core, cortisol, expediente, respuesta, sintesis4, transicion
@@ -19,15 +19,15 @@ from laminas_edades import demencia, inicio, jovenes, mayores, sintesis10, suici
 from laminas_cuerpo import alcohol, antiinflamatorio, chemsex, cuerpotrata, inducida, inflamacion, medica, sintesis11
 from laminas_evidencia import dejar, dosis, estrella, gravedadini, hamilton, magnitud, mantener, publicacion, retirar, sintesis15, trimodal
 from laminas_tratamiento import (agomelatina, anadir, cabeza, costes, duloxetina, eleccion, esketamina, imao, matriz, mirtazapina, psilocibina, sintesis16,
-                                 terapias, trazodona, triciclicos, tricensayos, vortioxetina)
+                                 subtipos, terapias, trazodona, triciclicos, tricensayos, vortioxetina)
 from laminas_curso import buenfinal, conversion, duracion, poblacion, progresion, recurrir, residuo, sintesis14, suicidio
 from laminas_genes import herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13
-from laminas_cruces import anhedonia, cognicion, estacional, psicomotor, sintesis12, sueno, transversal, vivida
+from laminas_cruces import anhedonia, catatonia, cognicion, estacional, psicomotor, sintesis12, sueno, transversal, vivida
 
 LAMINAS = [portada, guia, indice1, indice2,
            combinaciones, criterios, manuales, fiabilidad, umbral, duelo, sintesis1,
            separar, neurotica, sintesis2,
-           perfiles, escalas, clases, sintesis3,
+           perfiles, escalas, clases, ejes, sintesis3,
            core, transicion, cortisol, respuesta, expediente, sintesis4,
            frecuencia, riesgos, agudo, recaida, mifepristona, sintesis5,
            cronicas, diezanos, subafectiva, cronicofarmaco, cbasp, sintesis6,
@@ -36,11 +36,11 @@ LAMINAS = [portada, guia, indice1, indice2,
            diferencia, premenstrual, perinatal, embarazo, posparto, perimenopausia, sintesis9,
            inicio, jovenes, suicidioedad, vascular, demencia, mayores, sintesis10,
            medica, cuerpotrata, inflamacion, antiinflamatorio, inducida, alcohol, chemsex, sintesis11,
-           transversal, anhedonia, psicomotor, cognicion, sueno, estacional, vivida, sintesis12,
+           transversal, anhedonia, psicomotor, catatonia, cognicion, sueno, estacional, vivida, sintesis12,
            herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13,
            poblacion, duracion, recurrir, residuo, progresion, conversion, suicidio, buenfinal, sintesis14,
            magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, sintesis15,
-           eleccion, matriz, costes, triciclicos, tricensayos, imao, mirtazapina, trazodona, vortioxetina, agomelatina, duloxetina, esketamina, terapias, anadir,
+           eleccion, matriz, subtipos, costes, triciclicos, tricensayos, imao, mirtazapina, trazodona, vortioxetina, agomelatina, duloxetina, esketamina, terapias, anadir,
            cabeza, psilocibina, sintesis16,
            materias]
 

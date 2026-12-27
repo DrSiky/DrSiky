@@ -133,7 +133,8 @@ def atipica(c, n):
         ('La alternativa', 'La fluoxetina igualó a la imipramina, ambas superaron al placebo, y se toleró mejor (%s). La terapia cognitiva igualó a la '
          'fenelzina (%s).' % (mg, ja)),
         ('¿Predice el tratamiento?', 'Sus defensores la consideran un síndrome válido, distinto de la melancolía (S9). Con datos individuales de 805 '
-         'pacientes, no indicó si convenía terapia cognitiva o fármaco (CU).'.replace('S9', s9).replace('CU', cu))])
+         'pacientes, no indicó si convenía terapia cognitiva o fármaco (CU). Tampoco orienta entre los antidepresivos actuales (PG).'.replace('S9', s9).replace('CU', cu).replace(
+             'PG', p('subtipos')))])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La fenelzina es eficaz en la depresión atípica y supera a la imipramina. Retirarla a los seis meses se '
          'siguió de recurrencia en casi nueve de cada diez.'),

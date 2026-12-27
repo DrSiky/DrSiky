@@ -1,6 +1,6 @@
 """Capítulo 5, depresión psicótica: frecuencia, riesgos y curso, tratamiento agudo, recaída y mifepristona.
 
-A texto completo: Kruizinga 2021, Flint 2019, Voineskos 2020, Farahani 2012, Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014 y Gournellis 2018, también."""
+A texto completo: Kruizinga 2021, Flint 2019, Voineskos 2020, Farahani 2012, Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014, Gournellis 2018, Glassman 1975 y Rothschild 2008, también."""
 import math
 
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
@@ -19,27 +19,27 @@ def _log(x0, an, a, b):
 
 
 def frecuencia(c, n):
-    o, j, m, w = cita('Ohayon 2002', n), cita('Jääskeläinen 2018', n), cita('Maj 2007', n), cita('OMS 2026', n)
+    o, j, m, w, ro = (cita(x, n) for x in ('Ohayon 2002', 'Jääskeläinen 2018', 'Maj 2007', 'OMS 2026', 'Rothschild 2008'))
     h = Hoja(c, n, CAP, 'Una de cada cinco o seis depresiones mayores',
              'En la población, los síntomas psicóticos acompañan al 18,5 % de los episodios. No siempre se trata de cuadros graves, ni las ideas se '
              'separan con nitidez en congruentes e incongruentes.',
-             'E · %s (18.980 personas de cinco países, 2002; E4), %s (revisión de 99 artículos, 2018; E2) y %s (452 pacientes seguidos diez años, '
-             '2007; E4)  |  F · %s (CIE-11)' % (o, j, m, w))
+             'E · %s (18.980 personas de cinco países, 2002; E4), %s (revisión de 99 artículos, 2018; E2), %s (452 pacientes seguidos diez años, '
+             '2007; E4), %s (65 pacientes, 2008; E4)  |  F · %s (CIE-11)' % (o, j, m, ro, w))
     h.panel(M0, T0, XF, T1, 'De cada mil adultos de la población, según la encuesta de 2002')
-    x0, y0, d = M0 + 28, 200, 13.6
+    x0, y0, d, dy = M0 + 28, 200, 13.6, 11
     for i in range(1000):
-        x, y = x0 + (i % 50) * d, y0 + (i // 50) * d
+        x, y = x0 + (i % 50) * d, y0 + (i // 50) * dy
         if i < 4:
-            h.punto(x, y, 5.6, VINO)
+            h.punto(x, y, 5, VINO)
         elif i < 24:
-            h.punto(x, y, 5.6, mezcla(OCRE, .85))
+            h.punto(x, y, 5, mezcla(OCRE, .85))
         else:
             h.punto(x, y, 2.2, mezcla(HUMO, .75))
     h.punto(M0 + 24, 179, 5, VINO)
     h.t(M0 + 34, 183, '4 con depresión psicótica', NEG, 11.4, VINO)
     h.punto(M0 + 196, 179, 5, OCRE)
     h.t(M0 + 206, 183, '20 con depresión mayor sin psicosis', NEG, 11.4, OCRE)
-    t = 494
+    t = 440
     h.linea(M0 + 18, t - 14, XF - 18, t - 14)
     h.t(M0 + 18, t + 5, 'En la consulta especializada: 452 episodios depresivos mayores', NEG, 13, CIRUELA)
     seg = [(20, 'Delirio', '20 %, aprox.', VINO), (5.3, '', '', OCRE), (74.7, 'Sin ideas delirantes', '75 %, aprox.', mezcla(HUMO, .55))]
@@ -57,12 +57,22 @@ def frecuencia(c, n):
     h.t(xm + 6, t + 65, '5,3 %: convicción o proporción delirante, pero no las dos', MED, 11, OCRE)
     h.parrafo(M0 + 18, t + 88, XF - M0 - 36, 'De los pacientes con delirio, cerca de la cuarta parte tenía un episodio que no era grave y casi el '
               '10 % reunía ideas congruentes e incongruentes con el ánimo.', REG, 11.6, 16, TINTA, 2)
+    t = 572
+    h.linea(M0 + 18, t - 16, XF - 18, t - 16)
+    h.t(M0 + 18, t + 3, 'En urgencias y en planta: 130 diagnósticos de 65 pacientes con depresión psicótica (%s)' % ro, NEG, 13, CIRUELA)
+    xm = M0 + 18 + an * .73
+    h.caja(M0 + 18, t + 13, xm, t + 43, mezcla(VINO, .8))
+    h.caja(xm, t + 13, XF - 18, t + 43, mezcla(HUMO, .55))
+    h.t((M0 + 18 + xm) / 2, t + 32, 'La psicosis constaba en el diagnóstico: 73 %', NEG, 11.4, BLANCO, 'c')
+    h.t((xm + XF - 18) / 2, t + 32, 'Pasó inadvertida: 27 %', NEG, 11.4, TINTA, 'c')
     h.columna(XT, T0, M1, T1, [
         ('Cuánto se ve en la población', 'Una encuesta telefónica en Reino Unido, Alemania, Italia, Portugal y España estimó un 0,4 %% con rasgos '
          'psicóticos y un 2,0 %% sin ellos (%s). La revisión sitúa la prevalencia a lo largo de la vida entre el 0,35 y el 1 %%, mayor en la vejez '
          '(%s).' % (o, j)),
         ('Dónde buscarla', 'Más del 10 %% de quienes tenían a la vez culpa o inutilidad e ideas suicidas deliraba. Entre quienes '
          'referían culpa o inutilidad, el 9,7 %% sufría alucinaciones (%s).' % o),
+        ('Por qué se escapa', 'Se diagnosticó como depresión sin psicosis o como cuadro no especificado, más en urgencias que en planta, y sobre todo cuando la historia no '
+         'recogía ánimo deprimido, alucinaciones o delirios (%s).' % ro),
         ('Psicosis no es gravedad', 'El DSM-IV solo admitía psicosis en el episodio grave. Los datos de Maj no apoyan ese vínculo (%s). La '
          'CIE-11 la admite en el moderado y en el grave, no en el leve (%s).' % (m, w)),
         ('Congruente o incongruente', 'Ninguna variable separó a los pacientes con ideas incongruentes de los demás. Tampoco se halló que '
@@ -73,7 +83,7 @@ def frecuencia(c, n):
         ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta '
          'proceden de un solo grupo.'),
         ('Para la consulta', 'Orientación', 'Ante culpa intensa, ruina o hipocondría se pregunta por la certeza y por lo que el paciente haría si '
-         'fuese cierto. El delirio depresivo suele callarse.')])
+         'fuese cierto. El delirio depresivo suele callarse, y la respuesta se anota.')])
     c.showPage()
 
 
@@ -140,13 +150,13 @@ def riesgos(c, n):
 
 
 def agudo(c, n):
-    k, o, f, me, w, pe, la = (cita(x, n) for x in ('Kruizinga 2021', 'Oliva 2024', 'Farahani 2012', 'Meyers 2009', 'Wijkstra 2010',
-                                                   'Petrides 2001', 'Lam 2024'))
+    k, o, f, me, w, pe, la, gl = (cita(x, n) for x in ('Kruizinga 2021', 'Oliva 2024', 'Farahani 2012', 'Meyers 2009', 'Wijkstra 2010',
+                                                   'Petrides 2001', 'Lam 2024', 'Glassman 1975'))
     h = Hoja(c, n, CAP, 'Dos fármacos mejor que uno',
              'El antidepresivo con antipsicótico supera a cada uno por separado. Ninguna monoterapia ha demostrado con seguridad superar al placebo '
              'en los metaanálisis directos.',
              'E · %s (Cochrane, 12 ensayos, 2021; E2), %s (metaanálisis en red, 16 ensayos, 2024; E2), %s (2012; E2), %s (STOP-PD, 2009; E3), %s (2010; '
-             'E3), %s (2001; E5)  |  %s (CANMAT; E1)' % (k, o, f, me, w, pe, la))
+             'E3), %s (1975; E5), %s (2001; E5)  |  %s (CANMAT; E1)' % (k, o, f, me, w, gl, pe, la))
     h.panel(M0, T0, XF, T1, 'Respuesta en la fase aguda: riesgo relativo (Cochrane, 929 pacientes en total)')
     F = [('Combinación frente a antipsicótico', 1.83, 1.40, 2.38, 4, 447, VINO), ('Combinación frente a antidepresivo', 1.42, 1.11, 1.80, 5, 245, VINO),
          ('Combinación frente a placebo', 1.86, 1.23, 2.82, 2, 148, VINO),
@@ -196,8 +206,8 @@ def agudo(c, n):
          'los abandonos (%s).' % k),
         ('Qué combinación', 'En la red de 2024, fluoxetina con olanzapina superó al placebo (1,91; 1,27–2,85). La imipramina sola y venlafaxina '
          'con quetiapina también lo hicieron, con menos pacientes (%s).' % o),
-        ('El caso del tricíclico', 'En 122 pacientes, venlafaxina con quetiapina superó a la venlafaxina, pero no a la imipramina con niveles de '
-         '200 a 300 µg/l (%s). Añadir un antipsicótico clásico a un antidepresivo no llegó a probar ventaja (%s).' % (w, f)),
+        ('El caso del tricíclico', 'En 1975 respondieron a la imipramina 3 de 13 pacientes con delirios y 14 de 21 sin ellos (%s). En 2010, con 122 pacientes, venlafaxina con quetiapina superó a la venlafaxina, pero no a la imipramina con niveles de '
+         '200 a 300 µg/l (%s). Añadir un antipsicótico clásico a un antidepresivo no llegó a probar ventaja (%s).' % (gl, w, f)),
         ('Terapia electroconvulsiva', 'Entre quienes completaron el curso, remitió el 95 %% de los psicóticos y el 83 %% de los demás (%s). '
          'CANMAT la sitúa en primera línea si el cuadro es grave, y recomienda la combinación con un antipsicótico atípico (%s).' % (pe, la))])
     h.conclusiones(TC, 778, [
@@ -358,13 +368,14 @@ def sintesis5(c, n):
              'Respaldada por ensayo · E3 · %s · %s' % (r('Flint 2019'), p('recaida'))),
             ('La mifepristona no superó al placebo en los ensayos de confirmación.', 'Respaldada por ensayo · E3 · %s · %s' % (
                 r('Blasey 2011', 'Block 2017'), p('mifepristona'))),
+            ('La psicosis no constaba en el 27 % de los diagnósticos hechos en urgencias y planta.', 'Empírica · E4 · %s · %s' % (r('Rothschild 2008'), p('frecuencia'))),
             ('El delirio no exige gravedad: en la cuarta parte de los casos el episodio no era grave.', 'Empírica · E4 · %s · %s' % (
                 r('Maj 2007'), p('frecuencia')))]),
         ('En discusión', [
             ('Si la psicosis eleva el suicidio consumado una vez igualada la gravedad. El mayor registro no halló diferencia.',
              'E2 frente a E4 · %s frente a %s · %s' % (r('Gournellis 2018b'), r('Leadholm 2014'), p('riesgos'))),
-            ('Si basta un tricíclico. La imipramina no se distinguió de venlafaxina con quetiapina en 122 pacientes.',
-             'E3 · %s · %s' % (r('Wijkstra 2010'), p('agudo'))),
+            ('Si basta un tricíclico. Con delirios respondieron 3 de 13 en 1975, pero en 122 pacientes la imipramina no se distinguió de venlafaxina con quetiapina.',
+             'E3 y E5 · %s · %s' % (r('Wijkstra 2010', 'Glassman 1975'), p('agudo'))),
             ('Si mantener la combinación protege en general. Lo prueba el ensayo mayor y no el conjunto de tres.',
              'E3 frente a E2 · %s frente a %s · %s' % (r('Flint 2019'), r('Al-Wandi 2022'), p('recaida'))),
             ('Si es una enfermedad propia o una forma de tránsito hacia la bipolar. En la cohorte finlandesa su curso se pareció al del bipolar psicótico.',
