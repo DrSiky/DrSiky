@@ -304,11 +304,11 @@ from refs174 import REFS174   # v5.21 y v5.24: P1438–P1446
 from refs175 import REFS175   # v5.26: P1447–P1489 y L32–L35
 from refs172 import REFS172   # v5.18 y v5.19: P1401–P1415
 import annex313 as AX
-AX.VERSION = 'v5.26'
-AX.FECHA = '28 diciembre 2026'
+AX.VERSION = 'v5.27'
+AX.FECHA = '29 diciembre 2026'
 EDICION = 'edición revisada, ampliada y reordenada %s · %s' % (AX.VERSION, AX.FECHA)
 
-FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  28 DIC 2026'
+FOOT = 'FERNANDO JOSÉ SEGOVIA VERA  ·  MODELO DEL ATLAS  ·  29 DIC 2026'
 ROMANS = [p[0] for p in R.PARTS]
 
 # ------------------------------------------------------------------ nueva secuencia

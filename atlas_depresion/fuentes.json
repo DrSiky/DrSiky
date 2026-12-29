@@ -11355,5 +11355,38 @@
   "vol": "52",
   "num": "1",
   "pags": "20-4"
+ },
+ "Horowitz 2023": {
+  "clave": "U493",
+  "pmid": "36513909",
+  "doi": "10.1007/s40263-022-00960-y",
+  "autores": [
+   "Horowitz MA",
+   "Framer A",
+   "Hengartner MP",
+   "Sørensen A",
+   "Taylor D"
+  ],
+  "titulo": "Estimating Risk of Antidepressant Withdrawal from a Review of Published Data.",
+  "revista": "CNS Drugs",
+  "anyo": "2023",
+  "vol": "37",
+  "num": "2",
+  "pags": "143-157"
+ },
+ "Barroilhet 2020": {
+  "clave": "U494",
+  "pmid": "32526812",
+  "doi": "10.1111/acps.13202",
+  "autores": [
+   "Barroilhet SA",
+   "Ghaemi SN"
+  ],
+  "titulo": "When and how to use lithium.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2020",
+  "vol": "142",
+  "num": "3",
+  "pags": "161-172"
  }
 }

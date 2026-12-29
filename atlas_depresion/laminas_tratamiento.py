@@ -413,7 +413,7 @@ def mirtazapina(c, n):
 
 
 def trazodona(c, n):
-    fd, ae, ap, pa, ma, ci, ca, hu, dm, cm, we = _k(n, 'FDA trazodona', 'AEMPS Deprax', 'FDA aprobaciones', 'Papakostas 2007', 'Martiadis 2026', 'Cipriani 2018', 'Lam 2024', 'Husak 2022', 'de Meester 2001', 'Campleman 2020', 'Wen 2025')
+    fd, ae, ap, pa, ma, ci, ca, hu, dm, cm, we, ho = _k(n, 'FDA trazodona', 'AEMPS Deprax', 'FDA aprobaciones', 'Papakostas 2007', 'Martiadis 2026', 'Cipriani 2018', 'Lam 2024', 'Husak 2022', 'de Meester 2001', 'Campleman 2020', 'Wen 2025', 'Horowitz 2023')
     h = Hoja(c, n, CAP, 'Trazodona: dosis baja para dormir, dosis alta para la depresión',
              'La afinidad sugiere por qué. El receptor 5-HT2A se alcanza con diez veces menos concentración que el transportador de serotonina, que necesita dosis altas.',
              f'F · {fd} (única fuente de Ki), {ae}, {ap}  |  E · {pa} (9 comparaciones, 988 pacientes, 2007; E2), {ma} (5 ensayos, 1.329, 2026; E2), {ci} (2018; E2), {ca} (2024; E1)')
@@ -431,14 +431,14 @@ def trazodona(c, n):
         ('Dosis antidepresiva', f'Se empieza con 100 a 150 mg y se llega a 400 en consulta y a 600 en el hospital ({fd}, {ae}). El uso como hipnótico, a dosis menores, no figura en ninguna de las dos fichas.'),
         ('El metabolito', f'CYP3A4 la convierte en mCPP. Un inhibidor potente de esa enzima aumenta su concentración ({fd}).'),
         ('En sobredosis, el corazón', f'Prolonga el QT ({cm}) y puede causar arritmias graves ({ae}), a veces mortales ({dm}). La mayoría de las intoxicaciones fueron leves; el riesgo aumentó con la dosis ({hu}).'),
-        ('Náuseas y retirada', f'No causa más náuseas que el placebo ({we}). En la práctica, la retirada es moderada (E6); se reduce poco a poco ({ae}).')], 12.4, 17.4)
+        ('Náuseas y retirada', f'No causa más náuseas que el placebo ({we}). Una revisión con pocos datos sitúa su retirada entre las menos graves y frecuentes ({ho}). Se reduce poco a poco ({ae}).')], 12.3, 16.6)
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Es un antidepresivo cuando se usa a dosis plenas. Frente a otros, está entre los menos eficaces de la red de Cipriani ({ci}).'),
         ('Qué no demuestra', 'Límite', 'Que tomar 50 o 100 mg para dormir trate la depresión. A esa dosis no hay prueba de efecto antidepresivo en las fuentes revisadas.'),
         ('Para la consulta', 'Orientación', 'A dosis de hipnótico no es un segundo antidepresivo. Se avisa del mareo al levantarse y del priapismo. Con riesgo suicida se prescriben cantidades pequeñas.')])
     fr = tuple(cita(x, n) for x in ('Fagiolini 2023', 'Khazaie 2015', 'Wang 2025'))
     h.franja('Afecta poco a la función sexual', 'Lo recoge una revisión reciente ({0}). En un ensayo con 195 pacientes la alteró menos que la fluoxetina y la sertralina ({1}). En una red, los problemas de eyaculación fueron tan frecuentes como con placebo ({2}). Puede causar priapismo, muy raro: es una urgencia y obliga a suspenderla.'.format(*fr),
-             'Ensayos · E2 y E3; experto · E6', f'{fr[0]} (E6), {fr[1]} (E3), {fr[2]} (E2), {hu} (E4), {cm} (E4), {dm} (E5), {we} (E2)')
+             'Ensayos · E2 y E3; experto · E6', f'{fr[0]} (E6), {fr[1]} (E3), {fr[2]} (E2), {hu} (E4), {cm} (E4), {dm} (E5), {we} (E2), {ho} (2023; E6)')
     c.showPage()
 
 
@@ -626,10 +626,10 @@ def terapias(c, n):
 
 
 def anadir(c, n):
-    zh, ba, cr, gu, ca = _k(n, 'Zhou 2015', 'Bai 2025', 'Carter 2020', 'Guo 2024', 'Lam 2024')
+    zh, ba, cr, gu, ca, bg = _k(n, 'Zhou 2015', 'Bai 2025', 'Carter 2020', 'Guo 2024', 'Lam 2024', 'Barroilhet 2020')
     h = Hoja(c, n, CAP, 'Cuando el primero falla, añadir vence a cambiar',
              'Cambiar de fármaco no ha superado a seguir con el mismo. Añadir otro sí mejora la respuesta, y el precio es la tolerancia.',
-             f'E · {zh} (red, 48 ensayos, 6.654 pacientes, 2015; E2), {ba} (23 ensayos, 10.679, 2025; E2), {cr} (2020; E2), {gu} (red, 72 ensayos, 12.105, 2024; E2), {ca} (CANMAT, 2024; E1)')
+             f'E · {zh} (red, 48 ensayos, 6.654 pacientes, 2015; E2), {ba} (23 ensayos, 10.679, 2025; E2), {cr} (2020; E2), {gu} (red, 72 ensayos, 12.105, 2024; E2), {ca} (CANMAT, 2024; E1), {bg} (revisión, 2020; E6)')
     h.panel(M0, T0, XF, T1, f'Respuesta al añadir, frente a añadir placebo: razón de posibilidades e intervalo ({zh})')
     _bosque(h, 170, 420, 200, 30, [('Quetiapina', None, 1.92, 1.39, 3.13, SALVIA), ('Aripiprazol', None, 1.85, 1.27, 2.27, SALVIA), ('Hormona tiroidea', None, 1.84, 1.06, 3.56, SALVIA),
                                    ('Litio', None, 1.56, 1.05, 2.55, SALVIA)], .8, 4, (1, 2, 4), 1)
@@ -646,9 +646,9 @@ def anadir(c, n):
         h.t(M0 + 18, y, l, NEG, 11.6, VINO)
         h.parrafo(M0 + 96, y, XF - 18 - M0 - 96, s, REG, 11.2, 15.4, TINTA, 3)
     h.linea(M0 + 18, 582, XF - 18, 582)
-    h.t(M0 + 18, 599, 'Autor · E6', NEG, 11.6, SALVIA)
-    h.parrafo(M0 + 96, 599, XF - 18 - M0 - 96, 'Se empieza por aripiprazol o brexpiprazol, después quetiapina, y la olanzapina queda en último lugar, con fluoxetina u otro ISRS. El intervalo de '
-              'litemia es el que propone la guía; en la depresión unipolar no hay uno establecido.', REG, 11.2, 15.4, TINTA, 2)
+    h.t(M0 + 18, 599, 'Litemia', NEG, 11.6, SALVIA)
+    h.parrafo(M0 + 96, 599, XF - 18 - M0 - 96, f'La guía da de 0,5 a 0,8 mmol/l. Una revisión propone 0,6, con un intervalo de 0,4 a 1,0: se empieza entre 0,4 y 0,6, y se sube si no hay respuesta. '
+              f'Reconoce que los datos sobre litemias bajas no son definitivos ({bg}; E6).', REG, 11.2, 15.4, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
         ('Antes de añadir', 'Se comprueban el diagnóstico, la dosis, el tiempo, la toma real, el alcohol y la enfermedad médica. Muchas resistencias son otra cosa.'),
         ('Cambiar', f'CANMAT concluye que cambiar no supera a continuar, y que añadir supera a cambiar ({ca}). Se cambia si el primero no aporta nada o no se tolera.'),

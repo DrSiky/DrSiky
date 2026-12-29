@@ -77,9 +77,9 @@ carta(clave='recurrencia', pag=92, nombre='Veinte años de recurrencia: el hospi
           ('La comunidad discrepa (U049, 2008)', 'en 92 primeros episodios seguidos hasta 23 años, el curso no se aceleró de un episodio a los siguientes, y la mitad no tuvo otro.')]),
       cards=('Las dos curvas de recurrencia acumulada reproducen los porcentajes publicados; entre un punto y otro se unen con rectas.',
              'El número de episodios, su duración y los intervalos libres de la secuencia dibujada.',
-             'La recurrencia es el dato que más pesa en el pronóstico y en la duración del tratamiento. Una recurrencia alta obliga a buscar '
-             'bipolaridad en la historia y en la familia, aunque por sí sola no la demuestra (pp. 92, 94 y 95).'),
-      fuentes='U375 (revisión sistemática, 2010; E2), U376 (NEMESIS, 2013; E4), U370 (380 pacientes, 1999; E4), U051 (318 pacientes, 2000; E4), U049 (Baltimore, 2008; E4).')
+             'A más episodios, más riesgo de otro en las cohortes hospitalarias; en la comunitaria, el curso fue estable (U051, U049). El antecedente '
+             'familiar de bipolaridad predijo el paso a bipolar en un registro (U145); una revisión no confirmó ningún predictor (U379; pp. 94 y 95).'),
+      fuentes='U375 (revisión sistemática, 2010; E2), U376 (NEMESIS, 2013; E4), U370 (380 pacientes, 1999; E4), U051 (318 pacientes, 2000; E4), U049 (Baltimore, 2008; E4), U145 (registro danés, 2018; E4), U379 (31 estudios, 2017; E2).')
 
 # 2 ------------------------------------------------------------------ doce años semana a semana (U047)
 T = [('may', 18), ('men', 30), ('sub', 14), ('asx', 52), ('men', 20), ('asx', 38), ('sub', 16), ('may', 22), ('men', 26), ('sub', 18),
@@ -462,7 +462,7 @@ carta(clave='resistencia', pag=105, nombre='Resistencia al tratamiento: lo que r
       cards=('Los porcentajes de remisión de cada paso, las estimaciones de la potenciación y las dosis de la guía.',
              'La duración de los pasos, la respuesta de este paciente y el tiempo que se mantiene la potenciación.',
              'Dos fracasos bien documentados obligan a volver al diagnóstico: bipolaridad, melancolía, psicosis, trauma, consumo o enfermedad '
-             'médica. Para potenciar se empieza por aripiprazol o brexpiprazol, después quetiapina, y la olanzapina queda en último lugar (pp. 105 y 124).'),
+             'médica. CANMAT sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda, entre otros, la quetiapina, la olanzapina y el litio (U086; pp. 105 y 124).'),
       fuentes='U084 (STAR*D, 2006; E4), U085 (reanálisis, 2023; E4), U086 (CANMAT, 2024; E1), U404 (48 ensayos, 2015; E2).')
 
 # 16 ----------------------------------------------------------------- esketamina
@@ -540,8 +540,8 @@ carta(clave='mantenimiento', pag=106, nombre='Mantener el antidepresivo y retira
           ('Distinguirlos de la recaída (U086)', 'empiezan en días, con mareo o sensación de descarga, y ceden al recuperar la dosis; la recaída llega más tarde.')]),
       cards=('Las tasas de recaída al seguir o dejar el fármaco, los plazos de la guía y los riesgos de cada forma de retirada.',
              'La duración de la reducción, la curva de dosis y la fecha de la recaída.',
-             'El número de episodios, su gravedad y el residuo deciden cuánto se mantiene. En la depresión recurrente sin indicios de bipolaridad el '
-             'mantenimiento es el antidepresivo; si no basta, se valoran el litio o la lamotrigina según el curso y los antecedentes (pp. 106 a 108).'),
+             'Continuar el antidepresivo redujo las recaídas del 40 al 20 % durante el primer año (U391). Faltan ensayos largos, y parte de la diferencia '
+             'podría deberse a la propia retirada (pp. 106 a 108).'),
       fuentes='U391 (31 ensayos, 2003; E2), U392 (40 ensayos, 2021; E2), U094 (ANTLER, 2021; E3), U086 (CANMAT, 2024; E1), U452 (34 ensayos, 2023; E2), U394 (76 ensayos, 2026; E2), U095 (79 estudios, 2024; E2).')
 
 if __name__ == '__main__':

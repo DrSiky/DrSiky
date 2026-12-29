@@ -328,8 +328,7 @@ PANELES = [
     ('adherence', 'P1472 (2018), P1474 (2022)', TEAL, 440, 'Temperamento y refuerzo de la adherencia (P1472 y P1474)',
      'En nueve estudios y 1.138 personas, los temperamentos ciclotímico, irritable y depresivo se asociaron a peor adherencia, con mucha '
      'heterogeneidad (I² del 88 al 95 %; E2). Un programa que trata el obstáculo de cada paciente se probó en 184 personas con mala adherencia: '
-     'a los seis meses mejoraron la toma (p = 0,001) y el funcionamiento más que con educación, sin diferencias en los síntomas (E3). '
-     'La adherencia se explora y se trata como parte del cuadro (I).',
+     'a los seis meses mejoraron la toma (p = 0,001) y el funcionamiento más que con educación, sin diferencias en los síntomas (E3).',
      bos('Peor adherencia según el temperamento: SMD (IC 95 %) (P1474)', [
          ('Ciclotímico', -0.872, -1.51, -0.24, '−0,87 (−1,51 a −0,24)', PURPLE), ('Irritable', -0.773, -1.17, -0.37, '−0,77 (−1,17 a −0,37)', RED),
          ('Depresivo', -0.758, -1.38, -0.14, '−0,76 (−1,38 a −0,14)', BLUE)], -1.6, 0.2, (-1.5, -1, -0.5, 0), 0, lab=90, plot=300, log=False, lead=22)),
@@ -358,7 +357,7 @@ PANELES = [
          ('Anhedonia, 9 semanas', -4.04, -6.89, -1.18, '−4,04 (−6,89 a −1,18)', TEAL)], -8, 2, (-8, -4, 0), 0, lab=120, plot=270, log=False, lead=22)),
     ('tecbd', 'P1470 (2017)', TEAL, 440, 'La práctica de un centro: 500 pacientes con TEC (P1470, 2017)',
      'En Pisa, siete de cada diez pacientes con trastorno bipolar grave o resistente respondieron, en todas las fases y sobre todo en la catatonía. '
-     'La mayor duración del episodio predijo la falta de respuesta: es un argumento para no dejar la TEC como último recurso (I). '
+     'La mayor duración del episodio predijo la falta de respuesta. '
      'Es una serie sin grupo de control (E5).',
      barras('Respuesta (CGI de mejoría de 2 o menos)', [
          ('Catatonía', 80.8, '80,8 %', PURPLE), ('Manía', 75, '75 %', RED), ('Estado mixto', 72.9, '72,9 %', OCHRE),

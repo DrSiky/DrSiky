@@ -115,7 +115,7 @@ PANELES = [
      'superó en dos, comunicados por el fabricante en 2026 y aún sin artículo (NCT06462586, NCT06462612). Clozapina y amisulprida solo tienen ensayos abiertos publicados (pp. CLOZ y AMI).', f_redes),
     ('bp2dep', 'P266 (2021), P254 (2012), P692 (2016), P1444 (2008), P1445 (2010), P1446 (2013)', TEAL, 440, 'Antipsicóticos en el bipolar II: qué ha superado al placebo',
      'En la depresión del bipolar II han superado al placebo la quetiapina y la lumateperona; en su forma mixta, también la ziprasidona, en un solo ensayo pequeño. '
-     'La lurasidona es eficaz en el bipolar I y en la depresión mayor con rasgos mixtos; en la depresión mixta del bipolar II es una extrapolación razonable (I). La asenapina '
+     'La lurasidona es eficaz en el bipolar I y en la depresión mayor con rasgos mixtos; en la depresión mixta del bipolar II su uso es una extrapolación (I). La asenapina '
      'se apoya en análisis de episodios mixtos del bipolar I (P318; p. ASEN): como adyuvante en la depresión mixta es también una extrapolación (I). En la hipomanía mixta, la quetiapina añadida mejoró la depresión, no la manía (55 pacientes, P1446), '
      'y el uso de ziprasidona se extrapola de la manía disfórica (P1445).', f_bp2),
 ]
