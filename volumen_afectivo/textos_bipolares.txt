@@ -1,0 +1,449 @@
+## 01
+sub Un episodio mayor que remite y deja síntomas subsindrómicos. La carta no supone una recurrencia, pero los dos primeros años concentran el paso a un diagnóstico bipolar.
+la tasa de paso a un diagnóstico bipolar fue del 3,9 % el primer año, del 3,1 % el segundo, del 1,0 % anual entre los años 2 y 5 y del 0,8 % entre los años 5 y 10.
+tras 12–18 años de seguimiento prospectivo, el 22,5 % había recibido un diagnóstico bipolar (IC 95 % 15,8–31,1).
+entre 91.587 personas, la incidencia acumulada fue del 8,7 % en mujeres y del 7,7 % en varones.
+el 3,6 % pasó a hipomanía o manía, y el 9 % cuando la depresión había empezado antes de los 17 años.
+se asociaron la psicosis (OR 4,76), los antecedentes bipolares familiares (OR 2,89) y de los padres (HR 2,60) y el ingreso (HR 1,76).
+se distinguen el nivel sindrómico, el menor y el subsindrómico, como en el bipolar I y II (p. 25).
+la remisión describe el seguimiento; «residuo» es una descripción clínica, sin código automático (p. 7).
+al ingreso las tenía el 5,9 % de las depresiones unipolares y el 10,5 % de las bipolares.
+se asocia al bipolar I más que a la depresión recurrente (OR 4,61).
+el HCL-32 tiene una sensibilidad del 81 % y una especificidad del 67 %; el MDQ en atención primaria, del 43 % y del 95 %.
+## 02
+=
+entre un episodio y otro deben pasar al menos dos meses consecutivos sin criterios de episodio mayor.
+en pacientes ingresados y seguidos durante décadas, cada nuevo episodio depresivo aumentó el riesgo de manía.
+predijo el paso a bipolar, aunque muchas de las personas que cambiaron de diagnóstico no la habían tenido.
+de los ocho estudiados ninguno fue constante, tampoco el número de episodios.
+el 7,4 % de las depresiones ingresadas pasó a un trastorno bipolar en 15 años, la mayoría durante el primero.
+el 16,8 % de los pacientes ambulatorios con depresión mayor cumplía el especificador del DSM-5.
+el 4,6 % tuvo rasgos mixtos en el peor episodio, con más antecedentes familiares de manía (OR 3,36).
+orientan el inicio temprano, los episodios breves, numerosos o atípicos, la psicosis y la labilidad (2008).
+en atención primaria el MDQ detecta el 43 % de los casos, de modo que un resultado negativo no descarta el trastorno.
+el curso se reclasifica, como muestran el curso 12 (p. 474) y las transiciones (p. 252).
+## 03
+=
+=
+el DSM-5-TR retira «distimia» del nombre, y la persistencia no equivale a una depresión leve.
+=
+un episodio índice de dos años o más fue más frecuente en el bipolar II (65,1 % frente a 41,8 %; 2003).
+ninguna forma parte de este curso, y una hipomanía cambia el diagnóstico.
+aumenta con cada escalón de gravedad depresiva, y el nivel subsindrómico ya la produce.
+la puntuación media fue de 18,55 en eutimia y de 43,21 en depresión; una cifra mayor indica peor función.
+en la depresión hay déficits con una d de −0,34 a −0,65, y en remisión persisten los ejecutivos y de atención.
+en la base crónica se tratan el funcionamiento y el residuo; en la exacerbación, se busca la remisión del episodio.
+## 12
+sub Dos depresiones consideradas unipolares y una hipomanía observada. Desde ese momento se revisa el curso entero y cambia el plan de tratamiento.
+se exige una hipomanía con criterios completos y no atribuible a otra causa (pp. 252–473).
+precedió al paso a bipolar, aunque muchas personas que cambiaron de diagnóstico no la habían tenido (2011).
+=
+la tasa anual de cambio de diagnóstico fue del 3,9 % el primer año y del 0,8 % entre los años 5 y 10.
+el 7,4 % pasó a bipolar en 15 años, sobre todo durante el primer año tras el alta.
+la manía aumentó con el antidepresivo en monoterapia (HR 2,83), pero no con un eutimizante asociado (HR 0,79), entre los 0 y los 3 meses.
+=
+el HCL-32 detectó mejor el bipolar II que el MDQ (p = 0,018).
+=
+## 04a
+=
+dura dos años o más en adultos y uno o más en menores (N6).
+los síntomas ocupan al menos la mitad del periodo (N6).
+no hay más de dos meses seguidos sin síntomas (N6).
+nunca se alcanza una hipomanía, una manía ni una depresión mayor (N6).
+es clínicamente significativo, aunque la carta no lo dibuja (N6).
+admite hipomanías por encima del umbral, con reglas propias (N3).
+fue del 2,0 % en la cohorte comunitaria de Zúrich, dentro del espectro menor.
+las puntuaciones ciclotímicas aumentan de los sanos a los unipolares y de estos a los bipolares, en 26 estudios.
+según Akiskal, el temperamento ciclotímico predijo el paso a bipolar II; es una opinión de experto.
+se han propuesto, como hipótesis, como una variante más grave del tipo II.
+con criterios de riesgo y rasgos ciclotímicos apareció manía en el 22,7 %, frente al 0,7 % sin ellos.
+se ha propuesto agruparla con el trastorno bipolar no especificado.
+## 04b
+=
+dura dos años o más en adultos y uno o más en menores (N6).
+los síntomas ocupan al menos la mitad del periodo (N6).
+no hay más de dos meses seguidos sin síntomas (N6).
+nunca se alcanza una hipomanía, una manía ni una depresión mayor (N6).
+se aplica solo a episodios, y en la ciclotimia no los hay (N4).
+admite hipomanías por encima del umbral, con reglas propias (N3).
+el rasgo ciclotímico se relaciona con el factor «depresión» de la manía (p. 25).
+el modelo de actividad, cognición y emoción prevé que los dominios se combinen en sentidos opuestos (2013).
+aumentaron la entrada en un estado mixto, con una OR de 3,03 frente a no tener síntomas.
+el estado mixto clínico rara vez dura días, y ningún caso llegó a 14.
+no hay cifras de mixticidad propias de la ciclotimia.
+los cambios en cuestión de horas orientan al trastorno límite de la personalidad (p. 72).
+## 05a
+=
+ocupan 236 semanas de 520, el 45,4 %.
+ocupa 277 semanas, el 53,3 %.
+ocupa 7 semanas, el 1,3 %.
+las subsindrómicas suponen el 16,5 % del total; las de depresión menor o hipomanía, el 27,7 %; las de depresión mayor o manía, el 10,4 %.
+son las proporciones de P01 (tablas 3 y 4), reescaladas al 100 % sin las semanas mixtas.
+hubo 3,8 cambios de estado, frente a 5,9 en el tipo I, y 1,5 cambios de polaridad.
+la depresión mayor duró 13 semanas.
+fue de 42 semanas, frente a 50 en el tipo I (p = 0,076).
+fue depresivo en el 63,4 % (P178).
+la depresiva se asocia al tipo II y a los intentos de suicidio (P62).
+la proporción fue de 37 a 1 en P01 y de 3,8 a 1 con registro diario (P467, 2007).
+## 05b
+=
+ocupan 230 semanas de 520, el 44,2 %.
+ocupa 270 semanas, el 51,9 %.
+ocupa 7 semanas, el 1,3 %.
+ocupa 13 semanas, el 2,5 %.
+las subsindrómicas suponen el 16,2 % del total; las de depresión menor o hipomanía, el 26,9 %; las de depresión mayor, manía o estado mixto, el 12,7 %.
+son las proporciones publicadas en P01 (tablas 3 y 4).
+fueron el 2,5 % del tiempo, frente al 6 % en el tipo I.
+su duración mediana fue de 56 semanas.
+los tenía el 35,8 % de los pacientes ambulatorios con bipolar II, frente al 16,8 % de aquellos con depresión mayor.
+aparecieron en el 76,1 % de los episodios (P179) y en dos tercios en STEP-BD (P689).
+en las mujeres, los episodios mixtos pasaron del 6,7 al 18,2 % según el número de episodio.
+el 88,6 % de las entradas en lo mixto procede de la depresión, y el 88,6 % de las salidas vuelve a ella.
+## 06a
+=
+ocupan 296 semanas de 520, el 56,9 %.
+ocupa 170 semanas, el 32,7 %.
+ocupa 54 semanas, el 10,4 %.
+las subsindrómicas suponen el 15,0 % del total; las de depresión menor o hipomanía, el 21,3 %; las de depresión mayor o manía, el 6,7 %.
+son las proporciones de P01 (tablas 3 y 4), reescaladas al 100 % sin las semanas mixtas.
+hubo 5,9 cambios de estado, frente a 3,8 en el tipo II, y 3,5 cambios de polaridad.
+la depresión mayor duró 12 semanas y la manía, 6.
+fue de 50 semanas, frente a 42 en el tipo II (p = 0,076).
+fue depresivo en el 60,7 % (P178).
+la maníaca se asocia al tipo I (P62, 2014).
+la proporción fue de 3 a 1 en P01 y de 2,9 a 1 con registro diario (P467, 2007).
+## 06b
+=
+ocupan 278 semanas de 520, el 53,5 %.
+ocupa 159 semanas, el 30,6 %.
+ocupa 51 semanas, el 9,8 %.
+ocupa 32 semanas, el 6,2 %.
+las subsindrómicas suponen el 14,0 % del total; las de depresión menor o hipomanía, el 20,2 %; las de depresión mayor, manía o estado mixto, el 12,3 %.
+son las proporciones publicadas en P01 (tablas 3 y 4).
+fueron el 6 % del tiempo, frente al 2,5 % en el tipo II.
+su duración mediana fue de 45 semanas.
+los tenía el 23,2 % de los pacientes ambulatorios con bipolar I, frente al 16,8 % de aquellos con depresión mayor.
+aparecieron en el 76,1 % de los episodios (P179) y en dos tercios en STEP-BD (P689).
+en las mujeres, los episodios mixtos pasaron del 6,7 al 18,2 % según el número de episodio.
+el 88,6 % de las entradas en lo mixto procede de la depresión, y el 88,6 % de las salidas vuelve a ella.
+## 07
+sub Seis episodios en un año, dos de ellos por viraje directo de polaridad. La ciclación rápida es un especificador del curso, a menudo transitorio, y no un diagnóstico.
+fue del 18,1 % (1.490 de 8.230 pacientes, en estudios de 1980 a 2009); a lo largo de la vida, del 31,5 % (294 de 934).
+las mujeres son en torno al 72 % de los casos; su riesgo fue del 29,6 %, frente al 16,5 % en los varones (1998).
+un tercio alcanzó una remisión de un año o más, y el 40 % siguió ciclando con episodios graves (2003).
+cicla rápido entre el 12 y el 24 %; suele ser transitorio y se ha propuesto entenderlo como un continuo.
+algunos estudios encontraron hipotiroidismo en la mitad de los pacientes; el metaanálisis de 2003 no lo confirmó.
+reúne 30 estudios y 16 fármacos, y solo la quetiapina y la lamotrigina cuentan con más de cinco estudios.
+la olanzapina, con o sin fluoxetina, el citalopram y la venlafaxina superaron el intervalo del placebo (g 0,60).
+la quetiapina (1,01), el aripiprazol (1,09) y la olanzapina (1,19) superaron al placebo (g 0,33).
+mantenerlo se asoció a 3,14 episodios al año, frente a 1,17, y a un 28,8 % menos de tiempo en remisión.
+en una serie abierta de 14 pacientes tuvieron ≥ 4 episodios 4 de 7 con litio y 1 de 7 con lamotrigina (2000).
+## 08
+=
+la media ponderada fue del 28 % en 18 estudios de 1969 a 2003, con 2.497 pacientes y un rango del 10 al 67 %.
+los tenía el 23,2 % de los pacientes ambulatorios con bipolar I, el 35,8 % con bipolar II y el 16,8 % con depresión mayor.
+el 76,1 % de los episodios tuvo algún síntoma maníaco; la irritabilidad, el 57 %.
+en las mujeres, los episodios mixtos pasaron del 6,7 al 18,2 % según el número de episodio.
+la mediana del episodio fue de 28 semanas con síntomas maníacos y de 14,5 sin ellos.
+el 88,6 % de las entradas en lo mixto procede de la depresión, y el 88,6 % de las salidas vuelve a ella.
+=
+se produjeron durante el episodio en el 38,9 % de los pacientes con síntomas maníacos y en el 11,8 % sin ellos.
+en una serie romana, 173 de 311 depresiones mixtas (56 %) se asociaron a un fármaco, sobre todo antidepresivo.
+=
+## 09
+sub La psicosis se fecha respecto del episodio. Dentro de él no cambia la polaridad; fuera de él, dos semanas o más plantean otro diagnóstico.
+al ingreso las tenía el 61,1 % en la esquizofrenia, el 22,9 % en el bipolar mixto, el 11,2 % en el maníaco, el 10,5 % en el depresivo y el 5,9 % en la depresión mayor.
+se asoció al bipolar I frente a la depresión recurrente (OR 4,61), pero no al bipolar II (OR 1,05; 2007).
+los síntomas psicóticos predicen el paso a bipolar, con una OR de 4,76 (2017) y una HR de 1,73 (2018).
+tras una depresión psicótica, la SHR fue de 2,0 hacia el trastorno bipolar, de 5,3 hacia la esquizofrenia y de 10,6 hacia el esquizoafectivo.
+en 41 estudios se asoció a más gravedad, ingresos más largos, recaídas, suicidio y peor función.
+hay menos manía psicótica (35,4 frente a 42,6 %) y más depresión grave con psicosis (32,0 frente a 17,0 %).
+=
+la congruencia con el estado de ánimo se anota aparte y no decide la polaridad.
+## 10
+sub El sueño se acorta antes de que la activación cruce el umbral. Si el pródromo se reconoce a tiempo, puede no llegar a episodio, como muestra la línea discontinua.
+al menos el 80 % de los pacientes identifica uno o más síntomas prodrómicos, según 17 estudios con 1.191 participantes.
+es la alteración del sueño, con una prevalencia mediana del 77 %.
+el pródromo maníaco dura de media más de 20 días (1–120) y el depresivo, menos de 19 (2–365).
+=
+la alteración acompaña a los episodios y a la recuperación incompleta; la relación en ambos sentidos es una hipótesis.
+en 69 pacientes, el percentil 25 del tiempo hasta la primera recaída maníaca fue de 65 semanas, frente a 17.
+se redujeron un 30 % en 18 meses (IC 95 % 8–52 %), sin efecto en las depresivas.
+mejoraron el funcionamiento social y el empleo.
+la pérdida de sueño se propone como vía final común hacia la manía; es una hipótesis.
+el 4,85 % de 206 depresiones bipolares viró a manía tras la privación de sueño (1999).
+## 11
+sub Una asociación temporal orienta la atribución, pero no la demuestra. Lo que ocurre al cesar la exposición es el dato decisivo.
+se pregunta qué se consumió o cambió, cuándo, por qué vía y a qué dosis.
+se buscan episodios previos libres de sustancia, cambios del sueño y causas médicas.
+se registran los síntomas durante abstinencias documentadas y su duración.
+se recoge la observación de familiares o allegados, con fechas.
+se consideran la agitación, la acatisia, el TDAH, la labilidad y el delirium.
+en el último año, el 13 % tuvo un cribado positivo de psicosis y el 23 %, algún síntoma.
+comienza entre 1 y 6 h después de la última dosis y dura de 5 a 15 días (2001, 2004).
+se asoció al inicio de síntomas maníacos (OR 2,97; 1,80–4,90), con un seguimiento medio de 3,9 años.
+tienen un efecto simpaticomimético; parte de los datos procede de informes de usuarios.
+hubo manía en el 12,5 % con antidepresivo y en el 7,5 % sin él.
+## 13
+sub Hay dos evoluciones posibles tras un antidepresivo: una activación subumbral que cede al retirarlo, o un síndrome completo que persiste y cuenta para el diagnóstico.
+viró el 3,8 % con antidepresivo y el 4,7 % con placebo; con tricíclicos, el 10 %, y con los demás, el 3,2 %.
+el viraje fue del 25 % sin antimaníaco y del 14 % con él.
+la cifra preliminar fue del 15,1 %, frente al 6,7 % con sertralina y el 5,4 % con bupropión.
+en pacientes ingresados fue del 33,7 % con tricíclicos, del 12,0 % con ISRS y del 8,3 % con IMAO.
+superó 13 puntos en la YMRS el 12 % del tipo I y el 2 % del tipo II.
+la manía aumentó con el antidepresivo solo entre los 0 y los 3 meses (HR 2,83; 1,12–7,19).
+la HR fue de 0,79 entre los 0 y los 3 meses y de 0,63 entre los 3 y los 9.
+73 informes con 114.521 adultos dan un 12,5 % de manía, frente al 7,5 % sin antidepresivo.
+la irritabilidad y la labilidad inducidas se asocian a rasgos mixtos.
+## 14
+sub Una manía con psicosis en las semanas que siguen al parto y una depresión posterior. La atención urgente se planifica durante el embarazo.
+reúne 37 artículos, con 5.700 partos en 4.023 pacientes de alto riesgo.
+fue del 35 % (IC 95 % 29–41).
+fue del 17 % en el trastorno bipolar (13–21) y del 29 % tras una psicosis posparto previa (20–41).
+recayó el 66 % (57–75) de quienes no tomaban medicación en el embarazo.
+recayó el 23 % (14–37).
+usa el especificador «con inicio en el periparto» para los episodios del ánimo.
+incluye una categoría para los trastornos asociados al embarazo, el parto y el puerperio.
+=
+la pérdida de sueño se propone como vía final común hacia la manía; es una hipótesis.
+se anotan la historia afectiva, el sueño y la psicosis respecto del episodio (p. 480).
+## 15
+sub En el ensayo TEAM, el 97,5 % tenía manía mixta, el 99,3 % ciclación diaria y el 77,1 % psicosis. La respuesta a la risperidona casi duplicó la del litio.
+fueron 279 niños y adolescentes de 6 a 15 años, con bipolar I y sin antimaníacos previos.
+tenía manía mixta el 97,5 %, ciclación diaria el 99,3 % y psicosis el 77,1 %, con una duración media de 4,9 años.
+respondió el 68,5 % con risperidona, el 35,6 % con litio y el 24 % con divalproato (p < 0,001).
+se alcanzaron 1,09 mEq/L de litio y 113,6 µg/mL de valproato, y la dosis media de risperidona fue de 2,57 mg.
+con risperidona aumentaron más el peso, el IMC y la prolactina; con litio, la tirotropina.
+la prevalencia fue del 1,8 % (IC 95 % 1,1–3,0) en 12 estudios con 16.222 jóvenes.
+más del 40 % repitió de adulto un episodio de la adolescencia (2021).
+hubo más episodios mixtos que cuando el inicio fue entre los 20 y los 30.
+el 49 % pasó a bipolar a los 21 años, el 33 % a bipolar I (Geller 2001).
+con olanzapina y fluoxetina se ganaron 4,4 kg en 8 semanas.
+## 16
+sub En GERI-BD, con pacientes de 60 años o más, respondió el 79 % con litio y el 73 % con divalproato a las 9 semanas. El litio, con litemias de 0,80–0,99, produjo más temblor.
+fue un ensayo doble ciego de 9 semanas con 224 pacientes de 60 años o más.
+respondió el 79 % con litio y el 73 % con divalproato, sin diferencia significativa.
+el modelo longitudinal favoreció al litio por 3,90 puntos (IC 97,5 % 1,71–6,09).
+los intervalos buscados fueron de 0,80–0,99 mEq/L de litio y de 80–99 µg/mL de valproato.
+el abandono fue alto en ambos grupos; hubo más temblor con litio y una sedación similar.
+hay menos manía psicótica y más depresión grave con psicosis (32,0 % frente a 17,0 %).
+=
+se evita el litio con un aclaramiento < 30 mL/min, y entre 30 y 89 se usan dosis menores.
+las tiazidas, los IECA, los ARA-II y los AINE elevan la litemia (p. 667).
+la revisa el grupo de trabajo de la ISBD (2026; p. 505).
+## 17
+sub Con litio desaparecen las manías y queda una depresión subumbral. El riesgo relativo de recurrencia fue de 0,52 para la manía y de 0,78 para la depresión (P88, 2014).
+en 7 ensayos con 1.580 pacientes, el RR fue de 0,66 para cualquier recurrencia, de 0,52 para la maníaca y de 0,78 para la depresiva.
+en seis ensayos con 975 pacientes, el mismo efecto exigió 1,13 mmol/L en la depresión y 0,60 en la manía (2022).
+el del litio es de 1,39, algo más antimaníaco que antidepresivo (2012; p. 651).
+en un ensayo abierto con 330 pacientes recayó el 54 % con litio y valproato, el 59 % con litio y el 69 % con valproato.
+en 48 ensayos, la OR frente a placebo fue de 0,13 (0,03–0,66); no hubo diferencia clara en las autolesiones.
+ISBD/IGSLI indica 0,6–0,8 a unas 12 h (p. 679); NICE, 0,6–0,8 al empezar y 0,8–1 tras una recaída (N13, 2014).
+se mide a los 3 días, 12 h después de la última dosis, y tras cada cambio de dosis o de un fármaco que interactúe.
+se evita con un aclaramiento < 30 mL/min; la función tiroidea se mide antes, a los 3 meses y cada 6–12 meses, y se vigila el calcio.
+las tiazidas, los IECA, los ARA-II, los AINE y la deshidratación elevan la litemia (p. 802).
+no se metaboliza ni se une a proteínas, y su semivida es de 18 a 36 h.
+## 20
+sub En EMBOLDEN I, la MADRS bajó 13,60 puntos con litio y 11,81 con placebo (p = 0,123); el riesgo relativo de respuesta fue de 1,18 (0,99–1,41).
+bajó 13,60 puntos con litio y 11,81 con placebo a las 8 semanas (p = 0,123).
+el RR fue de 1,18 (0,99–1,41), un intervalo que incluye 1.
+fue de 0,61 mEq/L en el grupo de litio.
+en la depresión aguda, el litio solo mostró efecto en combinación.
+la figura de esa página ordena la distancia entre los ensayos, las guías y la opinión de expertos.
+lo sitúa en primera línea en la depresión bipolar I por su efecto en el conjunto de las fases.
+califica de decepcionante su eficacia en la depresión aguda.
+el RR de recurrencia depresiva fue de 0,78, un efecto menor que en la maníaca (0,52).
+en 48 ensayos, la OR frente a placebo fue de 0,13 (0,03–0,66).
+ISBD/IGSLI indica 0,6–0,8 a unas 12 h (p. 679), y NICE, 0,8–1 tras una recaída (N13).
+## 26
+sub Las tiazidas, los IECA, los ARA-II, los AINE y la deshidratación elevan la litemia. Es tóxica desde 1,5 mEq/L y, por encima de 3, puede causar convulsiones y coma.
+las tiazidas, los IECA, los ARA-II y los AINE elevan la litemia, igual que la deshidratación.
+la litemia es tóxica desde 1,5 mEq/L, cerca de los valores terapéuticos; por encima de 3 puede haber convulsiones y coma.
+ante vómitos, diarrea, temblor grosero, ataxia o confusión, se suspende y se mide con urgencia.
+no se metaboliza; el túbulo proximal reabsorbe el 80 % de lo filtrado y la semivida es de 18 a 36 h.
+se evita con un aclaramiento < 30 mL/min; entre 30 y 89 se usan dosis menores y una titulación lenta.
+indica 0,8–1,2 en la manía o el episodio mixto y 0,8–1 en el mantenimiento.
+la ficha de Plenur indica 0,5–1,2, con una mínima eficaz de 0,5–0,8.
+indica 0,6–0,8 al empezar y 0,8–1 tras una recaída.
+indica 0,6–0,8 en el mantenimiento, a unas 12 h (p. 679).
+se toma a los 3 días, 12 h después de la última dosis, y tras cada cambio de dosis o de un fármaco que interactúe.
+## 18
+=
+se dan 25 mg/d dos semanas, 50 mg/d dos semanas, 100 mg/d la quinta y 200 mg/d desde la sexta.
+al año tuvo una depresión el 43 %, frente al 55 % (D04 · L2).
+el RR de recurrencia maníaca fue de 2,13 (1,32–3,44), de modo que protege menos de la manía.
+es de 0,40, el perfil más antidepresivo de la serie (2012; p. 651).
+en monoterapia no se separó del placebo; hay indicios de efecto en los casos graves y cuando se añade (P341–P352).
+aparece en el 0,08 al 0,3 % de los adultos, con mención del alelo HLA-B*1502 (recuadro revisado en 10/2025).
+el exantema grave afectó en torno a 1 de cada 5.000; no hay rango terapéutico.
+la limita a prevenir episodios depresivos en el TB I con predominio depresivo, y no en menores de 18 años.
+es uno de los dos tratamientos con más de cinco estudios, y no superó al placebo en ningún polo.
+la sitúa en primera línea en la depresión bipolar I y en el mantenimiento.
+## 30
+sub En el ensayo de Bowden de 1994, mejoró un 50 % o más a las 3 semanas el 48 % con valproato, el 49 % con litio y el 25 % con placebo (P332).
+en 36 pacientes resistentes o intolerantes al litio, la YMRS bajó un 54 % (mediana), frente al 5 %.
+entre 179 pacientes, aleatorizados 2:1:2 durante 3 semanas, mejoró ≥ 50 % el 48 % con valproato, el 49 % con litio y el 25 % con placebo.
+en 377 hospitalizados respondió el 48 %, frente al 34 %, con separación desde el día 5.
+en 521 pacientes con manía leve o moderada no se separó del placebo a las 3 semanas, a diferencia de la olanzapina; muchos tenían niveles bajos.
+en 21 ensayos de manía (1991–2005) respondió el 31,2 %, y la cifra crece con el año de publicación.
+la YMRS bajó 10,4 puntos, frente a 13,4 con olanzapina; remitió el 34,1 %, frente al 47,2 %, y el peso subió 0,9 kg, frente a 2,5.
+en 136 pacientes con neurolépticos respondió el 70 %, frente al 46 %, con menos dosis de neuroléptico.
+en GERI-BD, con 224 pacientes, el litio redujo más la YMRS en 9 semanas; respondió el 79 % con litio y el 73 % con divalproato.
+en TEAM, con 279 niños sin tratamiento previo, respondió el 24,0 % con divalproato y el 68,5 % con risperidona.
+en 52 semanas no hubo diferencia en el objetivo principal (2000); en BALANCE, la HR del litio frente al valproato fue de 0,71.
+## 25
+sub La semivida es de unas 36 h tras una dosis única, de 16–24 h con dosis repetidas y de 9–10 h con otros inductores. Con cápsulas de liberación prolongada respondió el 52 %, frente al 26 %.
+la semivida es de 35–40 h según la FDA y de 36 h según la AEMPS.
+la semivida baja a 12–17 h según la FDA y a 16–24 h según la AEMPS; con otros inductores, a 9–10 h.
+se alcanza en 1–2 semanas; el epóxido, que es activo, ronda el 30 % del fármaco.
+el valproato y la quetiapina inhiben la epóxido hidrolasa; el aripiprazol requiere doblar la dosis.
+reduce el efecto de los anticonceptivos hormonales; hace falta una anticoncepción eficaz hasta 2 semanas después.
+la YMRS bajó 7,8 puntos, frente a 4,8 (p = 0,033), y 14,8, frente a 7,0 (p < 0,0001).
+con cápsulas de liberación prolongada respondió el 52 %, frente al 26 %.
+el síndrome de Stevens-Johnson y la necrólisis afectan a 1–6 por 10.000 caucásicos y unas 10 veces más en Asia, donde se genotipa el HLA-B*1502.
+la anemia aplásica y la agranulocitosis son 5–8 veces más frecuentes que en la población general.
+está autorizada en España (N66), pero no por la FDA (N65).
+## 29
+sub En la manía respondió el 53,3 % el día 21, frente al 27,4 % (P354). Añadida después de responder, la HR de cualquier episodio fue de 0,28 y de 0,32 (P358, P359).
+en 302 pacientes, la YMRS bajó 14,6 puntos, frente a 6,7, el día 21; respondió el 53,3 %, frente al 27,4 %, con un efecto similar del litio.
+la YMRS bajó 12,29 puntos, frente a 8,32 con placebo; hubo síntomas extrapiramidales en el 12,7 %, en el 59,6 % con haloperidol y en el 15,8 % con placebo.
+en 191 pacientes, durante 3 semanas, la YMRS bajó 13,76 puntos, frente a 9,93, y respondió el 54,3 %, frente al 32,6 %.
+le asigna el grado A en la manía aguda, con efecto desde el día 4 (p. 642).
+se dan 400–800 mg/d en la manía y el mantenimiento, y 400–600 mg/d en la manía de 10 a 17 años.
+añadida a litio o valproato, hubo episodios en el 18,5 %, frente al 49,0 %; la HR fue de 0,28 (manía 0,30; depresión 0,26).
+de 1953 pacientes se aleatorizó a 628; hubo episodios en el 20,3 %, frente al 52,1 %, con una HR de 0,32 (manía 0,30; depresión 0,33).
+de 2.438 pacientes se aleatorizó a 1.226; la HR de cualquier episodio fue de 0,29 con quetiapina y de 0,46 con litio.
+=
+la FDA indica el mantenimiento solo añadida y no recoge el ensayo 144; la AEMPS admite la prevención en quien respondió y cita ese ensayo.
+## 19
+sub En BOLDER I respondió el 57,6 %, frente al 36,1 %. En la continuación, la HR fue de 0,43 para la recaída depresiva y de 0,75 para la maníaca, con un intervalo que incluye 1.
+respondió el 57,6 % con 300 mg y el 36,1 % con placebo en 8 semanas, en el TB I y el TB II (P356).
+la MADRS bajó 4,8 puntos más que con placebo (−5,9 a −3,7; p. 643).
+la HR fue de 0,43 para la recaída depresiva y de 0,75 para la maníaca, con un intervalo que incluye 1.
+en la retirada aleatorizada tras estabilizarse con quetiapina, la HR fue de 0,29 para la manía y de 0,30 para la depresión.
+es de 1,14, con una protección parecida de ambos polos (2012; p. 651).
+la AEMPS la autoriza en la depresión del TB I y del TB II, y la FDA, en la depresión bipolar en monoterapia.
+se dan 300 mg al acostarse, que la FDA fija también como máximo; 600 mg no añadieron beneficio.
+en el mantenimiento tuvo una glucemia ≥ 126 mg/dL el 10,7 %, frente al 4,6 %; en la depresión, el 8 % ganó ≥ 7 % de peso, frente al 2 %.
+con inhibidores potentes del CYP3A4 se da un sexto de la dosis y con inductores, hasta 5 veces más; la semivida es de unas 6 h.
+=
+## 21
+sub En la manía, la YMRS bajó 12,0 puntos, frente a 9,7 (Young 2009). En el mantenimiento, la HR fue de 0,35 para la manía (0,16–0,75) y de 0,81 para la depresión (0,36–1,81).
+la YMRS bajó 12,0 puntos, frente a 9,7 con placebo.
+con la forma oral, a las 26 semanas recayó el 25 %, frente al 43 %.
+la HR fue de 0,35 para la manía (0,16–0,75) y de 0,81 para la depresión (0,36–1,81).
+añadido durante 52 semanas, recayó el 17 %, frente al 29 %.
+con la inyección mensual, a las 52 semanas recayó el 26,5 %, frente al 51,1 %. Ninguno de los ensayos redujo las recaídas depresivas.
+se empieza con 15 mg/d, hasta 30 mg; la semivida es de 75 h, y de 146 h en metabolizadores lentos del CYP2D6.
+la tuvo el 18,6 % al añadirlo a litio o valproato, frente al 5,4 %.
+la FDA advirtió el 3-may-2016 de juego, compras, atracones y conducta sexual patológicos.
+se indica en la manía moderada a grave y en la prevención de nuevos episodios maníacos en quien respondió.
+es de 4,38, un perfil claramente antimaníaco (2012; p. 651).
+## 28
+sub En la manía respondió el 58,9 %, frente al 44,1 %, con separación desde el día 4 (P581). En el mantenimiento recayó el 17,9 %, frente al 19,7 %.
+con 118 pacientes por grupo, 3 semanas y una dosis media de 8,8 mg/d, la YMRS bajó 6,1 puntos más que con placebo; respondió el 48 %, frente al 25 %.
+con 158 y 154 pacientes, se separó desde el día 4; respondió el 58,9 %, frente al 44,1 %, y remitió el 51,9 %, frente al 34,9 %.
+en 7 ensayos, la DME en la manía fue de −0,52 (−0,82 a −0,21); la OR de remisión, de 2,05 (1,61–2,61), y la de respuesta, de 2,31 (1,35–3,95).
+le asigna el grado A en la manía aguda, con efecto desde el día 4 (p. 642).
+completó el ensayo el 63,6 %, frente al 61,9 %; abandonó por efectos adversos el 14 %, frente al 10 %.
+896 pacientes recibieron 3 mg/d en abierto durante 16 semanas, y 440 estables pasaron a la fase doble ciego, de hasta 39 semanas.
+recayó el 17,9 % con 3 mg (HR 0,89; 0,5–1,5), el 16,8 % con 1,5 mg (HR 0,83; 0,5–1,4) y el 19,7 % con placebo.
+atribuyen parte del resultado a una recaída con placebo inusualmente baja.
+la tuvo el 22 %, frente al 6 %, y otros síntomas extrapiramidales el 16 %, frente al 1 %; la glucosa en ayunas subió más.
+por efectos adversos abandonó el 7,5 % en la fase abierta y el 1,6 % en la doble ciego.
+## 23
+sub Con 1,5 mg/d, la MADRS bajó 4,0 puntos más que con placebo (P884). En el mantenimiento recayó el 17,9 %, frente al 19,7 %, sin superioridad (HR 0,89).
+en 571 pacientes, la diferencia fue de −4,0 con 1,5 mg (IC 95 % −6,3 a −1,6) y de −2,5 con 3 mg, no significativa tras el ajuste.
+en 480 pacientes, a las 6 semanas, la diferencia fue de −2,5 con 1,5 mg (−4,6 a −0,4) y de −3,0 con 3 mg (−5,1 a −0,9).
+en 493 pacientes, a las 6 semanas, fue de −2,5 con 1,5 mg (p ajustada = 0,0417) y no significativa con 3 mg.
+en 233 pacientes con TB I o TB II, ninguna dosis se separó del placebo; la ficha lo considera un ensayo fallido.
+la DME en la MADRS fue de −0,26 con 1,5 mg y de −0,21 con 3 mg, efectos pequeños.
+recayó el 17,9 % con 3 mg (HR 0,89; 0,5–1,5), el 16,8 % con 1,5 mg (HR 0,83) y el 19,7 % con placebo.
+la autoriza en la depresión del TB I desde el 24-may-2019; en España es un uso fuera de ficha.
+=
+la tuvo el 22 %, frente al 6 %, en el ensayo de fase II de manía, y aparece en todos los ensayos.
+aumentó 0,65 kg más que con placebo en 6–8 semanas.
+## 22
+sub En el ensayo de Tohen de 2003 respondió el 56,1 %, frente al 30,4 %. Tuvo manía emergente el 6,4 %, frente al 6,7 % (p = 0,86), y el peso crece con la exposición.
+la combinación (86 pacientes) se comparó con olanzapina sola (370) y con placebo durante 8 semanas, sin grupo de fluoxetina sola.
+respondió el 56,1 % con la combinación, el 39 % con olanzapina sola y el 30,4 % con placebo.
+la tuvo el 6,4 %, frente al 6,7 % (p = 0,86).
+la olanzapina, con o sin fluoxetina, obtuvo en la depresión una g de 1,01, frente a 0,60 con placebo.
+se ganaron 4,4 kg en 8 semanas.
+la ganancia fue de 2,6 kg a las 6 semanas y de 5,6 kg a las 48 o más; el 64 % ganó ≥ 7 %.
+subieron 50 mg/dL o más en el 39,6 % hasta la semana 12 y en el 61,4 % a las 48 semanas o más.
+Symbyax se aprobó el 24-dic-2003 para la depresión del TB I en adultos y de 10 a 17 años.
+no hay presentación conjunta; se prescriben por separado, y la depresión bipolar es un uso fuera de ficha.
+VA/DoD 2023 considera insuficiente la evidencia; para NICE 2014 y CANMAT 2018 es una opción o segunda línea.
+## 31
+sub En PREVAIL 2, la MADRS bajó 15,4 puntos, frente a 10,7, en 6 semanas (TE 0,51; P251). Añadida en el mantenimiento, la HR fue de 0,71, sin significación (P796).
+en monoterapia, con 505 pacientes, la MADRS bajó 15,4 puntos con 20–60 y con 80–120 mg, frente a 10,7 (TE 0,51 en ambos).
+en 348 pacientes con litio o valproato, la MADRS bajó 17,1 puntos, frente a 13,5 (TE 0,34).
+en 356 pacientes bajó 11,8 puntos, frente a 10,4, en la semana 6 (p = 0,176); solo se separó en las semanas 2–5.
+en 5 ensayos con 2032 pacientes, el óptimo está en 40–60 mg (DME de −0,60 a 50 mg).
+los tamaños del efecto fueron de 0,04 y 0,02, frente a 0,47 y 0,41 sin ciclación rápida (2023).
+añadida a litio o valproato en 496 pacientes durante 28 semanas, la HR fue de 0,71, sin significación.
+la HR fue de 0,57 (p = 0,039) en ese subgrupo del mismo ensayo (P796).
+el 56 % de PREVAIL 2 tenía una YMRS ≥ 4; la MADRS bajó 15,7 puntos, frente a 10,9 (TE 0,48; 2015).
+apareció un síndrome metabólico en el 13,9 %, frente al 15,3 %, en monoterapia a las 6 semanas.
+el fabricante diseñó y financió casi todos los estudios, incluidas dos redes.
+## 32
+sub Con 42 mg/d, la MADRS bajó 4,6 puntos más que con placebo en monoterapia (P266) y 2,4 al añadirla a litio o valproato (P889), en el TB I y en el TB II.
+con 42 mg durante 6 semanas y 188 pacientes por grupo, la diferencia fue de −4,6 (IC 95 % −6,3 a −2,8; TE −0,56), en el TB I y en el TB II.
+la diferencia fue de −2,4 con 42 mg (−4,4 a −0,4; p = 0,02) y de −1,7 con 28 mg (p = 0,10), no significativa.
+en monoterapia fue de −4,4 con rasgos mixtos (41,5 % de la muestra) y de −4,2 sin ellos.
+en 385 pacientes con depresión mixta, la diferencia en los 200 bipolares fue de −5,7 (−8,29 a −3,05), sin manía emergente.
+mejoró 14,5 puntos con eutimizante y 12,1 sin él; la diferencia con el fármaco se reduce a la mitad al añadirlo.
+la aprobó el 17-dic-2021 para la depresión del TB I o del TB II en adultos, sola o con litio o valproato.
+tenían de 18 a 75 años; en la monoterapia, la mediana fue de 45 años y el 58 % eran mujeres.
+produce somnolencia, mareo y náuseas, con pocos síntomas extrapiramidales y pocos cambios metabólicos o de prolactina.
+la cariprazina solo tiene ensayos positivos en el TB I; el que incluyó el TB II no se separó del placebo (p. 751).
+no constan ensayos de mantenimiento en las fuentes del atlas.
+## 24
+sub En el ensayo de Quiroz de 2010 hubo menos recurrencias con elevación del ánimo (p < 0,001) y ninguna diferencia en las depresivas (p = 0,805).
+se aleatorizó a 303 pacientes estabilizados al inyectable en monoterapia o a placebo, hasta 24 meses.
+las recurrencias fueron menos que con placebo (p < 0,001).
+no hubo diferencia (p = 0,805), tampoco en el ensayo de Vieta (P772, p = 0,655).
+el 12 % ganó ≥ 7 %, frente al 3 %.
+es de 12,09, el perfil más antimaníaco de la serie (2012; p. 651).
+la liberación tarda unas 3 semanas y requiere cobertura oral al inicio.
+Consta está autorizado en el mantenimiento desde el 15-may-2009, y Uzedy, desde 2025.
+el inyectable no tiene indicación bipolar; Consta y Okedi se indican solo en la esquizofrenia.
+estaba elevada en el 82–87 %, frente al 3–7 %, en los ensayos pediátricos (ficha de 2007).
+la semivida es de 3 h, y de unas 24 h la de la fracción activa; se da la mitad de la dosis en la insuficiencia renal o hepática.
+## 27
+sub Hay resistencia cuando no se logra una remisión sostenida de 8 semanas tras dos ensayos adecuados (P98). La clozapina se ha estudiado en 15 trabajos con 1.044 pacientes (P99).
+un consenso Delphi la define como la falta de remisión sostenida de 8 semanas consecutivas tras dos ensayos a dosis adecuadas.
+en 30 estudios con 16 fármacos, la quetiapina, el aripiprazol y la olanzapina superaron al placebo en la manía.
+la olanzapina, con o sin fluoxetina, el citalopram y la venlafaxina superaron al placebo, con un ensayo cada una.
+=
+mantenerlo se asoció a 3,14 episodios al año, frente a 1,17, y a un 28,8 % menos de tiempo en remisión.
+en 15 estudios con 1.044 pacientes hubo leucopenia en el 2 %, agranulocitosis en el 0,3 % y convulsiones en el 0,5 %.
+no hay ninguno doble ciego con placebo en el TB; son series abiertas y un ensayo aleatorizado abierto.
+=
+se exige un recuento basal ≥ 1.500/µL, con control semanal 6 meses, quincenal hasta el mes 12 y mensual después.
+el control es semanal 18 semanas, mensual hasta la 52 y después cada 12 semanas.
+## 33
+sub En el ensayo noruego respondió el 73,9 % con TEC y el 35,0 % con fármacos; remitió el 34,8 % y el 30,0 %, respectivamente (P870).
+73 pacientes ingresados en 7 unidades por una depresión bipolar resistente recibieron TEC o fármacos por algoritmo durante 6 semanas.
+se dieron tres sesiones semanales hasta seis semanas, con electrodos unilaterales derechos y pulso breve.
+la MADRS quedó 6,6 puntos más baja con TEC (IC 95 % 2,5–10,6), y respondió el 73,9 %, frente al 35,0 %.
+la batería MCCB no mostró diferencias tras el tratamiento, y a los 6 meses mejoró 4,1 puntos en ambos grupos.
+la puntuación autobiográfica (AMI-SF) fue del 72,9 %, frente al 80,8 % (p = 0,025), y a los 6 meses, del 64,3 %, frente al 72,3 % (p = 0,085).
+en 19 artículos respondió el 77,1 %, frente al 74,2 %; remitió el 52,3 % en ambas, con menos sesiones en el TB.
+en 12 ensayos con 863 pacientes, añadir TEC a los fármacos dio una DME de −3,50, con más deterioro de la memoria y una heterogeneidad alta.
+12 artículos con 17 pacientes describen hipomanía o manía emergente con TEC, sin conclusiones firmes.
+las limitaciones del metaanálisis P873 no sostienen, según esta crítica, la llamada a usar más la TEC.
+es la falta de remisión sostenida de 8 semanas tras dos ensayos adecuados; antes se revisa la pseudorresistencia.
+## 34
+sub En ocho estudios con 235 pacientes respondió el 48 % con ketamina intravenosa añadida al eutimizante y el 5 % con placebo.
+reúne 8 estudios y 235 pacientes, con una edad media de 45,6 años, entre ensayos aleatorizados, estudios abiertos y revisiones de historias.
+la intravenosa fue de 0,5–0,75 mg/kg, siempre añadida a un eutimizante; la de esketamina, de 28–84 mg.
+respondió el 48 %, frente al 5 % con placebo; la media de los ensayos fue del 63 % y la de la práctica real, del 30 %.
+=
+lo tuvieron 6 participantes (2 %), 5 con ketamina y todos con eutimizante de base.
+no hay ensayos aleatorizados de infusiones repetidas ni de mantenimiento.
+la respuesta baja del 63 % al 30 %, probablemente porque los ensayos seleccionan pacientes de mejor pronóstico.
+la revisión no permite saber qué ocurre con el viraje.
+22 estudios, 4 de ellos aleatorizados y con alto riesgo de sesgo, reúnen 2.336 pacientes unipolares y bipolares mezclados.
+solo hay datos de práctica real (p. 818).
