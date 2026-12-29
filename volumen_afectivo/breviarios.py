@@ -431,6 +431,10 @@ CAP_DEP = {
     15: ('Cómo leer la evidencia', '¿Cuánto mejora el antidepresivo, a quién y durante cuánto tiempo?', (99, 103, 106, 107), (100, 102, 108)),
     16: ('Fármacos y psicoterapia, forma por forma', '¿Con qué se empieza, y qué se hace si el primer tratamiento falla?', (113, 123, 125), (110, 112, 124))}
 
+# criterio del autor que acompaña a una idea clave
+CRITERIO = {124: ' CANMAT sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda la quetiapina, el litio y la olanzapina, entre otros. El autor empieza por aripiprazol o brexpiprazol, sigue con '
+                 'quetiapina y deja la olanzapina en último lugar, con fluoxetina u otro ISRS (E6). La litemia de 0,5 a 0,8 mmol/l es la que propone la guía: en la depresión unipolar no hay un intervalo establecido.'}
+
 
 def cruces(L, x):
     """Enlaza las páginas citadas: las del atlas bipolar («Atlas…, p. N») y las del propio atlas depresivo («p. N»)."""
@@ -452,7 +456,6 @@ def cruces(L, x):
 def depresivo(atlas, salida, tmp):
     T = TEMAS['depresivo']
     D = {d['p']: d for d in json.load(open(os.path.join(AQ, 'datos', 'depresivo.json')))}
-    D[125]['prosa'] = [(t, x.replace('su efecto en la depresión recurrente y el suicidio', 'su efecto en la prevención de la depresión bipolar y del suicidio')) for t, x in D[125]['prosa']]
     L = Libro(T, F.depresivo(os.path.join(AQ, '..', 'atlas_depresion')), atlas, tmp)
     S = L.S
     X = lambda s, st: L.P(cruces(L, esc(s)), st)
@@ -493,7 +496,7 @@ def depresivo(atlas, salida, tmp):
         L.mas(PageBreak(), Paragraph('Capítulo %d · %s' % (n, esc(tit)), S['h1']), Paragraph(L.pag(ps[0], 'Atlas, pp. %d–%d' % (ps[0], ps[-1])), S['h1sub']),
               L.caja([Paragraph('LA PREGUNTA CLÍNICA', S['lab']), L.P(esc(q), 'q'), X(sx['sintesis']['tesis'], 'qn')]))
         poner(figs[0])
-        ideas(L, [(D[p]['titulo'], D[p]['concl'][0][2], p) for p in ids])
+        ideas(L, [(D[p]['titulo'], D[p]['concl'][0][2] + CRITERIO.get(p, ''), p) for p in ids])
         poner(figs[1])
         for lab, rows in sx['sintesis']['grupos']:
             seccion(L, lab)

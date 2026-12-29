@@ -645,6 +645,10 @@ def anadir(c, n):
                      'recomienda.')]:
         h.t(M0 + 18, y, l, NEG, 11.6, VINO)
         h.parrafo(M0 + 96, y, XF - 18 - M0 - 96, s, REG, 11.2, 15.4, TINTA, 3)
+    h.linea(M0 + 18, 582, XF - 18, 582)
+    h.t(M0 + 18, 599, 'Autor · E6', NEG, 11.6, SALVIA)
+    h.parrafo(M0 + 96, 599, XF - 18 - M0 - 96, 'Se empieza por aripiprazol o brexpiprazol, después quetiapina, y la olanzapina queda en último lugar, con fluoxetina u otro ISRS. El intervalo de '
+              'litemia es el que propone la guía; en la depresión unipolar no hay uno establecido.', REG, 11.2, 15.4, TINTA, 2)
     h.columna(XT, T0, M1, T1, [
         ('Antes de añadir', 'Se comprueban el diagnóstico, la dosis, el tiempo, la toma real, el alcohol y la enfermedad médica. Muchas resistencias son otra cosa.'),
         ('Cambiar', f'CANMAT concluye que cambiar no supera a continuar, y que añadir supera a cambiar ({ca}). Se cambia si el primero no aporta nada o no se tolera.'),
@@ -695,7 +699,7 @@ def cabeza(c, n):
         ('Qué ganó la esketamina', f'Casi diez puntos más de remisión a las ocho semanas (P = 0,003), y siete y medio en quienes remitieron sin recaer después ({re}).'),
         ('Qué ganó la quetiapina', f'Menos síntomas a lo largo de un año que con el litio. Los dos se dejaron por igual ({cl}).'),
         ('En el mayor', f'Añadir aripiprazol mejoró el bienestar 2,79 puntos más que cambiar a bupropión (0,56 a 5,02). Las caídas fueron más frecuentes al añadir bupropión ({le}, {p("mayores")}).'),
-        ('El litio, en otro sitio', 'El Atlas clínico-geométrico recoge su efecto en la depresión recurrente y el suicidio (pp. 688 y 827–830).')])
+        ('El litio, en otro sitio', 'El Atlas clínico-geométrico recoge su efecto en la prevención de la depresión bipolar y del suicidio (pp. 688 y 827–830).')])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'La esketamina logra más remisiones que la quetiapina, y la quetiapina alivia algo más que el litio a un año.'),
         ('Qué no demuestra', 'Límite', 'Que la cadena se cumpla. Son tres poblaciones distintas, y nadie ha comparado la esketamina con el litio en estos ensayos. Incluso el mejor deja sin remitir a siete de cada diez.'),
