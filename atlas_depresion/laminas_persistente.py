@@ -136,6 +136,9 @@ def diezanos(c, n):
          'dan un curso más variado.'),
         ('Para la consulta', 'Orientación', 'Una mejoría de semanas no basta para dar el alta. Conviene pactar revisiones durante años y acordar qué '
          'señales anuncian la recaída.')])
+    fr = tuple(cita(x, n) for x in ('Klein 2016',))
+    h.franja('Un salto y no una pendiente', 'En 127 pacientes seguidos diez años, a partir de cierto grado de cronicidad durante los primeros treinta meses, más tiempo deprimido anunciaba peor evolución. Por debajo de ese punto no guardaba relación con ella ({0}).'.format(*fr),
+             'Empírica · E4', '{0} (127 pacientes, 2016; E4)'.format(*fr))
     c.showPage()
 
 

@@ -351,6 +351,9 @@ def mayores(c, n):
         ('Qué no demuestra', 'Límite', 'Que un segundo paso sea mejor que otro. Entre litio y nortriptilina, la diferencia de bienestar fue de 0,99 puntos (−1,92 a 3,91).'),
         ('Para la consulta', 'Orientación', 'Se pregunta por caídas en cada visita y se mide el sodio al empezar un ISRS. Si remite, se '
          'mantiene el fármaco.')])
+    fr = tuple(cita(x, n) for x in ('Kellner 2016b', 'Jelovac 2025b'))
+    h.franja('Tras la electroconvulsiva', 'En 120 pacientes de 60 años o más en remisión, añadir sesiones de continuación al fármaco dejó la escala de Hamilton 4,2 puntos más baja a los seis meses (IC 95 %: 1,6 a 6,9) ({0}). En cuatro ensayos con 254 pacientes redujo las recaídas (RR 0,57; 0,37 a 0,88) ({1}).'.format(*fr),
+             'Respaldada por ensayo · E2 y E3', '{0} (PRIDE, 2016; E3), {1} (2025; E2)'.format(*fr))
     c.showPage()
 
 

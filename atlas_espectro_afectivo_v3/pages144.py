@@ -64,7 +64,7 @@ def bolt21(n, part):
             ('Trimodal, tardío', 41.9, '41,9'), ('Bimodal, precoz', 22.5, '22,5'),
             ('Bimodal, tardío', 40.8, '40,8')],
            50.0, 330, TEAL,
-           'Medias de las medias de cada estudio; el modelo bimodal tuvo DE de 7 y 17 años frente a 1–6 en el trimodal.',
+           'Medias entre estudios. Las DE de la tabla miden la dispersión entre estudios, no la de los pacientes.',
            'bolt21', pitch=14.5)
     return it
 

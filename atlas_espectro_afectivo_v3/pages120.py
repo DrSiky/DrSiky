@@ -1,8 +1,8 @@
-"""Atlas v4.42 · psicopatología de la manía, lote 3: manía delirante y catatonía (P994–P999).
+"""Atlas v4.42 · psicopatología de la manía, lote 3: manía confusional y catatonía (P994–P999).
 
 Tres láminas con la ficha común (pages48), en el cap. 1, tras la manía unipolar:
-1. Manía delirante: concepto, historia y tratamiento (P994, 2012; P995, 2018; P996, 2023).
-2. Manía delirante en la encefalitis anti-NMDAR (P997 y P998, 2020).
+1. Manía confusional (delirious mania): concepto y tratamiento (P994, 2012; P995, 2018; P996, 2023).
+2. Manía confusional en la encefalitis anti-NMDAR (P997 y P998, 2020).
 3. Catatonía en la fase maníaca: 123 pacientes (P999, 1977).
 
 Todas las cifras proceden del texto completo de cada original. El estado de cada elemento lo asigna el atlas (I). No prescriptivo.
@@ -24,7 +24,7 @@ def _sync():
 def delmania(n, part):
     _sync()
     it = _lamina(
-        n, part, 'Manía delirante: concepto, historia y tratamiento (2012–2023)', 'MANÍA · DELIRANTE',
+        n, part, 'Manía confusional (delirious mania): concepto y tratamiento (2012–2023)', 'MANÍA · CONFUSIONAL',
         'E · P994 (caso y revisión, 2012), P995 (caso, 2018) y P996 (revisión de 36 casos, 2023) | I · el estado lo asigna el '
         'atlas | relación con pp. %d y %d' % (pg_new('maniastages'), pg_new('maniabehav')),
         'Manía y delirium a la vez: un síndrome grave, ausente del DSM-5 y de la CIE, que responde a lorazepam y a TEC.',
@@ -55,7 +55,7 @@ def delmania(n, part):
             'desorientada y con MMSE de 9 a 11, mejoró al reintroducir el litio (P995).']),
          dict(title='Antes que nada', pill='E · P995', body=[
             'Es una presentación rara: ante un delirium o una conciencia turbia, primero el estudio médico completo y las '
-            'interconsultas; la manía delirante no es la primera hipótesis.'])],
+            'interconsultas; la manía confusional no es la primera hipótesis.'])],
         'delmania')
     _extra(it, 405, 'Tratamiento en 36 casos publicados, en % (P996)',
            [('Respuesta a lorazepam', 50, '50'), ('Tratados con TEC', 58, '58'), ('Remisión completa con TEC', 100, '100')],
@@ -69,22 +69,22 @@ def delmania(n, part):
 def nmdadm(n, part):
     _sync()
     it = _lamina(
-        n, part, 'Manía delirante en la encefalitis anti-NMDAR (2020)', 'MANÍA · DELIRANTE',
+        n, part, 'Manía confusional en la encefalitis anti-NMDAR (2020)', 'MANÍA · CONFUSIONAL',
         'E · P997 (cohorte prospectiva, 79 pacientes, México, 2020) y P998 (tres casos, 2020) | I · el estado lo asigna el atlas '
         '| relación con pp. %d y %d' % (pg_new('delmania'), pg_new('maniabehav')),
-        'Una de cada cuatro encefalitis anti-NMDAR ingresó con manía delirante: la causa autoinmune entra en el diagnóstico diferencial.',
+        'Una de cada cuatro encefalitis anti-NMDAR ingresó con manía confusional: la causa autoinmune entra en el diagnóstico diferencial.',
         'Diseño y resultados (P997)',
         [('Diseño', 'Todos los ingresos con encefalitis anti-NMDAR definida en el Instituto Nacional de Neurología de México, de '
                     'enero de 2014 a abril de 2019: 79 pacientes.'),
-         ('Frecuencia', 'Manía delirante, definida por criterios de manía y de delirium a la vez, en 20 de 79 (25,3 %); edad media '
+         ('Frecuencia', 'Manía confusional, definida por criterios de manía y de delirium a la vez, en 20 de 79 (25,3 %); edad media '
                         '28,9 años, 45 % mujeres.'),
          ('Pruebas', 'Menos EEG anormales que el resto y ningún «extreme delta brush» (0 frente a 22 %); la PET con FDG fue '
                      'anormal en todos los que la tuvieron.'),
          ('Evolución', 'Llegaron más tarde al ingreso (33,5 frente a 23,7 días), estuvieron menos ingresados (35,4 frente a 56,0) '
                        'y mejoraron más en la MoCA (75 frente a 45,5 %); 1 muerte frente a 6.'),
-         ('Estado', 'Parcial. Un solo centro de referencia y 20 casos; sin escala propia de manía delirante ni grupo de manía '
+         ('Estado', 'Parcial. Un solo centro de referencia y 20 casos; sin escala propia de manía confusional ni grupo de manía '
                     'primaria para comparar.', ESTADO['Parcial'])],
-        'Manía delirante (n = 20) frente al resto (n = 59) (P997)',
+        'Manía confusional (n = 20) frente al resto (n = 59) (P997)',
         [('Rasgo', 524), ('Con', 820), ('Sin', 1000)],
         [['Catatonía', '95 %', '69,5 %'],
          ['Desinhibición', '80 %', '27,1 %'],
@@ -96,13 +96,13 @@ def nmdadm(n, part):
             'De 32 a 34 años, con catatonía (BFCRS de 10, 19 y 19) e hipometabolismo occipital en la PET; poca respuesta a '
             'lorazepam y remisión con metilprednisolona y plasmaféresis (MoCA de 26 a 27 después).']),
          dict(title='Tratamiento', pill='E · P997', body=[
-            'El lorazepam se usó más en el grupo con manía delirante y ninguno recibió TEC; síndrome neuroléptico maligno en el '
+            'El lorazepam se usó más en el grupo con manía confusional y ninguno recibió TEC; síndrome neuroléptico maligno en el '
             '22,2 frente al 13,1 % (diferencia no significativa).']),
          dict(title='Lectura', pill='I', body=[
-            'La manía delirante no es exclusiva del trastorno bipolar: en un primer episodio con catatonía o crisis epilépticas, '
+            'La manía confusional no es exclusiva del trastorno bipolar: en un primer episodio con catatonía o crisis epilépticas, '
             'la encefalitis autoinmune debe descartarse (p. %d).' % pg_new('delmania')])],
         'nmdadm')
-    _extra(it, 405, 'Encefalitis anti-NMDAR: tiempos en días, con y sin manía delirante (P997)',
+    _extra(it, 405, 'Encefalitis anti-NMDAR: tiempos en días, con y sin manía confusional (P997)',
            [('Hasta el ingreso, con', 33.5, '33,5'), ('Hasta el ingreso, sin', 23.7, '23,7'),
             ('Estancia, con', 35.4, '35,4'), ('Estancia, sin', 56.0, '56,0')],
            62, 330, PURPLE,

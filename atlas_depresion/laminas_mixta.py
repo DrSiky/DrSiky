@@ -142,6 +142,9 @@ def atipica(c, n):
          'grupo y compararon con imipramina.'),
         ('Para la consulta', 'Orientación', 'Un serotoninérgico o la terapia cognitiva sirven para empezar. El inhibidor de la monoaminooxidasa se guarda '
          'para cuando fallan. Antes se busca bipolaridad (Atlas, pp. 113–116).')])
+    fr = tuple(cita(x, n) for x in ('West 1959',))
+    h.franja('El origen del nombre', 'En 1959, West y Dally estudiaron a 101 pacientes tratados con iproniazida, el primer IMAO. Mejoraron 58, y entre ellos distinguieron un grupo de depresiones «atípicas», con ansiedad fóbica, que no habían respondido a otros tratamientos ({0}).'.format(*fr),
+             'Serie · E5', '{0} (101 pacientes, 1959; E5)'.format(*fr))
     c.showPage()
 
 

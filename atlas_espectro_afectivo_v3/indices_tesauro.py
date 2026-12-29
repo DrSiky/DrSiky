@@ -456,7 +456,7 @@ RUTAS = [
       'Manía: síntomas afectivos y cognitivos', 'Manía: actividad, conducta y psicosis',
       'Las tres fases de la manía (Carlson y Goodwin, 1973)', 'La estructura de la manía en 12 estudios factoriales (2020)',
       'Manía psicótica: gravedad sin peor pronóstico (2001–2025)', 'Catatonía en la fase maníaca: 123 pacientes (1977)',
-      'Manía delirante: concepto, historia y tratamiento (2012–2023)', 'Manía unipolar: historia, familia y mortalidad (2015)',
+      'Manía confusional (delirious mania): concepto y tratamiento (2012–2023)', 'Manía unipolar: historia, familia y mortalidad (2015)',
       'YMRS: umbral de gravedad y diferencia mínima (EMBLEM, 2013)', 'Manía aguda: magnitud comparada',
       'Manía aguda: ensayos frente a placebo y respuesta', 'Metaanálisis en red: manía (2022) y depresión bipolar (2024)',
       'Curso 30 · Valproato y litio en la manía aguda: respuesta a tres semanas']),
