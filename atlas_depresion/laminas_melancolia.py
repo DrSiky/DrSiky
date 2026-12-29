@@ -1,6 +1,7 @@
 """Capítulo 4, melancolía: signo psicomotor, estabilidad, eje del cortisol, tratamiento y autonomía.
 
 A texto completo: Fink 2007, Milaneschi 2016, Juruena 2018, van Diermen 2018, Tamada 2021, Lamers 2012, Gili 2012, Parker 2010 y Lam 2024. El resto se cita por su resumen."""
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -75,8 +76,7 @@ def core(c, n):
          'la psicopatología clásica consideraba nucleares.'),
         ('Qué se discute', 'E4', 'La agitación aparece también en la depresión con ansiedad, de modo que por sí sola no indica melancolía. La '
          'falta de interacción sí la separó (%s).' % t4),
-        ('Para la consulta', 'Orientación', 'Conviene anotar lo observado: latencia de respuesta, mímica, postura, inquietud. Los autores de '
-         'la escala aconsejan entrenarse y puntuar cerca del peor momento del episodio (%s).' % p7)])
+        consulta(h)])
     c.showPage()
 
 
@@ -147,8 +147,7 @@ def transicion(c, n):
          'convierten el uno en el otro.'),
         ('Qué no demuestra', 'Límite', 'Que cada persona repita su forma en episodios distintos. Se eligió a quienes tenían diagnóstico en las dos '
          'visitas, y no había pacientes ingresados.'),
-        ('Para la consulta', 'Orientación', 'El especificador describe el episodio actual. En la historia interesa registrar la forma de cada episodio '
-         'anterior, sin dar por hecho que será igual.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -233,8 +232,7 @@ def cortisol(c, n):
          'atípico crónico se acompaña de alteración inmunometabólica.'),
         ('Qué no demuestra', 'Límite', 'Que la prueba sirva para diagnosticar a un paciente. El resultado basal tampoco predijo la respuesta al '
          'antidepresivo; la no supresión persistente sí auguró recaída (%s).' % ri),
-        ('Para la consulta', 'Orientación', 'La prueba no forma parte del diagnóstico habitual. Un cortisol alterado obliga a pensar también en '
-         'corticoides, alcohol, enfermedad de Cushing o psicosis no declarada.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -306,8 +304,7 @@ def respuesta(c, n):
          'serotoninérgicos en ambas formas.'),
         ('Qué no demuestra', 'Límite', 'Que la melancolía definida por signos responda igual. Con la escala CORE no hay estudios suficientes '
          'que comparen clases de antidepresivos (%s).' % p7),
-        ('Para la consulta', 'Orientación', 'Ante inhibición marcada o rechazo del alimento cuentan la urgencia, la psicosis y el riesgo. Un '
-         'tricíclico exige valorar antes el corazón y el peligro de sobredosis.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -362,8 +359,7 @@ def expediente(c, n):
          'necesariamente la idea.'),
         ('Qué se discute', 'E6', 'Parker y Fink piden un diagnóstico propio, definido por signos; Fink añade el cortisol y el sueño (%s). Tondo ve un estado dependiente de la '
          'gravedad y conserva el especificador (%s).' % (r('Parker 2010', 'Fink 2007'), r('Tondo 2020'))),
-        ('Para la consulta', 'Orientación', 'Escribir «con características melancólicas» exige haber observado la inhibición o la agitación y haber '
-         'preguntado por la reactividad. La gravedad se anota aparte.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -401,7 +397,6 @@ def sintesis4(c, n):
              'Laguna de estas fuentes · %s' % p('transicion')),
             ('Qué significa la relación genética del perfil típico con la esquizofrenia. Es una asociación de grupo, sin uso individual.',
              'Empírica · E4 · %s · %s' % (r('Milaneschi 2016'), p('cortisol'))),
-            ('Qué parte corresponde al espectro bipolar. En la forma inhibida se busca siempre hipomanía previa, porque la inhibición abunda en la '
-             'depresión bipolar I.', 'Interpretación · Atlas clínico-geométrico, pp. 16 y 202')])],
+            ('Qué parte corresponde al espectro bipolar. La inhibición abunda en la depresión bipolar I.', 'Interpretación · Atlas clínico-geométrico, pp. 16 y 202')])],
              'Resumen de las %s  |  La historia del concepto y la propuesta de 2010, en las pp. 15–17 del Atlas clínico-geométrico' % p(
                  'core', 'transicion', 'cortisol', 'respuesta', 'expediente'))

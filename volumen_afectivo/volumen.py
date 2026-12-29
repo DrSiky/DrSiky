@@ -26,7 +26,7 @@ W, H = 419.53, 595.28
 # clave, archivo, número, título, color, prefijo de página, descripción
 PARTES = [
     ('bb', 'breviario_bipolar.pdf', 'I', 'Breviario del espectro afectivo', TEAL, 'I-', 'Síntesis clínica del atlas bipolar, capítulo a capítulo: la pregunta clínica, las ideas clave, las figuras con su lectura y lo que se sabe.'),
-    ('bd', 'breviario_depresivo.pdf', 'II', 'Breviario del espectro depresivo mayor', VINO, 'II-', 'Síntesis clínica del atlas depresivo, con el mismo orden y una orientación para la consulta en cada lámina.'),
+    ('bd', 'breviario_depresivo.pdf', 'II', 'Breviario del espectro depresivo mayor', VINO, 'II-', 'Síntesis clínica del atlas depresivo, con el mismo orden y, en cada lámina, lo que sus fuentes indican para la consulta.'),
     ('c', 'cartas.pdf', 'III', 'Cartas vitales de curso', OCRE, 'III-', 'Cincuenta y cinco cursos dibujados en el tiempo, de la depresión unipolar a la bipolaridad resistente. Cada carta enlaza con la lámina de la que procede.'),
     ('b', 'atlas_bipolar.pdf', 'IV', 'Atlas clínico-geométrico del espectro afectivo', NAVY, 'IV-', 'Dieciséis capítulos y un apéndice, dosieres farmacológicos, bibliografía verificada, rutas de lectura e índices. En el volumen se cita como atlas bipolar.'),
     ('d', 'atlas_depresivo.pdf', 'V', 'El espectro depresivo mayor', CIR, 'V-', 'Dieciséis capítulos sobre la depresión unipolar y sus formas, índice de materias y bibliografía. En el volumen se cita como atlas depresivo.')]

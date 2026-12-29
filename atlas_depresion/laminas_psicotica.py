@@ -3,6 +3,7 @@
 A texto completo: Kruizinga 2021, Flint 2019, Voineskos 2020, Farahani 2012, Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014, Gournellis 2018, Glassman 1975 y Rothschild 2008, también."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -82,8 +83,7 @@ def frecuencia(c, n):
          'límite entre preocupación sostenida y delirio es borroso.'),
         ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta '
          'proceden de un solo grupo.'),
-        ('Para la consulta', 'Orientación', 'Ante culpa intensa, ruina o hipocondría se pregunta por la certeza y por lo que el paciente haría si '
-         'fuese cierto. El delirio depresivo suele callarse, y la respuesta se anota.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -144,8 +144,7 @@ def riesgos(c, n):
          'bipolar.'),
         ('Qué se discute', 'E2 frente a E4', 'Si la psicosis eleva por sí misma el suicidio consumado. Entre episodios igual de graves, el mayor '
          'registro no encontró diferencia.'),
-        ('Para la consulta', 'Orientación', 'Pesan el antecedente de autolesión y la gravedad, haya o no delirio. Se pregunta por hipomanía y por '
-         'bipolaridad en los padres, y se repite en cada recaída.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -215,8 +214,7 @@ def agudo(c, n):
          'distinguió del placebo.'),
         ('Qué no demuestra', 'Límite', 'Que el tricíclico solo sea inferior a la combinación. Los ensayos son pocos, y los más graves o suicidas '
          'suelen quedar fuera.'),
-        ('Para la consulta', 'Orientación', 'Si el paciente no come, no bebe o corre riesgo inmediato, la terapia electroconvulsiva no debe esperar a '
-         'que fracasen dos combinaciones.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -273,8 +271,7 @@ def recaida(c, n):
          'siguientes.'),
         ('Qué no demuestra', 'Límite', 'Cuánto tiempo hay que mantenerla. El ensayo terminó a las 36 semanas, y no probó una retirada más tardía ni '
          'otro antipsicótico.'),
-        ('Para la consulta', 'Orientación', 'Con episodios previos o síntomas residuales conviene no apresurar la retirada. Al mantener el '
-         'antipsicótico se vigilan el peso, la cintura y el colesterol.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -345,8 +342,7 @@ def mifepristona(c, n):
          'se tradujo en un tratamiento.'),
         ('Qué no demuestra', 'Límite', 'Que el cortisol sea ajeno a la psicosis depresiva. Puede ser consecuencia del cuadro, o la dosis pudo ser '
          'insuficiente en muchos pacientes.'),
-        ('Para la consulta', 'Orientación', 'No hay base para indicar mifepristona en la depresión psicótica. Un efecto llamativo en treinta '
-         'pacientes pide confirmación antes que uso.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -355,8 +351,7 @@ def sintesis5(c, n):
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Depresión psicótica: la forma con más consecuencias prácticas',
              'Ninguna otra característica del episodio depresivo cambia tanto el tratamiento. Aun así, los ensayos son pocos y el delirio pasa con '
              'frecuencia por preocupación.',
-             'Reconocer el delirio cambia la conducta: dos fármacos o terapia electroconvulsiva, vigilancia del suicidio y del giro bipolar, y prudencia al '
-             'retirar el antipsicótico. La gravedad, por sí sola, no lo anuncia.', [
+             'CANMAT trata la forma psicótica con antidepresivo y antipsicótico o con terapia electroconvulsiva (%s). Retirar pronto la olanzapina eleva la recaída (%s). La gravedad no anuncia el delirio: en la cuarta parte de los casos el episodio no era grave (%s).' % (r('Lam 2024'), r('Flint 2019'), r('Maj 2007'),), [
         ('Establecido', [
             ('Tienen síntomas psicóticos el 18,5 % de los episodios depresivos mayores en la población y cerca del 20 % en la consulta especializada.',
              'Empírica · E4 · %s · %s' % (r('Ohayon 2002', 'Maj 2007'), p('frecuencia'))),

@@ -127,7 +127,7 @@ def guia(g, n):
     t = bloque(422, 770, 104, 'El texto', [
         ('Lo calibrado', 'Enumera las duraciones, las proporciones y las reglas tomadas de una fuente.'),
         ('Lo esquemático', 'Enumera lo que es ilustración: el orden, la forma y la duración de los episodios de un curso posible. Ninguna carta predice la evolución de un paciente concreto.'),
-        ('Lectura clínica', 'Es interpretación del autor.'),
+        ('Para la consulta', 'Recoge lo que las guías, los manuales y los estudios citados indican para la práctica, con su clave.'),
         ('Procedencia', 'En la esquina superior figura la lámina del atlas de la que procede cada carta. Las páginas citadas en el texto son las de ese mismo atlas. Las cartas 1 a 3 pertenecen al atlas bipolar, aunque describan cursos unipolares.')])
     bloque(422, 770, t + 16, 'Niveles de evidencia', [
         ('E1', 'guía de práctica clínica o ficha reguladora'), ('E2', 'metaanálisis o revisión sistemática'), ('E3', 'ensayo clínico'), ('E4', 'cohorte, estudio transversal o análisis post hoc'),
@@ -245,7 +245,7 @@ def comparativa(g, n, L):
     g.text(x1 + 14, t + 9, 'años', R, 9.6, GRAY)
     y = t + 20
     g.rect(48, y, 1147, y + 74, NAVY, r=4, alpha=0.07)
-    g.par(62, y + 8, 1133, '<font name="%s">Lectura clínica.</font> ' % B + esc(
+    g.par(62, y + 8, 1133, '<font name="%s">Lo que muestran los tres seguimientos.</font> ' % B + esc(
         'En los tres seguimientos semanales, la mayor parte del tiempo con síntomas transcurre por debajo del umbral de episodio mayor. El bipolar II '
         'pasa más tiempo deprimido que el bipolar I (51,9 % frente a 30,6 %) y muy poco en elevación (1,3 %), de modo que en una valoración transversal puede confundirse con una '
         'depresión unipolar. Lo que distingue estos cursos se reconoce en la historia longitudinal: cuántos episodios ha habido, de qué polaridad y qué quedó entre ellos. '

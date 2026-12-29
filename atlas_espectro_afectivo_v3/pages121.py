@@ -56,7 +56,7 @@ def psicoman(n, part):
             'número de ingresos previos por episodio mixto predijo el reingreso (OR 1,82).']),
          dict(title='Lectura', pill='I', body=[
             'La psicosis de un episodio maníaco apenas predice la del siguiente (concordancia al azar en P1000); la manía no '
-            'psicótica, con rasgos mixtos y suicidio, merece tanta atención.'])],
+            'psicótica reunió más episodios mixtos y más intentos previos (P1004).'])],
         'psicoman')
     _extra(it, 405, 'Rasgos psicóticos según la muestra de manía, en % (P1000, P1001, P1004, P1005)',
            [('NIMH, ingresos de 1978–1981', 64.7, '64,7'), ('Ensayos de risperidona, 2008', 50.7, '50,7'),

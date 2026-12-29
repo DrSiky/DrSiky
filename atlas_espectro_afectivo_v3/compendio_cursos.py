@@ -63,7 +63,7 @@ def cover(entries, idx):
         'la depresión, con los umbrales de episodio marcados; debajo, carriles alineados con los episodios, el tratamiento, la '
         'exposición o el funcionamiento, según la lámina, y recuadros con las cifras de las fuentes.',
         'Cada lámina separa tres cosas: lo calibrado (E), que reproduce proporciones, duraciones o tasas publicadas con su clave y '
-        'su año; lo esquemático (G), es decir, el orden y la forma de los episodios, que son ilustrativos; y la lectura clínica (I). '
+        'su año; lo esquemático (G), es decir, el orden y la forma de los episodios, que son ilustrativos; y lo que las fuentes indican para la consulta. '
         'Un paciente concreto no tiene por qué parecerse a la carta.',
         'Las claves P, N, L y D remiten a la bibliografía y al anexo del atlas; los niveles E1–E7 y los tipos de afirmación se '
         'explican en el glosario, que sigue a esta página. Cada carta conserva su folio, que es su página en el atlas.',

@@ -404,21 +404,24 @@ def bp_sheet(n, part, kind, mixed):
     esq = ('El orden, la forma y la duración de cada episodio son ilustrativos; P01 no cruza polo y gravedad, y el reparto conjunto es '
            'del atlas. Un paciente concreto no tiene por qué parecerse a la carta.')
     if kind == 'I' and not mixed:
-        lect = ('Basta una manía para el diagnóstico, pero el tiempo enfermo es sobre todo depresivo y subumbral. El objetivo del '
-                'mantenimiento no es solo prevenir la manía: es reducir las semanas deprimidas y el residuo entre episodios (p. %d).'
-                % _p(151))
+        lect = ('Basta una manía para el diagnóstico (N4), pero el tiempo enfermo es sobre todo depresivo y subumbral '
+                '(P01). CANMAT/ISBD pide tratar también los síntomas depresivos subsindrómicos, fuente principal del '
+                'deterioro funcional (P91; p. %d).' % (_p(151)))
     elif kind == 'I':
-        lect = ('Las semanas mixtas son pocas pero largas, nacen junto a la depresión y se acumulan en el curso avanzado. Ante una '
-                'depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y agitación (p. %d).' % _p(7))
+        lect = ('Las semanas mixtas son pocas (P01), nacen de la depresión (P184) y aumentan con el curso en las mujeres '
+                '(P503). Ante una depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y '
+                'agitación (N4; p. %d).' % (_p(7)))
     elif not mixed:
-        lect = ('El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía, breve y '
-                'egosintónica, apenas deja huella en la carta: hay que buscarla con un informante y fecharla.')
+        lect = ('El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La '
+                'hipomanía es difícil de establecer en retrospectiva sin una entrevista completa o información de '
+                'terceros, porque no suele referirse si no se pregunta (P91).')
     else:
-        lect = ('El bipolar II es el diagnóstico con más rasgos mixtos DSM-5 en el corte de P224. La depresión con hipomanía '
-                'simultánea es la presentación que más se confunde con una depresión unipolar agitada.')
+        lect = ('El bipolar II es el diagnóstico con más rasgos mixtos DSM-5 en el corte de P224. CANMAT/ISBD pide '
+                'explorar los síntomas mixtos ante una depresión, porque el DSM-5 admite que coincida con hipomanía '
+                'subumbral (P91).')
     card_row(it, [dict(title='Lo calibrado', pill='E', body=[calib]),
                   dict(title='Lo esquemático', pill='G', body=[esq]),
-                  dict(title='Lectura clínica', pill='I', body=[lect])],
+                  dict(title='Para la consulta', pill='E · F', body=[lect])],
              642.0, [(48, 405), (419, 776), (790, 1143)], tsize=12.5, bsize=10.2, lead=13.6)
     return it
 
@@ -573,13 +576,15 @@ def cyclo_sheet(n, part, mixed):
              'máximo y techo subumbral), que se comprueban en la propia figura.')
     esq = ('Altura, ritmo y alternancia de las oscilaciones son ilustrativos. La banda coloreada marca el territorio que, al cruzarse, '
            'cambia el diagnóstico.' + (' Las semanas moradas son descriptivas (H).' if mixed else ''))
-    lect = ('La ciclotimia se diagnostica por el tiempo, no por la intensidad: hay que documentar dos años, la proporción sintomática y los '
-            'intervalos. El temperamento ciclotímico es otra cosa: rasgo de base, no diagnóstico (p. %d).' % _p(25)) if not mixed else \
-           ('Disforia, irritabilidad e inquietud en la misma semana se registran como descripción. Si una de esas fases cumple criterios de '
-            'episodio, el diagnóstico pasa a bipolar y entonces sí puede aplicarse el especificador mixto.')
+    lect = ('La ciclotimia se diagnostica por el tiempo, no por la intensidad: dos años, con la proporción '
+            'sintomática y los intervalos que fijan los criterios (N6). El temperamento ciclotímico es otra cosa: '
+            'rasgo de base, no diagnóstico (p. %d).' % (_p(25))) if not mixed else \
+           ('Disforia, irritabilidad e inquietud en la misma semana son una descripción, sin especificador propio. Si '
+            'una de esas fases cumple criterios de episodio, el diagnóstico pasa a bipolar y entonces sí puede '
+            'aplicarse el especificador mixto (N4).')
     card_row(it, [dict(title='Lo calibrado', pill='F', body=[calib]),
                   dict(title='Lo esquemático', pill='G', body=[esq]),
-                  dict(title='Lectura clínica', pill='I', body=[lect])],
+                  dict(title='Para la consulta', pill='E · F', body=[lect])],
              642.0, [(48, 405), (419, 776), (790, 1143)], tsize=12.5, bsize=10.2, lead=13.6)
     return it
 

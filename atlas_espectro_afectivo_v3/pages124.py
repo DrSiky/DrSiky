@@ -244,8 +244,8 @@ def resid24(n, part):
             'Entre quienes tenían o no residuo depresivo, la red no difirió (0,244; p = 0,404), aunque con residuo fue más laxa. '
             'Los 29 con residuo maníaco no bastaron para estimar su propia red.']),
          dict(title='Lectura', pill='I', body=[
-            'Como el MDQ mide síntomas de toda la vida, su asociación con el residuo es en parte circular. Aun así, invita a buscar '
-            'lo maníaco en la eutimia. Residuo y función, en la p. %d.' % pg_old(79)])],
+            'Como el MDQ mide síntomas de toda la vida, su asociación con el residuo es en parte circular. Residuo y '
+            'función, en la p. %d.' % (pg_old(79))])],
         'resid24')
     _extra(it, 405, 'Calidad de vida (WHOQOL-BREF) con y sin residuo, media (P1022)',
            [('Psicológica, con residuo', 12.77, '12,77'), ('Psicológica, sin residuo', 15.34, '15,34'),

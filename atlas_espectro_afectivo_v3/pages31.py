@@ -412,8 +412,8 @@ def p36():
           'aparezcan después de un fármaco, una infección o una lesión orienta la atribución, aunque la secuencia por sí sola no '
           'demuestra causalidad (p. 24). Por eso el atlas pide reconstruir la cronología con cuidado y volver a evaluar el cuadro '
           'cuando la causa sospechada se ha corregido.',
-          'En la práctica, la infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del '
-          'chemsex (p. 37), y en esa encrucijada conviene explorar a la vez la causa médica, la tóxica y la afectiva primaria.'],
+          'La infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del '
+          'chemsex (p. 37): los hombres con VIH participaron en él con más frecuencia (P48).'],
          where='p36') + 14
     note(it, 50, top, 1141, 'I · Por qué el diagnóstico médico va primero',
          ['Krauthammer y Klerman propusieron entender la manía, como la hipertensión, como un síndrome de causas múltiples (P42). '

@@ -94,7 +94,7 @@ def cyp2d6(n, part):
          ['Ultrarrápido', 'No alcanza el nivel diana y puede no responder', 'Ajustar el fármaco o la dosis']],
         [dict(title='Alternativas', pill='H · P1038', body=[
             'Los autores usan escitalopram, sertralina o mirtazapina, que no dependen de CYP2D6; como varios ISRS pasan por CYP2C19, '
-            'también polimórfico, conviene conocer ese genotipo.']),
+            'también polimórfico, aconsejan conocer ese genotipo.']),
          dict(title='Cuándo genotipar', pill='H · P1038', body=[
             'Suele hacerse a posteriori, para explicar un efecto adverso o un fracaso; los autores defienden hacerlo antes de empezar '
             'y sostienen que el coste se compensa con visitas e ingresos evitados.']),

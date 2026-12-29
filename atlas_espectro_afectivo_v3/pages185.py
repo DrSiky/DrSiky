@@ -294,9 +294,9 @@ def stag18(n, part):
         [dict(title='Falsos positivos', pill='E6 · P1326', body=[
             'Sin antecedentes familiares, los estadios tempranos son tan inespecíficos que darían muchos falsos '
             'positivos.']),
-         dict(title='Paliación', pill='I', body=[
-            'Tratar como «fase tardía» a quien no responde puede justificar más fármacos sin que el estadio esté '
-            'demostrado.']),
+         dict(title='Uso', pill='E6 · P1326', body=[
+            'Los modelos se usan en la investigación. Todavía no se han cumplido los requisitos para aplicarlos en la '
+            'clínica.']),
          dict(title='Lectura', pill='I', body=[
             'Los cinco modelos alineados por fase, en la p. %d; la respuesta según los episodios, en la p. %d.'
             % (pg_new('stagemodels'), pg_new('stagtx'))])],

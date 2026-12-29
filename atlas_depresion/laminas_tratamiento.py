@@ -4,6 +4,7 @@ Leídos a texto completo: CANMAT 2024, Cipriani 2018, Cuijpers 2021, Gillman 200
 técnicas de la FDA, la EMA y la AEMPS. El resto se cita por su resumen. En las psicoterapias, las razones son las inversas de las publicadas, que
 comparaban el cuidado habitual con cada terapia. Las fichas de cada fármaco se leen por separado y sus discrepancias se señalan."""
 import math
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, ancho, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
 from laminas_curso import _ejes
@@ -104,7 +105,7 @@ def eleccion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Guía · E1', 'La elección inicial depende más de la gravedad, el riesgo y la preferencia que del nombre del fármaco.'),
         ('Qué no demuestra', 'Límite', 'Que el primer tratamiento sea el mejor para esa persona. Las guías ordenan medias de ensayos y excluyen a muchos pacientes reales.'),
-        ('Para la consulta', 'Orientación', 'Antes de la primera receta se busca hipomanía, psicosis y riesgo suicida. Después se pregunta qué ha servido otras veces y qué efecto adverso no aceptaría.')])
+        consulta(h)])
     ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
     h.franja('No todas las guías coinciden', f'La de Australia y Nueva Zelanda empieza por el estilo de vida y la psicoterapia, y después elige entre escitalopram, venlafaxina, vortioxetina, agomelatina, mirtazapina, '
              f'bupropión y amitriptilina ({ra}). Tanta diferencia sugiere que ninguna estrategia es claramente superior ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
@@ -149,7 +150,7 @@ def matriz(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La forma cambia el tratamiento en la psicótica, la crónica, la mixta, la puerperal, la estacional y el duelo prolongado.'),
         ('Qué no demuestra', 'Límite', f'Que cada forma tenga su fármaco. CANMAT no da una recomendación específica para la melancólica ni la atípica ({ca}), y muchas filas descansan en uno o dos ensayos.'),
-        ('Para la consulta', 'Orientación', 'Se nombra la forma antes de elegir el tratamiento. Si el primero falla, esta tabla dice qué diagnóstico conviene volver a mirar.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('McHugh 2013',))
     h.franja('Lo que se prefiere', 'En 34 estudios de distintos trastornos psiquiátricos, tres de cada cuatro adultos prefirieron la psicoterapia al fármaco (75 %; IC 95 %: 69 a 80) ({0}). La preferencia se pregunta antes de elegir. No indica cuál será más eficaz.'.format(*fr),
              'Empírica · E2', '{0} (34 estudios, 2013; E2)'.format(*fr))
@@ -209,7 +210,7 @@ def subtipos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E3', 'Entre antidepresivos de primera línea, saber si la depresión es melancólica, ansiosa o atípica no ayuda a escoger uno.'),
         ('Qué no demuestra', 'Límite', 'Que ningún subtipo importe. iSPOT-D no incluyó la forma psicótica, los IMAO ni la terapia electroconvulsiva, y duró ocho semanas.'),
-        ('Para la consulta', 'Orientación', 'Entre fármacos parecidos deciden los efectos adversos y la preferencia. Lo que cambia el plan es la psicosis, la mixticidad o la catatonia.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -243,7 +244,7 @@ def costes(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2 y E4', 'Los antidepresivos se distinguen por su efecto en el peso, la tensión y el pulso. El bupropión es el más favorable para el peso.'),
         ('Qué no demuestra', 'Límite', 'Que el promedio prediga lo que le pasará a una persona. La vida sexual se ha medido peor que el peso, y las pruebas son de certeza baja.'),
-        ('Para la consulta', 'Orientación', 'Peso, tensión y vida sexual se anotan antes de empezar. Sin ese punto de partida, el efecto adverso se confunde después con la depresión.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -284,7 +285,7 @@ def triciclicos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Mecanicista · E6', 'El nombre de la clase describe una estructura química. Dentro caben un inhibidor de la serotonina y otro de la noradrenalina.'),
         ('Qué no demuestra', 'Límite', 'Que una afinidad sea un efecto. Bloquear un receptor en el laboratorio no asegura que ocurra a la dosis clínica, ni que mejore el ánimo.'),
-        ('Para la consulta', 'Orientación', 'Se mide la concentración cuando falta respuesta, hay efectos adversos o se añade un inhibidor de CYP2D6. Un electrocardiograma previo es prudente.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Hawton 2010',))
     h.franja('Toxicidad en la sobredosis', 'En Inglaterra, la letalidad de las intoxicaciones fue mucho mayor con los tricíclicos (índice de 13,8) que con la venlafaxina (2,5), la mirtazapina (1,9, con solo 18 muertes) o los ISRS (0,5). Entre los tricíclicos, los más tóxicos fueron la dosulepina y la doxepina ({0}).'.format(*fr),
              'Empírica · E4', '{0} (2000-2006, 2010; E4)'.format(*fr))
@@ -331,7 +332,7 @@ def tricensayos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Los tricíclicos superan al placebo a corto plazo y se toleran peor que los ISRS. En el ingresado podrían ser más eficaces.'),
         ('Qué no demuestra', 'Límite', 'Que su ventaja compense el riesgo. Ningún ensayo del metaanálisis pasó de doce semanas, y la certeza fue baja o muy baja.'),
-        ('Para la consulta', 'Orientación', 'En quien tiene ideas suicidas se dispensa para pocos días o se elige otro fármaco. La nortriptilina es la opción de la clase con mejor balance.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -374,7 +375,7 @@ def imao(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2 y E3', f'Son antidepresivos eficaces. En la depresión atípica, la fenelzina ganó a la imipramina ({p("atipica")}).'),
         ('Qué no demuestra', 'Límite', f'Que sean mejores en la depresión resistente. Hay muy pocos ensayos con esos pacientes, y también pocos en la atípica ({gp}).'),
-        ('Para la consulta', 'Orientación', 'Solo con quien pueda seguir la dieta y enseñar una lista de fármacos prohibidos en cada urgencia. En España, la fenelzina no está registrada.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -405,7 +406,7 @@ def mirtazapina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Actúa pronto. En la red de Cipriani su razón frente al placebo fue de 1,89, la segunda más alta ({ci}).'),
         ('Qué se discute', 'E2', f'Si esa rapidez es ánimo o sueño. Dormir y comer mejor puntúan en las escalas. Los ensayos no separan ambas cosas.'),
-        ('Para la consulta', 'Orientación', 'Encaja en quien ha perdido peso y no duerme. Se evita en la depresión con hiperfagia y riesgo metabólico, y el peso se revisa al mes.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Berling 2014',))
     h.franja('Más segura en la sobredosis', 'En 89 sobredosis de mirtazapina sola no hubo muertes, arritmias, convulsiones ni QT prolongado. Hubo taquicardia en un tercio y una somnolencia leve o moderada; nadie precisó cuidados intensivos ({0}). Con otros fármacos, la gravedad dependió de lo que se tomó a la vez.'.format(*fr),
              'Serie de casos · E5', '{0} (89, 2014; E5)'.format(*fr))
@@ -435,7 +436,7 @@ def trazodona(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Es un antidepresivo cuando se usa a dosis plenas. Frente a otros, está entre los menos eficaces de la red de Cipriani ({ci}).'),
         ('Qué no demuestra', 'Límite', 'Que tomar 50 o 100 mg para dormir trate la depresión. A esa dosis no hay prueba de efecto antidepresivo en las fuentes revisadas.'),
-        ('Para la consulta', 'Orientación', 'A dosis de hipnótico no es un segundo antidepresivo. Se avisa del mareo al levantarse y del priapismo. Con riesgo suicida se prescriben cantidades pequeñas.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Fagiolini 2023', 'Khazaie 2015', 'Wang 2025'))
     h.franja('Afecta poco a la función sexual', 'Lo recoge una revisión reciente ({0}). En un ensayo con 195 pacientes la alteró menos que la fluoxetina y la sertralina ({1}). En una red, los problemas de eyaculación fueron tan frecuentes como con placebo ({2}). Puede causar priapismo, muy raro: es una urgencia y obliga a suspenderla.'.format(*fr),
              'Ensayos · E2 y E3; experto · E6', f'{fr[0]} (E6), {fr[1]} (E3), {fr[2]} (E2), {hu} (E4), {cm} (E4), {dm} (E5), {we} (E2), {ho} (2023; E6)')
@@ -473,7 +474,7 @@ def vortioxetina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Supera al placebo: razón de respuesta de 1,35 (1,22 a 1,49). Las dosis más altas tienden a dar más ({ko}, {io}).'),
         ('Qué no demuestra', 'Límite', f'Que sea superior. Cochrane consideró su lugar poco claro, con pruebas de calidad baja o muy baja ({ko}).'),
-        ('Para la consulta', 'Orientación', 'Tiene sentido cuando importan la concentración o el sexo, y a dosis no máximas. En el metabolizador lento de CYP2D6 el tope son 10 mg.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -508,7 +509,7 @@ def agomelatina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Supera al placebo y no se distingue de otros antidepresivos. Fue uno de los dos que se abandonan menos que el placebo ({ci}).'),
         ('Qué no demuestra', 'Límite', 'Que regular el ritmo sea la causa de la mejoría. El adelanto de fase se ha observado, y su relación con el ánimo es una hipótesis.'),
-        ('Para la consulta', 'Orientación', 'Sin la analítica previa no se empieza. Conviene en quien rechaza la sedación, el peso o la disfunción sexual, y se pregunta por el alcohol.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -552,7 +553,7 @@ def duloxetina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Es un antidepresivo eficaz de primera línea. En la recaptación de noradrenalina es mucho más potente que la venlafaxina en el laboratorio.'),
         ('Qué se discute', 'Regulatoria', 'Si alivia el dolor crónico sin depresión. Estados Unidos autorizó la fibromialgia y Europa no.'),
-        ('Para la consulta', 'Orientación', 'Es una opción razonable cuando coinciden depresión y dolor neuropático. Se vigilan la tensión y la glucosa, y se retira despacio.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -587,7 +588,7 @@ def esketamina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'Alivia la depresión resistente en cuatro semanas, y continuar reduce las recaídas. El tamaño medio es moderado.'),
         ('Qué no demuestra', 'Límite', f'Que el paciente ignore lo que recibe: la disociación lo delata. Con 84 mg fijos y desde los 65 años, la diferencia no fue significativa ({em}).'),
-        ('Para la consulta', 'Orientación', f'Se reserva a dos fracasos bien documentados. Antes se miden la tensión y se pregunta por aneurisma, psicosis y consumo. En bipolares, véase el Atlas, p. 818.')])
+        consulta(h)])
     gi, = _k(n, 'Gill 2025')
     h.franja('El óxido nitroso', f'De siete ensayos con 247 participantes, los tres de una sola inhalación al 50 % dieron 3,3 puntos menos de depresión a las 24 horas (IC 95 %: 1,6 a 5,1). A la semana la diferencia, de 1,5 puntos, ya no era '
              f'significativa (−1,0 a 4,1). Es también un antagonista NMDA, aún en investigación ({gi}).', 'Respaldada por ensayo · E2', f'{gi} (7 ensayos, 2025; E2)')
@@ -618,7 +619,7 @@ def terapias(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'La psicoterapia estructurada mejora la depresión. Ninguna de las estudiadas se separa con claridad de las otras.'),
         ('Qué no demuestra', 'Límite', 'Que todas sirvan a todos. La revisión de vida tiene pocos ensayos, casi siempre en mayores, y la psicodinámica se abandona más que el cuidado habitual.'),
-        ('Para la consulta', 'Orientación', 'Pesan más la formación del terapeuta, la alianza y lo que la persona prefiere que la escuela. Un fracaso con una terapia no descarta otra.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Fonagy 2015', 'Karyotaki 2021'))
     h.franja('La larga y la de internet', 'En 129 pacientes con depresión resistente, dos años después de una terapia psicoanalítica larga persistía la remisión parcial en el 30,0 %, y en el 4,4 % con el tratamiento habitual ({0}). Por internet, la terapia guiada superó a la no guiada en 0,8 puntos del PHQ-9 ({1}).'.format(*fr),
              'Ensayos · E2 y E3', '{0} (2015; E3), {1} (39 ensayos, 2021; E2)'.format(*fr))
@@ -658,7 +659,7 @@ def anadir(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Un antipsicótico atípico, el litio o la hormona tiroidea mejoran la respuesta. Quetiapina, olanzapina, aripiprazol y litio se abandonan más que el placebo.'),
         ('Qué no demuestra', 'Límite', f'Que el orden de una red sea el orden real. Tampoco qué hacer después del segundo fracaso: en STAR*D la remisión cae a cada paso ({p("estrella")}).'),
-        ('Para la consulta', 'Orientación', 'Quien respondió a medias pide añadir. Quien no notó nada pide cambiar. En ambos casos se fija una fecha para retirar lo que no sirvió.')])
+        consulta(h)])
     ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
     h.franja('El orden de los pasos', f'La guía de Australia y Nueva Zelanda propone subir la dosis, después añadir y por último cambiar, y repetir el ciclo con al menos tres antidepresivos antes de la TEC, que se adelanta si hay psicosis ({ra}). El '
              f'seminario de The Lancet reserva añadir para la respuesta parcial y reconoce que en la práctica se cambia más a menudo ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
@@ -703,7 +704,7 @@ def cabeza(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'La esketamina logra más remisiones que la quetiapina, y la quetiapina alivia algo más que el litio a un año.'),
         ('Qué no demuestra', 'Límite', 'Que la cadena se cumpla. Son tres poblaciones distintas, y nadie ha comparado la esketamina con el litio en estos ensayos. Incluso el mejor deja sin remitir a siete de cada diez.'),
-        ('Para la consulta', 'Orientación', 'La quetiapina es accesible y engorda. La esketamina pide medios. El litio exige analíticas y conserva su sitio si hay recurrencias o riesgo suicida.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Ekstrand 2022',))
     h.franja('Ketamina o electroconvulsiva', 'En 186 pacientes ingresados remitió el 63 % con terapia electroconvulsiva y el 46 % con ketamina intravenosa. En los doce meses siguientes recayó el 63 y el 70 % de quienes habían remitido, sin diferencia significativa ({0}).'.format(*fr),
              'Respaldada por ensayo · E3', '{0} (186, 2022; E3)'.format(*fr))
@@ -737,7 +738,7 @@ def psilocibina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'Una dosis con apoyo psicológico reduce los síntomas durante semanas frente a comparaciones que el paciente reconoce.'),
         ('Qué no demuestra', 'Límite', f'Que supere a un antidepresivo corriente, ni cuánto se debe a la sustancia. El ensayo frente a escitalopram no halló diferencias en su objetivo principal ({ch}).'),
-        ('Para la consulta', 'Orientación', 'A quien pregunta se le explica que fuera de un ensayo no hay pauta segura. Se indaga en psicosis y bipolaridad, propias y familiares, y en la automedicación.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Lii 2023', 'Jelovac 2025a'))
     h.franja('Lo mismo pasa con la ketamina', 'Administrada durante una anestesia, que oculta sus efectos, no superó al placebo en 40 pacientes: −5,8 puntos en la MADRS (IC 95 %: −13,3 a 1,6) ({0}). En 62 ingresados, una serie de infusiones no superó al midazolam: −3,2 puntos (−8,5 a 2,2) ({1}).'.format(*fr),
              'Respaldada por ensayo · E3', '{0} (40, 2023; E3), {1} (KARMA-Dep 2, 2025; E3)'.format(*fr))
@@ -748,7 +749,7 @@ def sintesis16(c, n):
     r = _r(n)
     sintesis(c, n, 'CAP. 16  ·  SÍNTESIS', 'Fármacos y psicoterapia: igualdad en la media, diferencias en el detalle',
              'Los antidepresivos y las psicoterapias se parecen en eficacia. Se distinguen en lo que cuestan y en unas pocas formas de depresión que piden otra cosa.',
-             'La elección empieza por la forma y la gravedad, sigue por lo que cada persona no quiere pagar en peso, sueño o sexo y termina con una fecha para decidir si sirve. Ningún paso de la escalera sustituye a revisar el diagnóstico.',
+             'CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad, y preguntar por los efectos adversos en dos semanas. Si el primer tratamiento falla, empieza por revisar el diagnóstico (%s).' % (r('Lam 2024'),),
              [('Establecido', [
                  ('En la depresión leve se empieza por psicoterapia. En la grave se combina con fármaco.', f'E1 · {r("Lam 2024")} · {p("eleccion")}'),
                  ('Ser melancólica, ansiosa o atípica no orienta entre los antidepresivos de primera línea.', f'E3 · {r("Arnow 2015")} · {p("subtipos")}'),

@@ -4,6 +4,7 @@ Regier 2013, Fried 2017, Kessing 2004, Reed 2018, Carroll 1981 y Kiloh 1977 se c
 texto completo. Los valores calculados aquí se señalan en la propia lámina."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 
@@ -73,8 +74,7 @@ def manuales(c, n):
          'los comités resolvieron de otra manera una misma duda.'),
         ('Qué no demuestra', 'Límite', 'Que los dos sistemas seleccionen a las mismas personas. La tabla compara reglas y no recuentos de '
          'pacientes.'),
-        ('Para la consulta', 'Orientación', 'En un informe conviene nombrar el manual y su edición, sobre todo si hay un duelo reciente, '
-         'síntomas maníacos simultáneos o más de dos años de evolución.')])
+        consulta(h)])
     an, li = cita('Andrews 1998', n), cita('Lopez Ibor 1994', n)
     h.franja('Antes, el DSM-IV y la CIE-10', 'Con una misma entrevista a 1.504 personas, los dos manuales coincidieron casi siempre en la depresión (kappa 0,89) y en la distimia (0,93), y poco entre el '
              'abuso de sustancias y el uso nocivo (0,44) (%s). López-Ibor ya había dado por equivalentes sus dos distimias (%s). La convergencia no es nueva.' % (an, li), 'Empírica · E4; experto · E6', '%s (1.504 personas, 1998; E4), %s (1994; E6)' % (an, li))
@@ -145,8 +145,7 @@ def fiabilidad(c, n):
          'el bipolar tipo I o la esquizofrenia.'),
         ('Qué no demuestra', 'Límite', 'Que la depresión no exista ni que la CIE-11 sea mejor instrumento: los diseños difieren. La fiabilidad '
          'limita la validez, pero no la mide.'),
-        ('Para la consulta', 'Orientación', 'Una segunda entrevista, un informante y una entrevista semiestructurada aportan más seguridad que '
-         'repetir un cuestionario, en especial si el informe tiene efectos legales.')])
+        consulta(h)])
     sa = cita('Saunders 2021', n)
     h.franja('El tiempo corrige una parte', 'En 493 pacientes ambulatorios, el juicio del clínico y la entrevista MINI coincidieron sobre la depresión mayor en el 63 % de los casos en la primera visita. Entre quienes '
              'discrepaban, el 87 % coincidió en el seguimiento. Con el trastorno bipolar solo ocurrió en el 28 % ({}): el error inicial se corrige menos.'.format(sa), 'Empírica · E4', '%s (493 pacientes, 2021; E4)' % sa)
@@ -216,8 +215,7 @@ def umbral(c, n):
          'no equivale a estar fuera de la enfermedad.'),
         ('Qué se discute', 'E4 y E6', 'Los autores proponen sacar el episodio no complicado del diagnóstico. La recurrencia es un solo '
          'validador, y el diagnóstico inicial dependía del recuerdo.'),
-        ('Para la consulta', 'Orientación', 'En un cuadro reciente, la duración, la inhibición, la minusvalía, la psicosis y las ideas '
-         'suicidas deciden más que el recuento de síntomas.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -288,8 +286,7 @@ def duelo(c, n):
          'otras pérdidas; lo distingue la forma del cuadro.'),
         ('Qué no demuestra', 'Límite', 'Que el duelo proteja. El grupo decisivo sumó 25 personas en un estudio, y su intervalo llega al '
          '11 %.'),
-        ('Para la consulta', 'Orientación', 'Ante una pérdida reciente se buscan minusvalía, psicosis, inhibición e ideas suicidas. Si faltan, '
-         'cabe acompañar y revisar en semanas antes de diagnosticar.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('PDM-3',))
     h.franja('Cómo se distingue el duelo', 'Según el PDM-3, en el duelo normal el dolor llega en oleadas, y entre ellas la persona funciona con normalidad. La causa se siente en una pérdida del mundo externo, y no en un fallo propio ({0}, p. 788).'.format(*fr),
              'Manual · E6', '{0} (p. 788; E6)'.format(*fr))
@@ -367,8 +364,7 @@ def separar(c, n):
          'polo definido y un resto.'),
         ('Qué no demuestra', 'Límite', 'Que el desencadenante sirva para clasificar. La muestra de la imipramina era pequeña, y la prueba '
          'hormonal se validó frente al propio diagnóstico clínico.'),
-        ('Para la consulta', 'Orientación', 'La pregunta útil no es si la depresión tiene motivo, sino si tiene signos melancólicos. Una '
-         'depresión con motivo puede ser melancólica.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -457,8 +453,7 @@ def escalas(c, n):
          'pueden no haber medido lo mismo.'),
         ('Qué no demuestra', 'Límite', 'Que las escalas sean inútiles. El análisis compara el contenido de los ítems, no su sensibilidad al '
          'cambio ni su valor pronóstico.'),
-        ('Para la consulta', 'Orientación', 'Antes de atribuir a la enfermedad el insomnio, la fatiga o el cambio de peso, conviene fechar si '
-         'aparecieron antes o después del fármaco.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Levis 2020',))
     h.franja('El corte no es el diagnóstico', 'En 44 estudios con 9.242 personas, el 24,6 % puntuó 10 o más en el PHQ-9 y el 12,1 % tenía depresión mayor en la entrevista SCID ({0}). Ese corte sirve para cribar y sobrestima la prevalencia.'.format(*fr),
              'Empírica · E2', '{0} (datos individuales, 44 estudios, 2020; E2)'.format(*fr))

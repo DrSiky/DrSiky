@@ -36,10 +36,10 @@ SUB = {('II', 0): 'Diez años, semana a semana: más de la mitad del tiempo depr
        ('II', 1): 'Las mismas proporciones con las semanas cicladas o mixtas (2,5 %) y los episodios con rasgos mixtos DSM-5 (algo más de uno de cada tres) en su sitio.',
        ('I', 0): 'Diez años, semana a semana: la mitad del tiempo sin síntomas y, del resto, casi dos tercios en el polo depresivo y por debajo del umbral mayor.',
        ('I', 1): 'Las mismas proporciones con las semanas cicladas o mixtas (6 %) y los episodios con rasgos mixtos DSM-5 (en torno a uno de cada cuatro) en su sitio.'}
-LEC = {('II', 0): 'El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía, breve y egosintónica, apenas deja huella en la carta: hay que buscarla con un informante y fecharla.',
-       ('II', 1): 'El bipolar II es el diagnóstico con más rasgos mixtos DSM-5 en el corte de P224. La depresión con hipomanía simultánea es la presentación que más se confunde con una depresión unipolar agitada.',
-       ('I', 0): 'Basta una manía para el diagnóstico, pero el tiempo enfermo es sobre todo depresivo y subumbral. El objetivo del mantenimiento no es solo prevenir la manía: es reducir las semanas deprimidas y el residuo entre episodios (p. 346).',
-       ('I', 1): 'Las semanas mixtas son pocas pero largas, nacen junto a la depresión y se acumulan en el curso avanzado. Ante una depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y agitación (p. 7).'}
+LEC = {('II', 0): 'El tipo II no es la forma leve: es más crónico, más deprimido y recibe menos tratamiento (P178). La hipomanía es difícil de establecer en retrospectiva sin una entrevista completa o información de terceros, porque no suele referirse si no se pregunta (P91).',
+       ('II', 1): 'El bipolar II es el diagnóstico con más rasgos mixtos DSM-5 en el corte de P224. CANMAT/ISBD pide explorar los síntomas mixtos ante una depresión, porque el DSM-5 admite que coincida con hipomanía subumbral (P91).',
+       ('I', 0): 'Basta una manía para el diagnóstico (N4), pero el tiempo enfermo es sobre todo depresivo y subumbral (P01). CANMAT/ISBD pide tratar también los síntomas depresivos subsindrómicos, fuente principal del deterioro funcional (P91; p. 346).',
+       ('I', 1): 'Las semanas mixtas son pocas (P01), nacen de la depresión (P184) y aumentan con el curso en las mujeres (P503). Ante una depresión con activación, el recuento DSM-5 deja fuera irritabilidad, distraibilidad y agitación (N4; p. 7).'}
 
 
 def bp(kind, mixed):
@@ -103,8 +103,8 @@ def cic(mixed):
                 left=('Reglas formales que dibuja la carta', reg), right_tab=('Lo mixto por debajo del umbral' if mixed else 'Lo que se sabe, con fecha', dat),
                 cards=('Lo calibrado son las reglas: duración, proporción sintomática, intervalo libre máximo y techo subumbral. Nada de la carta es una frecuencia medida.',
                        'La altura, el ritmo y la alternancia de las oscilaciones son ilustrativos. Cruzar cualquiera de los dos umbrales cambia el diagnóstico.' + (' Las semanas moradas son descriptivas.' if mixed else ''),
-                       'La ciclotimia se diagnostica por el tiempo y no por la intensidad: hay que documentar dos años, la proporción sintomática y los intervalos. El temperamento ciclotímico es un rasgo de base y no un diagnóstico (p. 25).' if not mixed else
-                       'Disforia, irritabilidad e inquietud en la misma semana se registran como descripción. Si una de esas fases cumple criterios de episodio, el diagnóstico pasa a bipolar y entonces sí puede aplicarse el especificador mixto.'),
+                       'La ciclotimia se diagnostica por el tiempo y no por la intensidad: dos años, con la proporción sintomática y los intervalos que fijan los criterios (N6). El temperamento ciclotímico es un rasgo de base y no un diagnóstico (p. 25).' if not mixed else
+                       'Disforia, irritabilidad e inquietud en la misma semana son una descripción, sin especificador propio. Si una de esas fases cumple criterios de episodio, el diagnóstico pasa a bipolar y entonces sí puede aplicarse el especificador mixto (N4).'),
                 tag='N6 (DSM-5-TR), N3 (CDDR 2024), P78 (2003), P687 (2016), P866 (2010), P06 (2000), L16 (2002), P516 (2008)' + (', P76 (2013), P184 (2026), N4, P04' if mixed else '') + '.')
 
 

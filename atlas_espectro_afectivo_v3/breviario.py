@@ -307,7 +307,7 @@ def build(data, atlas_pdf, out):
         'y la discusión de las fuentes. Las claves P###, N## y L## se resuelven en la bibliografía del atlas (pp. %d–%d), con DOI y '
         'enlace a PubMed; D## remite al anexo de fichas técnicas (pp. %d–%d), y N1–N6, a la página de método (p. %d). En la versión '
         'digital, cada clave y cada número de página es un enlace.' % (d['bib'][0], d['bib'][1], d['annex'][0], d['annex'][1], d['method']),
-        'Las frases marcadas (I) son interpretación del atlas, no de la fuente. Las formas geométricas del atlas son conceptuales: '
+        'Las frases marcadas (I) comparan fuentes, remiten a otra lámina o advierten de un límite del método. Las formas geométricas del atlas son conceptuales: '
         'no son frecuencias poblacionales, pronósticos ni dosis, y no están calibradas para el caso individual. Este breviario no '
         'sustituye a las fichas técnicas ni al juicio clínico.',
     ]

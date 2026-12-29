@@ -3,6 +3,7 @@
 Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
 El resto se cita por su resumen. El recuento de los 74 ensayos antiguos sigue el resumen de Turner 2008."""
 import math
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
 from laminas_curso import _ejes
@@ -43,7 +44,7 @@ def magnitud(c, n):
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Los antidepresivos ayudan más que el placebo en la depresión mayor aguda del adulto. La diferencia media es pequeña.'),
         ('Qué no demuestra', 'Límite', 'Que valga para cualquier depresión. Se excluyeron la psicótica, la resistente y la acompañada de enfermedad médica grave, y no se analizó la '
          'melancolía por separado.'),
-        ('Para la consulta', 'Orientación', 'Con diferencias tan cortas, la elección se apoya en los efectos adversos, la respuesta previa y la forma de la depresión.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Leucht 2012',))
     h.franja('Frente a otros fármacos', 'Se reunieron 94 metaanálisis de 48 fármacos para enfermedades médicas y 33 de 16 fármacos para trastornos psiquiátricos. En general, los psiquiátricos no fueron menos eficaces ({0}). La comparación es solo cualitativa, porque enfermedades, desenlaces y duraciones difieren.'.format(*fr),
              'Respaldada por ensayo · E2', '{0} (127 metaanálisis, 2012; E2)'.format(*fr))
@@ -99,7 +100,7 @@ def publicacion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'La literatura publicada exageró la eficacia de los antidepresivos. Los ensayos negativos se ocultaron o se presentaron como positivos.'),
         ('Qué no demuestra', 'Límite', 'Que los fármacos no funcionen. Tampoco que el sesgo sea exclusivo de ellos.'),
-        ('Para la consulta', 'Orientación', 'Ante un ensayo aislado muy favorable conviene mirar si está registrado, cuántos ensayos hermanos tiene y quién lo financió.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Driessen 2015',))
     h.franja('También en la psicoterapia', 'De 55 ensayos financiados por los institutos de salud de Estados Unidos, 13 no se publicaron. Al sumar los datos recuperados, el efecto frente a los controles bajó de 0,52 a 0,39 desviaciones, una cuarta parte menos ({0}).'.format(*fr),
              'Empírica · E2', '{0} (55 ensayos, 2015; E2)'.format(*fr))
@@ -154,7 +155,7 @@ def hamilton(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'El beneficio medio no alcanza el umbral propuesto, y el efecto sobre el ánimo es más constante que el efecto sobre la suma.'),
         ('Qué se discute', 'E6 frente a E4', 'Si un promedio bajo el umbral vuelve inútil un tratamiento. Los autores citados llegan a conclusiones opuestas con datos parecidos.'),
-        ('Para la consulta', 'Orientación', 'Además de la puntuación total se sigue lo que más pesa al paciente, con sus palabras, y se le pregunta si nota el cambio.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -202,7 +203,7 @@ def gravedadini(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'La gravedad inicial influye poco. No existe un punto de la escala por debajo del cual el fármaco deje de actuar de golpe.'),
         ('Qué no demuestra', 'Límite', 'Que haya que medicar la depresión leve. Un efecto relativo igual se traduce en menos beneficio cuando mucha gente mejora sola.'),
-        ('Para la consulta', 'Orientación', 'En la leve, la decisión gira en torno a la preferencia, los efectos adversos y el acceso a la psicoterapia. La puntuación por sí sola no decide.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -246,7 +247,7 @@ def trimodal(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'La ventaja media de los antidepresivos la produce una minoría, alrededor del 15 %, que obtiene un beneficio grande.'),
         ('Qué no demuestra', 'Límite', 'Quiénes son. La hipótesis de que sean los melancólicos es verosímil, pero este análisis no los distingue. Otro modelo estadístico podría describir los datos de otra forma.'),
-        ('Para la consulta', 'Orientación', 'Una mejoría a medias es compatible con no estar respondiendo al fármaco. Se revisa el diagnóstico y la pauta en vez de prolongarla sin más.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Furukawa 2016',))
     h.franja('Otro recuento del placebo', 'En 252 ensayos, con 26.324 pacientes asignados a placebo, la tasa de respuesta se ha mantenido estable desde 1991, entre el 35 y el 40 % ({0}). Coincide en que el placebo no responde cada vez más.'.format(*fr),
              'Empírica · E2', '{0} (252 ensayos, 2016; E2)'.format(*fr))
@@ -302,7 +303,7 @@ def dosis(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'En la fase aguda, las dosis bajas del intervalo autorizado son las que mejor equilibran beneficio y tolerancia.'),
         ('Qué no demuestra', 'Límite', 'Que nadie necesite más. Quedan fuera los tricíclicos, los inhibidores de la monoaminooxidasa y las depresiones con enfermedad física grave.'),
-        ('Para la consulta', 'Orientación', 'Antes de pasar de la zona óptima se comprueba que el fármaco se toma, que ha pasado tiempo suficiente y que no hay interacciones.')])
+        consulta(h)])
     h.franja('Cómo se calcula una equivalencia', 'Hayasaka y colaboradores compararon las dosis medias alcanzadas en 83 ensayos doble ciego de dosis flexible, con 14.131 pacientes (%s). La certeza es baja en el escitalopram y la nortriptilina. '
              'La equivalencia compara dosis, no eficacias, y no exime de ajustar al cambiar.' % hy, 'Respaldada por ensayo · E2', '%s (83 ensayos, 2015; E2)' % hy)
     c.showPage()
@@ -347,7 +348,7 @@ def estrella(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La probabilidad de remitir desciende con cada intento, sobre todo a partir del tercero.'),
         ('Qué se discute', 'E4 frente a E4', 'La cifra acumulada. El reanálisis respeta el protocolo, y por eso la más prudente es el 35 %. Ninguna separa el fármaco del paso del tiempo.'),
-        ('Para la consulta', 'Orientación', 'Dos fracasos bien hechos obligan a volver al diagnóstico: bipolaridad, melancolía, psicosis, trauma, consumo o enfermedad médica.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -395,7 +396,7 @@ def mantener(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'En quien ha respondido, continuar el antidepresivo reduce las recaídas del 40 al 20 % durante el primer año.'),
         ('Qué no demuestra', 'Límite', 'Que haya que tomarlo de por vida. Faltan ensayos largos, y parte de la diferencia podría deberse a la retirada.'),
-        ('Para la consulta', 'Orientación', 'La fecha de revisión se acuerda al prescribir. A los seis o doce meses de remisión se decide, no se renueva por costumbre.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Kishi 2023', 'Cuijpers 2013b'))
     h.franja('Qué fármaco y qué terapia', 'En 34 ensayos, catorce antidepresivos superaron al placebo a los seis meses. Escitalopram (un ensayo) y agomelatina (dos) no se separaron de él, con certeza baja o muy baja ({0}). La terapia cognitiva ya terminada protegió más que un fármaco retirado ({1}).'.format(*fr),
              'Respaldada por ensayo · E2', '{0} (34 ensayos, 9.384, 2023; E2), {1} (9 ensayos, 506, 2013; E2)'.format(*fr))
@@ -440,7 +441,7 @@ def retirar(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'El síndrome de retirada existe, sobre todo con mareo y náuseas, y suele ser leve durante la primera semana.'),
         ('Qué no demuestra', 'Límite', 'Qué pasa tras muchos años de tratamiento. Los ensayos siguen sobre todo a quien lo tomó unos meses, y los cuadros prolongados casi no se han estudiado.'),
-        ('Para la consulta', 'Orientación', 'Se avisa antes de empezar. Ante un malestar que aparece a los pocos días de bajar, se vuelve a la dosis previa y se observa si cede.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Putman 2020', 'Sharma 2005'))
     h.franja('Recaer sin haberlo dejado', 'Antes de hablar de tolerancia se busca una causa: que no se tome, que la primera mejoría fuera del placebo, alcohol, cannabis o un diagnóstico erróneo ({0}, p. 284). En una consulta para pacientes que habían perdido la respuesta, el 35 % era bipolar al llegar y el 59 % tras el seguimiento ({1}).'.format(*fr),
              'Experto · E6; empírica · E4', '{0} (2020; E6), {1} (2005; E4)'.format(*fr))
@@ -480,7 +481,7 @@ def dejar(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Parar de golpe es la peor opción. El descenso lento con apoyo psicológico iguala a la continuación en las estimaciones.'),
         ('Qué no demuestra', 'Límite', 'Que ambas sean equivalentes: pocos ensayos las comparan de frente. Los participantes estaban en remisión, y un 21 % de los estudios era de ansiedad.'),
-        ('Para la consulta', 'Orientación', 'La retirada se programa como un tratamiento más, con calendario, visitas y alguien a quien llamar.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Kendrick 2024', 'Shapiro 2025'))
     h.franja('El apoyo a distancia', 'En 330 adultos, dejó el antidepresivo el 45,5 % con apoyo por internet y teléfono y el 41,9 % sin él, sin diferencia significativa. Con apoyo hubo menos síntomas de retirada ({0}). Si se viene de la duloxetina, la fluoxetina no cubre la noradrenalina ({1}).'.format(*fr),
              'Ensayo · E3; experto · E6', '{0} (REDUCE, 2024; E3), {1} (2025; E6)'.format(*fr))

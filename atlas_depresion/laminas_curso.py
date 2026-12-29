@@ -2,6 +2,7 @@
 
 A texto completo: Eaton 2008, Hasin 2018, Wakefield 2013, Moffitt 2010, Spijker 2002, Hardeveld 2013 y Nordentoft 2011. El resto se cita por su resumen. En Judd 1998b, el resumen da «68 frente a 23 semanas» para la recaída en depresión mayor, cifra que contradice su propia
 frase («más de tres veces antes») y el orden de los demás datos: en la lámina solo se usan la frase y las medianas de cualquier episodio, 33 y 184 semanas."""
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
 from laminas_sintesis import _r, p, sintesis
@@ -75,8 +76,7 @@ def poblacion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La depresión mayor es muy frecuente y, en su mayoría, moderada o grave. En 2002, solo una de cada cinco personas enfermas estaba bien tratada.'),
         ('Qué no demuestra', 'Límite', 'La frecuencia de cada forma. Las encuestas usan entrevistadores no clínicos y no separan melancolía, reacción o depresión secundaria.'),
-        ('Para la consulta', 'Orientación', 'Se reconstruyen los episodios previos con fechas, lugares y testigos. La respuesta «nunca había estado así» suele requerir una segunda '
-         'pregunta.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -118,8 +118,7 @@ def duracion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La mayoría de los episodios remite en un año. Casi uno de cada cinco supera los dos años, y uno de cada ocho, los tres.'),
         ('Qué no demuestra', 'Límite', 'Que tratarse dé igual. En Países Bajos, tratados y no tratados tardaron parecido (%s), pero nadie los asignó al azar.' % sp),
-        ('Para la consulta', 'Orientación', 'Al paciente se le puede decir que lo más probable es que mejore en meses. Eso no justifica esperar: la falta de respuesta se revisa en '
-         'semanas, no al final del episodio.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -159,8 +158,7 @@ def recurrir(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'La recurrencia depende de dónde se reúna a los pacientes. En la comunidad es la mitad o menos que en la atención especializada.'),
         ('Qué no demuestra', 'Límite', 'Quién recaerá. Tras cinco años de bienestar, ninguna característica inicial distinguía ya a los que recayeron.'),
-        ('Para la consulta', 'Orientación', 'Ante un primer episodio no se anuncia una enfermedad de por vida. Se enseñan las señales de recaída y se pacta qué hacer si '
-         'aparecen.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Ikkos 2026',))
     h.franja('Depresión periódica y litio', 'En el siglo XIX, Carl Lange describió una depresión periódica, distinta de la enfermedad maníaco-depresiva y de la melancolía, y la trató con litio. Kraepelin creyó más probable que fuera una enfermedad maníaco-depresiva cuya manía había pasado inadvertida ({0}, pp. 22-23).'.format(*fr),
              'Historia · E6', '{0} (2026; E6)'.format(*fr))
@@ -212,8 +210,7 @@ def residuo(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'Los síntomas residuales se asocian a recaída más rápida, curso más crónico y más incapacidad. Sin síntomas, el funcionamiento se recupera.'),
         ('Qué no demuestra', 'Límite', 'Que eliminar el residuo con más fármaco evite la recaída. Son estudios de observación de una misma cohorte.'),
-        ('Para la consulta', 'Orientación', 'Se pregunta por lo que falta para estar como antes: sueño, interés, concentración, sexualidad. Y se decide si lo que queda es '
-         'enfermedad, efecto del fármaco o biografía.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Goodwin 2017',))
     h.franja('El embotamiento emocional', 'Lo refirió el 46 % de 669 pacientes en tratamiento, con menos frecuencia si tomaban bupropión. Aumentaba con los síntomas depresivos ({0}). Puede ser efecto del fármaco, residuo de la enfermedad o las dos cosas.'.format(*fr),
              'Empírica · E4', '{0} (encuesta, 669, 2017; E4)'.format(*fr))
@@ -259,8 +256,7 @@ def progresion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'A más episodios, más riesgo de otro. Es el mejor dato disponible para decidir cuánto mantener el tratamiento.'),
         ('Qué se discute', 'E2 frente a E4', 'Si la depresión es progresiva. Las cohortes hospitalarias con seguimiento largo dicen que sí, y la comunitaria, que no.'),
-        ('Para la consulta', 'Orientación', 'Se cuentan los episodios antes de decidir la duración del tratamiento. No se dice que «cada depresión daña el cerebro»: no está '
-         'demostrado.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -290,8 +286,7 @@ def conversion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'La conversión existe, es minoritaria y se concentra al principio. Los antecedentes familiares de bipolaridad son el predictor más fuerte en la muestra mayor.'),
         ('Qué se discute', 'E2 frente a E4', 'Si el riesgo decrece o es constante. La revisión halla un descenso, y la cohorte de Zúrich, con enfermos más graves, no.'),
-        ('Para la consulta', 'Orientación', 'La pregunta por la hipomanía se repite en cada episodio, también a un familiar. «Unipolar» es un diagnóstico provisional durante los '
-         'primeros años.')])
+        consulta(h)])
     mk = cita('Martin-Key 2021', n)
     h.franja('Lo que ya estaba y no se vio', 'De 441 británicos con un diagnóstico de depresión mayor de los últimos cinco años, el 31 % cumplía criterios de trastorno bipolar en la entrevista CIDI ({}). La muestra se reclutó en línea y la CIDI no equivale a '
              'un diagnóstico clínico: la cifra invita a volver a preguntar, no mide la prevalencia.'.format(mk), 'Empírica · E4', '%s (Delta, 924 personas, 2021; E4)' % mk)
@@ -330,7 +325,7 @@ def suicidio(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'El riesgo es mucho mayor que en la población y crece con la intensidad de la atención que se necesitó.'),
         ('Qué no demuestra', 'Límite', 'Quién se suicidará. Ningún factor, ni la suma de todos, predice el caso individual de forma fiable (%s).' % bo),
-        ('Para la consulta', 'Orientación', 'Se pregunta siempre y de forma directa. Se actúa sobre lo modificable: gravedad, desesperanza, alcohol, ansiedad y acceso a los medios.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Carter 2017', 'McHugh 2019'))
     h.franja('Las escalas no predicen', 'De cada cien personas que una escala clasifica como de alto riesgo, entre cinco y seis mueren después por suicidio (5,5 %; IC 95 %: 3,9 a 7,9) ({0}). Solo el 41 % de quienes murieron por suicidio había expresado antes ideas suicidas ({1}). No expresarlas no descarta el riesgo.'.format(*fr),
              'Empírica · E2', '{0} (2017; E2), {1} (2019; E2)'.format(*fr))
@@ -372,7 +367,7 @@ def buenfinal(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'Cerca de la mitad de los primeros episodios de la comunidad no se repite. Uno de cada seis o siete se cronifica.'),
         ('Qué no demuestra', 'Límite', 'Quién forma parte de cada grupo al empezar. Tampoco si el tratamiento cambió las proporciones.'),
-        ('Para la consulta', 'Orientación', 'Es legítimo decir a quien sufre su primera depresión que tiene tantas posibilidades de no volver a pasarla como de repetirla.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Reutfors 2018',))
     h.franja('Los que no responden', 'En los registros suecos, el 13 % de 118.774 pacientes tratados cumplió criterios de resistencia. Su mortalidad por causas externas, que incluyen el suicidio y los accidentes, fue casi el doble que la de los demás (HR 1,97; IC 95 %: 1,69 a 2,29) ({0}).'.format(*fr),
              'Empírica · E4', '{0} (118.774, 2018; E4)'.format(*fr))

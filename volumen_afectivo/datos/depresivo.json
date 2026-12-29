@@ -94,8 +94,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "El diagnóstico informa de que se supera un umbral. Falta describir qué síntomas dominan, desde cuándo y en qué persona."
+    "Guía · E1",
+    "Como el cuadro es heterogéneo, CANMAT pide valorar los síntomas emocionales, cognitivos y somáticos y los factores de vulnerabilidad y de protección (U086)."
    ]
   ],
   "franja": null,
@@ -154,8 +154,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La inhibición observable, la culpa y las ideas de muerte orientan más que el total. Hay que buscarlas aunque la suma ya esté completa."
+    "Empírica · E4",
+    "La inhibición, la culpa y las ideas de muerte se suman sobre todo al crecer el número de criterios (U001). La inhibición observable define la melancolía para Parker (U026)."
    ]
   ],
   "franja": null,
@@ -214,8 +214,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En un informe conviene nombrar el manual y su edición, sobre todo si hay un duelo reciente, síntomas maníacos simultáneos o más de dos años de evolución."
+    "Guía · E1",
+    "CANMAT admite el DSM-5 y la CIE-11. Los especificadores orientan poco el tratamiento, salvo la psicosis y el patrón estacional (U086)."
    ]
   ],
   "franja": [
@@ -279,8 +279,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una segunda entrevista, un informante y una entrevista semiestructurada aportan más seguridad que repetir un cuestionario, en especial si el informe tiene efectos legales."
+    "Guía · E1",
+    "Los cuestionarios no diagnostican: un cribado positivo pide una valoración completa, con información de terceros siempre que se pueda, según CANMAT (U086)."
    ]
   ],
   "franja": [
@@ -344,8 +344,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En un cuadro reciente, la duración, la inhibición, la minusvalía, la psicosis y las ideas suicidas deciden más que el recuento de síntomas."
+    "Empírica · E4",
+    "El episodio que no recurrió más que en la población general fue breve y sin inhibición, minusvalía, psicosis ni ideas suicidas. Contar menos síntomas no bastó (U108)."
    ]
   ],
   "franja": null,
@@ -404,8 +404,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante una pérdida reciente se buscan minusvalía, psicosis, inhibición e ideas suicidas. Si faltan, cabe acompañar y revisar en semanas antes de diagnosticar."
+    "Manual",
+    "Ante una pérdida reciente, la CIE-11 atiende a la culpa o minusvalía extremas, la psicosis, la ideación suicida, la inhibición y los síntomas constantes al mes (N02, p. 189)."
    ]
   ],
   "franja": [
@@ -552,8 +552,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La pregunta útil no es si la depresión tiene motivo, sino si tiene signos melancólicos. Una depresión con motivo puede ser melancólica."
+    "Manual",
+    "Un desencadenante evidente no excluye el diagnóstico en ninguno de los dos manuales (N01, N02). Los signos melancólicos se anotan aparte, como especificador (N01)."
    ]
   ],
   "franja": null,
@@ -612,8 +612,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una depresión comprensible exige la misma búsqueda de hipomanía, consumo, enfermedad médica y estilo de carácter que cualquier otra."
+    "E4 y guía E1",
+    "Lo comprensible no descarta la bipolaridad: 18 de 100 pacientes la desarrollaron (U019). CANMAT pide descartar además causas psiquiátricas y médicas (U086)."
    ]
   ],
   "franja": null,
@@ -755,8 +755,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Conviene registrar los síntomas uno a uno, y no solo la suma, y repetir siempre la misma escala en el mismo paciente."
+    "Guía · E1",
+    "CANMAT aconseja escalas validadas cada dos a cuatro semanas en la fase aguda y mirar los ítems, además de la suma (U086)."
    ]
   ],
   "franja": null,
@@ -815,8 +815,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antes de atribuir a la enfermedad el insomnio, la fatiga o el cambio de peso, conviene fechar si aparecieron antes o después del fármaco."
+    "Guía · E1",
+    "CANMAT advierte que los efectos adversos pueden confundirse con los síntomas y pide preguntar por ellos en las dos primeras semanas (U086)."
    ]
   ],
   "franja": [
@@ -880,8 +880,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La melancolía, la psicosis o la atipicidad se buscan explorando. No surgen de un cuestionario de síntomas comunes."
+    "E2 y E4",
+    "Solo seis de los 34 análisis preguntaron por los síntomas en las dos direcciones (U008). Los signos melancólicos los puntúa el clínico al observar, sin preguntar (U116)."
    ]
   ],
   "franja": [
@@ -945,8 +945,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta si come y duerme de más o de menos, y no solo si han cambiado el apetito y el sueño."
+    "Empírica · E4",
+    "Se pregunta si come y duerme de más o de menos: esa dirección separó las clases en dos muestras de población (U439, U440)."
    ]
   ],
   "franja": null,
@@ -1092,8 +1092,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Conviene anotar lo observado: latencia de respuesta, mímica, postura, inquietud. Los autores de la escala aconsejan entrenarse y puntuar cerca del peor momento del episodio (U120)."
+    "E4 y experto E6",
+    "Se puntúa lo observado: interacción, inhibición y agitación (U116). Los autores aconsejan entrenarse y hacerlo cerca del peor momento del episodio (U120)."
    ]
   ],
   "franja": null,
@@ -1152,8 +1152,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "El especificador describe el episodio actual. En la historia interesa registrar la forma de cada episodio anterior, sin dar por hecho que será igual."
+    "Guía E1 y E4",
+    "Los especificadores de episodio describen el momento, y los de curso, la evolución (U086). A los dos años, el 24,3 % de los melancólicos pasó al perfil moderado (U121)."
    ]
   ],
   "franja": null,
@@ -1212,8 +1212,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La prueba no forma parte del diagnóstico habitual. Un cortisol alterado obliga a pensar también en corticoides, alcohol, enfermedad de Cushing o psicosis no declarada."
+    "Experto E6; guía E1",
+    "El alcoholismo, la insuficiencia renal, la diabetes mal controlada y el trastorno mental grave elevan el cortisol sin tumor (U495). Antes se descartan los corticoides (U496)."
    ]
   ],
   "franja": null,
@@ -1272,8 +1272,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante inhibición marcada o rechazo del alimento cuentan la urgencia, la psicosis y el riesgo. Un tricíclico exige valorar antes el corazón y el peligro de sobredosis."
+    "Guía · E1",
+    "CANMAT sitúa la TEC como primera opción si hay riesgo suicida grave o deterioro físico, y prefiere un ISRS al tricíclico si hay peligro de sobredosis (U086)."
    ]
   ],
   "franja": null,
@@ -1315,8 +1315,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Escribir «con características melancólicas» exige haber observado la inhibición o la agitación y haber preguntado por la reactividad. La gravedad se anota aparte."
+    "Manual",
+    "En la melancolía del DSM-5-TR, los cambios psicomotores casi siempre están presentes y los demás pueden verlos (N01). La gravedad se codifica aparte."
    ]
   ],
   "franja": null,
@@ -1407,7 +1407,7 @@
        "Empírica · E4 · U126 · p. 22"
       ],
       [
-       "Qué parte corresponde al espectro bipolar. En la forma inhibida se busca siempre hipomanía previa, porque la inhibición abunda en la depresión bipolar I.",
+       "Qué parte corresponde al espectro bipolar. La inhibición abunda en la depresión bipolar I.",
        "Interpretación · Atlas clínico-geométrico, pp. 16 y 202"
       ]
      ]
@@ -1456,8 +1456,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante culpa intensa, ruina o hipocondría se pregunta por la certeza y por lo que el paciente haría si fuese cierto. El delirio depresivo suele callarse, y la respuesta se anota."
+    "Empírica · E4",
+    "Más del 10 % de quienes unían culpa o inutilidad e ideas suicidas deliraba (U139). El diagnóstico se perdió sobre todo si la historia no recogía delirios ni ánimo deprimido (U441)."
    ]
   ],
   "franja": null,
@@ -1516,8 +1516,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Pesan el antecedente de autolesión y la gravedad, haya o no delirio. Se pregunta por hipomanía y por bipolaridad en los padres, y se repite en cada recaída."
+    "Empírica · E4",
+    "La autolesión previa multiplicó por cinco el riesgo de suicidio; la psicosis no lo aumentó (U143). La bipolaridad de un progenitor anunció el cambio de diagnóstico más que la psicosis (U145)."
    ]
   ],
   "franja": null,
@@ -1576,8 +1576,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Si el paciente no come, no bebe o corre riesgo inmediato, la terapia electroconvulsiva no debe esperar a que fracasen dos combinaciones."
+    "Guía · E1",
+    "Con psicosis, riesgo suicida grave o deterioro físico, CANMAT admite la TEC como primera opción y pospone la psicoterapia hasta que ceda la psicosis (U086)."
    ]
   ],
   "franja": null,
@@ -1636,8 +1636,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Con episodios previos o síntomas residuales conviene no apresurar la retirada. Al mantener el antipsicótico se vigilan el peso, la cintura y el colesterol."
+    "E4 y guía E1",
+    "Los episodios previos, los síntomas residuales y la alteración psicomotora anunciaron la recaída (U153). Con fármacos que engordan se vigilan peso, glucosa y lípidos (U086)."
    ]
   ],
   "franja": null,
@@ -1696,8 +1696,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "No hay base para indicar mifepristona en la depresión psicótica. Un efecto llamativo en treinta pacientes pide confirmación antes que uso."
+    "Ensayo · E3",
+    "Los dos ensayos de confirmación fueron negativos (U156, U157). Hasta 2017 ningún fármaco tenía autorización en Estados Unidos para la depresión psicótica (U157)."
    ]
   ],
   "franja": null,
@@ -1730,7 +1730,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "Reconocer el delirio cambia la conducta: dos fármacos o terapia electroconvulsiva, vigilancia del suicidio y del giro bipolar, y prudencia al retirar el antipsicótico. La gravedad, por sí sola, no lo anuncia.",
+   "tesis": "CANMAT trata la forma psicótica con antidepresivo y antipsicótico o con terapia electroconvulsiva (U086). Retirar pronto la olanzapina eleva la recaída (U033). La gravedad no anuncia el delirio: en la cuarta parte de los casos el episodio no era grave (U140).",
    "grupos": [
     [
      "Establecido",
@@ -1855,8 +1855,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante un episodio mayor se pregunta cómo estaba la persona dos años antes. Una distimia previa pasa inadvertida si solo se explora el episodio."
+    "E4 y guía E1",
+    "Uno de cada cuatro pacientes con un episodio mayor arrastraba antes una depresión menor crónica (U161). CANMAT calcula que del 20 al 30 % pasa de los dos años (U086)."
    ]
   ],
   "franja": [
@@ -1920,8 +1920,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una mejoría de semanas no basta para dar el alta. Conviene pactar revisiones durante años y acordar qué señales anuncian la recaída."
+    "Guía · E1",
+    "Con episodios crónicos, maltrato infantil u otros factores de riesgo, CANMAT mantiene el antidepresivo dos años o más. En la persistente antepone la función a la remisión (U086)."
    ]
   ],
   "franja": [
@@ -1985,8 +1985,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Que alguien diga «siempre he sido así» no prueba que sea carácter. Merece un ensayo terapéutico y preguntar por hipomanía y por la familia."
+    "E4 y E2",
+    "Un trastorno de la personalidad no descarta la distimia: lo tenía el 70 % (U181). Los antidepresivos superan al placebo a corto plazo en la depresión persistente (U167)."
    ]
   ],
   "franja": [
@@ -2050,8 +2050,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una distimia sin tratar no se da por carácter hasta haber probado un fármaco a dosis y tiempo suficientes. Si no aporta nada, también hay que saber retirarlo."
+    "Metaanálisis · E2",
+    "A corto plazo, los antidepresivos superan al placebo (U167); el beneficio de mantenerlos es incierto (U178). Los ISRS se abandonan menos que los tricíclicos (U039)."
    ]
   ],
   "franja": null,
@@ -2110,8 +2110,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En la depresión crónica se ofrecen ambos tratamientos desde el inicio, sobre todo si hubo maltrato. La psicoterapia necesita continuidad después de la mejoría."
+    "E2 y E4",
+    "Combinar fármaco y CBASP superó a cada uno por separado (U170). Con trauma temprano, la psicoterapia superó al fármaco (U175)."
    ]
   ],
   "franja": null,
@@ -2144,7 +2144,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La cronicidad es un dato de primer orden, y no un adjetivo. Obliga a preguntar por los años anteriores al episodio, a tratar con fármaco y psicoterapia desde el inicio y a seguir a la persona cuando ya está bien.",
+   "tesis": "Uno de cada cuatro pacientes con un episodio mayor arrastraba antes una depresión menor crónica (U161). Iniciados juntos, el fármaco y CBASP superan a cada uno por separado (U170). La mayoría de las distimias de inicio temprano se recupera, y la mayoría de las recuperadas recae (U036).",
    "grupos": [
     [
      "Establecido",
@@ -2265,8 +2265,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Conviene avisar de que la mejoría puede tardar, empezar con dosis bajas y revisar pronto. Una ansiedad con agitación e irritabilidad obliga a pensar en un estado mixto."
+    "Guía · E1",
+    "Con ansiedad, CANMAT advierte de una respuesta peor y mantiene cualquier antidepresivo de primera línea. Con síntomas mixtos, aconseja contar con un psiquiatra (U086)."
    ]
   ],
   "franja": null,
@@ -2325,8 +2325,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Un serotoninérgico o la terapia cognitiva sirven para empezar. El inhibidor de la monoaminooxidasa se guarda para cuando fallan. Antes se busca bipolaridad (Atlas, pp. 113–116)."
+    "Guía E1 y E3",
+    "CANMAT no asigna fármaco propio a la forma atípica y deja los IMAO en tercera línea (U086). La terapia cognitiva igualó a la fenelzina (U189). Bipolaridad: Atlas, pp. 113–116."
    ]
   ],
   "franja": [
@@ -2390,8 +2390,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Si hay hiperfagia e hipersomnia, se miden peso, cintura, glucosa y lípidos desde el principio, y se evita el antidepresivo que más engorda."
+    "Guía E1 y E4",
+    "CANMAT recomienda vigilar peso, glucosa y lípidos con los fármacos que engordan (U086). Quienes tenían este perfil ganaron más peso con el antidepresivo (U193)."
    ]
   ],
   "franja": null,
@@ -2450,8 +2450,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Hay que preguntar por la tensión interior, la ira y los pensamientos que se agolpan. El paciente rara vez los refiere por su cuenta, y obligan a valorar el riesgo de suicidio."
+    "Experto E6 y E4",
+    "Koukopoulos describe tensión interior, ira y pensamientos que se agolpan (U196). Dos síntomas maníacos en el agitado se asociaron a más ideas de suicidio (U201)."
    ]
   ],
   "franja": null,
@@ -2510,8 +2510,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Si un antidepresivo trae insomnio, ira o tensión insoportable, se reconsidera el diagnóstico antes de subir la dosis. El riesgo de suicidio se valora ese mismo día."
+    "Guía · E1",
+    "Al empezar un antidepresivo en la depresión mixta, CANMAT pide vigilar la agitación, las ideas suicidas y el paso a la manía, y contar con un psiquiatra (U086)."
    ]
   ],
   "franja": null,
@@ -2544,7 +2544,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La ansiedad avisa de una remisión lenta; la atipicidad, de un riesgo metabólico; la mixticidad, de un posible daño con el antidepresivo. Se preguntan siempre, porque el recuento de criterios del episodio no los revela.",
+   "tesis": "La depresión ansiosa remite menos y más tarde (U042, U183). El aumento de apetito y peso se asocia a la predisposición genética a la obesidad (U029, U193). El daño del antidepresivo en la depresión mixta consta solo en series clínicas (U195, U197).",
    "grupos": [
     [
      "Establecido",
@@ -2665,8 +2665,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "No reunir criterios no equivale a estar bien. Se explica el riesgo, se fija una revisión y se pregunta por episodios anteriores: con ellos, es un residuo."
+    "E2 y E4",
+    "La subumbral aumenta el riesgo de depresión mayor (U207) y empeora la salud percibida (U208). Tras un episodio, el síntoma leve es residuo y anuncia recaída (U047)."
    ]
   ],
   "franja": null,
@@ -2729,8 +2729,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La meta es que no queden síntomas. Sueño, energía y concentración se preguntan uno por uno antes de hablar de curación o de retirar el fármaco."
+    "Guía · E1",
+    "CANMAT fija como meta la remisión y pide identificar y tratar los síntomas residuales, porque anuncian la recurrencia (U086)."
    ]
   ],
   "franja": null,
@@ -2789,8 +2789,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Sin antecedentes se propone seguimiento activo y psicoterapia. Con episodios graves previos o un residuo, el umbral para tratar con fármaco es más bajo."
+    "Guía E1 y E2",
+    "En el episodio leve y de poco riesgo, CANMAT prefiere la psicoterapia (U086). En la depresión menor el antidepresivo no superó al placebo (U214)."
    ]
   ],
   "franja": [
@@ -2854,8 +2854,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La pregunta útil es si disfrutaría de algo bueno hoy. Si la respuesta es sí y falta un porqué, se trabaja el sentido, el dolor y el apoyo antes que el fármaco."
+    "Empírica · E4 y E2",
+    "A la desmoralización la distingue la incompetencia percibida; a la depresión, la anhedonia (U228). Crece con los síntomas físicos mal controlados y el aislamiento (U227)."
    ]
   ],
   "franja": null,
@@ -2914,8 +2914,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antes de los seis meses se acompaña y se vigila el riesgo. Después, si la vida sigue detenida, se ofrece terapia del duelo, y la depresión se trata si coexiste."
+    "E2 y E3",
+    "La psicoterapia tuvo más efecto a partir de los seis meses de la pérdida (U224). El citalopram no mejoró el duelo, pero sí la depresión que lo acompaña (U223)."
    ]
   ],
   "franja": null,
@@ -2948,7 +2948,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "Por debajo del umbral decide la historia. El residuo de una depresión mayor es enfermedad activa; el síntoma nuevo pide seguimiento y psicoterapia; la pérdida y la falta de sentido piden otro trabajo, y no un antidepresivo por defecto.",
+   "tesis": "El síntoma que queda tras una depresión mayor anuncia la recaída (U211, U048). En la depresión subumbral, la psicoterapia reduce los episodios nuevos durante un año (U215). En la depresión menor, el antidepresivo no se distingue del placebo (U214).",
    "grupos": [
     [
      "Establecido",
@@ -3073,8 +3073,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En el varón irritable que bebe más o se arriesga, se explora depresión. En la adolescente, se pregunta por la relación temporal con la regla y la anticoncepción."
+    "Empírica · E4",
+    "Al contar la ira, el consumo y las conductas de riesgo, hubo tanta depresión en hombres como en mujeres (U230). La asociación con la píldora fue mayor de los 15 a los 19 años (U231)."
    ]
   ],
   "franja": null,
@@ -3133,8 +3133,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Primero el diario. Si los síntomas no desaparecen tras la regla, se piensa en una depresión que empeora con el ciclo, y se trata como depresión."
+    "Manual",
+    "La CIE-11 pide confirmar la relación con un diario de dos ciclos y que los síntomas cedan en la semana posterior a la regla (N02)."
    ]
   ],
   "franja": null,
@@ -3197,8 +3197,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antes de recetar un antidepresivo, se pregunta por manía e hipomanía propias y familiares. El 19,3 % de las positivas tenía ideas de hacerse daño: se pregunta siempre."
+    "Empírica · E4",
+    "Con un cribado positivo tras el parto, el 22,6 % tenía un trastorno bipolar y el 19,3 %, ideas de hacerse daño (U239)."
    ]
   ],
   "franja": null,
@@ -3261,8 +3261,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se decide antes de la concepción si se puede. Con episodios graves previos, se mantiene lo que funcionó; con episodio leve y remitido, cabe retirar despacio y con psicoterapia."
+    "Guía · E1",
+    "CANMAT aconseja estabilizar el ánimo antes de la concepción, explicar el riesgo de recaída a quien piense dejar el antidepresivo y no bajarlo cerca del parto (U059)."
    ]
   ],
   "franja": null,
@@ -3325,8 +3325,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La sertralina sigue siendo un comienzo razonable si se da el pecho. La rapidez pesa cuando la madre está grave y no puede esperar semanas; con riesgo inminente, se ingresa."
+    "Guía · E1",
+    "CANMAT deja en primera línea del posparto sertralina, citalopram y escitalopram, y admite los neuroesteroides fuera de la lactancia mientras falten datos sobre ella (U059)."
    ]
   ],
   "franja": null,
@@ -3385,8 +3385,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antidepresivo o psicoterapia como en cualquier otra edad. El estradiol se valora con ginecología cuando hay sofocos o insomnio, y como complemento."
+    "Guía · E1",
+    "El panel deja en primera línea los antidepresivos y la psicoterapia. El estradiol, sin autorización para la depresión, ayuda sobre todo a quien tiene además sofocos (U258)."
    ]
   ],
   "franja": null,
@@ -3419,7 +3419,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "Las transiciones hormonales revelan en algunas mujeres una vulnerabilidad al cambio, y no una depresión de otra clase. Por eso se pregunta por la relación con cada etapa y por la bipolaridad, y se trata según la gravedad y los episodios anteriores.",
+   "tesis": "En el trastorno disfórico premenstrual las hormonas son normales y la respuesta a su cambio no lo es (U235, U236). Tras un cribado positivo en el posparto, el 22,6 % tenía un trastorno bipolar (U239). Dejar el antidepresivo en el embarazo pesa más si la depresión es grave o recurrente (U245).",
    "grupos": [
     [
      "Establecido",
@@ -3544,8 +3544,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En un niño deprimido se preguntan los antecedentes familiares de manía. En un adolescente se exploran además ansiedad, consumo y escuela."
+    "Empírica · E4",
+    "La manía de padres o abuelos predijo la bipolaridad en la depresión infantil (U264). En el adolescente, la continuidad dependió de ansiedad, consumo y conducta oposicionista (U265)."
    ]
   ],
   "franja": null,
@@ -3608,8 +3608,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En la depresión leve se empieza por psicoterapia y seguimiento. En la moderada o grave, fluoxetina con psicoterapia y visitas frecuentes el primer mes."
+    "Guía · E1",
+    "En la leve, NICE no empieza con fármacos. En la moderada o grave, la fluoxetina va siempre con psicoterapia y, por ejemplo, contacto semanal el primer mes (N32)."
    ]
   ],
   "franja": null,
@@ -3672,8 +3672,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Por debajo de 25 años se avisa del riesgo, se acuerda con la familia a quién llamar y se ve al paciente en la primera semana."
+    "Guía · E1",
+    "En adolescentes y jóvenes, CANMAT pide advertir del riesgo antes de empezar, acordar un plan de seguridad y vigilar sobre todo las cuatro primeras semanas (U086)."
    ]
   ],
   "franja": null,
@@ -3736,8 +3736,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante una primera depresión tardía se mide la tensión, se explora la función ejecutiva y se pregunta a la familia por la iniciativa perdida."
+    "Guía E1 y E3",
+    "Ante un inicio tardío, CANMAT admite la neuroimagen para descartar una lesión (U086). La disfunción ejecutiva anunció recaída y síntomas residuales (U276)."
    ]
   ],
   "franja": null,
@@ -3800,8 +3800,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una primera depresión después de los 60 años justifica una exploración cognitiva al remitir y otra al año. En la demencia, el fármaco no es el primer paso."
+    "E3 y guía E1",
+    "En la demencia, ni sertralina ni mirtazapina superaron al placebo (U281). CANMAT aconseja neuroimagen si hay deterioro cognitivo nuevo o persistente (U086)."
    ]
   ],
   "franja": null,
@@ -3864,8 +3864,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta por caídas en cada visita y se mide el sodio al empezar un ISRS. Si remite, se mantiene el fármaco."
+    "Guía · E1",
+    "CANMAT aconseja considerar los electrolitos desde los 60 años, por la hiponatremia, y relaciona los ISRS con caídas y fracturas en el mayor (U086)."
    ]
   ],
   "franja": [
@@ -3903,7 +3903,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La depresión del adolescente obliga a pensar en lo que vendrá, y la que empieza en la vejez, en el estado del cerebro. En ambos extremos el fármaco ayuda menos de lo que se espera y exige vigilancia: de la conducta suicida en el joven, y de las caídas y el sodio en el mayor.",
+   "tesis": "La manía de padres o abuelos predijo la bipolaridad en la depresión infantil (U264). En el joven, el antidepresivo tiene un efecto medio pequeño (U269) y aumenta la ideación y la conducta suicidas (U272, U270). CANMAT relaciona los ISRS con caídas e hiponatremia en el mayor (U086).",
    "grupos": [
     [
      "Establecido",
@@ -4036,8 +4036,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En el enfermo médico pesan más la anhedonia, la culpa y la desesperanza que el cansancio o el peso. Se piden TSH, sodio y vitamina B12."
+    "Guía · E1",
+    "CANMAT aconseja hemograma y TSH para descartar causas tratables. Las demás pruebas dependen de lo que sugieran la historia o la exploración (U086)."
    ]
   ],
   "franja": null,
@@ -4100,8 +4100,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una depresión que ya existía antes del infarto se trata sin esperar. En la insuficiencia cardíaca o renal, se revisa la respuesta a las 8 o 12 semanas y se retira lo inútil."
+    "Ensayo · E3",
+    "La sertralina ayudó más a quienes ya habían tenido episodios (U308). En la insuficiencia cardíaca (U310) y en la renal (U311) no superó al placebo."
    ]
   ],
   "franja": null,
@@ -4164,8 +4164,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una PCR alta obliga a buscar otra causa: infección, obesidad, tabaco o enfermedad inflamatoria. No sirve para diagnosticar la depresión."
+    "Guía · E1",
+    "CANMAT no recomienda medir la PCR ni otros marcadores para elegir el antidepresivo de rutina, porque su efecto es pequeño (U086)."
    ]
   ],
   "franja": null,
@@ -4228,8 +4228,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "No se prescribe un antiinflamatorio para la depresión fuera de un ensayo. En quien ya lo necesita por otra enfermedad, el ánimo puede mejorar."
+    "E3 y E2",
+    "Con PCR mayor de 5 mg/l el infliximab ayudó; con valores menores salió peor (U077). Los metaanálisis favorables (U293) reúnen ensayos pequeños y sesgados."
    ]
   ],
   "franja": null,
@@ -4292,8 +4292,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Esperar para nombrar no es esperar para cuidar. El riesgo suicida se atiende el primer día, y la cronología se dibuja con el paciente."
+    "Manual; guía E1",
+    "La CIE-11 toma como referencia un mes sin consumo, según la sustancia (N02). CANMAT cuenta el alcohol entre los factores de riesgo suicida modificables (U086)."
    ]
   ],
   "franja": null,
@@ -4356,8 +4356,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Si la depresión es anterior al alcohol o grave, el antidepresivo empieza ya, junto con el tratamiento de la dependencia. Si no, se reevalúa a las cuatro semanas."
+    "Guía · E1",
+    "CANMAT mantiene la indicación del antidepresivo aunque haya comorbilidad y respalda la terapia cognitivo-conductual en la depresión con consumo de sustancias (U086)."
    ]
   ],
   "franja": null,
@@ -4420,8 +4420,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta sin juicio por la sustancia, la vía, la última sesión y los días de bajón. Se explora el suicidio en los días posteriores y se ofrece revisión del VIH."
+    "Experto · E6",
+    "El Plan Nacional sobre el Sida pide evitar juicios morales y cribar VIH y otras infecciones cada 3 a 6 meses si hay más riesgo (N33). La ideación suicida exige psiquiatría inmediata (N34)."
    ]
   ],
   "franja": [
@@ -4459,7 +4459,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La pregunta «¿es del cuerpo o de la mente?» se responde mal en una visita. Se responde mejor con fechas: qué empezó antes, qué cambió con la enfermedad, el fármaco o la droga, y qué queda cuando cesan.",
+   "tesis": "Gran parte de los síntomas depresivos del alcohólico cede en cuatro semanas de abstinencia (U317); en su peor momento, los síntomas no separan la forma inducida de la independiente (U298). CANMAT aconseja hemograma y TSH para descartar causas tratables (U086).",
    "grupos": [
     [
      "Establecido",
@@ -4592,8 +4592,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Además de la forma, se anota la dimensión que más pesa. «Melancólica con insomnio de madrugada» dice más que «depresión mayor grave»."
+    "Guía · E1",
+    "Para elegir tratamiento, CANMAT da más valor a la cognición, el sueño, el dolor, la fatiga o la anhedonia que a la mayoría de los especificadores (U086)."
    ]
   ],
   "franja": null,
@@ -4656,8 +4656,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta por lo que apetece, no solo por lo que se disfruta. Con pramipexol se vigilan náuseas, sueño y conductas impulsivas, y antes se descarta bipolaridad."
+    "Guía · E1",
+    "CANMAT no reconoce a ningún fármaco una ventaja demostrada sobre la anhedonia. El pramipexol, como añadido, queda en tercera línea y da sobre todo náuseas (U086)."
    ]
   ],
   "franja": [
@@ -4725,8 +4725,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se mira al paciente entrar, sentarse y contestar. El tiempo que tarda en responder aporta un dato que ningún cuestionario recoge."
+    "Experto · E6",
+    "La motricidad, el habla y el tiempo de reacción distinguen al deprimido del sano y de otros enfermos psiquiátricos (U331)."
    ]
   ],
   "franja": null,
@@ -4785,8 +4785,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante un deprimido mudo o inmóvil se exploran estos signos antes de añadir el antipsicótico de la p. 28. No hace falta esperar a todas las pruebas para tratar."
+    "Guía · E1",
+    "La guía británica pide tratar pronto, sin esperar siempre a todas las pruebas (D), y usar los antipsicóticos con cautela, por el síndrome neuroléptico maligno (S) (U444)."
    ]
   ],
   "franja": [
@@ -4854,8 +4854,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Al remitir el ánimo se pregunta por la lectura, el trabajo y los olvidos. Una baja laboral que termina con la remisión puede terminar demasiado pronto."
+    "Guía E1 y E2",
+    "La vortioxetina, el bupropión y los duales podrían mejorar la cognición más que los ISRS, según CANMAT (U086). El cambio fue nulo o pequeño en más del 95 % de las pruebas (U335)."
    ]
   ],
   "franja": [
@@ -4923,8 +4923,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "El insomnio residual se trata como un problema propio, con terapia cognitiva antes que con hipnóticos. El despertar precoz con angustia apunta a melancolía."
+    "Guía · E1",
+    "La guía europea sitúa primero la terapia cognitivo-conductual, también digital, y después los fármacos (U498). CANMAT trata el insomnio como residuo y factor de riesgo (U086)."
    ]
   ],
   "franja": null,
@@ -4987,8 +4987,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se piden dos inviernos seguidos con remisión en primavera. Ante un patrón claro se busca hipomanía estival, antes de la luz y antes del antidepresivo."
+    "Manual; E4",
+    "El DSM-5-TR exige dos años seguidos con ese patrón y remisión en la misma época (N01). La mayoría de los 29 primeros pacientes descritos era bipolar (U046)."
    ]
   ],
   "franja": [
@@ -5056,8 +5056,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Dos preguntas abren la entrevista: «¿qué era lo que le sostenía?» y «¿cómo pasa el tiempo para usted ahora?». Los prototipos orientan, no etiquetan."
+    "Experto · E6",
+    "La entrevista parte de los valores de la persona y de la estructura de su vulnerabilidad (U011)."
    ]
   ],
   "franja": null,
@@ -5090,7 +5090,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La forma dice a qué se parece el cuadro. La dimensión dice qué sufre este paciente, qué hay que medir y qué quedará por tratar cuando el ánimo mejore. La experiencia vivida dice qué ha perdido.",
+   "tesis": "La pérdida de interés y actividad predice menos remisión con tres antidepresivos (U324). Los déficits de memoria, atención y velocidad persisten tras la remisión (U333). El insomnio duplica el riesgo de una depresión posterior (U338, U339).",
    "grupos": [
     [
      "Establecido",
@@ -5223,8 +5223,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta por depresión, manía y suicidio en la familia, y también por quién crio al paciente. Tratar a un padre deprimido protege quizá a su hijo."
+    "Guía E1 y E4",
+    "CANMAT cuenta la historia familiar y el maltrato entre los factores de riesgo (U086). Cuando la madre remitió con tratamiento, bajaron los diagnósticos de sus hijos (U497)."
    ]
   ],
   "franja": [
@@ -5292,8 +5292,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una prueba de 5-HTTLPR no informa del riesgo de depresión. Una pregunta sobre maltrato en la infancia, sí."
+    "Guía E1 y E4",
+    "CANMAT no recomienda las pruebas farmacogenéticas de rutina (U086). El trauma infantil multiplicó por 1,66 el riesgo donde los genes candidatos no mostraron efecto (U067)."
    ]
   ],
   "franja": null,
@@ -5356,8 +5356,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ninguna puntuación poligénica sirve hoy para diagnosticar ni para elegir fármaco. La historia familiar sigue siendo más barata y más informativa."
+    "E4 y E2",
+    "La puntuación poligénica explica como mucho un 5,8 % de la susceptibilidad (U066). Un familiar de primer grado con depresión multiplica por 2,84 la posibilidad de tenerla (U064)."
    ]
   ],
   "franja": [
@@ -5425,8 +5425,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En el primer episodio se busca el acontecimiento. En el sexto, no encontrarlo no hace la depresión más «biológica», pero sí más propensa a volver."
+    "Empírica · E4",
+    "La falta de desencadenante puede indicar carga genética o muchos episodios previos, y no una enfermedad distinta (U361)."
    ]
   ],
   "franja": null,
@@ -5489,8 +5489,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta por humillación y abandono, no solo por golpes o abusos. Ante una depresión precoz, crónica o resistente, la pregunta es obligada."
+    "Guía E1 y E2",
+    "Los pacientes no siempre lo cuentan: CANMAT pide explorar con tacto el maltrato y el trauma (U086). El abuso y la negligencia emocionales fueron los más ligados a la depresión (U364)."
    ]
   ],
   "franja": [
@@ -5558,8 +5558,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se evita decir «le falta serotonina». Es más exacto decir que el fármaco actúa sobre un sistema que regula el ánimo, sin que conste un déficit."
+    "Revisión; guía E1",
+    "Una revisión de 2023 no halló pruebas de una falta de serotonina (U074). CANMAT pide explicar cómo actúa el tratamiento y deshacer los mitos sobre él (U086)."
    ]
   ],
   "franja": null,
@@ -5622,8 +5622,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "No hay indicación clínica de resonancia para elegir antidepresivo, psicoterapia o estimulación en la depresión."
+    "Guía · E1",
+    "CANMAT no ve apoyo para la neuroimagen de rutina ni recomienda el electroencefalograma para elegir el tratamiento (U086)."
    ]
   ],
   "franja": [
@@ -5691,8 +5691,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La resonancia se pide para descartar otra enfermedad, sobre todo con inicio tardío o signos neurológicos. No confirma una depresión."
+    "Guía · E1",
+    "CANMAT reserva la neuroimagen para los signos neurológicos, el deterioro cognitivo, los cambios bruscos de conducta y la primera depresión tardía (U086)."
    ]
   ],
   "franja": [
@@ -5855,8 +5855,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se reconstruyen los episodios previos con fechas, lugares y testigos. La respuesta «nunca había estado así» suele requerir una segunda pregunta."
+    "E4 y guía E1",
+    "Preguntado hacia atrás se olvidan episodios: del 16,9 al 19 %, frente al 41,4 % del seguimiento (U373). CANMAT aconseja completar la historia con terceros (U086)."
    ]
   ],
   "franja": null,
@@ -5919,8 +5919,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Al paciente se le puede decir que lo más probable es que mejore en meses. Eso no justifica esperar: la falta de respuesta se revisa en semanas, no al final del episodio."
+    "E4 y guía E1",
+    "La mediana del episodio fue de tres a seis meses (U050, U382). Si a las cuatro semanas no hay mejoría, CANMAT aconseja valorar subir la dosis o cambiar (U086)."
    ]
   ],
   "franja": null,
@@ -5983,8 +5983,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante un primer episodio no se anuncia una enfermedad de por vida. Se enseñan las señales de recaída y se pacta qué hacer si aparecen."
+    "E2 y guía E1",
+    "En la comunidad y en primaria, del 35 al 60 % se recupera de forma estable (U384). CANMAT aconseja enseñar a reconocer los primeros síntomas de recaída (U086)."
    ]
   ],
   "franja": [
@@ -6052,8 +6052,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta por lo que falta para estar como antes: sueño, interés, concentración, sexualidad. Y se decide si lo que queda es enfermedad, efecto del fármaco o biografía."
+    "Guía · E1",
+    "CANMAT aconseja mirar cada ítem de la escala y tratar lo que queda, como la anhedonia, el sueño o la cognición (U086)."
    ]
   ],
   "franja": [
@@ -6121,8 +6121,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se cuentan los episodios antes de decidir la duración del tratamiento. No se dice que «cada depresión daña el cerebro»: no está demostrado."
+    "Guía E1 y E4",
+    "CANMAT cuenta los episodios previos entre los factores para mantener el antidepresivo dos años o más (U086). Que la depresión progrese sigue en discusión (U049, U377)."
    ]
   ],
   "franja": null,
@@ -6185,8 +6185,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La pregunta por la hipomanía se repite en cada episodio, también a un familiar. «Unipolar» es un diagnóstico provisional durante los primeros años."
+    "E2 y guía E1",
+    "El riesgo de conversión desciende con el tiempo en la revisión (U379). Ante una mala respuesta, CANMAT pide reconsiderar un trastorno bipolar no detectado (U086)."
    ]
   ],
   "franja": [
@@ -6254,8 +6254,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se pregunta siempre y de forma directa. Se actúa sobre lo modificable: gravedad, desesperanza, alcohol, ansiedad y acceso a los medios."
+    "Guía · E1",
+    "CANMAT pide explorar el suicidio en la entrevista y actuar sobre lo modificable: desesperanza, ansiedad, psicosis, alcohol, sueño, dolor y acceso a medios letales (U086)."
    ]
   ],
   "franja": [
@@ -6323,8 +6323,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Es legítimo decir a quien sufre su primera depresión que tiene tantas posibilidades de no volver a pasarla como de repetirla."
+    "E4 y guía E1",
+    "Cerca de la mitad de los primeros episodios de la comunidad no se repitió en veintitrés años (U049). CANMAT mantiene el antidepresivo de seis a doce meses tras la remisión (U086)."
    ]
   ],
   "franja": [
@@ -6487,8 +6487,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Con diferencias tan cortas, la elección se apoya en los efectos adversos, la respuesta previa y la forma de la depresión."
+    "Guía · E1",
+    "CANMAT deja elegir cualquiera de primera línea según eficacia, efectos adversos, presentación clínica, coste y preferencia (U086)."
    ]
   ],
   "franja": [
@@ -6556,8 +6556,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Ante un ensayo aislado muy favorable conviene mirar si está registrado, cuántos ensayos hermanos tiene y quién lo financió."
+    "Empírica · E2",
+    "En los antidepresivos más recientes, más de la mitad de los ensayos negativos sigue sin publicarse de forma transparente (U388)."
    ]
   ],
   "franja": [
@@ -6625,8 +6625,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Además de la puntuación total se sigue lo que más pesa al paciente, con sus palabras, y se le pregunta si nota el cambio."
+    "Guía · E1",
+    "Según CANMAT, muchos pacientes valoran más la función y la calidad de vida que la ausencia de síntomas. Pide comentar con ellos la puntuación (U086)."
    ]
   ],
   "franja": null,
@@ -6685,8 +6685,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En la leve, la decisión gira en torno a la preferencia, los efectos adversos y el acceso a la psicoterapia. La puntuación por sí sola no decide."
+    "Guía · E1",
+    "En el episodio leve y sin riesgo, CANMAT prefiere la psicoterapia por su balance de beneficios y riesgos, y cuenta con la preferencia y el acceso (U086)."
    ]
   ],
   "franja": null,
@@ -6749,8 +6749,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Una mejoría a medias es compatible con no estar respondiendo al fármaco. Se revisa el diagnóstico y la pauta en vez de prolongarla sin más."
+    "Guía · E1",
+    "Si no hay un 20 % de mejoría a las cuatro semanas, CANMAT aconseja valorar un aumento de dosis o un cambio (U086)."
    ]
   ],
   "franja": [
@@ -6818,8 +6818,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antes de pasar de la zona óptima se comprueba que el fármaco se toma, que ha pasado tiempo suficiente y que no hay interacciones."
+    "Guía · E1",
+    "CANMAT pide revisar el diagnóstico, la comorbilidad y la toma, y pesar el aumento de dosis frente a sus efectos adversos (U086)."
    ]
   ],
   "franja": [
@@ -6887,8 +6887,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Dos fracasos bien hechos obligan a volver al diagnóstico: bipolaridad, melancolía, psicosis, trauma, consumo o enfermedad médica."
+    "Guía · E1",
+    "Causas de mala respuesta, según CANMAT: diagnóstico erróneo, como el bipolar no detectado, dosis, tiempo, toma irregular, trauma y comorbilidad (U086)."
    ]
   ],
   "franja": null,
@@ -6947,8 +6947,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La fecha de revisión se acuerda al prescribir. A los seis o doce meses de remisión se decide, no se renueva por costumbre."
+    "Guía · E1",
+    "CANMAT recomienda de seis a doce meses tras la remisión, y dos años o más si hay factores de riesgo de recurrencia (U086)."
    ]
   ],
   "franja": [
@@ -7012,8 +7012,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se avisa antes de empezar. Ante un malestar que aparece a los pocos días de bajar, se vuelve a la dosis previa y se observa si cede."
+    "Guía · E1",
+    "Si los síntomas son intensos al bajar, CANMAT aconseja volver a la dosis previa y seguir más despacio, o pasar a fluoxetina (U086)."
    ]
   ],
   "franja": [
@@ -7081,8 +7081,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La retirada se programa como un tratamiento más, con calendario, visitas y alguien a quien llamar."
+    "Guía · E1",
+    "CANMAT aconseja bajar durante semanas o meses, espaciar más los últimos pasos, sumar psicoterapia si se puede y vigilar con una escala (U086)."
    ]
   ],
   "franja": [
@@ -7245,8 +7245,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Antes de la primera receta se busca hipomanía, psicosis y riesgo suicida. Después se pregunta qué ha servido otras veces y qué efecto adverso no aceptaría."
+    "Guía · E1",
+    "CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad (U086)."
    ]
   ],
   "franja": [
@@ -7293,8 +7293,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se nombra la forma antes de elegir el tratamiento. Si el primero falla, esta tabla dice qué diagnóstico conviene volver a mirar."
+    "Guía · E1",
+    "Si el primero falla, CANMAT empieza por revisar el diagnóstico. Para elegir, solo da peso a dos especificadores: la psicosis y el patrón estacional (U086)."
    ]
   ],
   "franja": [
@@ -7344,8 +7344,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Entre fármacos parecidos deciden los efectos adversos y la preferencia. Lo que cambia el plan es la psicosis, la mixticidad o la catatonia."
+    "Guía · E1",
+    "CANMAT asigna tratamiento propio a la forma psicótica y a la catatónica, y deja las demás a los antidepresivos de primera línea (U086)."
    ]
   ],
   "franja": null,
@@ -7408,8 +7408,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Peso, tensión y vida sexual se anotan antes de empezar. Sin ese punto de partida, el efecto adverso se confunde después con la depresión."
+    "Guía · E1",
+    "CANMAT pide valorar la función sexual antes de empezar, preguntar por los efectos adversos en dos semanas y vigilar el peso si el fármaco engorda (U086)."
    ]
   ],
   "franja": null,
@@ -7472,8 +7472,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se mide la concentración cuando falta respuesta, hay efectos adversos o se añade un inhibidor de CYP2D6. Un electrocardiograma previo es prudente."
+    "Guía · E1",
+    "CANMAT reserva la concentración en sangre a los tricíclicos y a la mala respuesta, y el electrocardiograma, al cardiópata que toma fármacos que alargan el QT (U086)."
    ]
   ],
   "franja": [
@@ -7541,8 +7541,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "En quien tiene ideas suicidas se dispensa para pocos días o se elige otro fármaco. La nortriptilina es la opción de la clase con mejor balance."
+    "Guía · E1",
+    "Con riesgo de sobredosis, CANMAT prefiere los ISRS. Su plan de seguridad incluye retirar del entorno los medios y la medicación sobrante (U086)."
    ]
   ],
   "franja": null,
@@ -7605,8 +7605,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Solo con quien pueda seguir la dieta y enseñar una lista de fármacos prohibidos en cada urgencia. En España, la fenelzina no está registrada."
+    "Guía E1; registro",
+    "CANMAT deja los IMAO en tercera línea y pide explicar qué fármacos y alimentos evitar (U086). En España, la fenelzina no figura en el registro (N36)."
    ]
   ],
   "franja": null,
@@ -7669,8 +7669,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Encaja en quien ha perdido peso y no duerme. Se evita en la depresión con hiperfagia y riesgo metabólico, y el peso se revisa al mes."
+    "Guía · E1",
+    "CANMAT destaca su seguridad a corto plazo y advierte del apetito, el peso y el riesgo metabólico a largo plazo (U086)."
    ]
   ],
   "franja": [
@@ -7746,8 +7746,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "A dosis de hipnótico no es un segundo antidepresivo. Se avisa del mareo al levantarse y del priapismo. Con riesgo suicida se prescriben cantidades pequeñas."
+    "Ficha técnica; E4",
+    "Las fichas avisan de la hipotensión ortostática y del priapismo (N12, N13). El riesgo de la sobredosis aumentó con la dosis (U488)."
    ]
   ],
   "franja": [
@@ -7815,8 +7815,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Tiene sentido cuando importan la concentración o el sexo, y a dosis no máximas. En el metabolizador lento de CYP2D6 el tope son 10 mg."
+    "Guía E1; ficha",
+    "CANMAT la cita entre los fármacos con posible ventaja cognitiva y menos disfunción sexual (U086). En el metabolizador lento de CYP2D6, el máximo es 10 mg (N07)."
    ]
   ],
   "franja": null,
@@ -7883,8 +7883,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Sin la analítica previa no se empieza. Conviene en quien rechaza la sedación, el peso o la disfunción sexual, y se pregunta por el alcohol."
+    "Ficha; guía E1",
+    "El control de las enzimas hepáticas antes y durante el tratamiento es obligatorio (N09). CANMAT la cita entre los que menos alteran la función sexual (U086)."
    ]
   ],
   "franja": null,
@@ -7947,8 +7947,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Es una opción razonable cuando coinciden depresión y dolor neuropático. Se vigilan la tensión y la glucosa, y se retira despacio."
+    "Guía · E1",
+    "CANMAT atribuye a la duloxetina y otros duales más beneficio si hay dolor. Advierte de la tensión y de un riesgo moderado de síntomas de retirada (U086)."
    ]
   ],
   "franja": null,
@@ -8011,8 +8011,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Se reserva a dos fracasos bien documentados. Antes se miden la tensión y se pregunta por aneurisma, psicosis y consumo. En bipolares, véase el Atlas, p. 818."
+    "Ficha técnica",
+    "La ficha europea la limita a quien no respondió a dos antidepresivos. La contraindican un aneurisma, una hemorragia cerebral o un infarto reciente (N06). En bipolares: Atlas, p. 818."
    ]
   ],
   "franja": [
@@ -8080,8 +8080,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Pesan más la formación del terapeuta, la alianza y lo que la persona prefiere que la escuela. Un fracaso con una terapia no descarta otra."
+    "Guía · E1",
+    "CANMAT elige la psicoterapia por eficacia, disponibilidad y preferencia. Sus resultados valen para terapeutas formados, no para mezclas de técnicas (U086)."
    ]
   ],
   "franja": [
@@ -8149,8 +8149,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "Quien respondió a medias pide añadir. Quien no notó nada pide cambiar. En ambos casos se fija una fecha para retirar lo que no sirvió."
+    "Guía · E1",
+    "CANMAT aconseja cambiar si no hubo respuesta o se tolera mal, y añadir si la respuesta fue parcial (U086)."
    ]
   ],
   "franja": [
@@ -8218,8 +8218,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "La quetiapina es accesible y engorda. La esketamina pide medios. El litio exige analíticas y conserva su sitio si hay recurrencias o riesgo suicida."
+    "Guía · E1",
+    "CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086)."
    ]
   ],
   "franja": [
@@ -8287,8 +8287,8 @@
    ],
    [
     "Para la consulta",
-    "Orientación",
-    "A quien pregunta se le explica que fuera de un ensayo no hay pauta segura. Se indaga en psicosis y bipolaridad, propias y familiares, y en la automedicación."
+    "Registro de ensayo",
+    "El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35)."
    ]
   ],
   "franja": [
@@ -8326,7 +8326,7 @@
   "franja": null,
   "paneles": [],
   "sintesis": {
-   "tesis": "La elección empieza por la forma y la gravedad, sigue por lo que cada persona no quiere pagar en peso, sueño o sexo y termina con una fecha para decidir si sirve. Ningún paso de la escalera sustituye a revisar el diagnóstico.",
+   "tesis": "CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad, y preguntar por los efectos adversos en dos semanas. Si el primer tratamiento falla, empieza por revisar el diagnóstico (U086).",
    "grupos": [
     [
      "Establecido",
@@ -8708,6 +8708,18 @@
  },
  {
   "p": 151,
+  "parte": "BIBLIOGRAFÍA",
+  "titulo": "Fuentes",
+  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
+  "fuentes": "",
+  "prosa": [],
+  "concl": [],
+  "franja": null,
+  "paneles": [],
+  "sintesis": null
+ },
+ {
+  "p": 152,
   "parte": "BIBLIOGRAFÍA",
   "titulo": "Fuentes",
   "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",

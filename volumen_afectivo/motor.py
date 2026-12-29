@@ -432,7 +432,7 @@ def carta(c, S, num, folio, total):
     xl, xr = X[2]
     hl = g.par(xl + 10, 0, xr - 6, esc(S['cards'][2]), z + 0.4, None, draw=False)
     g.rect(xl, tt, xr + 4, tt + hl + 30, acc, r=4, alpha=0.10)
-    g.text(xl + 10, tt + 17, 'Lectura clínica', B, 12.4, acc)
+    g.text(xl + 10, tt + 17, 'Para la consulta', B, 12.4, acc)
     g.par(xl + 10, tt + 22, xr - 6, esc(S['cards'][2]), z + 0.4, None)
     t = tt + hl + 38
     for a_, b_ in comm:

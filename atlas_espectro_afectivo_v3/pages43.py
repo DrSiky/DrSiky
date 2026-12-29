@@ -333,8 +333,9 @@ def psychdep(n, part):
         dict(title='Épocas distintas', pill='I', body=[
             'Los datos de Berlín abarcan ingresos de 1981–2001 con criterios de su época; la revisión de 2026 reúne estudios heterogéneos. '
             'Las cifras no se suman.']),
-        dict(title='Lectura clínica', pill='I', body=[
-            'Una depresión con psicosis obliga a explorar el espectro bipolar (pp. 42–43); no basta para diagnosticarlo.'])],
+        dict(title='Orienta, no diagnostica', pill='H · P63', body=[
+            'La psicosis en la depresión figura entre los rasgos que orientan a bipolar, sin ser patognomónica (P63; '
+            'pp. 42–43).'])],
         556, X3, where='psychdep', bsize=11.6, lead=16.4)
     return it
 

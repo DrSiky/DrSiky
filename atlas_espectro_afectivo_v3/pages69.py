@@ -224,8 +224,8 @@ def trbd69(n, part):
             'Los añadidos con señal en la depresión resistente (modafinilo, armodafinilo, pramipexol) se apoyan en pocos '
             'ensayos y en evidencia de calidad baja.']),
         dict(title='Lectura en el atlas', pill='I', body=[
-            'La combinación y la clozapina, ya tratadas en la p. %s, siguen siendo la referencia; estos datos se añaden como '
-            'evidencia secundaria.' % pg_old(159)])],
+            'La combinación (P87) y la clozapina (P99) se tratan en la p. %s; estos datos se añaden como evidencia '
+            'secundaria.' % (pg_old(159))])],
         max(tl, tr) + 12, X3, where='trbd69', bsize=12.0, lead=16.8)
     return it
 

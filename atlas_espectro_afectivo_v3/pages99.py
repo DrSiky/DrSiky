@@ -170,9 +170,10 @@ def fenclock(n, part):
             'Kent, Nelson y Northoff (2023) sitúan la depresión y la manía entre las alteraciones del tiempo vivido «de nivel macro», en '
             'un mapa heurístico de ocho diagnósticos. Kyzar y Denfield (2023) defienden que la fenomenología de la manía y la psicosis '
             'genere hipótesis para la neurociencia. Son propuestas, no marcadores.']),
-         dict(title='Preguntas para la entrevista', pill='I', body=[
-            '«¿Qué espera de los próximos meses? ¿Podría salir algo mal?» «Lo que le ocurrió en otros episodios, ¿le sirve para lo que '
-            'viene?» «¿El tiempo va más deprisa, más despacio o igual?» Enriquecen la descripción; no se puntúan ni orientan el diagnóstico.'])],
+         dict(title='Lo que recogió la entrevista', pill='E · P909', body=[
+            'El estudio cualitativo de Martin (2019) describe tres rasgos: un futuro que se espera bueno, lo ya '
+            'vivido que no corrige esa expectativa y un insight asimétrico (P909). Describe la vivencia; no '
+            'diagnostica.'])],
         'fenclock')
 
 
@@ -363,12 +364,12 @@ def fenmixed(n, part):
             'Tellenbach describe la desesperación premelancólica como ir y venir sin poder decidir, con inquietud frenética y lo '
             'sucesivo vuelto simultáneo (p. %d). La tradición la sitúa antes de la melancolía; su relación con lo mixto es una pregunta '
             'abierta.' % pg_new('fentypus')]),
-         dict(title='Riesgos de uso', pill='I', body=[
-            'Llamar mixto a toda mezcla de rasgos vividos; leer la fenomenología como criterio diagnóstico; romantizar la manía como '
-            'apertura o la depresión como profundidad; extender lo hallado en manía sin comorbilidad a episodios con consumo.']),
-         dict(title='Qué registrar en una fase mixta', pill='I', body=[
-            'Con las palabras de la persona: qué espera del futuro y con qué tono, el ritmo vivido, qué hace con lo ya vivido y cómo está '
-            'el contacto con los demás. Es descripción, no escala ni especificador.'])],
+         dict(title='Alcance', pill='I', body=[
+            'Ninguna de estas lecturas propone un criterio diagnóstico. El estudio cualitativo de la manía fue '
+            'pequeño (P909), y faltan estudios de este tipo diseñados para las fases mixtas.']),
+         dict(title='Lo medido en la fase mixta', pill='E · P921', body=[
+            'La excitación, la inhibición y la reactividad emocional separaron tres grupos en el bipolar I agudo '
+            '(P921). El mixto se distinguió por la reactividad y no por la tristeza, que fue igual en los tres.'])],
         'fenmixed')
 
 
@@ -422,9 +423,9 @@ def fenmatrix(n, part):
          dict(title='Lo que queda abierto', pill='I', body=[
             'Cómo se relacionan la velocidad vivida y la estructura de la anticipación (P909); si la asimetría inductiva de la manía se '
             'confirma con pruebas experimentales; y cómo se vive el paso de un polo a otro, que nadie ha estudiado con entrevistas.']),
-         dict(title='Uso clínico', pill='I', body=[
-            'Aporta lenguaje para la entrevista y la formulación del caso, y una manera de entender por qué la persona en manía no '
-            'incorpora el riesgo. No decide un diagnóstico ni evalúa por sí sola el riesgo.'])],
+         dict(title='Insight asimétrico', pill='H · P909', body=[
+            'La expectativa positiva sin freno explicaría por qué la persona en manía no incorpora la evidencia '
+            'contraria (P909). No es un criterio diagnóstico ni una medida del riesgo.'])],
         'fenmatrix')
 
 

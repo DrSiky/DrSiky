@@ -262,7 +262,7 @@ def arifile(n, part):
         ['Depósito', 'Maintena en el mantenimiento del TB I desde el 27-jul-2017 (N70, P818).',
          'Maintena, solo en la esquizofrenia (D09).', 'El inyectable mensual en el TB es uso fuera de ficha en España.'],
         ['Impulsos', 'Cambio de seguridad del 3-may-2016 (N70).', 'La ficha pide preguntar por estas conductas (D09).',
-         'Coinciden en el riesgo; conviene preguntarlo activamente.'],
+         'Coinciden en el riesgo.'],
     ]
     _tab(it, 68, t2 + 50, [110, 340, 330, 270], ['Aspecto', 'EE. UU. · N58, N70', 'España · D09 (AEMPS)', 'Lectura (I)'],
          rows2, size=9.5, lead=12.0, pad=4.4, where='arifile-atl', ymax=620)

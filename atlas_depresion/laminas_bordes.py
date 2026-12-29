@@ -4,6 +4,7 @@ trastorno de adaptación, y duelo prolongado.
 A texto completo: Judd 1998, Conradi 2011, Ayuso-Mateos 2010, Zhang 2023, Barbui 2011, Shear 2016. El resto se cita por su resumen."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_mixta import _pal
@@ -67,8 +68,7 @@ def subumbral(c, n):
          'salud que quien no tiene síntomas.'),
         ('Qué no demuestra', 'Límite', 'Que la mayoría enferme. Una razón de incidencias compara dos grupos y no dice cuántas '
          'personas concretas pasarán a depresión mayor.'),
-        ('Para la consulta', 'Orientación', 'No reunir criterios no equivale a estar bien. Se explica el riesgo, se fija una revisión y se pregunta por '
-         'episodios anteriores: con ellos, es un residuo.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -127,8 +127,7 @@ def doceanos(c, n):
          'la recaída temprana.'),
         ('Qué no demuestra', 'Límite', 'Que ocurra igual fuera de los centros especializados. La serie de doce años procede de cinco centros '
          'universitarios de Estados Unidos.'),
-        ('Para la consulta', 'Orientación', 'La meta es que no queden síntomas. Sueño, energía y concentración se preguntan uno por uno antes de hablar '
-         'de curación o de retirar el fármaco.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -187,8 +186,7 @@ def bajoumbral(c, n):
          'mostrado beneficio en la depresión menor.'),
         ('Qué no demuestra', 'Límite', 'Que el fármaco no sirva a nadie. Los seis ensayos suman 468 pacientes, y su intervalo no descarta un beneficio '
          'modesto.'),
-        ('Para la consulta', 'Orientación', 'Sin antecedentes se propone seguimiento activo y psicoterapia. Con episodios graves previos o un residuo, el '
-         'umbral para tratar con fármaco es más bajo.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Noetel 2024',))
     h.franja('El ejercicio', 'En 218 ensayos con 14.170 participantes, caminar o correr (−0,62 desviaciones), el yoga (−0,55) y el entrenamiento de fuerza (−0,49) redujeron la depresión frente a controles activos. La certeza es baja o muy baja ({0}).'.format(*fr),
              'Respaldada por ensayo · E2', '{0} (218 ensayos, 2024; E2)'.format(*fr))
@@ -270,8 +268,7 @@ def desmoralizacion(c, n):
          'de los desmoralizados.'),
         ('Qué se discute', 'E2 y E6', 'Si es un trastorno. La CIE-11 la recoge solo como síntoma (%s, p. 560), y los instrumentos que la miden usan '
          'definiciones distintas (%s).' % (w, te)),
-        ('Para la consulta', 'Orientación', 'La pregunta útil es si disfrutaría de algo bueno hoy. Si la respuesta es sí y falta un porqué, se trabaja el '
-         'sentido, el dolor y el apoyo antes que el fármaco.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -332,8 +329,7 @@ def prolongado(c, n):
          'depresión que lo acompaña.'),
         ('Qué se discute', 'E6', 'Dónde acaba el duelo. El plazo difiere entre manuales y depende de la cultura, y las cifras de frecuencia varían mucho '
          'entre estudios.'),
-        ('Para la consulta', 'Orientación', 'Antes de los seis meses se acompaña y se vigila el riesgo. Después, si la vida sigue detenida, se ofrece terapia '
-         'del duelo, y la depresión se trata si coexiste.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -341,8 +337,7 @@ def sintesis8(c, n):
     r = _r(n)
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Los bordes: leve no siempre es menor',
              'Un mismo síntoma leve significa cosas distintas según lo que lo precede: un episodio anterior, una pérdida, una enfermedad o nada.',
-             'Por debajo del umbral decide la historia. El residuo de una depresión mayor es enfermedad activa; el síntoma nuevo pide seguimiento y '
-             'psicoterapia; la pérdida y la falta de sentido piden otro trabajo, y no un antidepresivo por defecto.', [
+             'El síntoma que queda tras una depresión mayor anuncia la recaída (%s, %s). En la depresión subumbral, la psicoterapia reduce los episodios nuevos durante un año (%s). En la depresión menor, el antidepresivo no se distingue del placebo (%s).' % (r('Paykel 1995'), r('Judd 2000'), r('Buntrock 2024'), r('Barbui 2011'),), [
         ('Establecido', [
             ('El 11 % de la población tiene depresión subumbral, y su riesgo de depresión mayor se multiplica por dos o tres.', 'Empírica · E2 · %s · %s' % (
                 r('Zhang 2023', 'Lee 2019'), p('subumbral'))),

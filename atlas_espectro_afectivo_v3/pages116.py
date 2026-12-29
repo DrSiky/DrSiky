@@ -105,8 +105,8 @@ def kls13(n, part):
             'En una fase reciente de «hipersomnia» hubo algo más de 10 horas de sueño, seguidas de días con menos de 5 y un ritmo '
             'irregular: un patrón afectivo, no de Kleine-Levin.']),
          dict(title='Lectura', pill='I', body=[
-            'Ante hipersomnia episódica con confusión y desrealización, conviene descartar un trastorno del sueño antes de hablar '
-            'de depresión resistente; las causas médicas, en la p. %d.' % pg_old(49)])],
+            'En este caso, la hipersomnia episódica con confusión y desrealización era un trastorno del sueño y no '
+            'una depresión resistente (P984); las causas médicas, en la p. %d.' % (pg_old(49))])],
         'kls13')
     _note(it, 380, 'Qué separa los dos cuadros en este caso (P984)', [
         'Los episodios de Kleine-Levin eran breves y estereotipados: alrededor de una semana, con hipersomnia, confusión, '

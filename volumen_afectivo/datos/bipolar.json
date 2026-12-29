@@ -8051,7 +8051,7 @@
    "a": 810,
    "z": 834,
    "q": "¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?",
-   "qnote": "La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.",
+   "qnote": "La resistencia se declara después de descartar la pseudorresistencia (P98). CANMAT/ISBD pide valorar el riesgo suicida en todas las visitas (P91). Ninguna escala predice el caso individual.",
    "ideas": [
     [
      "1 · Antes de la resistencia, la pseudorresistencia",
@@ -21084,6 +21084,14 @@
    "Br J Psychiatry. 2009;194(3):260-5.",
    "10.1192/bjp.bp.107.040485",
    "19252157"
+  ],
+  [
+   "P1490",
+   "Postpartum Psychosis: Madness, Mania, and Melancholia in Motherhood.",
+   "Veerle Bergink, Natalie Rasgon, Katherine L Wisner",
+   "Am J Psychiatry. 2016;173(12):1179-1188.",
+   "10.1176/appi.ajp.2016.16040454",
+   "27609245"
   ],
   [
    "L32",

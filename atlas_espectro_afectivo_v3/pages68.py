@@ -113,8 +113,8 @@ def mixgen(n, part):
             'Menos del 5 % de los primeros episodios fue mixto en 2001. En el registro danés, la proporción creció con los '
             'episodios en las mujeres: lo mixto sería sobre todo un fenómeno del curso avanzado.']),
         dict(title='Lectura en el atlas', pill='I', body=[
-            'Antes de comparar cifras de lo mixto conviene comprobar la regla, el tipo de episodio y el sexo de la muestra. El '
-            'mismo paciente puede ser mixto con una definición y puro con otra.'])],
+            'Las cifras de lo mixto cambian con la regla, el tipo de episodio y el sexo de la muestra. El mismo '
+            'paciente puede ser mixto con una definición y puro con otra.'])],
         616, X3, where='mixgen', bsize=10.6, lead=14.8)
     return it
 
@@ -226,9 +226,9 @@ def bipdep(n, part):
         dict(title='Lo que pregunta la SCID', pill='E · P513', body=[
             'La pregunta sobre el impacto funcional desplaza diagnósticos entre bipolar I y II. Preguntar por la hiperactividad '
             'además del ánimo detecta más hipomanías.']),
-        dict(title='Lectura en el atlas', pill='I', body=[
-            'La edad de inicio en torno a los 20 años y la historia familiar son los datos de más peso al sospechar bipolaridad '
-            'en una depresión, siempre como probabilidad.'])],
+        dict(title='Lectura en el atlas', pill='H · P63', body=[
+            'El inicio antes de los 20 años y la historia familiar figuran entre los rasgos que orientan a bipolar en '
+            'una depresión, sin ser patognomónicos (P63).'])],
         612, X3, where='bipdep', bsize=10.6, lead=14.8)
     return it
 

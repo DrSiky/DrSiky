@@ -145,8 +145,8 @@ def pal19(n, part):
             'No se calcula cuando un NNT es negativo, como el de la paliperidona en la depresión, ni distingue un fármaco eficaz '
             'en ambos polos de otro ineficaz en los dos.']),
          dict(title='Lectura', pill='I', body=[
-            'La India y Alemania dan repartos opuestos con la misma regla. Antes de usar la polaridad para elegir el '
-            'mantenimiento hay que saber qué regla y qué población la definen.'])],
+            'La India y Alemania dan repartos opuestos con la misma regla: la polaridad dominante depende de la regla y de la '
+            'población que la definen (P1100).'])],
         'pal19')
     _extra(it, 405, 'Sin polaridad definida con la regla de Barcelona (P1100, P1101)',
            [('Barcelona, 701 (2023)', 61.9, '61,9 %'), ('Cinco centros, 928 TB I (2012)', 47.3, '47,3 %'),

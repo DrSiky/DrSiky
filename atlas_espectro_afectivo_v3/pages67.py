@@ -197,11 +197,11 @@ def poltime(n, part):
             'En los dos estudios, el bipolar II pasa más tiempo enfermo y deprimido y tiene más intentos; el bipolar I ingresa más. '
             'Gravedad del episodio y carga del curso son dimensiones distintas.']),
         dict(title='Medir el tiempo', pill='I', body=[
-            'La autoevaluación diaria registra hipomanías breves que la entrevista semanal pierde, y la razón entre polos baja de '
-            '37 a 1 hasta casi 4 a 1. Conviene fechar y nombrar el método al citar estas razones.']),
-        dict(title='Lectura en el atlas', pill='I', body=[
-            'La depresión domina el tiempo en ambos tipos. Ante un bipolar II, la pregunta útil no es si la hipomanía fue grave, '
-            'sino cuántas fases depresivas lleva y cuánto duran los intervalos.'])],
+            'La autoevaluación diaria registra hipomanías breves que la entrevista semanal pierde, y la razón entre '
+            'polos baja de 37 a 1 hasta casi 4 a 1. La razón depende del método.']),
+        dict(title='Lectura en el atlas', pill='E · P509, P511', body=[
+            'La depresión domina el tiempo en ambos tipos. Lo que separa al bipolar II es el tiempo deprimido y los '
+            'intentos, no la gravedad de la hipomanía (P509, P511).'])],
         616, X3, where='poltime', bsize=10.6, lead=14.8)
     return it
 
@@ -315,8 +315,7 @@ def impulsud(n, part):
     para(it, 619, yy + 40, 'La revisión de Swann sitúa al bipolar como el trastorno del eje I con más comorbilidad por consumo y '
          'propone tres mecanismos comunes: impulsividad, sensibilidad a la recompensa y sensibilización conductual. El consumo '
          'empeoraría el curso por esta misma vía, además de por sus efectos directos.', 504, size=9.2, lead=12.2, color=INK)
-    para(it, 619, yy + 118, 'I · La impulsividad rasgo une el bipolar, la agresión, el intento de suicidio y el consumo. En la '
-         'consulta conviene medirla fuera del episodio y no atribuirla solo al consumo activo.', 504, size=9.2, lead=12.2,
+    para(it, 619, yy + 118, 'I · La impulsividad rasgo une el bipolar, la agresión, el intento de suicidio y el consumo.', 504, size=9.2, lead=12.2,
          color=GRAY)
     card_row(it, [
         dict(title='Lo que mide la BIS-11', pill='E', body=[
@@ -326,8 +325,8 @@ def impulsud(n, part):
             'La impulsividad del bipolar superó a la del antisocial. Con ambos diagnósticos, la gravedad se sumó: más intentos y '
             'más episodios que con cualquiera de los dos por separado.']),
         dict(title='Relación con el chemsex', pill='I', body=[
-            'En el consumo sexualizado se suman la impulsividad rasgo y la búsqueda de recompensa. Las cifras de esta lámina son de '
-            '2004–2012 y no se trasladan sin más a las sustancias actuales (p. ' + str(pg_old(95)) + ').'])],
+            'Las cifras de esta lámina son de 2004–2012, y ninguno de estos estudios midió el consumo sexualizado: no '
+            'se trasladan a las sustancias actuales (p. %d).' % (pg_old(95))])],
         612, X3, where='impulsud', bsize=10.6, lead=14.8)
     return it
 
@@ -489,8 +488,8 @@ def limort(n, part):
             'Maj (2003): el litio es antimaníaco y antisuicida, conserva el efecto profiláctico y lo limitan los abandonos y la '
             'recaída al retirarlo. Rihmer (2002): el riesgo suicida es máximo en el bipolar II.']),
         dict(title='Lectura en el atlas', pill='I', body=[
-            'Los datos de mortalidad y suicidio apuntan en la misma dirección que los ensayos, pero son observacionales. La '
-            'función renal y la adherencia condicionan el beneficio real.'])],
+            'Los datos de mortalidad y suicidio apuntan en la misma dirección que los ensayos, pero son '
+            'observacionales. Los abandonos y la recaída al retirarlo limitan el beneficio (P494).'])],
         502, X3, where='limort', bsize=10.6, lead=14.8)
     return it
 
@@ -546,9 +545,9 @@ def bpdrx(n, part):
         dict(title='Evaluar en remisión', pill='E · P527', body=[
             'Medido en remisión y con entrevista estructurada, menos de uno de cada tres bipolares cumple un trastorno de '
             'personalidad completo. En el episodio, el estado infla la cifra.']),
-        dict(title='Lectura en el atlas', pill='I', body=[
-            'Ante una comorbilidad con el límite, la psicoterapia validada sigue siendo la base (p. ' + str(pg_new('bpdcourse')) +
-            '). Los fármacos se orientan a los episodios bipolares, no al rasgo.'])],
+        dict(title='Lectura en el atlas', pill='H · P458', body=[
+            'La revisión de 2024 deja la psicoterapia como tratamiento de elección del límite, sin eficacia constante '
+            'de ningún fármaco sobre su núcleo (P458; p. %d).' % (pg_new('bpdcourse'))])],
         612, X3, where='bpdrx', bsize=10.6, lead=14.8)
     return it
 

@@ -100,8 +100,8 @@ def perugi11(n, part):
             'Con TLP, más hostilidad en la HSCL-90 (1,7 frente a 0,9), ideación paranoide y ansiedad, y un episodio más corto (7,3 '
             'frente a 14,0 meses). Los síntomas vegetativos no difirieron.']),
          dict(title='Lectura', pill='I', body=[
-            'La labilidad del límite y la sensibilidad al rechazo del atípico serían una misma matriz ciclotímica. Antes de hablar '
-            'de personalidad conviene medir el temperamento (p. %d).' % pg_new('cycperugi')])],
+            'Para los autores, la labilidad del límite y la sensibilidad al rechazo del atípico comparten una misma matriz '
+            'ciclotímica (P1060). El temperamento, en la p. %d.' % pg_new('cycperugi')])],
         'perugi11')
     _extra(it, 405, 'Odds ratio de TLP en la regresión logística (P1060, tabla 4)',
            [('Temperamento ciclotímico', 2.02, '2,02'), ('Personalidad narcisista', 1.81, '1,81'),

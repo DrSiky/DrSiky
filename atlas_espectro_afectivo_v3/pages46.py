@@ -1548,8 +1548,8 @@ def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
                   'Veintidós láminas sobre la resistencia al tratamiento, los coadyuvantes, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
-                  'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
-                  'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
+                  'La resistencia se declara después de descartar la pseudorresistencia (P98). CANMAT/ISBD pide valorar el riesgo '
+                  'suicida en todas las visitas (P91). Ninguna escala predice el caso individual.',
                   IDEAS16, MAP16, 166)
 
 

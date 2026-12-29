@@ -3,6 +3,7 @@
 Las cifras proceden del texto completo (Zimmerman, Akiskal, Fried y Nesse, van Loo) o del resumen de PubMed (Fried 2017,
 Kessing, Ghaemi, Parker, Kendler 1996, Sullivan). Los valores derivados por resta o división se señalan en
 la propia lámina."""
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG, PAG)
 from laminas_sintesis import p as pag
@@ -75,8 +76,7 @@ def combinaciones(c, n):
          'defecto de aplicación, sino una consecuencia de la definición.'),
         ('Qué no demuestra', 'Límite', 'Que haya 170 enfermedades. Una misma causa puede dar cuadros variados, y dos cuadros iguales '
          'pueden tener causas distintas.'),
-        ('Para la consulta', 'Orientación', 'El diagnóstico informa de que se supera un umbral. Falta describir qué síntomas '
-         'dominan, desde cuándo y en qué persona.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -128,8 +128,7 @@ def criterios(c, n):
          'culpa, la psicomotricidad y las ideas de muerte.'),
         ('Qué no demuestra', 'Límite', 'Que haya un salto entre formas. Parte del aumento es aritmético, porque quien cumple ocho de '
          'nueve criterios solo puede carecer de uno.'),
-        ('Para la consulta', 'Orientación', 'La inhibición observable, la culpa y las ideas de muerte orientan más que el total. '
-         'Hay que buscarlas aunque la suma ya esté completa.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -196,8 +195,7 @@ def neurotica(c, n):
          'diagnóstico afectivo del carácter en dos ejes.'),
         ('Qué se discute', 'E4 y E6', 'Ghaemi propone recuperar el término para cuadros leves o moderados y ansiosos (%s). El registro '
          'danés no lo apoya: el diagnóstico fue poco estable, aunque con más reingresos que el endógeno (%s).' % (g, k)),
-        ('Para la consulta', 'Orientación', 'Una depresión comprensible exige la misma búsqueda de hipomanía, consumo, enfermedad '
-         'médica y estilo de carácter que cualquier otra.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -264,8 +262,7 @@ def perfiles(c, n):
          'diferencias que podrían importar para la respuesta.'),
         ('Qué no demuestra', 'Límite', 'Que cada perfil responda a un tratamiento propio. Es una hipótesis que necesita ensayos por '
          'síntomas o por formas clínicas.'),
-        ('Para la consulta', 'Orientación', 'Conviene registrar los síntomas uno a uno, y no solo la suma, y repetir siempre la '
-         'misma escala en el mismo paciente.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -341,8 +338,7 @@ def clases(c, n):
          'repetidos hasta 2012.'),
         ('Qué no demuestra', 'Límite', 'Que las formas no existan. Los signos observables, el curso y la biología no entraban en los '
          'análisis, y lo que no se mide no puede aparecer.'),
-        ('Para la consulta', 'Orientación', 'La melancolía, la psicosis o la atipicidad se buscan explorando. No surgen de un '
-         'cuestionario de síntomas comunes.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Kendell 2003',))
     h.franja('Sin fronteras naturales', 'Kendell y Jablensky encontraron pocas pruebas de que los trastornos mentales estén separados entre sí, o de la normalidad, por una zona con pocos casos intermedios. Una categoría puede ser útil sin ser válida en ese sentido ({0}).'.format(*fr),
              'Experto · E6', '{0} (2003; E6)'.format(*fr))
@@ -397,5 +393,5 @@ def ejes(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'En población general, la dirección del sueño y del apetito separa a los pacientes además de la gravedad, con apoyo del curso y de los gemelos.'),
         ('Qué no demuestra', 'Límite', 'Que esta clase atípica sea la del DSM. Los autores de 1998 dicen que la correspondencia no se conoce, y ambos estudios son del mismo grupo.'),
-        ('Para la consulta', 'Orientación', 'Se pregunta si come y duerme de más o de menos, y no solo si han cambiado el apetito y el sueño.')])
+        consulta(h)])
     c.showPage()

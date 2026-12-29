@@ -107,12 +107,13 @@ def p90():
     top = t1 + 14
     card_row(it, [
         dict(title='I · Por qué importa un ensayo propio', body=[
-            'Los ensayos de manía en adultos excluyen o infrarrepresentan a los mayores. GERI-BD muestra que ambos estabilizadores son '
-            'utilizables a concentraciones dirigidas, con abandono alto a las nueve semanas en los dos brazos, lo que obliga a planificar '
-            'la tolerancia desde el inicio.']),
-        dict(title='I · Qué vigilar', body=[
-            'Función renal y tiroidea, sodio, interacciones y caídas por temblor, sedación u ortostatismo; la manía de inicio tardío exige '
-            'además descartar causas médicas y neurológicas (p. 36). Lámina 26 en la p. 94.']),
+            'Los ensayos de manía en adultos excluyen o infrarrepresentan a los mayores. GERI-BD muestra que ambos '
+            'estabilizadores son utilizables a concentraciones dirigidas, con abandono alto a las nueve semanas en '
+            'los dos brazos (P94).']),
+        dict(title='Qué vigilar · P91', body=[
+            'CANMAT/ISBD pide atención estricta a la farmacocinética, las interacciones y los efectos adversos, y '
+            'empezar con dosis bajas. Si la primera manía llega después de los 50 años, hay que investigar una causa '
+            'orgánica (P91; p. 36). Lámina 26 en la p. 94.']),
     ], top, X2, where='p90', accent=OCHRE, fill=NOTEFILL, bsize=11.5, lead=16.6)
     return it
 
@@ -458,8 +459,9 @@ def p99():
         it.append(text(lp(hi) + 8, yb3 + 4, ('OR %.2f' % v).replace('.', ','), 'Roboto-Medium', 9.5, INK))
     it.append(text(gx0 + 18, c1 - 12, '1.186 frente a 454 pacientes; 3,03 % frente a 5,29 %. Cohorte comparada, no ECA.', 'Roboto-Regular', 9.2, GRAY))
     note(it, 50, c1 + 14, 1141, 'I · Cómo se integra en el atlas', [
-        'El riesgo suicida es una capa transversal (p. 28): se reevalúa en cada lámina y cada cambio de fase. El plan de seguridad y el '
-        'seguimiento activo tras el alta tienen apoyo empírico propio y no dependen del fármaco elegido.'], kind='info', where='p99')
+        'CANMAT/ISBD pide valorar el riesgo suicida en todas las visitas y animar a quien lo tenga a escribir un '
+        'plan de seguridad (P91; p. 28). El plan y el seguimiento tras el alta de urgencias tienen apoyo empírico '
+        'propio (P103, P1475).'], kind='info', where='p99')
     return it
 
 

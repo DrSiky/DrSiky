@@ -99,8 +99,8 @@ def mazz18(n, part):
             'Los autores retoman a Goodwin y Jamison: la recurrencia, más que la polaridad, explicaría la heterogeneidad del '
             'TDM y su lugar en el espectro maníaco-depresivo.']),
          dict(title='Lectura', pill='I', body=[
-            'Contar los episodios es un gesto clínico barato que orienta hacia el riesgo bipolar antes de mantener un '
-            'antidepresivo (p. %d).' % pg_new('conversion')])],
+            'La recurrencia alta reúne en esta muestra más bipolaridad, más virajes y más resistencia (P1069). La conversión '
+            'medida con seguimiento está en la p. %d.' % pg_new('conversion')])],
         'mazz18')
     _extra(it, 405, 'Bipolaridad y depresión mixta con recurrencia alta (P1069)',
            [('Bipolaridad (RBDC)', 41.5, '41,5 %'), ('Depresión mixta (RBDC)', 28.7, '28,7 %'),
@@ -146,8 +146,8 @@ def dils05(n, part):
             'Los autores advierten que los antidepresivos sin estabilizador pueden agravar estos estados: la presentación '
             'mixta pide otro tratamiento.']),
          dict(title='Lectura', pill='I', body=[
-            'En el adolescente deprimido conviene preguntar por la tarde y la noche, cuando los autores vieron aparecer la '
-            'excitación (p. %d).' % pg_new('kidmania')])],
+            'En los adolescentes, los autores vieron aparecer la excitación a menudo solo por la tarde o la noche '
+            '(P1070). La manía en la infancia, en la p. %d.' % (pg_new('kidmania'))])],
         'dils05')
     _extra(it, 405, 'Los 82 adolescentes en estado mixto (P1070)',
            [('Ideación suicida', 67.1, '67,1 %'), ('Rasgos psicóticos', 54.9, '54,9 %'),

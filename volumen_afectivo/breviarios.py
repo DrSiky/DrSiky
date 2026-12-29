@@ -343,7 +343,7 @@ def bipolar(atlas, salida, tmp):
               'está la lámina completa.',
               'Cada afirmación conserva su fuente y su fecha, y las de la síntesis llevan delante su nivel de evidencia. Las páginas citadas son las del atlas. Las claves P, N, L y D se resuelven al final, en '
               '«Fuentes citadas»; la ficha completa, con DOI y enlace a PubMed, está en la bibliografía del atlas (pp. %d–%d).' % tuple(d['bib']),
-              'Las frases marcadas con (I) son interpretación del autor y no de la fuente; (G) señala una representación geométrica. Las formas geométricas son conceptuales: no expresan frecuencias, pronósticos '
+              'Las frases marcadas con (I) comparan fuentes, remiten a otra lámina o advierten de un límite del método; (G) señala una representación geométrica. Las formas geométricas son conceptuales: no expresan frecuencias, pronósticos '
               'ni dosis, y no están calibradas para el caso individual. El breviario no sustituye a las fichas técnicas ni al juicio clínico.'):
         L.mas(Paragraph(t, S['body']), Spacer(1, 5))
     L.niveles('Una cifra tomada de un manual lleva el nivel del estudio que cita; el juicio del propio manual, E6. En «Lámina a lámina», los niveles de cada lámina van entre llaves.')
@@ -460,7 +460,7 @@ def depresivo(atlas, salida, tmp):
     fu = [p for p, d in D.items() if d['parte'] == 'BIBLIOGRAFÍA']
     L.mas(NextPageTemplate('body'), PageBreak(), Paragraph('Cómo se usa este breviario', S['h1x']))
     for t in ('Este breviario reúne, para la consulta clínica, lo esencial de cada capítulo de «El espectro depresivo mayor»: la pregunta que lo abre, la tesis que lo resume, las ideas clave, lo que está '
-              'establecido, lo que se discute, lo que sigue abierto y una entrada por lámina con su orientación para la consulta.',
+              'establecido, lo que se discute, lo que sigue abierto y una entrada por lámina con lo que sus fuentes indican para la consulta.',
               'Las láminas más representativas se reproducen con su lectura: debajo de cada figura, un recuadro expone lo que muestran los datos y lo que no permiten concluir. El pie indica la página del atlas donde '
               'está la lámina completa.',
               'Cada afirmación conserva su nivel de evidencia y su fuente. Las páginas citadas son las de ese atlas; cuando pertenecen al «Atlas clínico-geométrico del espectro afectivo», se dice. Las claves U y N '

@@ -376,7 +376,7 @@ PARA = [
     (['Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer',
       'patología. Enlaza con el riesgo suicida (p. 415) y con el chemsex (p. 191). No se localizaron',
       'datos específicos de trastorno bipolar en personas LGTB que cumplieran los criterios de', 'selección del atlas.'],
-     'Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer patología. Enlaza con el riesgo '
+     'El modelo de Meyer cuenta el prejuicio, el rechazo esperado y la ocultación entre los procesos de estrés (P67). Enlaza con el riesgo '
      'suicida (p.\u00a0415) y con el chemsex (p.\u00a0191). Faltan datos de trastorno bipolar diagnosticado en personas LGTB; '
      'P709 (abajo) mide síntomas maníacos, no diagnósticos.', 4),
     (['Es un dato prospectivo sobre el polo maníaco, que faltaba en la lámina: la discriminación por orientación sexual precedió a más',
@@ -482,7 +482,7 @@ SUBP = [
           'E · P11 (2008), P473 (2016), P474 (2002), P475 (2026), P525 (2025), P537 (2020) | E · P149 (2000) | H · P523 (2004), opinión P524 (2009) | relación con pp. 146 y 147'),
     (149, 'E2 · P857 (metaanálisis, 2022) | E3 · P858 (ECA STEP-BD, análisis secundario a priori, 2015) | I · estado asignado por el atlas | relación con pp. 146 y 412',
           'E · P857 (metaanálisis, 2022) | E · P858 (ECA STEP-BD, análisis secundario a priori, 2015) | I · estado asignado por el atlas | relación con pp. 146 y 412'),
-    (149, 'E3 · P858', 'E · P858'),
+    (149, 'E3 · P858', 'E · P858', 2),
     (150, 'E · P180 (metaanálisis de 12 estudios naturalistas, 5.837 pacientes) | E · P697 (2006) | I · relación con pp. 141, 274–275 y 278',
           'E · P180 (2017; metaanálisis de 12 estudios naturalistas, 5.837 pacientes) | E · P697 (2006) | I · relación con pp. 141, 274–275 y 278'),
     (152, 'E · P52 (2003), P54 (2008), P55 (1999), P701 (1999) | H · P53 (1987), P185 | G · secuencia esquemática',
@@ -794,7 +794,7 @@ def apply(pages, log):
                 c = [v for v in (_remap(o), _remap(o, True)) if v != o and v in alltx]
                 fixed.append(c[0] if c else o)
             olds = fixed
-            new = _remap(new)
+            new = _remap(new).replace('(p. @', '(p. ')   # «p. @N»: página final, sin desplazar
         hits = []
         for n, items in pages.items():
             ts = _texts(items)
@@ -1094,4 +1094,27 @@ PARA += [
       'del propio autor; el esquema de Akiskal suele empezar en ½.'],
      'Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una enfermedad cerebral, y no '
      'solo en episodios espontáneos. P206 atribuye toda la escalera a Akiskal y colaboradores, cuyo esquema suele empezar en ½.', 3),
+]
+
+# v5.28 · textos de práctica clínica con su fuente
+SUB += [('I · Lectura clínica', 'E · Para la consulta', 1)]
+PARA += [
+    (['En la práctica, la infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del chemsex (p. 482), y en esa encrucijada conviene explorar a la vez la causa',
+      'médica, la tóxica y la afectiva primaria.'],
+     'La infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del chemsex (p. @482): los '
+     'hombres con VIH participaron en él con más frecuencia que los VIH negativos (P48).', 2),
+    (['La elección del estabilizador en una persona con capacidad de gestación se documenta desde el inicio: método anticonceptivo, interacciones con anticonceptivos hormonales (carbamazepina,',
+      'lamotrigina), plan ante un embarazo y alternativas valoradas.'],
+     'CANMAT/ISBD incluye el consejo anticonceptivo en el plan de tratamiento, recuerda que carbamazepina y lamotrigina interactúan '
+     'con los anticonceptivos orales y sitúa el consejo preconcepcional al menos tres meses antes de un embarazo (P91).', 2),
+    (['El riesgo suicida es una capa transversal (p. 823): se reevalúa en cada lámina y cada cambio de fase. El plan de seguridad y el seguimiento activo tras el alta tienen apoyo empírico propio y no',
+      'dependen del fármaco elegido.'],
+     'CANMAT/ISBD pide valorar el riesgo suicida en todas las visitas y animar a quien lo tenga a escribir un plan de seguridad '
+     '(P91). El plan y el seguimiento tras el alta de urgencias tienen apoyo empírico propio (P103, P1475).', 2),
+    (['La polaridad predominante (p. 289) y el episodio índice orientan la elección preventiva; Severus',
+      'mostró, además, que el litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66',
+      '[0,44–1,00]) sin diferencias en la depresiva (P88). Las pautas combinadas se leen aparte.'],
+     'CANMAT/ISBD pide considerar la polaridad predominante (p. @289) y la del último episodio al elegir (P91). Severus mostró que el '
+     'litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66 [0,44–1,00]), sin diferencias en la depresiva '
+     '(P88). Las pautas combinadas se leen aparte.', 4),
 ]

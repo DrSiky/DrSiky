@@ -2,6 +2,7 @@
 inducida, alcohol, y metanfetamina y chemsex.
 
 A texto completo: Raison 2013, Osimo 2019, Íncera-Fernández 2021, Pettinati 2010 (resultados), OMS 2026 (pp. 411, 412, 542 y 543). El resto se cita por su resumen."""
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_edades import _par
 from laminas_mixta import _pal
@@ -64,8 +65,7 @@ def medica(c, n):
         ('Qué demuestra', 'Empírica · E2', 'Con el mismo infarto, la cifra va del 7 al 31 % según el instrumento. Comparar enfermedades con métodos distintos no tiene '
          'sentido.'),
         ('Qué no demuestra', 'Límite', 'Que la enfermedad cause la depresión, salvo en casos como el del interferón, donde el orden temporal es conocido.'),
-        ('Para la consulta', 'Orientación', 'En el enfermo médico pesan más la anhedonia, la culpa y la desesperanza que el cansancio o el peso. Se piden TSH, sodio y vitamina '
-         'B12.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -112,8 +112,7 @@ def cuerpotrata(c, n):
         ('Qué demuestra', 'Ensayo · E3', 'En la enfermedad coronaria, sertralina y citalopram son útiles, sobre todo en la depresión recurrente. Sertralina se toleró sin daño '
          'cardíaco.'),
         ('Qué no demuestra', 'Límite', 'Que tratar la depresión alargue la vida del coronario. ENRICHD buscó ese efecto en 2.481 pacientes y no lo halló.'),
-        ('Para la consulta', 'Orientación', 'Una depresión que ya existía antes del infarto se trata sin esperar. En la insuficiencia cardíaca o renal, se revisa la '
-         'respuesta a las 8 o 12 semanas y se retira lo inútil.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -158,8 +157,7 @@ def inflamacion(c, n):
          'ánimo.'),
         ('Qué no demuestra', 'Límite', 'Que exista una depresión inflamatoria con límites propios. Un valor de 3 mg/l es un corte convencional y se altera con cualquier '
          'infección.'),
-        ('Para la consulta', 'Orientación', 'Una PCR alta obliga a buscar otra causa: infección, obesidad, tabaco o enfermedad inflamatoria. No sirve para diagnosticar la '
-         'depresión.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -211,8 +209,7 @@ def antiinflamatorio(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E3', 'Bloquear el factor de necrosis tumoral no sirve para toda depresión resistente. Si ayuda, será a un subgrupo.'),
         ('Qué se discute', 'E2 y E3', 'Los metaanálisis dan efectos altos con ensayos pequeños y sesgados. El ensayo de minociclina, mayor, fue negativo.'),
-        ('Para la consulta', 'Orientación', 'No se prescribe un antiinflamatorio para la depresión fuera de un ensayo. En quien ya lo necesita por otra enfermedad, el ánimo '
-         'puede mejorar.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -275,8 +272,7 @@ def inducida(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'En varones alcohólicos sin otro trastorno previo, la depresión clínica bajó del 42 al 6 % en cuatro semanas de ingreso.'),
         ('Qué no demuestra', 'Límite', 'Que la inducida sea leve. En usuarios de metanfetamina, ambas cursaban con gran discapacidad e ideas suicidas (%s).' % mk),
-        ('Para la consulta', 'Orientación', 'Esperar para nombrar no es esperar para cuidar. El riesgo suicida se atiende el primer día, y la cronología se dibuja con el '
-         'paciente.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -318,8 +314,7 @@ def alcohol(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La mejoría de la depresión no arrastra la abstinencia. Cada trastorno necesita su tratamiento, y pueden darse juntos.'),
         ('Qué no demuestra', 'Límite', 'Que la combinación sea superior de forma general. Es un solo ensayo, con unos 40 pacientes por grupo.'),
-        ('Para la consulta', 'Orientación', 'Si la depresión es anterior al alcohol o grave, el antidepresivo empieza ya, junto con el tratamiento de la dependencia. Si no, se '
-         'reevalúa a las cuatro semanas.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -359,8 +354,7 @@ def chemsex(c, n):
         ('Qué demuestra', 'Empírica · E4', 'Quien se inyecta declara el doble de síntomas depresivos. La asociación no aclara si la depresión precede o sigue al consumo.'),
         ('Qué no demuestra', 'Límite', 'Que el chemsex cause depresión, ni que quien lo practica esté enfermo. El 35 %% de prevalencia en estos hombres procede de escalas y muestras '
          'muy dispares (%s).' % no),
-        ('Para la consulta', 'Orientación', 'Se pregunta sin juicio por la sustancia, la vía, la última sesión y los días de bajón. Se explora el suicidio en los días '
-         'posteriores y se ofrece revisión del VIH.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('King 2008', 'Heck 2017'))
     h.franja('Personas LGB', 'En 25 estudios, el riesgo de haber intentado el suicidio alguna vez fue 2,47 veces mayor en personas lesbianas, gais y bisexuales (IC 95 %: 1,87 a 3,28), y el de depresión, al menos 1,5 veces mayor ({0}). De 232 ensayos de psicoterapia, uno informó de la orientación sexual ({1}).'.format(*fr),
              'Empírica · E2', '{0}, {1} (E2)'.format(*fr))
@@ -372,8 +366,7 @@ def sintesis11(c, n):
     sintesis(c, n, 'CAP. 11  ·  SÍNTESIS', 'Cuerpo y sustancias: buscar la causa sin perder a la persona',
              'La enfermedad médica, la inflamación y las drogas producen síntomas depresivos. Distinguir lo secundario de lo primario exige una cronología y cambia el '
              'tratamiento.',
-             'La pregunta «¿es del cuerpo o de la mente?» se responde mal en una visita. Se responde mejor con fechas: qué empezó antes, qué cambió con la enfermedad, el fármaco o la '
-             'droga, y qué queda cuando cesan.',
+             'Gran parte de los síntomas depresivos del alcohólico cede en cuatro semanas de abstinencia (%s); en su peor momento, los síntomas no separan la forma inducida de la independiente (%s). CANMAT aconseja hemograma y TSH para descartar causas tratables (%s).' % (r('Brown 1988'), r('Schuckit 2007'), r('Lam 2024'),),
              [('Establecido', [
                  ('La frecuencia de depresión en el enfermo médico depende del método: en el infarto, del 7 al 31 %.', 'E2 · ' + r('Thombs 2006')),
                  ('El interferón provoca depresión mayor en uno de cada cuatro tratados.', 'E2 · ' + r('Udina 2012')),

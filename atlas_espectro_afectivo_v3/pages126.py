@@ -113,7 +113,7 @@ def htamood(n, part):
             'reconocen los autores.']),
          dict(title='Lectura', pill='I', body=[
             'El vínculo sería con la (hipo)manía en sí, no con todo el TB; encaja con la primacía de la manía de Koukopoulos '
-            '(p. %d), pero nadie lo ha contrastado.' % pg_new('primacy')])],
+            '(p. %d), pero es una hipótesis de los autores (P1033).' % pg_new('primacy')])],
         'htamood')
     _note(it, 380, 'Desencadenantes y comorbilidades compartidos (P1033)', [
         'Estimulantes, atomoxetina y yohimbina pueden provocar a la vez hipomanía y subidas de presión; con el bupropión ambas son '
@@ -206,8 +206,8 @@ def demman(n, part):
             'Los estabilizadores y la TEC parecen más eficaces y los antipsicóticos conllevan riesgo; el litio en dosis bajas '
             'podría ser neuroprotector en el Alzheimer. Los anticolinesterásicos no se recomiendan en la frontotemporal.']),
          dict(title='Lectura', pill='I', body=[
-            'Una primera manía a partir de los 50 años obliga a buscar una demencia o una lesión vascular, y los autores recomiendan '
-            'neuroimagen. Las causas médicas generales, en la p. %d.' % pg_old(49)])],
+            'Los autores recomiendan neuroimagen ante una primera manía a partir de los 50 años (P1032). Las causas '
+            'médicas generales, en la p. %d.' % (pg_old(49))])],
         'demman')
     _extra(it, 405, 'Prevalencia de TB a dos años en cada demencia, % (P1032)',
            [('Frontotemporal', 5.67, '5,67'), ('Vascular', 3.36, '3,36'), ('Alzheimer', 1.33, '1,33')],

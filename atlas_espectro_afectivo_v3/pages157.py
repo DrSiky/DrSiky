@@ -404,9 +404,9 @@ def gran17(n, part):
         [dict(title='Tolerancia', pill='E · P1196', body=[
             'Los autores interpretan que la reserva alta permite soportar más episodios (más hipomanías y depresiones) con '
             'mejor rendimiento, como ocurre con la reserva en las demencias.']),
-         dict(title='Uso clínico', pill='I', body=[
-            'La reserva ayuda a leer el déficit de cada paciente: el mismo rendimiento significa más pérdida en quien partía '
-            'de un CI y una escolaridad altos.']),
+         dict(title='Qué mide la reserva', pill='E · P1196', body=[
+            'La reserva se midió en parte con el rendimiento actual (vocabulario), lo que acerca el predictor al '
+            'resultado: el orden causal queda sin resolver (P1196).']),
          dict(title='Lectura', pill='I', body=[
             'El efecto de la psicosis previa está en la p. %d; la magnitud del déficit en el TB eutímico, en la p. %d.'
             % (pg_new('bora07'), pg_new('cogbp'))])],
@@ -539,9 +539,9 @@ def ng08(n, part):
         [dict(title='Tipo VI', pill='E · P1198', body=[
             'Los autores amplían los tipos del espectro de Akiskal y Pinto con una bipolaridad de inicio tardío que la '
             'demencia o el envejecimiento harían aflorar en personas con temperamento predispuesto.']),
-         dict(title='Implicación', pill='I', body=[
-            'En el anciano con labilidad y declive, preguntar por el temperamento previo y la familia antes de añadir un '
-            'antidepresivo o un procolinérgico; la evidencia es solo de casos.']),
+         dict(title='Temperamento y familia', pill='E · P1198', body=[
+            'En la serie, los diez tenían un temperamento hipertímico, ciclotímico o irritable y siete, antecedentes '
+            'de TB o de trastornos afines (P1198). La evidencia es solo de casos.']),
          dict(title='Lectura', pill='I', body=[
             'La manía en las demencias está en la p. %d; el solapamiento entre TB y demencia frontotemporal, en la p. %d.'
             % (pg_new('demman'), pg_new('nasc19'))])],

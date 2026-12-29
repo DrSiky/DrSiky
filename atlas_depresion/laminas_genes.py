@@ -3,6 +3,7 @@
 A texto completo: Risch 2009, Karg 2011, Border 2019, Kendler 2018b, Drysdale 2017, Tozzi 2024, Moncrieff 2023, Jauhar 2023 y Nelson 2017. Del resto solo se usa el resumen. Las cifras de
 Ruhé 2007 y de Culverhouse 2018 por análisis proceden de la tabla de Moncrieff 2023."""
 import math
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
 from laminas_sintesis import _r, p, sintesis
@@ -56,8 +57,7 @@ def herencia(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'La depresión mayor es moderadamente hereditaria. La crianza por un padre deprimido añade riesgo sin compartir genes.'),
         ('Qué no demuestra', 'Límite', 'Que un 37 % de la depresión de una persona sea genética. La heredabilidad describe diferencias en una población.'),
-        ('Para la consulta', 'Orientación', 'Se pregunta por depresión, manía y suicidio en la familia, y también por quién crio al paciente. Tratar a un padre deprimido protege quizá '
-         'a su hijo.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Peyrot 2018', 'Choi 2020'))
     h.franja('Genes y vida se suman', 'El riesgo poligénico y el maltrato infantil aumentaron la depresión por separado, sin interacción, en 5.765 personas ({0}). En 7.968, quien hacía más actividad física enfermó menos en todos los niveles de riesgo genético ({1}).'.format(*fr),
              'Empírica · E2 y E4', '{0} (9 cohortes, 2018; E2), {1} (2020; E4)'.format(*fr))
@@ -107,7 +107,7 @@ def candidato(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'Los acontecimientos aumentan el riesgo. El alelo corto no lo hace, ni solo ni junto al estrés, de forma generalizable.'),
         ('Qué no demuestra', 'Límite', 'Que genes y ambiente no interactúen. Descarta esta variante y las demás candidatas clásicas, con los tamaños de efecto que se les atribuían.'),
-        ('Para la consulta', 'Orientación', 'Una prueba de 5-HTTLPR no informa del riesgo de depresión. Una pregunta sobre maltrato en la infancia, sí.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -154,8 +154,7 @@ def genoma(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'La depresión es muy poligénica. Las asociaciones del genoma completo se replican y señalan neuronas y dianas farmacológicas.'),
         ('Qué se discute', 'E4', 'Cuánto de la señal es propio de la depresión mayor. Al ampliar la muestra se relaja la definición de caso, y la señal pierde especificidad (%s).' % cai),
-        ('Para la consulta', 'Orientación', 'Ninguna puntuación poligénica sirve hoy para diagnosticar ni para elegir fármaco. La historia familiar sigue siendo más barata y más '
-         'informativa.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('PGC 2013',))
     h.franja('El primer intento', 'En 2013, con 9.240 casos y 9.519 controles, ninguna variante alcanzó la significación del genoma completo ({0}). Los autores lo atribuyeron a una muestra insuficiente para efectos tan pequeños, y los análisis posteriores les dieron la razón.'.format(*fr),
              'Empírica · E4', '{0} (9.240 casos, 2013; E4)'.format(*fr))
@@ -206,8 +205,7 @@ def acontecimiento(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'Un acontecimiento estresante provoca depresión también al descontar los genes. Su peso disminuye en los primeros nueve episodios.'),
         ('Qué no demuestra', 'Límite', 'Que prevenir episodios detenga el encendido. Tampoco que valga para los hombres: los estudios de encendido siguieron solo a mujeres.'),
-        ('Para la consulta', 'Orientación', 'En el primer episodio se busca el acontecimiento. En el sexto, no encontrarlo no hace la depresión más «biológica», pero sí más '
-         'propensa a volver.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -246,8 +244,7 @@ def maltrato(c, n):
         ('Qué demuestra', 'Empírica · E2', 'El maltrato infantil se asocia a más depresión, y a formas precoces, crónicas y resistentes. Lo emocional pesa tanto o más que lo físico.'),
         ('Qué no demuestra', 'Límite', 'Causalidad completa. La mayoría de los estudios pregunta al adulto, y la depresión puede cambiar el recuerdo. Con registro previo, el efecto es menor pero '
          'existe.'),
-        ('Para la consulta', 'Orientación', 'Se pregunta por humillación y abandono, no solo por golpes o abusos. Ante una depresión precoz, crónica o resistente, la pregunta es '
-         'obligada.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Baldwin 2023',))
     h.franja('Al controlar la confusión', 'En 34 estudios cuasiexperimentales con 54.646 personas, la asociación del maltrato con los trastornos mentales bajó de 0,56 a 0,31 desviaciones (IC 95 %: 0,24 a 0,37) ({0}). Es compatible con un efecto causal pequeño, común a varios diagnósticos.'.format(*fr),
              'Empírica · E2', '{0} (34 estudios, 2023; E2)'.format(*fr))
@@ -292,8 +289,7 @@ def serotonina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'La depleción de triptófano reduce el ánimo en personas con antecedentes, no en sanos. La hipótesis simple del déficit no tiene apoyo consistente.'),
         ('Qué se discute', 'E4 y E6', 'Si hay una alteración serotoninérgica propia de la depresión. La imagen molecular apunta a ella en muestras pequeñas y con resultados dispares.'),
-        ('Para la consulta', 'Orientación', 'Se evita decir «le falta serotonina». Es más exacto decir que el fármaco actúa sobre un sistema que regula el ánimo, sin que conste un '
-         'déficit.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -339,7 +335,7 @@ def biotipos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'Se pueden formar grupos por conectividad que difieren en síntomas y en respuesta dentro de una muestra.'),
         ('Qué no demuestra', 'Límite', 'Que sean entidades naturales ni que sirvan para otro hospital. El primer modelo no superó un intento independiente de réplica.'),
-        ('Para la consulta', 'Orientación', 'No hay indicación clínica de resonancia para elegir antidepresivo, psicoterapia o estimulación en la depresión.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Padmanabhan 2019', 'Siddiqi 2021'))
     h.franja('Lo que enseñan las lesiones', 'En 461 pacientes con lesiones cerebrales, la depresión se asoció a un circuito centrado en la corteza prefrontal dorsolateral izquierda, y no a una sola región ({0}). Los puntos de estimulación magnética y profunda que modifican el ánimo conectan con un circuito parecido ({1}).'.format(*fr),
              'Empírica · E4', '{0} (461, 2019; E4), {1} (14 muestras, 713, 2021; E4)'.format(*fr))
@@ -396,8 +392,7 @@ def imagen(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E4', 'Con las técnicas disponibles y muestras amplias, la imagen no distingue a una persona deprimida de otra que no lo está.'),
         ('Qué no demuestra', 'Límite', 'Que la depresión no tenga base cerebral. La categoría puede ser demasiado heterogénea, o la medida demasiado gruesa.'),
-        ('Para la consulta', 'Orientación', 'La resonancia se pide para descartar otra enfermedad, sobre todo con inicio tardío o signos neurológicos. No confirma una '
-         'depresión.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Schmaal 2017', 'Marek 2022'))
     h.franja('Hacen falta miles de personas', 'En 2.148 pacientes y 7.957 controles, los adultos deprimidos tenían la corteza algo más fina en varias regiones, con diferencias de 0,10 a 0,14 desviaciones ({0}). Las asociaciones entre cerebro y conducta solo se replican con miles de participantes ({1}).'.format(*fr),
              'Empírica · E4', '{0} (ENIGMA, 2017; E4), {1} (2022; E4)'.format(*fr))

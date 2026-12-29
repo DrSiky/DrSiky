@@ -317,8 +317,8 @@ def maniman18(n, part):
             'sugiere que ambas tradiciones describían el mismo cuadro (I).']),
          dict(title='Lectura', pill='I', body=[
             'La irritabilidad, la distraibilidad y el mal juicio se citan más en el siglo XX, pero la diferencia no resiste la '
-            'corrección. El deseo sexual y la conducta contraria a las normas propias, frecuentes en los textos, merecen '
-            'preguntarse aunque no puntúen. Fases de la manía, p. %d; la depresión, p. %d.' % (pg_new('maniastages'), pg_new('depman17'))])],
+            'corrección. El deseo sexual y la conducta contraria a las normas propias, frecuentes en los textos, no son '
+            'criterios (P1407). Fases de la manía, p. %d; la depresión, p. %d.' % (pg_new('maniastages'), pg_new('depman17'))])],
         'maniman18', fs=10.4)
 
 

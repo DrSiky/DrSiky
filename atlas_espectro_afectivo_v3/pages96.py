@@ -94,7 +94,7 @@ def gloss(n, part):
             ('D##', 'ficha técnica o dosier del anexo (D01–D13)'),
             ('[Ø] [ø]', 'fuente no localizada'),
             ('[∆] [δ]', 'referencia no verificada'),
-            ('(I)', 'frase que interpreta el atlas, no la fuente')]
+            ('(I)', 'comparación, remisión o nota de método')]
     t = _rows(it, x0 + 18, x1 - 16, 184, rows, kw=64, size=10.2, lead=13.8)
     it.append(line_top(x0 + 18, t + 4, x1 - 16, t + 4, LINE, 0.8))
     it.append(text(x0 + 18, t + 28, 'Siglas frecuentes', 'Roboto-Bold', 12.5, NAVY))
@@ -155,7 +155,7 @@ def back_cover(cover, last, ax0, axend, bib0, grand, idx=None):
         'lectura de la evidencia y de las guías, eficacia y seguridad de los fármacos, resistencia y suicidio.',
         'Dieciséis capítulos y un apéndice (pp. 3–%d). Cada capítulo abre con una pregunta clínica y un mapa, y cierra con una síntesis '
         'de lo establecido, lo propuesto y lo abierto. Cada lámina declara el tipo de sus afirmaciones, su nivel de evidencia (E1–E7) '
-        'y sus fuentes, y separa lo que dice la fuente de lo que interpreta el atlas.' % last,
+        'y sus fuentes, y distingue el dato publicado de la representación conceptual.' % last,
         'Anexo con las fichas técnicas de trece monoterapias bipolares del Atlas Glífico (pp. %d–%d) y bibliografía verificada en '
         'PubMed y en las agencias reguladoras (pp. %d–%d)%s.' % (ax0, axend, bib0, grand,
                                                                  '' if not idx else '; rutas de lectura e índices ordinal, de materias, de fármacos, de estudios y de autores (pp. %d–%d)' % idx),

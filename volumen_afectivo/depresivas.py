@@ -105,9 +105,8 @@ carta(clave='doce', pag=45, nombre='Doce años, semana a semana: el síntoma ent
           ('Tratamiento (U047)', 'solo en el 61 % de las semanas de depresión mayor se tomaba un antidepresivo.')]),
       cards=('La proporción de semanas en cada nivel y el número de cambios al año reproducen los publicados en 1998.',
              'El orden de los tramos, su duración y la curva de funcionamiento.',
-             'La remisión completa es el objetivo del tratamiento. Energía, sueño y concentración se preguntan uno por uno, porque el residuo '
-             'es la señal más constante de una recaída próxima (pp. 45 y 93).'),
-      fuentes='U047 (431 pacientes, hasta 12 años, 1998; E4), U211 (60 remitidos, 1995; E4), U371 (371 pacientes, 2000; E4).')
+             'CANMAT fija como meta la remisión y pide identificar y tratar los síntomas residuales, porque anuncian la recurrencia (U086). Los más persistentes son la dificultad para concentrarse, la falta de energía y las alteraciones del sueño (U210; p. 45).'),
+      fuentes='U047 (431 pacientes, hasta 12 años, 1998; E4), U211 (60 remitidos, 1995; E4), U371 (371 pacientes, 2000; E4), U210 (267 pacientes, 2011; E4), U086 (CANMAT, 2024; E1).')
 
 # 3 ------------------------------------------------------------------ residuo tras la mejoría
 w = ep(24, d=0.08) + f('dep', 'sub', 33) + ep(22, d=0.08) + f('dep', 'sub', 30) + ep(24, a=0.06, d=0.06) + f('dep', 'sub', 40) + \
@@ -129,9 +128,8 @@ carta(clave='residuo', pag=93, nombre='Remisión con residuo o sin él',
           ('Embotamiento emocional (U459, 2017)', 'lo refirió el 46 % de 669 pacientes tratados; puede deberse al fármaco, a la enfermedad o a ambos.')]),
       cards=('Las dos medianas hasta el siguiente episodio, 33 y 184 semanas, que separan la carta de la línea discontinua.',
              'La intensidad del residuo, la duración de cada episodio y todo lo que sigue a la primera recaída.',
-             'Una mejoría parcial no equivale a una remisión. Antes de aumentar la dosis se distingue si lo que queda es enfermedad, efecto '
-             'adverso o una dificultad de la vida del paciente (p. 93).'),
-      fuentes='U372 (237 pacientes, 1998; E4), U048 (96 primeros episodios, 2000; E4), U211 (60 remitidos, 1995; E4), U210 (267 pacientes, 2011; E4), U459 (669 pacientes, 2017; E4).')
+             'CANMAT aconseja mirar cada ítem de la escala y tratar lo que queda, como la anhedonia, el sueño o la cognición (U086). El embotamiento emocional puede deberse al fármaco, a la enfermedad o a ambos (U459; p. 93).'),
+      fuentes='U372 (237 pacientes, 1998; E4), U048 (96 primeros episodios, 2000; E4), U211 (60 remitidos, 1995; E4), U210 (267 pacientes, 2011; E4), U459 (669 pacientes, 2017; E4), U086 (CANMAT, 2024; E1).')
 
 # 4 ------------------------------------------------------------------ distimia y doble depresión
 def ondas(n, s=3):
@@ -161,9 +159,8 @@ carta(clave='distimia', pag=33, nombre='Diez años de distimia y doble depresió
           ('Continuación (U178, 2019)', 'recayó el 13,9 % con antidepresivo y el 33,8 % con placebo, con una certeza limitada.')]),
       cards=('El momento de la recuperación y la vuelta a la cronicidad siguen las estimaciones de 2006; la carta representa a uno de los pacientes que recaen.',
              'Las oscilaciones entre semanas, el momento de los episodios mayores y la duración del periodo libre.',
-             'Ante un episodio mayor se pregunta cómo estaba la persona dos años antes. Una distimia merece un tratamiento completo antes de '
-             'atribuirla al carácter, y una mejoría de semanas no basta para el alta (pp. 32 a 35).'),
-      fuentes='U036 (97 distimias y 45 depresiones no crónicas, 2006; E4), U161 (316 pacientes, 1983; E4), U047 (431 pacientes, 1998; E4), U168 (194 ensayos, 2011; E2), U178 (Cochrane, 2019; E2).')
+             'Con episodios crónicos, maltrato infantil u otros factores de riesgo, CANMAT mantiene el antidepresivo dos años o más, y en la depresión persistente antepone la función a la remisión (U086). Los antidepresivos superan al placebo a corto plazo (U167), y el beneficio de mantenerlos es incierto (U178; pp. 32 a 35).'),
+      fuentes='U036 (97 distimias y 45 depresiones no crónicas, 2006; E4), U161 (316 pacientes, 1983; E4), U047 (431 pacientes, 1998; E4), U168 (194 ensayos, 2011; E2), U178 (Cochrane, 2019; E2), U167 (45 ensayos, 2014; E2), U086 (CANMAT, 2024; E1).')
 
 # 5 ------------------------------------------------------------------ melancolía
 w = g(6) + f('dep', 'sub', 1) + f('dep', 'men', 2) + f('dep', 'may', 15) + f('dep', 'men', 3) + f('dep', 'sub', 3) + g(54) + \
@@ -190,8 +187,7 @@ carta(clave='melancolia', pag=21, nombre='Depresión melancólica: la forma que 
           ('Guía CANMAT (U086, 2024)', 'no recomienda un antidepresivo distinto por el especificador melancólico.')]),
       cards=('La permanencia del perfil a los dos años y el corte de 8 puntos en la escala CORE.',
              'La secuencia de fármacos, la curva de la escala, la duración de los episodios y el intervalo entre ambos.',
-             'La inhibición o la agitación observadas orientan más que la hora del despertar. Con rechazo del alimento, psicosis o riesgo '
-             'inmediato, la terapia electroconvulsiva no espera a un segundo fármaco. El tricíclico exige valorar antes el corazón y el riesgo en sobredosis (p. 23).'),
+             'CANMAT sitúa la terapia electroconvulsiva como primera opción si hay riesgo suicida grave o deterioro físico, y prefiere un ISRS al tricíclico si hay peligro de sobredosis (U086; p. 23). A los dos años, el 24,3 % de los melancólicos había pasado al perfil moderado (U121; p. 21).'),
       fuentes='U026 (413 pacientes, 1994; E4), U121 (NESDA, 2012; E4), U138 (1.455 pacientes, 2012; E4), U128 (25 ensayos, 2020; E2), U129 (2018; E2), U135 y U136 (E2 y E4), U086 (CANMAT, 2024; E1).')
 
 # 6 ------------------------------------------------------------------ psicótica
@@ -218,9 +214,8 @@ carta(clave='psicotica', pag=29, nombre='Depresión psicótica: retirar o manten
           ('Señales de riesgo (U153)', 'anuncian la recaída los episodios previos, el residuo y la alteración psicomotora.')]),
       cards=('La duración de las fases, las tasas de recaída y las dosis medianas proceden de los dos ensayos STOP-PD.',
              'La forma del episodio, la semana de la recaída y la desaparición del delirio.',
-             'El antipsicótico no se retira a los dos meses por costumbre, sobre todo con episodios previos o residuo. Mantenerlo obliga a '
-             'vigilar peso, cintura y lípidos. La depresión psicótica también aumenta la probabilidad de un diagnóstico bipolar posterior (HR 1,73; p. 95).'),
-      fuentes='U033 (STOP-PD II, 126 pacientes, 2019; E3), U148 (STOP-PD, 2009; E3), U032 (Cochrane, 2021; E2), U146 (2001; E5), U151 (2022; E2), U153 (2023; E4), U145 (registro danés, 2018; E4).')
+             'Los episodios previos, los síntomas residuales y la alteración psicomotora anunciaron la recaída (U153). Con fármacos que aumentan el peso se vigilan peso, glucosa y lípidos (U086; p. 29). La depresión psicótica también aumenta la probabilidad de un diagnóstico bipolar posterior (HR 1,73; U145; p. 95).'),
+      fuentes='U033 (STOP-PD II, 126 pacientes, 2019; E3), U148 (STOP-PD, 2009; E3), U032 (Cochrane, 2021; E2), U146 (2001; E5), U151 (2022; E2), U153 (2023; E4), U145 (registro danés, 2018; E4), U086 (CANMAT, 2024; E1).')
 
 # 7 ------------------------------------------------------------------ atípica
 w = f('dep', 'may', 8) + f('dep', 'men', 3) + f('dep', 'sub', 3) + g(44)
@@ -245,9 +240,8 @@ carta(clave='atipica', pag=39, nombre='Depresión atípica: respuesta a la fenel
           ('Estabilidad del perfil (U121, 2012)', 'lo conservó a los dos años el 79,4 % de quienes seguían deprimidos.')]),
       cards=('Las tasas de respuesta a las seis semanas y las de recurrencia durante los seis meses posteriores a la asignación.',
              'La duración del episodio, la reactividad del ánimo y la fecha de la recurrencia en la línea discontinua.',
-             'Un ISRS o la terapia cognitiva sirven para empezar, y el IMAO se reserva para cuando fallan. Antes de '
-             'indicarlo se busca bipolaridad en la historia personal y familiar (p. 39).'),
-      fuentes='U186 (1988; E3), U187 (1990; E3), U188 (60 pacientes, 1997; E3), U189 (108, 1999; E3), U190 (154, 2000; E3), U191 (metaanálisis, 2006; E2), U121 (2012; E4).')
+             'CANMAT no asigna un fármaco propio a la forma atípica y deja los IMAO en tercera línea (U086). La terapia cognitiva igualó a la fenelzina en el ensayo de 1999 (U189; p. 39).'),
+      fuentes='U186 (1988; E3), U187 (1990; E3), U188 (60 pacientes, 1997; E3), U189 (108, 1999; E3), U190 (154, 2000; E3), U191 (metaanálisis, 2006; E2), U121 (2012; E4), U086 (CANMAT, 2024; E1).')
 
 # 8 ------------------------------------------------------------------ mixta
 w = f('dep', 'men', 3) + f('dep', 'may', 5) + f('depx', 'may', 11) + f('depx', 'men', 3) + f('dep', 'men', 2) + f('dep', 'sub', 3) + g(13)
@@ -271,9 +265,8 @@ carta(clave='mixta', pag=41, nombre='Depresión mixta en la unipolar: activació
           ('Antidepresivo (U197, 2014)', 'el 51 % de 219 depresiones mixtas se asoció a un antidepresivo; más de la mitad eran bipolares y la causalidad no está demostrada.')]),
       cards=('Las definiciones, las frecuencias y el descenso de la MADRS a las seis semanas con cada tratamiento.',
              'El inicio de la activación tras el antidepresivo, la curva de tensión y la evolución posterior a la sexta semana.',
-             'Si con un antidepresivo aparecen insomnio, ira o tensión insoportable, se revisa el diagnóstico antes de subir la dosis. '
-             'El riesgo de suicidio se valora ese mismo día y se vuelve a preguntar por la hipomanía (pp. 41 y 42).'),
-      fuentes='U198 (300 pacientes, 2022; E4), U195 (1.026 depresiones, 2007; E4), U043 (1999; E6), U199 (metaanálisis, 2021; E2), U045 (2016; E3), U202 (2025; E3), U197 (219 pacientes, 2014; E4).')
+             'Al empezar un antidepresivo en la depresión mixta, CANMAT pide vigilar la agitación, las ideas suicidas y el paso a la manía, y contar con un psiquiatra (U086; p. 42). Dos síntomas maníacos en el paciente agitado se asociaron a más ideas de suicidio (U201; p. 41).'),
+      fuentes='U198 (300 pacientes, 2022; E4), U195 (1.026 depresiones, 2007; E4), U043 (1999; E6), U199 (metaanálisis, 2021; E2), U045 (2016; E3), U202 (2025; E3), U197 (219 pacientes, 2014; E4), U201 (2006; E4), U086 (CANMAT, 2024; E1).')
 
 # 9 ------------------------------------------------------------------ estacional
 inv = f('dep', 'sub', 2) + f('dep', 'men', 3) + f('dep', 'may', 10) + f('dep', 'men', 3) + f('dep', 'sub', 2)
@@ -298,9 +291,8 @@ carta(clave='estacional', pag=78, nombre='Depresión estacional: dos inviernos y
           ('Fluoxetina o luz (U346, 2021)', 'no se encontraron diferencias de respuesta entre ambas (RR 0,98).')]),
       cards=('La exigencia de dos inviernos, las tasas de recurrencia de los tres ensayos y los efectos de la luz.',
              'La fecha de comienzo y la duración de los episodios, y la semana en que se introduce cada tratamiento.',
-             'Un patrón invernal claro obliga a preguntar por hipomanía en primavera y verano antes de indicar la luz o un antidepresivo. '
-             'La prevención empieza en otoño, con el paciente todavía bien (p. 78).'),
-      fuentes='U424 (tres ensayos, 1.042 personas, 2005; E3), U347 (Cochrane, 2019; E2), U345 (19 ensayos, 2020; E2), U346 (Cochrane, 2021; E2), U046 (29 pacientes, 1984; E5), U348 (Islandia, 2026; E4).')
+             'El DSM-5-TR exige dos años seguidos con ese patrón y remisión en la misma época (N01). La mayoría de los 29 primeros pacientes descritos tenía un trastorno bipolar (U046; p. 78). Los ensayos con bupropión empezaron el tratamiento antes de los síntomas (U424).'),
+      fuentes='U424 (tres ensayos, 1.042 personas, 2005; E3), U347 (Cochrane, 2019; E2), U345 (19 ensayos, 2020; E2), U346 (Cochrane, 2021; E2), U046 (29 pacientes, 1984; E5), U348 (Islandia, 2026; E4), N01 (DSM-5-TR).')
 
 # 10 ----------------------------------------------------------------- embarazo
 w = g(26) + g(6) + f('dep', 'sub', 3) + f('dep', 'men', 4) + f('dep', 'may', 12) + f('dep', 'men', 5) + f('dep', 'sub', 5) + g(43)
@@ -323,8 +315,7 @@ carta(clave='embarazo', pag=53, nombre='Depresión recurrente y embarazo: retira
           ('Neurodesarrollo del hijo (U246, 2022)', 'la comparación con hermanos no expuestos no mostró aumento de riesgo (HR 0,97; IC 95 %: 0,88 a 1,06).')]),
       cards=('Las tasas de recaída, el momento de comienzo de los episodios perinatales y el pico de primeros ingresos.',
              'La semana de la recaída y de la reanudación, la duración del episodio y la forma de la curva de riesgo.',
-             'La decisión se toma antes de la concepción si es posible. Con episodios graves o repetidos se mantiene lo que funcionó; con un '
-             'episodio leve y remitido cabe retirarlo despacio y con psicoterapia. Se pregunta siempre por manía e hipomanía (pp. 52 y 53).'),
+             'CANMAT aconseja estabilizar el ánimo antes de la concepción, explicar el riesgo de recaída a quien piense dejar el antidepresivo y no bajarlo cerca del parto (U059; p. 53). Con un cribado positivo tras el parto, el 22,6 % tenía un trastorno bipolar y el 19,3 %, ideas de hacerse daño (U239; p. 52).'),
       fuentes='U243 (201 mujeres, 2006; E4), U244 (778, 2011; E4), U245 (metaanálisis, 2020; E2), U239 (826, 2013; E4), U240 (registro danés; E4), U246 (3.178.447 embarazos, 2022; E4), U059 (CANMAT perinatal; E1).')
 
 # 11 ----------------------------------------------------------------- posparto y zuranolona, por días
@@ -351,8 +342,7 @@ carta(clave='posparto', pag=54, nombre='Depresión posparto: respuesta a la zura
           ('Lactancia (U059)', 'los datos son insuficientes según la guía CANMAT.')]),
       cards=('Las curvas de remisión unen los tres puntos publicados, en los días 3, 15 y 45.',
              'La forma diaria del episodio con cada tratamiento y lo que ocurre después del día 45.',
-             'La sertralina sigue siendo un comienzo razonable durante la lactancia. La rapidez importa cuando la madre está grave y no puede '
-             'esperar semanas; con riesgo inminente se ingresa (p. 54).'),
+             'CANMAT deja en primera línea del posparto la sertralina, el citalopram y el escitalopram, y admite los neuroesteroides fuera de la lactancia mientras falten datos sobre ella (U059; p. 54).'),
       fuentes='U250 (153 mujeres, 2021; E3), U061 (196 mujeres, 2023; E3), U248 (Cochrane, 2021; E2), U059 (CANMAT perinatal; E1), N03 (EMA), N04 (FDA).')
 
 # 12 ----------------------------------------------------------------- perimenopausia
@@ -378,8 +368,7 @@ carta(clave='perimenopausia', pag=55, nombre='Perimenopausia: una recurrencia en
           ('Prevención (U256, 2018)', 'durante doce meses aparecieron síntomas en el 17,3 % con estradiol y progesterona y en el 32,3 % con placebo.')]),
       cards=('Las razones de posibilidades de cada etapa y los resultados de los ensayos con estradiol.',
              'La curva hormonal, el momento de la recurrencia y la duración de cada etapa.',
-             'El antidepresivo y la psicoterapia se indican como a cualquier otra edad. El estradiol se valora con ginecología cuando hay '
-             'sofocos o insomnio, y se añade al tratamiento sin sustituirlo (p. 55).'),
+             'El panel de 2018 deja en primera línea los antidepresivos y la psicoterapia. El estradiol, sin autorización para la depresión, ayuda sobre todo a quien tiene además sofocos (U258; p. 55).'),
       fuentes='U251 (17 cohortes, 2024; E2), U252 (SWAN, 221 mujeres; E4), U253 (cohorte, 8 años; E4), U254 (2000; E3), U255 (2001; E3), U256 (172 mujeres, 2018; E3), U257 (12 ensayos, 2026; E2), U258 (consenso, 2018; E1).')
 
 # 13 ----------------------------------------------------------------- mayor de 60
@@ -406,9 +395,8 @@ carta(clave='mayor', pag=62, nombre='Primera depresión después de los 60: pote
           ('ISRS (U287, 2011)', 'se asociaron a más caídas (HR 1,66) y a más hiponatremia (HR 1,52).')]),
       cards=('Las tasas de remisión de cada paso, la recurrencia a dos años con placebo y las asociaciones con el inicio tardío.',
              'La duración de los ensayos previos, la curva cognitiva y el momento de la recurrencia.',
-             'Una primera depresión después de los 60 años justifica una exploración cognitiva al remitir y otra al año. El sodio se mide al '
-             'empezar un ISRS y las caídas se preguntan en cada visita (pp. 60 a 62).'),
-      fuentes='U091 (OPTIMUM, 742 pacientes, 2023; E3), U285 (116 pacientes, 2006; E3), U274 (30 estudios, 2008; E2), U279 (Whitehall II, 2017; E4), U287 (60.746 pacientes, 2011; E4).')
+             'Ante un inicio tardío, CANMAT admite la neuroimagen para descartar una lesión, y la aconseja si hay un deterioro cognitivo nuevo o persistente. También propone considerar los electrolitos desde los 60 años, por la hiponatremia, y relaciona los ISRS con caídas y fracturas (U086; pp. 60 a 62).'),
+      fuentes='U091 (OPTIMUM, 742 pacientes, 2023; E3), U285 (116 pacientes, 2006; E3), U274 (30 estudios, 2008; E2), U279 (Whitehall II, 2017; E4), U287 (60.746 pacientes, 2011; E4), U086 (CANMAT, 2024; E1).')
 
 # 14 ----------------------------------------------------------------- alcohol, por días
 w = f('dep', 'may', 24) + f('dep', 'men', 8) + f('dep', 'sub', 8) + g(86)
@@ -433,9 +421,8 @@ carta(clave='alcohol', pag=68, nombre='Alcohol y depresión: cuatro semanas para
           ('Metanfetamina (U304, 2005)', 'la fase aguda de abstinencia duró de 7 a 10 días y la subaguda, dos semanas más.')]),
       cards=('El porcentaje inicial y el de la cuarta semana, el mayor descenso en la segunda y los resultados del ensayo de 14 semanas.',
              'Los valores diarios intermedios y la trayectoria individual.',
-             'Esperar para nombrar la depresión no significa esperar para atenderla: el riesgo de suicidio se valora el primer día. Si la '
-             'depresión es anterior al consumo o es grave, el tratamiento empieza desde el principio (pp. 68 y 69).'),
-      fuentes='U317 (191 pacientes, 1988; E4), U299 (2.945 personas, 1997; E4), U316 (170 pacientes, 2010; E3), U314 (Cochrane, 2018; E2), U304 (2005; E4), N02 (CIE-11).')
+             'La CIE-11 toma como referencia un mes sin consumo, según la sustancia (N02). CANMAT cuenta el alcohol entre los factores de riesgo suicida modificables, y mantiene la indicación del antidepresivo aunque haya comorbilidad (U086; pp. 68 y 69).'),
+      fuentes='U317 (191 pacientes, 1988; E4), U299 (2.945 personas, 1997; E4), U316 (170 pacientes, 2010; E3), U314 (Cochrane, 2018; E2), U304 (2005; E4), N02 (CIE-11), U086 (CANMAT, 2024; E1).')
 
 # 15 ----------------------------------------------------------------- resistencia por pasos
 w = f('dep', 'may', 22) + f('dep', 'men', 6) + f('dep', 'may', 4) + f('dep', 'men', 6) + f('dep', 'sub', 6) + g(34)
@@ -461,8 +448,7 @@ carta(clave='resistencia', pag=105, nombre='Resistencia al tratamiento: lo que r
           ('Tolerancia (U404)', 'la quetiapina, la olanzapina, el aripiprazol y el litio se abandonaron más que el placebo.')]),
       cards=('Los porcentajes de remisión de cada paso, las estimaciones de la potenciación y las dosis de la guía.',
              'La duración de los pasos, la respuesta de este paciente y el tiempo que se mantiene la potenciación.',
-             'Dos fracasos bien documentados obligan a volver al diagnóstico: bipolaridad, melancolía, psicosis, trauma, consumo o enfermedad '
-             'médica. CANMAT sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda, entre otros, la quetiapina, la olanzapina y el litio (U086; pp. 105 y 124).'),
+             'CANMAT enumera como causas de mala respuesta un diagnóstico erróneo, como el bipolar no detectado, la dosis, el tiempo, la toma irregular, el trauma y la comorbilidad. Sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda, entre otros, la quetiapina, la olanzapina y el litio (U086; pp. 105 y 124).'),
       fuentes='U084 (STAR*D, 2006; E4), U085 (reanálisis, 2023; E4), U086 (CANMAT, 2024; E1), U404 (48 ensayos, 2015; E2).')
 
 # 16 ----------------------------------------------------------------- esketamina
@@ -488,8 +474,7 @@ carta(clave='esketamina', pag=122, nombre='Esketamina en la depresión resistent
           ('Lugar en la guía (U086, 2024)', 'CANMAT la sitúa en segunda línea, añadida al antidepresivo.')]),
       cards=('La pauta de administración, las tasas de respuesta y de remisión y las recaídas durante la retirada.',
              'La rapidez de la mejoría de este paciente y la fecha de la recaída.',
-             'Se reserva para quien ha tenido al menos dos fracasos bien documentados. Antes se mide la tensión y se pregunta por aneurisma, '
-             'psicosis y consumo de sustancias (pp. 122 y 125).'),
+             'La ficha europea la limita a quien no respondió a dos antidepresivos en el episodio, y la contraindica con un aneurisma, una hemorragia cerebral o un infarto reciente (N06; p. 122). CANMAT la deja en segunda línea por la vigilancia que exige (U086; p. 125).'),
       fuentes='N06 (EMA, 2019), N05 (FDA, revisión de 2026), U088 (TRANSFORM-2, 2019; E3), U089 (ESCAPE-TRD, 676 pacientes, 2023; E3), U086 (CANMAT, 2024; E1).')
 
 # 17 ----------------------------------------------------------------- TEC
@@ -513,9 +498,8 @@ carta(clave='tec', pag=125, nombre='Terapia electroconvulsiva en la depresión g
           ('Conjunto de ensayos (U478, 2025)', 'en cuatro ensayos con 254 pacientes redujeron las recaídas (RR 0,57; IC 95 %: 0,37 a 0,88).')]),
       cards=('Las tasas de remisión y de recaída del ensayo de 2022 y el efecto de las sesiones de continuación.',
              'El número y el espaciado de las sesiones, la velocidad de la mejoría y la fecha de la recaída.',
-             'La remisión se alcanza en semanas y se pierde con facilidad en el primer año. La continuación, con fármaco y a veces con '
-             'sesiones espaciadas, se planifica antes de terminar el curso agudo. Si el paciente no come ni bebe, el tratamiento no se demora (p. 28).'),
-      fuentes='U471 (186 pacientes, 2022; E3), U146 (2001; E5), U444 (guía de la BAP, 2023; E1), U477 (PRIDE, 2016; E3), U478 (cuatro ensayos, 2025; E2).')
+             'Con psicosis, riesgo suicida grave o deterioro físico, CANMAT admite la terapia electroconvulsiva como primera opción (U086; p. 28). En el ensayo de 2022 recayó el 63 % a los doce meses (U471), y las sesiones de continuación redujeron las recaídas (U478).'),
+      fuentes='U471 (186 pacientes, 2022; E3), U146 (2001; E5), U444 (guía de la BAP, 2023; E1), U477 (PRIDE, 2016; E3), U478 (cuatro ensayos, 2025; E2), U086 (CANMAT, 2024; E1).')
 
 # 18 ----------------------------------------------------------------- mantenimiento y retirada
 w = f('dep', 'sub', 2) + f('dep', 'men', 3) + f('dep', 'may', 9) + f('dep', 'men', 4) + f('dep', 'sub', 4) + g(186)

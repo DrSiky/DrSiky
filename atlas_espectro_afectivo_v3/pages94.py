@@ -98,9 +98,9 @@ def rctreat(n, part):
          dict(title='Qué pesa el STEP-BD', pill='E3 · P858', body=[
             'Es el primer ensayo aleatorizado con antidepresivos modernos en la ciclación rápida. Los pacientes estaban preseleccionados por buena respuesta '
             'y tomaban eutimizante; aun así, continuar se asoció a más morbilidad depresiva. En el grupo que suspendió no hubo diferencias.']),
-         dict(title='Relación con el curso 27', pill='I', body=[
+         dict(title='Relación con el curso 27', pill='E3 · P858', body=[
             'La p. %d dibuja la secuencia de la combinación a la clozapina en la ciclación rápida resistente. Estos datos no establecen un orden de fármacos; '
-            'son coherentes con retirar el antidepresivo.' % pg_old(160)])],
+            'en P858, continuar el antidepresivo empeoró el curso.' % pg_old(160)])],
         'rctreat')
 
 

@@ -4,6 +4,7 @@ criterios de la depresión mixta y ensayos.
 A texto completo: Koukopoulos 2007, Sani 2014 y 2018, Tsai 2017, Swann 2017, Durgam 2025, Penninx 2025, Park 2026. El resto se cita por su resumen."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -79,8 +80,7 @@ def ansiosa(c, n):
          'por los síntomas que por el diagnóstico.'),
         ('Qué no demuestra', 'Límite', 'Que forme un subtipo aparte. Afecta a entre la mitad y las tres cuartas partes de los deprimidos y puede reflejar '
          'gravedad.'),
-        ('Para la consulta', 'Orientación', 'Conviene avisar de que la mejoría puede tardar, empezar con dosis bajas y revisar pronto. Una ansiedad con '
-         'agitación e irritabilidad obliga a pensar en un estado mixto.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -140,8 +140,7 @@ def atipica(c, n):
          'siguió de recurrencia en casi nueve de cada diez.'),
         ('Qué no demuestra', 'Límite', 'Que el inhibidor supere a los fármacos actuales. Los ensayos clásicos proceden en su mayoría de un mismo '
          'grupo y compararon con imipramina.'),
-        ('Para la consulta', 'Orientación', 'Un serotoninérgico o la terapia cognitiva sirven para empezar. El inhibidor de la monoaminooxidasa se guarda '
-         'para cuando fallan. Antes se busca bipolaridad (Atlas, pp. 113–116).')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('West 1959',))
     h.franja('El origen del nombre', 'En 1959, West y Dally estudiaron a 101 pacientes tratados con iproniazida, el primer IMAO. Mejoraron 58, y entre ellos distinguieron un grupo de depresiones «atípicas», con ansiedad fóbica, que no habían respondido a otros tratamientos ({0}).'.format(*fr),
              'Serie · E5', '{0} (101 pacientes, 1959; E5)'.format(*fr))
@@ -208,8 +207,7 @@ def inmunometabolica(c, n):
          'físico.'),
         ('Qué no demuestra', 'Límite', 'Que la inflamación cause la depresión, ni que un antiinflamatorio la cure. La respuesta al fármaco es la que '
          'recuerda el paciente.'),
-        ('Para la consulta', 'Orientación', 'Si hay hiperfagia e hipersomnia, se miden peso, cintura, glucosa y lípidos desde el principio, y se evita el '
-         'antidepresivo que más engorda.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -262,8 +260,7 @@ def mixtacriterio(c, n):
          'depresiones mixtas que el DSM-5.'),
         ('Qué se discute', 'E4 y E6', 'Si la agitación con angustia es un estado mixto o una depresión ansiosa grave. Ambos criterios orientan de forma '
          'parecida hacia la bipolaridad (%s).' % mi),
-        ('Para la consulta', 'Orientación', 'Hay que preguntar por la tensión interior, la ira y los pensamientos que se agolpan. El paciente rara vez '
-         'los refiere por su cuenta, y obligan a valorar el riesgo de suicidio.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -320,8 +317,7 @@ def mixtaensayos(c, n):
         ('Qué demuestra', 'Ensayo · E3', 'Dos antipsicóticos alivian la depresión mayor con rasgos mixtos a las seis semanas, sin provocar manía.'),
         ('Qué no demuestra', 'Límite', 'Que mantengan la mejoría o que superen a un antidepresivo. Faltan ensayos largos, comparaciones directas y estudios '
          'con los criterios de Koukopoulos.'),
-        ('Para la consulta', 'Orientación', 'Si un antidepresivo trae insomnio, ira o tensión insoportable, se reconsidera el diagnóstico antes de subir la '
-         'dosis. El riesgo de suicidio se valora ese mismo día.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -329,8 +325,7 @@ def sintesis7(c, n):
     r = _r(n)
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Ansiosa, atípica y mixta: tres apellidos que cambian el plan',
              'Ninguno de los tres ha demostrado ser una enfermedad aparte. Los tres dicen algo útil sobre el pronóstico, el cuerpo o el riesgo.',
-             'La ansiedad avisa de una remisión lenta; la atipicidad, de un riesgo metabólico; la mixticidad, de un posible daño con el antidepresivo. Se '
-             'preguntan siempre, porque el recuento de criterios del episodio no los revela.', [
+             'La depresión ansiosa remite menos y más tarde (%s, %s). El aumento de apetito y peso se asocia a la predisposición genética a la obesidad (%s, %s). El daño del antidepresivo en la depresión mixta consta solo en series clínicas (%s, %s).' % (r('Fava 2008'), r('Gaspersz 2017b'), r('Milaneschi 2017'), r('Shin 2026'), r('Koukopoulos 2007'), r('Sani 2014'),), [
         ('Establecido', [
             ('El malestar ansioso acompaña a entre la mitad y las tres cuartas partes de las depresiones mayores.', 'Empírica · E4 · %s · %s' % (
                 r('Fava 2008', 'Hasin 2018'), p('ansiosa'))),
