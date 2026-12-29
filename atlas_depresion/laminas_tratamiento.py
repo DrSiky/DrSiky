@@ -167,9 +167,9 @@ def subtipos(c, n):
     for x, s, col in zip(xs, ('Melancólica', 'Ansiosa', 'Atípica'), (CIRUELA, AZUL, SALVIA)):
         h.t(x, 184, s, NEG, 11, col, 'c')
     h.punto(x0 + 6, 180, 5, VINO)
-    h.t(x0 + 16, 184, 'iSPOT-D (1.006)', NEG, 11, VINO)
-    h.punto(x0 + 136, 180, 5, HUMO)
-    h.t(x0 + 146, 184, 'STAR*D, primer paso (2.874)', NEG, 11, GRIS)
+    h.t(x0 + 16, 184, 'iSPOT-D (1.006 con subtipo registrado)', NEG, 11, VINO)
+    h.punto(x0 + 246, 180, 5, HUMO)
+    h.t(x0 + 256, 184, 'STAR*D, primer paso (2.874)', NEG, 11, GRIS)
     X = lambda v: x0 + an * v / 35
     for i, (m, z, a, v, q) in enumerate([(0, 0, 0, 253, 958), (0, 0, 1, 153, 192), (0, 1, 0, 130, 817), (1, 0, 0, 107, 169), (0, 1, 1, 131, 232), (1, 0, 1, 71, 26), (1, 1, 0, 54, 390),
                                          (1, 1, 1, 107, 90)]):
@@ -202,7 +202,7 @@ def subtipos(c, n):
         h.t(xg, y, a, NEG, 11.6, col)
         h.parrafo(xg + 82, y, XF - 18 - xg - 82, b, REG, 11.4, 15.6, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
-        ('Los subtipos no son cajones', f'En iSPOT-D, el 39 % de los pacientes tenía un solo subtipo, el 36 % más de uno y el 25 % ninguno ({ar}). Comparar uno con todos los demás mezcla a quienes comparten rasgos.'),
+        ('Los subtipos no son cajones', f'iSPOT-D reunió a 1.008 pacientes, y en dos faltaba el subtipo. De los 1.006 restantes, el 39 % tenía uno solo, el 36 % más de uno y el 25 % ninguno ({ar}). Comparar uno con todos los demás mezcla a quienes comparten rasgos.'),
         ('Qué se comparó', f'iSPOT-D asignó al azar tres fármacos parecidos, con dosis medias bajas: 12 mg de escitalopram, 61 de sertralina y 83 de venlafaxina. A esa dosis, la venlafaxina puede '
          f'actuar solo como serotoninérgico ({ar}).'),
         ('El tricíclico, aparte', f'GENDEP sí incluyó uno, pero solo 468 de los 811 pacientes se asignaron al azar ({uh}). La ventaja del tricíclico se discute en la {p("respuesta")}.'),
