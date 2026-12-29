@@ -429,7 +429,7 @@ CAP_DEP = {
     13: ('De los genes al acontecimiento', '¿Qué explica que una persona enferme, y qué de ello puede medirse hoy en la consulta?', (83, 84, 85), (81, 82, 86)),
     14: ('Episodio, recurrencia y cronicidad', '¿Volverá la depresión, y de qué depende?', (91, 93, 94, 95), (92, 94, 96)),
     15: ('Cómo leer la evidencia', '¿Cuánto mejora el antidepresivo, a quién y durante cuánto tiempo?', (99, 103, 106, 107), (100, 102, 108)),
-    16: ('Fármacos y psicoterapia, forma por forma', '¿Con qué se empieza, y qué se hace si el primer tratamiento falla?', (113, 123, 124, 125), (110, 112, 124))}
+    16: ('Fármacos y psicoterapia, forma por forma', '¿Con qué se empieza, y qué se hace si el primer tratamiento falla?', (113, 123, 124, 125, 126), (110, 112, 124))}
 
 
 def cruces(L, x):

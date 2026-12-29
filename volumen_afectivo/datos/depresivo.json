@@ -8129,7 +8129,7 @@
    ],
    [
     "Los que más prometen",
-    "Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina (U414). Otra dio el mayor efecto a los que actúan en el receptor NMDA (U405). Reúnen ensayos muy distintos. La psilocibina, en la p. 126."
+    "Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina (U414). Otra dio el mayor efecto a los que actúan en el receptor NMDA (U405). Reúnen ensayos muy distintos. La psilocibina, en la p. 127."
    ],
    [
     "Monografías",
@@ -8179,6 +8179,75 @@
  },
  {
   "p": 125,
+  "parte": "CAP. 16  ·  FÁRMACOS Y PSICOTERAPIA, FORMA POR FORMA",
+  "titulo": "Lamotrigina: dos metaanálisis que se contradicen",
+  "entradilla": "Uno halla que añadirla mejora la depresión unipolar resistente. El otro, seis años posterior y con ensayos sin publicar, no encuentra diferencia con el placebo, ni sola ni añadida.",
+  "fuentes": "E · U499 (24 ensayos, 2025; E2), U500 (8, 2019; E2), U501 (18, 2016; E2), U502 (96 pacientes, 2011; E3), U503 (34, 2008; E3), U504 (23, 2003; E3), U505 (40, 2002; E3)",
+  "prosa": [
+   [
+    "El ensayo mayor",
+    "En 96 pacientes resistentes, añadirla a la paroxetina durante diez semanas no superó al placebo en la MADRS. Los análisis secundarios la favorecieron en los más graves y en quienes terminaron (U502)."
+   ],
+   [
+    "Los pequeños",
+    "Tres ensayos de 23, 40 y 34 pacientes tampoco hallaron diferencia en la escala principal. En dos mejoraron medidas secundarias (U504, U505, U503)."
+   ],
+   [
+    "Una clasificación discrepante",
+    "Arnone cuenta como monoterapia un ensayo cuyos autores describen como potenciación (U503)."
+   ],
+   [
+    "A quién beneficiaría",
+    "En Goh el efecto fue mayor con más gravedad, con más duración y al añadirla a un ISRS que a un dual (U500)."
+   ],
+   [
+    "Después del episodio",
+    "No hay ensayos de mantenimiento en la depresión unipolar (U499). Para la bipolar, Atlas clínico-geométrico, pp. 726–729."
+   ]
+  ],
+  "concl": [
+   [
+    "Qué demuestra",
+    "Respaldada por ensayo · E2",
+    "Que el resultado depende de qué ensayos se reúnen: con los chinos es favorable, y sin ellos no difiere del placebo."
+   ],
+   [
+    "Qué no demuestra",
+    "Límite",
+    "Cuál de los dos conjuntos se acerca más al efecto real. Ninguno de los dos reúne los ensayos chinos y los que quedaron sin publicar."
+   ],
+   [
+    "Para la consulta",
+    "Guía · E1",
+    "CANMAT sitúa la lamotrigina en la tercera línea de los fármacos que se añaden (U086)."
+   ]
+  ],
+  "franja": [
+   "Exantema y otros fármacos",
+   "En doce estudios de trastornos del ánimo hubo exantema benigno en el 8,3 % con lamotrigina y en el 6,4 % con placebo, y un caso leve de síndrome de Stevens-Johnson (U507). No se distinguió de la desipramina (U499). Frente al litio, en un ensayo abierto de 34 pacientes, remitió el 23 y el 18 % (U506).",
+   "Respaldada por ensayo · E2 y E3",
+   "U507 (2002; E2), U506 (34, 2007; E3)"
+  ],
+  "paneles": [
+   [
+    48,
+    136,
+    772,
+    628,
+    "Lamotrigina en el episodio agudo de la depresión unipolar: lo que dice cada metaanálisis"
+   ]
+  ],
+  "sintesis": null,
+  "col": [
+   796,
+   136,
+   1143,
+   628
+  ],
+  "ct": 650
+ },
+ {
+  "p": 126,
   "parte": "CAP. 16  ·  FÁRMACOS Y PSICOTERAPIA, FORMA POR FORMA",
   "titulo": "Tres ensayos que sí compararon de frente",
   "entradilla": "Casi todo se ha comparado con placebo. ESCAPE-TRD, LQD y OPTIMUM enfrentaron tratamientos activos y midieron lo que pasa después de la semana ocho.",
@@ -8247,7 +8316,7 @@
   "ct": 650
  },
  {
-  "p": 126,
+  "p": 127,
   "parte": "CAP. 16  ·  FÁRMACOS Y PSICOTERAPIA, FORMA POR FORMA",
   "titulo": "Psilocibina: el efecto encoge cuando la comparación se parece",
   "entradilla": "Frente a una vitamina que no engaña a nadie, la diferencia es muy grande. Frente a otro antidepresivo o en un ensayo alemán de depresión resistente, se reduce o se pierde.",
@@ -8316,11 +8385,11 @@
   "ct": 650
  },
  {
-  "p": 127,
+  "p": 128,
   "parte": "CAP. 16  ·  SÍNTESIS",
   "titulo": "Fármacos y psicoterapia: igualdad en la media, diferencias en el detalle",
   "entradilla": "Los antidepresivos y las psicoterapias se parecen en eficacia. Se distinguen en lo que cuestan y en unas pocas formas de depresión que piden otra cosa.",
-  "fuentes": "Resumen de las pp. 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125 y 126",
+  "fuentes": "Resumen de las pp. 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126 y 127",
   "prosa": [],
   "concl": [],
   "franja": null,
@@ -8357,7 +8426,7 @@
       ],
       [
        "La esketamina consigue más remisiones que la quetiapina en la depresión resistente.",
-       "E3 · U089 · p. 125"
+       "E3 · U089 · p. 126"
       ],
       [
        "Mirtazapina, trazodona, vortioxetina, agomelatina y duloxetina superan al placebo con razones de 1,51 a 1,89.",
@@ -8386,7 +8455,11 @@
       ],
       [
        "Si la psilocibina supera a un antidepresivo corriente cuando nadie va a ciegas.",
-       "E2 · U417 · p. 126"
+       "E2 · U417 · p. 127"
+      ],
+      [
+       "Si añadir lamotrigina sirve en la depresión resistente. Dos metaanálisis se contradicen.",
+       "E2 · U500, U499 · p. 125"
       ],
       [
        "Cuánto del efecto de la esketamina se debe a que el paciente reconoce lo que recibe.",
@@ -8415,11 +8488,11 @@
       ],
       [
        "Cómo cegar un ensayo con una sustancia que se nota en una hora.",
-       "pp. 122 y 126"
+       "pp. 122 y 127"
       ],
       [
        "Qué hacer tras el segundo fracaso. Las redes ordenan opciones que casi nadie ha comparado de frente.",
-       "E2 · U404, U414 · pp. 105, 124 y 125"
+       "E2 · U404, U414 · pp. 105, 124 y 126"
       ],
       [
        "Si la trazodona a dosis de hipnótico tiene algún efecto sobre la depresión.",
@@ -8431,22 +8504,10 @@
   }
  },
  {
-  "p": 128,
+  "p": 129,
   "parte": "ÍNDICE",
   "titulo": "Índice de fármacos y materias",
   "entradilla": "Hasta ocho láminas por entrada, las que más la tratan. En negrita, la principal.",
-  "fuentes": "",
-  "prosa": [],
-  "concl": [],
-  "franja": null,
-  "paneles": [],
-  "sintesis": null
- },
- {
-  "p": 129,
-  "parte": "BIBLIOGRAFÍA",
-  "titulo": "Fuentes",
-  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
   "fuentes": "",
   "prosa": [],
   "concl": [],
@@ -8720,6 +8781,18 @@
  },
  {
   "p": 152,
+  "parte": "BIBLIOGRAFÍA",
+  "titulo": "Fuentes",
+  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
+  "fuentes": "",
+  "prosa": [],
+  "concl": [],
+  "franja": null,
+  "paneles": [],
+  "sintesis": null
+ },
+ {
+  "p": 153,
   "parte": "BIBLIOGRAFÍA",
   "titulo": "Fuentes",
   "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",

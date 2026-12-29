@@ -111,8 +111,9 @@ CONSULTA = {
     122: ('Ficha técnica', 'La ficha europea la limita a quien no respondió a dos antidepresivos. La contraindican un aneurisma, una hemorragia cerebral o un infarto reciente (N06). En bipolares: Atlas, p. 818.'),
     123: ('Guía · E1', 'CANMAT elige la psicoterapia por eficacia, disponibilidad y preferencia. Sus resultados valen para terapeutas formados, no para mezclas de técnicas (U086).'),
     124: ('Guía · E1', 'CANMAT aconseja cambiar si no hubo respuesta o se tolera mal, y añadir si la respuesta fue parcial (U086).'),
-    125: ('Guía · E1', 'CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086).'),
-    126: ('Registro de ensayo', 'El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35).'),
+    125: ('Guía · E1', 'CANMAT sitúa la lamotrigina en la tercera línea de los fármacos que se añaden (U086).'),
+    126: ('Guía · E1', 'CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086).'),
+    127: ('Registro de ensayo', 'El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35).'),
 }
 
 _POR_CLAVE = {v['clave']: et for d in (REFS, NORMAS) for et, v in d.items()}
@@ -124,7 +125,7 @@ PIE = {  # forma abreviada para la línea de fuentes, si la lámina no citaba ya
     'N35': 'registro', 'N36': 'CIMA'}
 
 
-PIE_LLENO = {7, 46, 62, 70, 72, 73, 77, 78, 81, 85, 87, 126}  # sin sitio en la línea de fuentes: basta la clave del texto
+PIE_LLENO = {7, 46, 62, 70, 72, 73, 77, 78, 81, 85, 87, 127}  # sin sitio en la línea de fuentes: basta la clave del texto
 
 
 def consulta(h):

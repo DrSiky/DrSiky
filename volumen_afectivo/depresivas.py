@@ -481,7 +481,7 @@ carta(clave='esketamina', pag=122, nombre='Esketamina en la depresión resistent
 w = f('dep', 'may', 10) + f('dep', 'men', 1) + f('dep', 'sub', 1) + g(52)
 gh = [None] * 12 + g(20) + f('dep', 'sub', 2) + f('dep', 'men', 3) + f('dep', 'may', 14) + f('dep', 'men', 5) + f('dep', 'sub', 4) + g(4)
 assert len(w) == len(gh) == 64, len(w)
-carta(clave='tec', pag=125, nombre='Terapia electroconvulsiva en la depresión grave',
+carta(clave='tec', pag=126, nombre='Terapia electroconvulsiva en la depresión grave',
       sub='En 186 pacientes ingresados remitió el 63 % con terapia electroconvulsiva y el 46 % con ketamina intravenosa. En el año siguiente recayó el 63 y el 70 % de los remitidos (U471).',
       ptitle='Sesenta y cuatro semanas, una barra por semana', weeks=w, ghost=gh, ghost_lab='recaída en el primer año: 63 % de los remitidos',
       phases=[(0, 8, 'Depresión grave'), (8, 12, 'TEC'), (12, 64, 'Doce meses de continuación')], events=[(8, 'ingreso')],

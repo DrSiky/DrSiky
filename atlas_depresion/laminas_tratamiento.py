@@ -642,7 +642,7 @@ def anadir(c, n):
     for y, l, s in [(490, 'Primera', 'Aripiprazol (2 a 10 mg) y brexpiprazol (0,5 a 2 mg).'),
                     (513, 'Segunda', 'Quetiapina (150 a 300 mg), litio (0,5 a 0,8 mmol/l), T3 (25 a 50 µg), olanzapina, risperidona, cariprazina, bupropión, mirtazapina, mianserina, modafinilo, esketamina '
                      'intranasal y ketamina intravenosa.'),
-                    (556, 'Tercera', 'Tricíclicos y otros antidepresivos, estimulantes, lamotrigina, pramipexol, ziprasidona y ketamina por otras vías. Los psicodélicos, solo en investigación. El cannabis no se '
+                    (556, 'Tercera', f'Tricíclicos y otros antidepresivos, estimulantes, lamotrigina ({p("lamotrigina")}), pramipexol, ziprasidona y ketamina por otras vías. Los psicodélicos, solo en investigación. El cannabis no se '
                      'recomienda.')]:
         h.t(M0 + 18, y, l, NEG, 11.6, VINO)
         h.parrafo(M0 + 96, y, XF - 18 - M0 - 96, s, REG, 11.2, 15.4, TINTA, 3)
@@ -663,6 +663,49 @@ def anadir(c, n):
     ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
     h.franja('El orden de los pasos', f'La guía de Australia y Nueva Zelanda propone subir la dosis, después añadir y por último cambiar, y repetir el ciclo con al menos tres antidepresivos antes de la TEC, que se adelanta si hay psicosis ({ra}). El '
              f'seminario de The Lancet reserva añadir para la respuesta parcial y reconoce que en la práctica se cambia más a menudo ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
+    c.showPage()
+
+
+def lamotrigina(c, n):
+    ar, go, so, bb, sa, bo, nm = _k(n, 'Arnone 2025', 'Goh 2019', 'Solmi 2016', 'Barbee 2011', 'Santos 2008', 'Barbosa 2003', 'Normann 2002')
+    h = Hoja(c, n, CAP, 'Lamotrigina: dos metaanálisis que se contradicen',
+             'Uno halla que añadirla mejora la depresión unipolar resistente. El otro, seis años posterior y con ensayos sin publicar, no encuentra diferencia con el placebo, ni sola ni añadida.',
+             f'E · {ar} (24 ensayos, 2025; E2), {go} (8, 2019; E2), {so} (18, 2016; E2), {bb} (96 pacientes, 2011; E3), {sa} (34, 2008; E3), {bo} (23, 2003; E3), {nm} (40, 2002; E3)')
+    h.panel(M0, T0, XF, T1, 'Lamotrigina en el episodio agudo de la depresión unipolar: lo que dice cada metaanálisis')
+    a, b, w = M0 + 104, 460, 296
+    h.t(a, 184, f'Goh y colaboradores, 2019 ({go})', NEG, 12.6, SALVIA)
+    h.t(b, 184, f'Arnone y colaboradores, 2025 ({ar})', NEG, 12.6, VINO)
+    y = 205
+    for l, s, t, k in [('Pregunta', 'Añadirla a un antidepresivo en la depresión resistente.', 'Darla sola, o añadirla a un ISRS.', 1),
+                       ('Ensayos', '8 doble ciego, 677 pacientes. Seis son chinos.', 'Sola, 4 ensayos (395 y 394 pacientes), tres de ellos sin publicar. Añadida, 3 ensayos.', 2),
+                       ('Resultado', 'Mejora significativa en la escala de Hamilton y en la respuesta.', 'Sin diferencia significativa con el placebo, ni sola ni añadida.', 2),
+                       ('Por origen', 'Los seis chinos, a favor. Los otros dos, sin diferencia significativa.', 'No incluye los chinos: sus búsquedas no permitían localizarlos.', 2)]:
+        h.t(M0 + 18, y, l, NEG, 11.4, CIRUELA)
+        h.parrafo(a, y, w, s, REG, 11.2, 15, TINTA, k)
+        h.parrafo(b, y, w, t, REG, 11.2, 15, TINTA, k)
+        y += 15 * k + 8
+    h.linea(M0 + 18, 334, XF - 18, 334)
+    h.t(M0 + 18, 354, 'Sola: diferencia de medias estandarizada frente a placebo e intervalo del 95 %', NEG, 12.2, CIRUELA)
+    _bosque(h, 250, 340, 380, 25, [(f'Arnone, 2025 ({ar})', '', .10, -.20, .41, VINO), (f'Solmi, 2016 ({so})', '', .06, -.28, .41, GRIS)], -.6, .6, (-.5, 0, .5), 0, False)
+    h.t(M0 + 18, 456, 'Añadida: razón de respuesta frente a placebo e intervalo del 95 %', NEG, 12.2, CIRUELA)
+    _bosque(h, 250, 340, 482, 25, [(f'Arnone, 2025 ({ar})', '', .95, .73, 1.23, VINO), (f'Solmi, 2016 ({so})', '', 1.13, .80, 1.60, GRIS)], .5, 2, (.5, 1, 2), 1)
+    h.parrafo(M0 + 18, 560, XF - M0 - 36, f'A la derecha de la línea, a favor de la lamotrigina. Solmi publicó su diferencia con el signo contrario, y sus dos datos se toman de {ar}. El resumen de Goh no da '
+              'la magnitud del efecto, y por eso no figura en el gráfico.', REG, 11, 15, GRIS, 2)
+    h.parrafo(M0 + 18, 597, XF - M0 - 36, f'Al reunir la depresión unipolar y la bipolar, Solmi sí halló un efecto pequeño (0,15; 0,02 a 0,27), sin diferencia entre las dos. Solo 187 de sus 2.152 pacientes procedían de '
+              f'ensayos en depresión unipolar ({so}).', REG, 11, 15, GRIS, 2)
+    h.columna(XT, T0, M1, T1, [
+        ('El ensayo mayor', f'En 96 pacientes resistentes, añadirla a la paroxetina durante diez semanas no superó al placebo en la MADRS. Los análisis secundarios la favorecieron en los más graves y en quienes terminaron ({bb}).'),
+        ('Los pequeños', f'Tres ensayos de 23, 40 y 34 pacientes tampoco hallaron diferencia en la escala principal. En dos mejoraron medidas secundarias ({bo}, {nm}, {sa}).'),
+        ('Una clasificación discrepante', f'Arnone cuenta como monoterapia un ensayo cuyos autores describen como potenciación ({sa}).'),
+        ('A quién beneficiaría', f'En Goh el efecto fue mayor con más gravedad, con más duración y al añadirla a un ISRS que a un dual ({go}).'),
+        ('Después del episodio', f'No hay ensayos de mantenimiento en la depresión unipolar ({ar}). Para la bipolar, Atlas clínico-geométrico, pp. 726–729.')], 12.2, 16.6)
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Respaldada por ensayo · E2', 'Que el resultado depende de qué ensayos se reúnen: con los chinos es favorable, y sin ellos no difiere del placebo.'),
+        ('Qué no demuestra', 'Límite', 'Cuál de los dos conjuntos se acerca más al efecto real. Ninguno de los dos reúne los ensayos chinos y los que quedaron sin publicar.'),
+        consulta(h)])
+    sc, ca = _k(n, 'Schindler 2007', 'Calabrese 2002')
+    h.franja('Exantema y otros fármacos', f'En doce estudios de trastornos del ánimo hubo exantema benigno en el 8,3 % con lamotrigina y en el 6,4 % con placebo, y un caso leve de síndrome de Stevens-Johnson ({ca}). No se distinguió de la '
+             f'desipramina ({ar}). Frente al litio, en un ensayo abierto de 34 pacientes, remitió el 23 y el 18 % ({sc}).', 'Respaldada por ensayo · E2 y E3', f'{ca} (2002; E2), {sc} (34, 2007; E3)')
     c.showPage()
 
 
@@ -765,6 +808,7 @@ def sintesis16(c, n):
                   ('Cuánto aporta la vortioxetina a la cognición, una vez descontado el ánimo.', f'Ficha · {r("EMA Brintellix")} · {p("vortioxetina")}'),
                   ('Si la duloxetina trata el dolor crónico sin depresión. Las agencias discrepan.', f'Ficha · {r("FDA duloxetina", "EMA Cymbalta")} · {p("duloxetina")}'),
                   ('Si la psilocibina supera a un antidepresivo corriente cuando nadie va a ciegas.', f'E2 · {r("Williams 2026")} · {p("psilocibina")}'),
+                  ('Si añadir lamotrigina sirve en la depresión resistente. Dos metaanálisis se contradicen.', f'E2 · {r("Goh 2019", "Arnone 2025")} · {p("lamotrigina")}'),
                   ('Cuánto del efecto de la esketamina se debe a que el paciente reconoce lo que recibe.', f'Interpretación · {p("esketamina")}')]),
               ('Abierto', [
                   ('Qué tratamiento conviene a cada forma. La mayoría de los ensayos no las separa.', p('matriz')),
@@ -775,4 +819,4 @@ def sintesis16(c, n):
                   ('Qué hacer tras el segundo fracaso. Las redes ordenan opciones que casi nadie ha comparado de frente.', f'E2 · {r("Zhou 2015", "Guo 2024")} · {p("estrella", "anadir", "cabeza")}'),
                   ('Si la trazodona a dosis de hipnótico tiene algún efecto sobre la depresión.', p('trazodona'))])],
              'Resumen de las %s' % p('eleccion', 'matriz', 'subtipos', 'costes', 'triciclicos', 'tricensayos', 'imao', 'mirtazapina', 'trazodona', 'vortioxetina', 'agomelatina', 'duloxetina', 'esketamina', 'terapias', 'anadir',
-                                     'cabeza', 'psilocibina'))
+                                     'lamotrigina', 'cabeza', 'psilocibina'))

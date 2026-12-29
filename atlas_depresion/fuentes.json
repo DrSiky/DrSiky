@@ -11510,5 +11510,175 @@
   "vol": "32",
   "num": "6",
   "pags": "e14035"
+ },
+ "Arnone 2025": {
+  "clave": "U499",
+  "pmid": "41155702",
+  "doi": "10.3390/ph18101590",
+  "autores": [
+   "Arnone D",
+   "Östlundh L",
+   "Mosa M",
+   "MacDonald B",
+   "Oldershaw J",
+   "Qassem T",
+   "Young AH"
+  ],
+  "titulo": "Efficacy of Lamotrigine in the Treatment of Unipolar and Bipolar Depression: Meta-Analysis of Acute and Maintenance Randomised Controlled Trials.",
+  "revista": "Pharmaceuticals (Basel)",
+  "anyo": "2025",
+  "vol": "18",
+  "num": "10",
+  "pags": ""
+ },
+ "Goh 2019": {
+  "clave": "U500",
+  "pmid": "31081449",
+  "doi": "10.1177/0269881119844199",
+  "autores": [
+   "Goh KK",
+   "Chen CH",
+   "Chiu YH",
+   "Lu ML"
+  ],
+  "titulo": "Lamotrigine augmentation in treatment-resistant unipolar depression: A comprehensive meta-analysis of efficacy and safety.",
+  "revista": "J Psychopharmacol",
+  "anyo": "2019",
+  "vol": "33",
+  "num": "6",
+  "pags": "700-713"
+ },
+ "Solmi 2016": {
+  "clave": "U501",
+  "pmid": "27686028",
+  "doi": "10.1017/S1092852916000523",
+  "autores": [
+   "Solmi M",
+   "Veronese N",
+   "Zaninotto L",
+   "van der Loos ML",
+   "Gao K",
+   "Schaffer A",
+   "Reis C",
+   "Normann C",
+   "Anghelescu IG",
+   "Correll CU"
+  ],
+  "titulo": "Lamotrigine compared to placebo and other agents with antidepressant activity in patients with unipolar and bipolar depression: a comprehensive meta-analysis of efficacy and safety outcomes in short-term trials.",
+  "revista": "CNS Spectr",
+  "anyo": "2016",
+  "vol": "21",
+  "num": "5",
+  "pags": "403-418"
+ },
+ "Barbee 2011": {
+  "clave": "U502",
+  "pmid": "21367355",
+  "doi": "10.4088/JCP.09m05355gre",
+  "autores": [
+   "Barbee JG",
+   "Thompson TR",
+   "Jamhour NJ",
+   "Stewart JW",
+   "Conrad EJ",
+   "Reimherr FW",
+   "Thompson PM",
+   "Shelton RC"
+  ],
+  "titulo": "A double-blind placebo-controlled trial of lamotrigine as an antidepressant augmentation agent in treatment-refractory unipolar depression.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2011",
+  "vol": "72",
+  "num": "10",
+  "pags": "1405-12"
+ },
+ "Santos 2008": {
+  "clave": "U503",
+  "pmid": "18615166",
+  "doi": "10.4088/pcc.v10n0302",
+  "autores": [
+   "Santos MA",
+   "Rocha FL",
+   "Hara C"
+  ],
+  "titulo": "Efficacy and safety of antidepressant augmentation with lamotrigine in patients with treatment-resistant depression: a randomized, placebo-controlled, double-blind study.",
+  "revista": "Prim Care Companion J Clin Psychiatry",
+  "anyo": "2008",
+  "vol": "10",
+  "num": "3",
+  "pags": "187-90"
+ },
+ "Barbosa 2003": {
+  "clave": "U504",
+  "pmid": "12716240",
+  "doi": "10.4088/jcp.v64n0407",
+  "autores": [
+   "Barbosa L",
+   "Berk M",
+   "Vorster M"
+  ],
+  "titulo": "A double-blind, randomized, placebo-controlled trial of augmentation with lamotrigine or placebo in patients concomitantly treated with fluoxetine for resistant major depressive episodes.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2003",
+  "vol": "64",
+  "num": "4",
+  "pags": "403-7"
+ },
+ "Normann 2002": {
+  "clave": "U505",
+  "pmid": "12000208",
+  "doi": "10.4088/jcp.v63n0411",
+  "autores": [
+   "Normann C",
+   "Hummel B",
+   "Schärer LO",
+   "Hörn M",
+   "Grunze H",
+   "Walden J"
+  ],
+  "titulo": "Lamotrigine as adjunct to paroxetine in acute depression: a placebo-controlled, double-blind study.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2002",
+  "vol": "63",
+  "num": "4",
+  "pags": "337-44"
+ },
+ "Schindler 2007": {
+  "clave": "U506",
+  "pmid": "17414745",
+  "doi": "10.1097/YIC.0b013e328014823d",
+  "autores": [
+   "Schindler F",
+   "Anghelescu IG"
+  ],
+  "titulo": "Lithium versus lamotrigine augmentation in treatment resistant unipolar depression: a randomized, open-label study.",
+  "revista": "Int Clin Psychopharmacol",
+  "anyo": "2007",
+  "vol": "22",
+  "num": "3",
+  "pags": "179-82"
+ },
+ "Calabrese 2002": {
+  "clave": "U507",
+  "pmid": "12444815",
+  "doi": "10.4088/jcp.v63n1110",
+  "autores": [
+   "Calabrese JR",
+   "Sullivan JR",
+   "Bowden CL",
+   "Suppes T",
+   "Goldberg JF",
+   "Sachs GS",
+   "Shelton MD",
+   "Goodwin FK",
+   "Frye MA",
+   "Kusumakar V"
+  ],
+  "titulo": "Rash in multicenter trials of lamotrigine in mood disorders: clinical relevance and management.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2002",
+  "vol": "63",
+  "num": "11",
+  "pags": "1012-9"
  }
 }
