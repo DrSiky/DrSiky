@@ -563,6 +563,7 @@ RUTAS = [
       'Descendencia de alto riesgo y estadios', 'Riesgo de bipolaridad: criterios BAR y treinta años de seguimiento',
       'TB no especificado en jóvenes: cinco años de seguimiento (COBY, 2011)',
       'Padres bipolares o unipolares: el riesgo afectivo de los hijos (2013)',
+      'Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo',
       'Tipo y duración del pródromo de la primera manía juvenil (2014)',
       'Calculadora de riesgo a 5 años en hijos de padres bipolares (2017)',
       'Cuatro trayectorias del TB juvenil en ocho años (COBY, 2014)']),

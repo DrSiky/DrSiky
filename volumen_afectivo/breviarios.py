@@ -32,7 +32,7 @@ import fuentes_afectivo as F  # noqa: E402
 W, H = 419.53, 595.28
 ML, MR, MT, MB = 34.0, 32.0, 40.0, 40.0
 AN = W - ML - MR
-FECHA = '29 de diciembre de 2026'
+FECHA = '31 de diciembre de 2026'
 TEMAS = dict(
     bipolar=dict(osc='#10263A', tinta='#17343F', gris='#58707F', fil='#C9D1D1', ac='#3F7D77', ac2='#B58B43', bg='#F5F1E9', figf='#F6F4F9', figl='#785F8F',
                  rowf='#EDE8F2', nota='#F5EDDC', lat='BREVIARIO DEL ESPECTRO AFECTIVO', l1='BREVIARIO', l2=('DEL ESPECTRO', 'AFECTIVO'), pre='b',

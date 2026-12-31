@@ -4621,7 +4621,7 @@
     {
      "p": 469,
      "title": "Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo",
-     "lead": "Veintinueve estudios: más viraje en el TB que en el TDM, con tricíclicos (33,7 % en ingresados), venlafaxina y monoterapia (P904, 2026); en jóvenes de riesgo, cautela de experto (P905, 2020).",
+     "lead": "Veintinueve estudios: más viraje en el TB que en el TDM, con tricíclicos (33,7 % en ingresados), venlafaxina y monoterapia (P904, 2026); en jóvenes de riesgo, cautela de experto (P905, 2020); en adolescentes con depresión unipolar, la asociación entre ISRS y manía no se mantuvo con variable instrumental (P1491, 2025).",
      "keys": [],
      "levels": []
     },
@@ -21092,6 +21092,14 @@
    "Am J Psychiatry. 2016;173(12):1179-1188.",
    "10.1176/appi.ajp.2016.16040454",
    "27609245"
+  ],
+  [
+   "P1491",
+   "Antidepressant treatment and risk of subsequent bipolar disorder in adolescents with unipolar depression.",
+   "Animesh Talukder, Ioanna Kougianou, Kirstie O'Hare, Colm Healy, Ian Kelleher",
+   "BMJ Ment Health. 2025;28(1):1-9.",
+   "10.1136/bmjment-2025-302146",
+   "41476022"
   ],
   [
    "L32",

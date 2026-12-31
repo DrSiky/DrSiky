@@ -1,4 +1,4 @@
-"""P1447–P1490 y L32–L35 · obras de los paneles de la v5.26."""
+"""P1447–P1491 y L32–L35 · obras de los paneles de la v5.26."""
 REFS175 = [
     ('P1447', 'Adding Increased Energy or Activity to Criterion (A) of the DSM-5 Definition of Hypomania and Mania: Effect on the Diagnoses of 907 Patients From the Bipolar Collaborative Network.',
      'Mette U Fredskild, Jim Mintz, Mark A Frye, Susan L McElroy, Willem A Nolen, et al.', 'J Clin Psychiatry. 2019;80(6).', '10.4088/JCP.19m12834', '31665571'),
@@ -88,6 +88,8 @@ REFS175 = [
      'F Colom, E Vieta, J Sánchez-Moreno, R Palomino-Otiniano, M Reinares, et al.', 'Br J Psychiatry. 2009;194(3):260-5.', '10.1192/bjp.bp.107.040485', '19252157'),
     ('P1490', 'Postpartum Psychosis: Madness, Mania, and Melancholia in Motherhood.',
      'Veerle Bergink, Natalie Rasgon, Katherine L Wisner', 'Am J Psychiatry. 2016;173(12):1179-1188.', '10.1176/appi.ajp.2016.16040454', '27609245'),
+    ('P1491', 'Antidepressant treatment and risk of subsequent bipolar disorder in adolescents with unipolar depression.',
+     "Animesh Talukder, Ioanna Kougianou, Kirstie O'Hare, Colm Healy, Ian Kelleher", 'BMJ Ment Health. 2025;28(1):1-9.', '10.1136/bmjment-2025-302146', '41476022'),
     ('L32', 'Psychiatry after Kraepelin. Capítulos 2 (Ferrier) y 6 (Owen).',
      'George Ikkos, Thomas Becker (eds.).', 'Springer; 2026. Acceso abierto, CC BY 4.0.', '10.1007/978-3-032-09475-9', ''),
     ('L33', 'Rational Psychopharmacology: A Book of Clinical Skills.',

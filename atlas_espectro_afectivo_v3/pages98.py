@@ -6,11 +6,15 @@ Drugs@FDA consultada el mismo día. El estado lo asigna el atlas (I). No prescri
 
   cap. 11 · srtpract  Ritmos sociales en la práctica (P897–P900)
   cap. 11 · nicepsy   La polémica NICE y el metaanálisis en red (P901–P903)
-  cap. 8  · switch26  Viraje con antidepresivos: revisión de 2026 y jóvenes (P904, P905)
+  cap. 8  · switch26  Viraje con antidepresivos: revisión de 2026 y jóvenes (P904, P905, P1491)
   cap. 14 · dxmbd     Dextrometorfano en el espectro bipolar (P906–P908, N77)
 """
 from pages48 import _lamina, ESTADO, pg_old, pg_new  # noqa: F401
 import pages48 as _P48
+import layout31 as L
+from pages48 import (new_page, tag_ok, subtitle, panel, card_row, para, _ficha, _tabla, text, line_top, sw, X3,
+                     BLUE, PURPLE, TEAL, OCHRE, NAVY, INK, GRAY, LINE)
+from pages33 import dot
 
 PG = None
 POS = {}
@@ -121,24 +125,79 @@ def nicepsy(n, part):
 
 
 # ------------------------------------------------------------------ cap. 8 · viraje
+# P1491, tablas 2 y 3: diferencia de riesgo (IC 95 %) por unidad de exposición acumulada a ISRS
+# (ventana, doblemente robusto, mínimos cuadrados en dos etapas con variable instrumental)
+GALES = [
+    ('1 mes', (0.006, -0.005, 0.017), (-0.049, -0.158, 0.061)),
+    ('2 meses', (0.012, -0.001, 0.025), (-0.028, -0.161, 0.105)),
+    ('3 meses', (0.014, -0.000, 0.028), (-0.032, -0.181, 0.117)),
+    ('4 meses', (0.014, -0.001, 0.028), (-0.023, -0.187, 0.140)),
+    ('5 meses', (0.013, -0.002, 0.028), (-0.013, -0.168, 0.143)),
+    ('6 meses', (0.012, -0.002, 0.027), (-0.012, -0.182, 0.159)),
+    ('1 año', (0.014, 0.001, 0.027), (-0.041, -0.202, 0.120)),
+    ('2 años', (0.016, 0.005, 0.027), (-0.032, -0.186, 0.123)),
+    ('3 años', (0.019, 0.008, 0.030), (-0.031, -0.181, 0.118)),
+    ('4 años', (0.019, 0.009, 0.029), (-0.011, -0.162, 0.140)),
+]
+
+
+def _gales(it):
+    """Registro de Gales (P1491): cohorte a la izquierda y los dos análisis, juntos, a la derecha."""
+    panel(it, 50, 498, 492, 664, 'ISRS en adolescentes: registro de Gales (P1491)', accent=TEAL)
+    y = 545
+    for s in ('6.615 personas nacidas en 1991–1998, atendidas en psiquiatría infantojuvenil y con depresión unipolar entre los 13 y los '
+              '18 años, seguidas como máximo hasta los 32. Manía, hipomanía o TB: 6,38 % con ISRS y 3,15 % sin ellos, sin ajustar.',
+              'Instrumento: la propensión a prescribir ISRS en cada zona (F de la primera etapa, de 10,62 a 25,27).',
+              'Conclusión de los autores: sin pruebas de relación causal; la asociación puede deberse a confusión no medida, como la '
+              'gravedad de la depresión. Es un efecto local y puede no valer para todos los adolescentes.'):
+        y = para(it, 68, y, s, 408, size=10.2, lead=13.2) + 4
+    if y > 668:
+        L.WARN.append('switch26: registro de Gales hasta %.0f' % y)
+    panel(it, 506, 402, 1141, 664, 'ISRS y manía, hipomanía o TB: dos análisis de los mismos datos (P1491)', accent=TEAL)
+    xa, xb, lo, hi = 590.0, 850.0, -0.22, 0.22
+    pos = lambda v: xa + (v - lo) / (hi - lo) * (xb - xa)  # noqa: E731
+    es = lambda v: ('%.3f' % abs(v)).replace('.', ',') if v >= 0 else '−' + ('%.3f' % -v).replace('.', ',')  # noqa: E731
+    it.append(text(524, 450, 'Exposición', 'Roboto-Bold', 9.6, NAVY))
+    it.append(text(862, 450, 'Doblemente robusto (IC 95 %)', 'Roboto-Bold', 9.2, OCHRE))
+    it.append(text(1003, 450, 'Variable instrumental', 'Roboto-Bold', 9.2, BLUE))
+    y0, dy = 468.0, 16.4
+    yf = y0 + dy * (len(GALES) - 1) + 9
+    for t in (-0.2, -0.1, 0, 0.1, 0.2):
+        it.append(line_top(pos(t), 456, pos(t), yf, stroke=INK if t == 0 else LINE, lw=1.0 if t == 0 else 0.6))
+        s = '0' if t == 0 else ('%.1f' % abs(t)).replace('.', ',')
+        s = '−' + s if t < 0 else s
+        it.append(text(pos(t) - sw(s, 'Roboto-Regular', 9) / 2, yf + 11, s, 'Roboto-Regular', 9, GRAY))
+    for k, (lab, dr, iv) in enumerate(GALES):
+        yc = y0 + k * dy
+        it.append(text(524, yc + 3.4, lab, 'Roboto-Medium', 9.8, INK))
+        for (e, a, z), c, d, xt in ((dr, OCHRE, -3.2, 862), (iv, BLUE, 3.2, 1003)):
+            it.append(line_top(pos(a), yc + d, pos(z), yc + d, stroke=c, lw=1.6))
+            dot(it, pos(e), yc + d, 2.7, c)
+            sa = '−0,000' if (a == 0) else es(a)
+            it.append(text(xt, yc + 3.4, '%s (%s a %s)' % (es(e), sa, es(z)), 'Roboto-Regular', 9.6, INK))
+    para(it, 524, yf + 24, 'Diferencia de riesgo por unidad de exposición acumulada a ISRS (1 = dosis diaria definida en toda la ventana), '
+         'no entre tratados y no tratados.', 602, size=9.0, lead=11.5)
+
+
 def switch26(n, part):
     _sync()
-    return _lamina(
-        n, part, 'Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo', 'MODULADORES · VIRAJE · REVISIÓN',
-        'E2 · P904 (revisión sistemática sin metaanálisis, 2026) | E6 · P905 (revisión narrativa en jóvenes, 2020) | '
-        'I · estado asignado por el atlas | relación con pp. %d y %d' % (pg_new('switchrates'), pg_new('adcycling')),
-        'Veintinueve estudios con definiciones dispares: el viraje es más frecuente en el TB que en el TDM y se asocia a tricíclicos, venlafaxina y antidepresivo en monoterapia.',
-        'Ficha de la revisión (P904)',
-        [('Diseño', 'Revisión sistemática (PubMed/MEDLINE, Embase y Cochrane Library; marco PICOS) del viraje maníaco o hipomaníaco en '
+    it = new_page(
+        'Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo', 'PARTE %s  ·  MODULADORES · VIRAJE · REVISIÓN' % part, tag_ok(
+        'E2 · P904 (revisión sistemática sin metaanálisis, 2026) | E6 · P905 (revisión narrativa en jóvenes, 2020) | E4 · P1491 (registro de Gales, 2025) | '
+        'I · estado asignado por el atlas | relación con pp. %d y %d' % (pg_new('switchrates'), pg_new('adcycling'))), n)
+    subtitle(it, 'Veintinueve estudios con definiciones dispares: el viraje es más frecuente en el TB que en el TDM y se asocia a tricíclicos, venlafaxina y antidepresivo en monoterapia.')
+    panel(it, 50, 128, 492, 486, 'Ficha de la revisión (P904)', accent=BLUE)
+    _ficha(it, 68, 476, 180, [
+         ('Diseño', 'Revisión sistemática (PubMed/MEDLINE, Embase y Cochrane Library; marco PICOS) del viraje maníaco o hipomaníaco en '
                     'adultos con depresión unipolar o bipolar tratados con antidepresivos.'),
          ('Estudios', '29 incluidos: ensayos, cohortes prospectivas y retrospectivas, registros y revisiones de historias. Sin metaanálisis.'),
          ('Definiciones', 'Desde la hipomanía sindrómica del DSM-IV hasta umbrales de la YMRS (8, 12 o 13), la CGI-BP o registros diarios; '
                           'ventanas de 2 semanas a 1 año.'),
          ('Factores clínicos', 'Hipomanías y hospitalizaciones previas, bipolar I, ciclación rápida y curso más grave.'),
          ('Factores farmacológicos', 'Tricíclicos, venlafaxina y antidepresivo en monoterapia.'),
-         ('Estado', 'Apoyada la dirección del riesgo; las cifras no son comparables entre estudios.', ESTADO['Apoyada'])],
-        'Cifras seleccionadas (P904)',
-        [('Comparación', 524), ('Resultado', 676), ('Estado', 1050)],
+         ('Estado', 'Apoyada la dirección del riesgo; las cifras no son comparables entre estudios.', ESTADO['Apoyada'])])
+    panel(it, 506, 128, 1141, 390, 'Cifras seleccionadas (P904)', accent=PURPLE)
+    _tabla(it, 524, 1123, 180, [('Comparación', 524), ('Resultado', 676), ('Estado', 1050)],
         [['Bipolar I frente a II (Altshuler)',
           'Antidepresivo de segunda generación añadido, 10 semanas: YMRS > 13 en el 12 % del bipolar I y el 2 % del bipolar II; CGI-BP ≥ 3, '
           '22 % frente a 8 %.',
@@ -153,8 +212,10 @@ def switch26(n, part):
          ['Depresión unipolar',
           'Duloxetina en ensayos de TDM: manía 0 %, hipomanía 0,2 % (Dunner). Hipomanía confirmada en el 3,72 % (15 de 403; Navarro). '
           'Bipolar II frente a unipolar: 17,3 % frente a 5,8 % (Benazzi).',
-          'Apoyada · riesgo bajo']],
-        [dict(title='Una dispersión que no es farmacológica', pill='E2 · P904', body=[
+          'Apoyada · riesgo bajo']], fs=10.6)
+    _gales(it)
+    yb = card_row(it, [
+         dict(title='Una dispersión que no es farmacológica', pill='E2 · P904', body=[
             'En pacientes bipolares, las tasas van del 4,8 % en cuatro semanas (Gorwood) al 63,8 % con antidepresivo en monoterapia (Berkol). '
             'La dispersión refleja definiciones, ventanas y muestras distintas más que fármacos distintos.']),
          dict(title='Jóvenes de alto riesgo', pill='E6 · P905', body=[
@@ -163,7 +224,10 @@ def switch26(n, part):
          dict(title='Si aparece la hipomanía', pill='E6 · P905', body=[
             'Reducir o retirar el antidepresivo y, si los síntomas persisten, considerar un antipsicótico atípico o un eutimizante como el '
             'litio o la lamotrigina. Lurasidona y olanzapina-fluoxetina tienen ensayos en la depresión bipolar juvenil.'])],
-        'switch26')
+        674, X3, where='switch26', bsize=10.8, lead=14.6)
+    if yb > 792:
+        L.WARN.append('switch26: tarjetas hasta %.0f' % yb)
+    return it
 
 
 # ------------------------------------------------------------------ cap. 14 · dextrometorfano
