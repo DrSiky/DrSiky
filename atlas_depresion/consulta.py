@@ -96,24 +96,25 @@ CONSULTA = {
     106: ('Guía · E1', 'CANMAT recomienda de seis a doce meses tras la remisión, y dos años o más si hay factores de riesgo de recurrencia (U086).'),
     107: ('Guía · E1', 'Si los síntomas son intensos al bajar, CANMAT aconseja volver a la dosis previa y seguir más despacio, o pasar a fluoxetina (U086).'),
     108: ('Guía · E1', 'CANMAT aconseja bajar durante semanas o meses, espaciar más los últimos pasos, sumar psicoterapia si se puede y vigilar con una escala (U086).'),
-    110: ('Guía · E1', 'CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad (U086).'),
-    111: ('Guía · E1', 'Si el primero falla, CANMAT empieza por revisar el diagnóstico. Para elegir, solo da peso a dos especificadores: la psicosis y el patrón estacional (U086).'),
-    112: ('Guía · E1', 'CANMAT asigna tratamiento propio a la forma psicótica y a la catatónica, y deja las demás a los antidepresivos de primera línea (U086).'),
-    113: ('Guía · E1', 'CANMAT pide valorar la función sexual antes de empezar, preguntar por los efectos adversos en dos semanas y vigilar el peso si el fármaco engorda (U086).'),
-    114: ('Guía · E1', 'CANMAT reserva la concentración en sangre a los tricíclicos y a la mala respuesta, y el electrocardiograma, al cardiópata que toma fármacos que alargan el QT (U086).'),
-    115: ('Guía · E1', 'Con riesgo de sobredosis, CANMAT prefiere los ISRS. Su plan de seguridad incluye retirar del entorno los medios y la medicación sobrante (U086).'),
-    116: ('Guía E1; registro', 'CANMAT deja los IMAO en tercera línea y pide explicar qué fármacos y alimentos evitar (U086). En España, la fenelzina no figura en el registro (N36).'),
-    117: ('Guía · E1', 'CANMAT destaca su seguridad a corto plazo y advierte del apetito, el peso y el riesgo metabólico a largo plazo (U086).'),
-    118: ('Ficha técnica; E4', 'Las fichas avisan de la hipotensión ortostática y del priapismo (N12, N13). El riesgo de la sobredosis aumentó con la dosis (U488).'),
-    119: ('Guía E1; ficha', 'CANMAT la cita entre los fármacos con posible ventaja cognitiva y menos disfunción sexual (U086). En el metabolizador lento de CYP2D6, el máximo es 10 mg (N07).'),
-    120: ('Ficha; guía E1', 'El control de las enzimas hepáticas antes y durante el tratamiento es obligatorio (N09). CANMAT la cita entre los que menos alteran la función sexual (U086).'),
-    121: ('Guía · E1', 'CANMAT atribuye a la duloxetina y otros duales más beneficio si hay dolor. Advierte de la tensión y de un riesgo moderado de síntomas de retirada (U086).'),
-    122: ('Ficha técnica', 'La ficha europea la limita a quien no respondió a dos antidepresivos. La contraindican un aneurisma, una hemorragia cerebral o un infarto reciente (N06). En bipolares: Atlas, p. 818.'),
-    123: ('Guía · E1', 'CANMAT elige la psicoterapia por eficacia, disponibilidad y preferencia. Sus resultados valen para terapeutas formados, no para mezclas de técnicas (U086).'),
-    124: ('Guía · E1', 'CANMAT aconseja cambiar si no hubo respuesta o se tolera mal, y añadir si la respuesta fue parcial (U086).'),
-    125: ('Guía · E1', 'CANMAT sitúa la lamotrigina en la tercera línea de los fármacos que se añaden (U086).'),
-    126: ('Guía · E1', 'CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086).'),
-    127: ('Registro de ensayo', 'El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35).'),
+    109: ('Guía · E1', 'CANMAT empieza por la psicoterapia en la depresión leve, admite el fármaco o la psicoterapia en la moderada y suma los dos en la grave (U086).'),
+    111: ('Guía · E1', 'CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad (U086).'),
+    112: ('Guía · E1', 'Si el primero falla, CANMAT empieza por revisar el diagnóstico. Para elegir, solo da peso a dos especificadores: la psicosis y el patrón estacional (U086).'),
+    113: ('Guía · E1', 'CANMAT asigna tratamiento propio a la forma psicótica y a la catatónica, y deja las demás a los antidepresivos de primera línea (U086).'),
+    114: ('Guía · E1', 'CANMAT pide valorar la función sexual antes de empezar, preguntar por los efectos adversos en dos semanas y vigilar el peso si el fármaco engorda (U086).'),
+    115: ('Guía · E1', 'CANMAT reserva la concentración en sangre a los tricíclicos y a la mala respuesta, y el electrocardiograma, al cardiópata que toma fármacos que alargan el QT (U086).'),
+    116: ('Guía · E1', 'Con riesgo de sobredosis, CANMAT prefiere los ISRS. Su plan de seguridad incluye retirar del entorno los medios y la medicación sobrante (U086).'),
+    117: ('Guía E1; registro', 'CANMAT deja los IMAO en tercera línea y pide explicar qué fármacos y alimentos evitar (U086). En España, la fenelzina no figura en el registro (N36).'),
+    118: ('Guía · E1', 'CANMAT destaca su seguridad a corto plazo y advierte del apetito, el peso y el riesgo metabólico a largo plazo (U086).'),
+    119: ('Ficha técnica; E4', 'Las fichas avisan de la hipotensión ortostática y del priapismo (N12, N13). El riesgo de la sobredosis aumentó con la dosis (U488).'),
+    120: ('Guía E1; ficha', 'CANMAT la cita entre los fármacos con posible ventaja cognitiva y menos disfunción sexual (U086). En el metabolizador lento de CYP2D6, el máximo es 10 mg (N07).'),
+    121: ('Ficha; guía E1', 'El control de las enzimas hepáticas antes y durante el tratamiento es obligatorio (N09). CANMAT la cita entre los que menos alteran la función sexual (U086).'),
+    122: ('Guía · E1', 'CANMAT atribuye a la duloxetina y otros duales más beneficio si hay dolor. Advierte de la tensión y de un riesgo moderado de síntomas de retirada (U086).'),
+    123: ('Ficha técnica', 'La ficha europea la limita a quien no respondió a dos antidepresivos. La contraindican un aneurisma, una hemorragia cerebral o un infarto reciente (N06). En bipolares: Atlas, p. 818.'),
+    124: ('Guía · E1', 'CANMAT elige la psicoterapia por eficacia, disponibilidad y preferencia. Sus resultados valen para terapeutas formados, no para mezclas de técnicas (U086).'),
+    125: ('Guía · E1', 'CANMAT aconseja cambiar si no hubo respuesta o se tolera mal, y añadir si la respuesta fue parcial (U086).'),
+    126: ('Guía · E1', 'CANMAT sitúa la lamotrigina en la tercera línea de los fármacos que se añaden (U086).'),
+    127: ('Guía · E1', 'CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086).'),
+    128: ('Registro de ensayo', 'El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35).'),
 }
 
 _POR_CLAVE = {v['clave']: et for d in (REFS, NORMAS) for et, v in d.items()}
@@ -125,7 +126,7 @@ PIE = {  # forma abreviada para la línea de fuentes, si la lámina no citaba ya
     'N35': 'registro', 'N36': 'CIMA'}
 
 
-PIE_LLENO = {7, 46, 62, 70, 72, 73, 77, 78, 81, 85, 87, 127}  # sin sitio en la línea de fuentes: basta la clave del texto
+PIE_LLENO = {7, 46, 62, 70, 72, 73, 77, 78, 81, 85, 87, 128}  # sin sitio en la línea de fuentes: basta la clave del texto
 
 
 def consulta(h):

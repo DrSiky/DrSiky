@@ -1020,8 +1020,8 @@ EST11 = [
         'a su eficacia (P136, 2020).'),
     (3, 'Psicoeducación de grupo, TCC individual y terapia familiar redujeron las recaídas; el ensayo mayor de TCC, con 253 '
         'pacientes, fue negativo (L13, 2007).'),
-    (2, 'En 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61); ninguna psicoterapia redujo '
-        'los síntomas depresivos (P903, 2017).'),
+    (2, 'En una red de 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61), y ninguna, los síntomas '
+        'depresivos (P903, 2017). En otro metaanálisis, la terapia individual redujo ambos, con certeza moderada y baja (P1493, 2016).'),
     (2, 'Cronoterapia (ISBD): la luz brillante y la IPSRT reúnen más ensayos; la privación de sueño responde rápido; la terapia de oscuridad y la TCC del insomnio dependen de un ensayo cada una; todas se usan como complemento (P853, 2019).'),
 ]
 PROP11 = [

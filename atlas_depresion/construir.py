@@ -17,7 +17,7 @@ from laminas_bordes import bajoumbral, desmoralizacion, doceanos, prolongado, si
 from laminas_reproductiva import diferencia, embarazo, perimenopausia, perinatal, posparto, premenstrual, sintesis9
 from laminas_edades import demencia, inicio, jovenes, mayores, sintesis10, suicidioedad, vascular
 from laminas_cuerpo import alcohol, antiinflamatorio, chemsex, cuerpotrata, inducida, inflamacion, medica, sintesis11
-from laminas_evidencia import dejar, dosis, estrella, gravedadini, hamilton, magnitud, mantener, publicacion, retirar, sintesis15, trimodal
+from laminas_evidencia import conjunto, dejar, dosis, estrella, gravedadini, hamilton, magnitud, mantener, publicacion, retirar, sintesis15, trimodal
 from laminas_tratamiento import (agomelatina, anadir, cabeza, costes, duloxetina, eleccion, esketamina, imao, lamotrigina, matriz, mirtazapina, psilocibina, sintesis16,
                                  subtipos, terapias, trazodona, triciclicos, tricensayos, vortioxetina)
 from laminas_curso import buenfinal, conversion, duracion, poblacion, progresion, recurrir, residuo, sintesis14, suicidio
@@ -39,7 +39,7 @@ LAMINAS = [portada, guia, indice1, indice2,
            transversal, anhedonia, psicomotor, catatonia, cognicion, sueno, estacional, vivida, sintesis12,
            herencia, candidato, genoma, acontecimiento, maltrato, serotonina, biotipos, imagen, sintesis13,
            poblacion, duracion, recurrir, residuo, progresion, conversion, suicidio, buenfinal, sintesis14,
-           magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, sintesis15,
+           magnitud, publicacion, hamilton, gravedadini, trimodal, dosis, estrella, mantener, retirar, dejar, conjunto, sintesis15,
            eleccion, matriz, subtipos, costes, triciclicos, tricensayos, imao, mirtazapina, trazodona, vortioxetina, agomelatina, duloxetina, esketamina, terapias, anadir,
            lamotrigina, cabeza, psilocibina, sintesis16,
            materias]

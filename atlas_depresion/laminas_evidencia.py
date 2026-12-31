@@ -1,6 +1,6 @@
 """Capítulo 15, cómo leer la evidencia: magnitud, publicación, escalas, gravedad, distribución, dosis, STAR*D, mantenimiento, retirada y desprescripción.
 
-Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
+Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Leichsenring 2022, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
 El resto se cita por su resumen. El recuento de los 74 ensayos antiguos sigue el resumen de Turner 2008."""
 import math
 from consulta import consulta
@@ -488,6 +488,43 @@ def dejar(c, n):
     c.showPage()
 
 
+def conjunto(c, n):
+    le, cu = cita('Leichsenring 2022', n), cita('Cuijpers 2020b', n)
+    h = Hoja(c, n, CAP, 'Fármaco y psicoterapia, medidos a la vez',
+             'Los dos superan a su control en medida parecida y no difieren al compararlos de frente. Combinarlos mejora al fármaco solo. Frente a la psicoterapia sola, depende de la medida.',
+             'E · %s (revisión de 102 metaanálisis, 3.782 ensayos, 650.514 pacientes, 2022; E2), %s (metaanálisis en red, 101 ensayos, 11.910 pacientes, 2020; E2)' % (le, cu))
+    h.panel(M0, T0, XF, T1, 'Tamaño del efecto en adultos: diferencia de medias tipificada e intervalo del 95 %% (%s)' % le)
+    mar = (-.2, 0, .2, .4, .6)
+    h.t(M0 + 18, 182, 'Depresión mayor', NEG, 12.4, CIRUELA)
+    _bosque(h, 290, 300, 206, 33, [
+        ('Fármaco frente a placebo', '522 ensayos; sesgo alto en el 9 %', .30, .26, .34, OCRE),
+        ('Psicoterapia frente a cuidado habitual', '127 ensayos; bajo riesgo de sesgo en el 22 %', .31, .24, .38, SALVIA),
+        ('Psicoterapia frente a fármaco', '50 ensayos; bajo riesgo en el 25 %', 0, -.13, .12, GRIS),
+        ('Combinación frente a fármaco', '41 ensayos; bajo riesgo en el 35 %', .37, .23, .53, CIRUELA),
+        ('Combinación frente a psicoterapia', '19 ensayos; bajo riesgo en el 33 %', .15, -.05, .35, GRIS)], -.2, .6, mar, 0, False)
+    h.linea(M0 + 18, 388, XF - 18, 388)
+    h.t(M0 + 18, 408, 'Todos los trastornos mentales estudiados', NEG, 12.4, CIRUELA)
+    _bosque(h, 290, 300, 432, 25, [
+        ('Fármaco frente a placebo', '', .36, .32, .41, OCRE), ('Psicoterapia frente a su control', '', .34, .26, .42, SALVIA),
+        ('Psicoterapia frente a fármaco', '', .11, -.05, .26, GRIS), ('Combinación frente a fármaco', '', .38, .19, .57, CIRUELA),
+        ('Combinación frente a psicoterapia', '', .26, .07, .44, CIRUELA)], -.2, .6, mar, 0, False)
+    h.parrafo(M0 + 18, 588, XF - M0 - 36, 'A la derecha del cero gana el tratamiento nombrado en primer lugar. El control de los fármacos es el placebo, y el de la psicoterapia, el cuidado habitual, '
+              'que varía de un ensayo a otro e influye en el tamaño del efecto.', REG, 11.2, 15.6, GRIS, 2)
+    h.columna(XT, T0, M1, T1, [
+        ('Qué reúne', 'El mayor metaanálisis reciente de cada trastorno, de 2014 a 2021, siempre que valorase el riesgo de sesgo. No admite listas de espera (%s).' % le),
+        ('Por qué baja el efecto', 'Una revisión anterior daba 0,50. Contaba las listas de espera y promediaba sin ponderar (%s).' % le),
+        ('En pacientes', 'Remite el 43 %% con psicoterapia y el 33 %% con el cuidado habitual. Con un ISRS responde el 51 %%, y con placebo, el 39 %% (%s).' % le),
+        ('Una misma prueba', 'Las tres últimas filas de la depresión proceden de %s: no son una confirmación independiente. Allí, medida como respuesta, la combinación sí supera a la psicoterapia sola: 1,27 (1,14 a 1,39).' % cu),
+        ('Cuánto importa', 'Entre 0,30 y 0,50 son de 2 a 4 puntos de Hamilton. El umbral de relevancia se discute (%s; %s).' % (le, p('hamilton')))], 12.6, 17.8)
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Respaldada por ensayo · E2', 'Ambos tratamientos tienen un efecto medio pequeño en la depresión mayor, y ninguno aventaja al otro en las comparaciones directas.'),
+        ('Qué no demuestra', 'Límite', 'Que un paciente concreto mejore poco: una minoría puede beneficiarse mucho. La mayoría de los tratamientos fueron breves y los ensayos pueden no reflejar la práctica real.'),
+        consulta(h)])
+    h.franja('El sesgo, en la psicoterapia', 'En los metaanálisis de la depresión, solo entre el 1 y el 17 % de los ensayos de psicoterapia tenía bajo riesgo de sesgo. Al tenerlo en cuenta, el efecto disminuyó siempre ({0}).'.format(le),
+             'Respaldada por ensayo · E2', '{0}, p. 137'.format(le))
+    c.showPage()
+
+
 def sintesis15(c, n):
     r = _r(n)
     sintesis(c, n, 'CAP. 15  ·  SÍNTESIS', 'Cómo leer la evidencia: un efecto real, pequeño de media y desigual',
@@ -499,10 +536,12 @@ def sintesis15(c, n):
                  ('Las revistas inflaron el efecto un tercio al ocultar o maquillar ensayos negativos.', 'E2 · ' + r('Turner 2008')),
                  ('Un 15 % obtiene una mejoría grande que no tendría con placebo.', 'E2 · ' + r('Stone 2022')),
                  ('La parte baja del intervalo de dosis es la que mejor equilibra eficacia y tolerancia.', 'E2 · ' + r('Furukawa 2019')),
+                 ('Fármaco y psicoterapia superan a su control en medida parecida (0,30 y 0,31) y no difieren entre sí.', 'E2 · ' + r('Leichsenring 2022')),
                  ('Seguir el tratamiento reduce las recaídas del 40 al 20 % en un año.', 'E2 · ' + r('Geddes 2003', 'Kato 2021'))]),
               ('En discusión', [
                   ('Si dos puntos son clínicamente relevantes.', 'E6 frente a E4 · ' + r('Hengartner 2022') + ' frente a ' + r('Hieronymus 2016')),
                   ('Si el beneficio depende de la gravedad. Los análisis mayores hallan una pendiente suave o ninguna.', 'E2 · ' + r('Fournier 2010') + ' frente a ' + r('Furukawa 2018b', 'Stone 2022')),
+                  ('Si combinar mejora a la psicoterapia sola: en respuesta sí, en puntuación no se demuestra.', 'E2 · ' + r('Cuijpers 2020b') + ', recogido en ' + r('Leichsenring 2022')),
                   ('Cuántos remiten tras cuatro intentos: el 67 o el 35 %.', 'E4 · ' + r('Rush 2006') + ' frente a ' + r('Pigott 2023')),
                   ('Cuánto de la protección a largo plazo es ausencia de retirada.', 'Interpretación · ' + p('mantener', 'retirar')),
                   ('Si la retirada hiperbólica aporta algo frente a la lenta.', 'E1 · ' + r('Lam 2024'))]),
@@ -512,4 +551,4 @@ def sintesis15(c, n):
                   ('El efecto más allá del año. Casi todos los ensayos terminan antes.', 'E2 · ' + r('Geddes 2003')),
                   ('La frecuencia de los síntomas de retirada prolongados.', 'E1 · ' + r('Lam 2024')),
                   ('Cómo dejar el fármaco tras muchos años de uso.', 'E2 · ' + r('Zaccoletti 2026'))])],
-             'Resumen de las %s' % p('magnitud', 'publicacion', 'hamilton', 'gravedadini', 'trimodal', 'dosis', 'estrella', 'mantener', 'retirar', 'dejar'))
+             'Resumen de las %s' % p('magnitud', 'publicacion', 'hamilton', 'gravedadini', 'trimodal', 'dosis', 'estrella', 'mantener', 'retirar', 'dejar', 'conjunto'))

@@ -76,13 +76,53 @@ def srtpract(n, part):
 
 
 # ------------------------------------------------------------------ cap. 11 · polémica NICE y metaanálisis en red
+# P1493, tablas 1 y 3 (terapias individuales frente al tratamiento habitual) y P1492, figura 2.
+# DME con el signo cambiado: más de 0 favorece a la psicoterapia.
+OUD = [
+    ('Síntomas, en conjunto', 'P1492', 0.18, 0.03, 0.34, '8 ECA, 683', '—', True),
+    ('Depresión, al terminar', 'P1493', 0.23, 0.05, 0.41, '8 ECA, 683', 'baja', True),
+    ('Manía, al terminar', 'P1493', 0.05, -0.25, 0.35, '3 ECA, 171', 'muy baja', False),
+    ('Depresión, seguimiento', 'P1493', 0.21, -0.01, 0.43, '5 ECA, 534', 'baja', False),
+    ('Manía, seguimiento', 'P1493', 0.38, 0.04, 0.71, '4 ECA, 164', 'muy baja', True),
+]
+
+
+def _oud(it):
+    """Metaanálisis convencional de 2016 (P1493) y su lectura en la revisión de 2022 (P1492), bajo la tabla de la red."""
+    it.append(text(524, 414, 'Metaanálisis de 2016 (P1493) y su lectura de 2022 (P1492): psicoterapia y medicación frente al tratamiento habitual',
+                   'Roboto-Bold', 10.4, NAVY))
+    xa, xb, lo, hi = 690.0, 880.0, -0.3, 0.75
+    pos = lambda v: xa + (v - lo) / (hi - lo) * (xb - xa)  # noqa: E731
+    es = lambda v: ('−' if v < 0 else '') + ('%.2f' % abs(v)).replace('.', ',')  # noqa: E731
+    for x, s in ((524, 'Desenlace'), (898, 'DME (IC 95 %)'), (1006, 'ECA y pacientes'), (1086, 'GRADE')):
+        it.append(text(x, 429, s, 'Roboto-Bold', 9.2, NAVY))
+    y0, dy = 442.0, 14.6
+    yf = y0 + dy * (len(OUD) - 1) + 8
+    for t in (-0.25, 0, 0.25, 0.5, 0.75):
+        it.append(line_top(pos(t), 433, pos(t), yf, stroke=INK if t == 0 else LINE, lw=1.0 if t == 0 else 0.6))
+        s = '0' if t == 0 else es(t)
+        it.append(text(pos(t) - sw(s, 'Roboto-Regular', 8.6) / 2, yf + 10, s, 'Roboto-Regular', 8.6, GRAY))
+    for k, (lab, ref, e, a, z, n, g, ok) in enumerate(OUD):
+        yc = y0 + k * dy
+        c = TEAL if ok else GRAY
+        it.append(text(524, yc + 3.2, '%s (%s)' % (lab, ref), 'Roboto-Medium', 9.4, INK))
+        it.append(line_top(pos(a), yc, pos(z), yc, stroke=c, lw=1.8))
+        dot(it, pos(e), yc, 3.0, c)
+        for x, s in ((898, '%s (%s a %s)' % (es(e), es(a), es(z))), (1006, n), (1086, g)):
+            it.append(text(x, yc + 3.2, s, 'Roboto-Regular', 9.4, INK))
+    y = para(it, 524, yf + 23, 'Más de 0 favorece a la psicoterapia. Recaídas con terapia individual (P1493): RR 0,66 (0,48–0,92; 6 ECA, 365) al terminar y 0,74 (0,63–0,87; 8 ECA, 532) '
+             'en el seguimiento, con certeza moderada. P1492 los da invertidos: 1,52 y 1,35.', 600, size=9.2, lead=11.8)
+    if y > 562:
+        L.WARN.append('nicepsy: metaanálisis de 2016 hasta %.0f' % y)
+
+
 def nicepsy(n, part):
     _sync()
-    return _lamina(
+    it = _lamina(
         n, part, 'Psicoterapias a examen: la polémica NICE (2016) y la red de 2017', 'TRATAMIENTO · PSICOSOCIAL · EVIDENCIA',
-        'E6 · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E2 · P903 (metaanálisis en red, 2017) | '
+        'E6 · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E2 · P903 (metaanálisis en red, 2017), P1492 (revisión de metaanálisis, 2022), P1493 (metaanálisis, 2016) | '
         'I · estado asignado por el atlas | relación con pp. %d, %d y %d' % (pg_new('psytrials1'), pg_new('psytrials2'), pg_new('srtpract')),
-        'La crítica halló una evidencia escasa y de calidad baja; la guía respondió que recomendar no exige certeza; la red solo halló menos recaídas con las intervenciones para cuidadores.',
+        'La crítica halló una evidencia escasa y de calidad baja; la guía respondió que recomendar no exige certeza; la red de 2017 y el metaanálisis de 2016 discrepan.',
         'Los argumentos (P901, P902)',
         [('Crítica', 'Jauhar, McKenna y Laws revisaron unos 170 metaanálisis de la guía NICE de 2014: el mayor tenía seis ensayos y más de '
                      'la mitad, uno; sin corrección por comparaciones múltiples.'),
@@ -122,6 +162,8 @@ def nicepsy(n, part):
             'Las dos lecturas convergen en un dato: la psicoeducación dirigida a la familia reduce las recaídas en el análisis de la guía y en '
             'la red, con la misma cifra (RR 0,61). En ambos casos procede de solo dos ensayos.'])],
         'nicepsy')
+    _oud(it)
+    return it
 
 
 # ------------------------------------------------------------------ cap. 8 · viraje

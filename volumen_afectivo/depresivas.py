@@ -448,14 +448,14 @@ carta(clave='resistencia', pag=105, nombre='Resistencia al tratamiento: lo que r
           ('Tolerancia (U404)', 'la quetiapina, la olanzapina, el aripiprazol y el litio se abandonaron más que el placebo.')]),
       cards=('Los porcentajes de remisión de cada paso, las estimaciones de la potenciación y las dosis de la guía.',
              'La duración de los pasos, la respuesta de este paciente y el tiempo que se mantiene la potenciación.',
-             'CANMAT enumera como causas de mala respuesta un diagnóstico erróneo, como el bipolar no detectado, la dosis, el tiempo, la toma irregular, el trauma y la comorbilidad. Sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda, entre otros, la quetiapina, la olanzapina y el litio (U086; pp. 105 y 124).'),
+             'CANMAT enumera como causas de mala respuesta un diagnóstico erróneo, como el bipolar no detectado, la dosis, el tiempo, la toma irregular, el trauma y la comorbilidad. Sitúa en primera línea el aripiprazol y el brexpiprazol, y en segunda, entre otros, la quetiapina, la olanzapina y el litio (U086; pp. 105 y 125).'),
       fuentes='U084 (STAR*D, 2006; E4), U085 (reanálisis, 2023; E4), U086 (CANMAT, 2024; E1), U404 (48 ensayos, 2015; E2).')
 
 # 16 ----------------------------------------------------------------- esketamina
 w = f('dep', 'may', 6) + f('dep', 'men', 3) + f('dep', 'sub', 3) + g(36)
 gh = [None] * 20 + g(10) + f('dep', 'sub', 2) + f('dep', 'men', 3) + f('dep', 'may', 13)
 assert len(w) == len(gh) == 48, len(w)
-carta(clave='esketamina', pag=122, nombre='Esketamina en la depresión resistente',
+carta(clave='esketamina', pag=123, nombre='Esketamina en la depresión resistente',
       sub='A las cuatro semanas remitió el 46,5 % con esketamina y un antidepresivo nuevo, y el 28,4 % con el antidepresivo y placebo (N06). Continuarla redujo las recaídas.',
       ptitle='Cuarenta y ocho semanas, una barra por semana', weeks=w, ghost=gh, ghost_lab='paso a placebo tras la remisión: recae el 46 % a 24 semanas',
       phases=[(0, 4, 'Previo'), (4, 8, 'Inducción'), (8, 20, 'Hasta la remisión estable'), (20, 44, 'Ensayo de retirada · 24 semanas')], events=[(4, 'inicio'), (20, 'asignación')],
@@ -474,14 +474,14 @@ carta(clave='esketamina', pag=122, nombre='Esketamina en la depresión resistent
           ('Lugar en la guía (U086, 2024)', 'CANMAT la sitúa en segunda línea, añadida al antidepresivo.')]),
       cards=('La pauta de administración, las tasas de respuesta y de remisión y las recaídas durante la retirada.',
              'La rapidez de la mejoría de este paciente y la fecha de la recaída.',
-             'La ficha europea la limita a quien no respondió a dos antidepresivos en el episodio, y la contraindica con un aneurisma, una hemorragia cerebral o un infarto reciente (N06; p. 122). CANMAT la deja en segunda línea por la vigilancia que exige (U086; p. 125).'),
+             'La ficha europea la limita a quien no respondió a dos antidepresivos en el episodio, y la contraindica con un aneurisma, una hemorragia cerebral o un infarto reciente (N06; p. 123). CANMAT la deja en segunda línea por la vigilancia que exige (U086; p. 127).'),
       fuentes='N06 (EMA, 2019), N05 (FDA, revisión de 2026), U088 (TRANSFORM-2, 2019; E3), U089 (ESCAPE-TRD, 676 pacientes, 2023; E3), U086 (CANMAT, 2024; E1).')
 
 # 17 ----------------------------------------------------------------- TEC
 w = f('dep', 'may', 10) + f('dep', 'men', 1) + f('dep', 'sub', 1) + g(52)
 gh = [None] * 12 + g(20) + f('dep', 'sub', 2) + f('dep', 'men', 3) + f('dep', 'may', 14) + f('dep', 'men', 5) + f('dep', 'sub', 4) + g(4)
 assert len(w) == len(gh) == 64, len(w)
-carta(clave='tec', pag=126, nombre='Terapia electroconvulsiva en la depresión grave',
+carta(clave='tec', pag=127, nombre='Terapia electroconvulsiva en la depresión grave',
       sub='En 186 pacientes ingresados remitió el 63 % con terapia electroconvulsiva y el 46 % con ketamina intravenosa. En el año siguiente recayó el 63 y el 70 % de los remitidos (U471).',
       ptitle='Sesenta y cuatro semanas, una barra por semana', weeks=w, ghost=gh, ghost_lab='recaída en el primer año: 63 % de los remitidos',
       phases=[(0, 8, 'Depresión grave'), (8, 12, 'TEC'), (12, 64, 'Doce meses de continuación')], events=[(8, 'ingreso')],

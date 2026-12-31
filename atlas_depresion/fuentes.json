@@ -11680,5 +11680,22 @@
   "vol": "63",
   "num": "11",
   "pags": "1012-9"
+ },
+ "Leichsenring 2022": {
+  "clave": "U508",
+  "pmid": "35015359",
+  "doi": "10.1002/wps.20941",
+  "autores": [
+   "Leichsenring F",
+   "Steinert C",
+   "Rabung S",
+   "Ioannidis JPA"
+  ],
+  "titulo": "The efficacy of psychotherapies and pharmacotherapies for mental disorders in adults: an umbrella review and meta-analytic evaluation of recent meta-analyses.",
+  "revista": "World Psychiatry",
+  "anyo": "2022",
+  "vol": "21",
+  "num": "1",
+  "pags": "133-145"
  }
 }

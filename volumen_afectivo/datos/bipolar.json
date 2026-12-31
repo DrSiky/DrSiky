@@ -6082,7 +6082,7 @@
       ],
       [
        2,
-       "En 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61); ninguna psicoterapia redujo los síntomas depresivos (P903, 2017)."
+       "En una red de 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61), y ninguna, los síntomas depresivos (P903, 2017). En otro metaanálisis, la terapia individual redujo ambos, con certeza moderada y baja (P1493, 2016)."
       ],
       [
        2,
@@ -6202,7 +6202,7 @@
     {
      "p": 614,
      "title": "Psicoterapias a examen: la polémica NICE (2016) y la red de 2017",
-     "lead": "La crítica a NICE halló metaanálisis de pocos ensayos (P901, 2016); en la red de 41 ECA, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61; P903, 2017).",
+     "lead": "La crítica a NICE halló metaanálisis de pocos ensayos (P901, 2016); en la red de 41 ECA, solo las dirigidas a cuidadores redujeron las recaídas (RR 0,61; P903, 2017); en otro metaanálisis, también las individuales (RR 0,66; P1493, 2016).",
      "keys": [],
      "levels": []
     },
@@ -21102,6 +21102,22 @@
    "41476022"
   ],
   [
+   "P1492",
+   "The efficacy of psychotherapies and pharmacotherapies for mental disorders in adults: an umbrella review and meta-analytic evaluation of recent meta-analyses.",
+   "Falk Leichsenring, Christiane Steinert, Sven Rabung, John P A Ioannidis",
+   "World Psychiatry. 2022;21(1):133-145.",
+   "10.1002/wps.20941",
+   "35015359"
+  ],
+  [
+   "P1493",
+   "Psychological interventions for adults with bipolar disorder: systematic review and meta-analysis.",
+   "Matthijs Oud, Evan Mayo-Wilson, Ruth Braidwood, Peter Schulte, Steven H Jones, et al.",
+   "Br J Psychiatry. 2016;208(3):213-22.",
+   "10.1192/bjp.bp.114.157123",
+   "26932483"
+  ],
+  [
    "L32",
    "Psychiatry after Kraepelin. Capítulos 2 (Ferrier) y 6 (Owen).",
    "George Ikkos, Thomas Becker (eds.).",
@@ -21141,7 +21157,7 @@
  ],
  "bib": [
   1069,
-  1388
+  1389
  ],
  "last": 843
 }
