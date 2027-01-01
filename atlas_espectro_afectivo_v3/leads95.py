@@ -109,10 +109,11 @@ LEADS = {
         'El modelo de 1933, heideggeriano, reduce la temporalización a un mero hacer-presente y no resiste las entrevistas; el de '
         '1960, husserliano, describe una trama de retenciones y protenciones que se afloja, y su variante explica mejor el insight '
         'de la manía aguda (L19; L20; P909, 2019).',
-    'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)':
+    'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)':
         'En la escala visual, el flujo del tiempo fue acelerado en la manía y lento en la depresión (P917, 2004; 93 sujetos). Al '
         'reproducir intervalos, la manía acortó los de 37 s y la depresión alargó los de 6 s (P918, 2008). Las entrevistas '
-        'describen una anticipación positiva no templada por la retención (P909, 2019).',
+        'describen una anticipación positiva no templada por la retención (P909, 2019). La fragmentación del tiempo y del espacio es más '
+        'propia de la esquizofrenia que de los trastornos afectivos (P1494, 2026).',
     'Cuerpo, temple y mundo en la manía: de Binswanger a Fuchs (1933–2019)':
         'Frente a la constricción depresiva, el cuerpo vivido de la manía se expande y pierde la resistencia que frena cada '
         'impulso; el espacio se llena de posibilidades y el tiempo se acelera. La euforia es más exaltación por exceso de impulso '
@@ -543,7 +544,7 @@ LEADS = {
     'Patología dual: psicosis, ánimo y consumo de sustancias': 'Solo hay ensayos en psicosis por cannabis y metanfetamina, sin preferencia de antipsicótico (P306, 2025); la guía canadiense pide tratamiento integrado (P304, 2017).',
     'Comorbilidad bipolar: alcohol y ansiedad, con su fecha': 'Alcohol en el 46\xa0% del TB I del ECA (L13, 2007) y en el 42\xa0% de los pacientes en tratamiento (P657, 2015); ansiedad de por vida, 45\xa0% (P659, 2016).',
     'Comorbilidad psiquiátrica: tasas agrupadas, actuales y de por vida': 'Otro trastorno mental en el 64,5\xa0%; la ansiedad pasa del 13,9\xa0% actual al 41,8\xa0% de por vida. Medias ponderadas, no metaanálisis (L14, 2015).',
-    'Comorbilidad médica: tasas agrupadas y comparación con la población': 'Comorbilidad médica en el 48,7\xa0% y síndrome metabólico en el 29,5\xa0%; hepatitis C casi diez veces más que en la población (L14, 2015).',
+    'Comorbilidad médica: tasas agrupadas y comparación con la población': 'Comorbilidad médica en el 48,7\xa0% y síndrome metabólico en el 29,5\xa0%; hepatitis C casi diez veces más que en la población (L14, 2015). En ingresados con trastorno mental grave, cada sistema orgánico afectado se asoció a más mortalidad (HR 1,46; P1496, 2026).',
     'Rasgos límite elevados y trayectorias de consumo': 'Rasgos límite en el 45,5\xa0% por cuestionario (P188, 2027) y trastorno límite en el 21,6\xa0% por diagnóstico (P708, 2016); seguir con el alcohol, OR 3,51 de recaída (P187, 2021).',
     'Impulsividad rasgo: del bipolar a la agresión y el consumo': 'Impulsividad rasgo elevada entre episodios y en hermanos sanos (P532, 2012); con trastorno antisocial, la gravedad se suma (P477, 2010).',
     'Sustancias en el bipolar: cifras basales y riesgo de sobrediagnóstico': 'Hacia 2000, abuso de sustancias en torno al 60\xa0% de los ingresados por manía (P529, 2001); solo 9 de 21 consumidores con diagnóstico bipolar lo confirmaron en la SCID (P480, 2007).',
@@ -581,7 +582,7 @@ LEADS = {
     'Psicoterapias (2): ritmos sociales y familia': 'La terapia familiar redujo las recaídas frente al manejo de crisis y la terapia individual; la IPSRT alargó el tiempo sin episodio (Frank 2005; L13, 2007).',
     'Ritmos sociales en la práctica: de Pittsburgh a Tanta (1997–2024)': 'La IPSRT regularizó la rutina sin cambiar más los síntomas (P897, 1997); dos ensayos de 44 y 60 pacientes añaden mejoría a corto plazo (P899, 2020; P900, 2024).',
     'Psicoterapias a examen: la polémica NICE (2016) y la red de 2017': 'La crítica a NICE halló metaanálisis de pocos ensayos (P901, 2016); en la red de 41 ECA, solo las dirigidas a cuidadores redujeron las recaídas (RR 0,61; P903, 2017); en otro metaanálisis, también las individuales (RR 0,66; P1493, 2016).',
-    'Cronoterapia: privación de sueño, avance de fase y luz': 'La privación de sueño mejora en horas a cerca del 60\xa0% de los deprimidos y el 80\xa0% recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007).',
+    'Cronoterapia: privación de sueño, avance de fase y luz': 'La privación de sueño mejora en horas a cerca del 60\xa0% de los deprimidos y el 80\xa0% recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007). En 80 deprimidos bipolares, la respuesta varió con el genotipo HTR2A (P1495, 2008).',
     'Cronoterapia: revisión y recomendaciones de la ISBD (2019)': 'La ISBD apoya la luz brillante y la IPSRT; la privación de sueño respondió en el 43,9–59,4\xa0%; oscuridad y TCC del insomnio, un ensayo cada una (P853, 2019).',
     'Cómo leer la evidencia farmacológica': 'La ocupación D2 de la asenapina cae del 79\xa0% al 38\xa0% en 12 horas (D11); en 38 ensayos de manía, más centros, más respuesta al placebo (P719, 2011).',
     'Cuando los ensayos discrepan: cómo razona una guía': 'Litio y lamotrigina siguen en primera línea en la depresión bipolar I pese a ensayos negativos: litemias bajas, titulación larga y ensayos fallidos pesan (P91, 2018).',

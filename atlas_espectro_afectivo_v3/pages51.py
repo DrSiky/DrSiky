@@ -407,9 +407,15 @@ MED = [  # (afección, %, relación con la población general: 'up' | 'eq' | 'do
 MCOL = {'up': RED, 'eq': GRAY, 'down': BLUE, '': (0.70, 0.68, 0.64)}
 
 
+# P1496: HR o OR por sistema, IC 95 % y estimación del grupo de comparación
+MMORB = [('Mortalidad (HR)', 1.46, 1.27, 1.69, 1.60, '1,46 (1,27–1,69)'),
+         ('Ingreso ≥ 14 días (OR)', 1.48, 1.38, 1.59, 1.83, '1,48 (1,38–1,59)'),
+         ('Alta desfavorable (OR)', 1.70, 1.46, 1.97, 1.40, '1,70 (1,46–1,97)')]
+
+
 def medcom(n, part):
     it = new_page('Comorbilidad médica: tasas agrupadas y comparación con la población', 'PARTE %s  ·  COMORBILIDAD · MÉDICA' % part,
-                  tag_ok('E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | I · media ponderada por tamaño, no metaanálisis | relación con pp. %d y %d'
+                  tag_ok('E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | E · P1496 (2026) | I · media ponderada por tamaño, no metaanálisis | relación con pp. %d y %d'
                          % (pg_new('psycom'), pg_old(92))), n)
     subtitle(it, 'La mitad de las personas con TB tiene otra enfermedad médica; el síndrome metabólico afecta a casi un tercio.')
     t0, t1 = 128.0, 676.0
@@ -433,7 +439,7 @@ def medcom(n, part):
         it.append(text(lx + 24, y + 4, lab, 'Roboto-Regular', 9.4, INK))
         lx += 112
     panel(it, 774, t0, 1141, t1, 'Lectura', accent=OCHRE)
-    _ficha(it, 792, t0 + 52, 332, [
+    y = _ficha(it, 792, t0 + 52, 332, [
         ('Paradoja metabólica', 'El síndrome metabólico (29,5 %), la dislipidemia (17,2 %) y la obesidad (15,0 %) superan a la población; la diabetes (9,8 %) y la '
                                 'hipertensión (14,7 %) quedan en cifras parecidas. Son conjuntos de estudios distintos (págs. 264–275).', RED),
         ('Infecciones', 'La hepatitis C y el VIH se atribuyen a las conductas de riesgo, sexuales y de consumo, frecuentes en el TB (pág. 286).', NAVY),
@@ -442,6 +448,34 @@ def medcom(n, part):
         ('Comorbilidad múltiple', 'Es la regla: una media de 2,7 o más afecciones médicas por paciente, y hasta el 70 % podría desconocerlas (Feldman 2012). '
                                   'El riesgo relativo de cada afección va de 1,5 a 4 (pág. 261).', NAVY),
     ], t1, 'medcom', bsize=9.8, lead=13.0)
+    y += 2
+    it.append(line_top(792, y, 1123, y, LINE, 0.8))
+    it.append(text(792, y + 18, 'Multimorbilidad física en ingresados (P1496, 2026)', 'Roboto-Bold', 10.8, NAVY))
+    y = para(it, 792, y + 33, 'Brisbane, 2010–2024: 4.790 personas con trastorno mental grave (3.673 del espectro de la esquizofrenia y 1.117 con TB) y 3.896 con '
+             'otros diagnósticos. Tenía dos o más enfermedades físicas crónicas el 19,3 % frente al 10,3 % (OR ajustada 1,93; 1,69–2,21). No hay '
+             'resultados separados para el TB.', 332, size=9.8, lead=13.0) + 8
+    it.append(text(792, y, 'Riesgo por cada sistema orgánico afectado', 'Roboto-Bold', 9.4, NAVY))
+    fx = lambda v: 905 + (v - 1.0) * 118
+    yr = y + 20
+    for lab, v, lo, hi, cp, lect in MMORB:
+        it.append(line_top(905, yr, 1023, yr, LINE, 0.6))
+        it.append(line_top(fx(lo), yr, fx(hi), yr, RED, 1.6))
+        dot(it, fx(v), yr, 4, RED)
+        dot(it, fx(cp), yr, 3.6, WHITE, GRAY, 1.2)
+        it.append(text(792, yr + 3.5, lab, 'Roboto-Regular', 9.4, INK))
+        it.append(text(1033, yr + 3.5, lect, 'Roboto-Medium', 9.0, INK))
+        yr += 17
+    it.append(line_top(905, y + 10, 905, yr - 8, GRAY, 0.8))
+    for v, s in ((1.0, '1'), (1.5, '1,5'), (2.0, '2')):
+        it.append(text(fx(v) - sw(s, 'Roboto-Regular', 8.2) / 2, yr + 2, s, 'Roboto-Regular', 8.2, GRAY))
+    dot(it, 796, yr + 13, 4, RED)
+    it.append(text(804, yr + 16.5, 'trastorno mental grave (IC 95 %)', 'Roboto-Regular', 9.0, GRAY))
+    dot(it, 966, yr + 13, 3.6, WHITE, GRAY, 1.2)
+    it.append(text(974, yr + 16.5, 'otros diagnósticos', 'Roboto-Regular', 9.0, GRAY))
+    y = para(it, 792, yr + 33, 'La mortalidad bruta no difirió de forma significativa (2,55 % y 2,18 %). Un solo centro, sin datos de fármacos ni de índice de masa corporal.', 332,
+             size=9.2, lead=12.0)
+    if y > t1 - 2:
+        L.WARN.append('medcom: multimorbilidad hasta %.0f' % y)
     note(it, 50, 688, 1141, 'Lectura y límites',
          ['La «población general» del autor reúne controles de registros médicos y grupos no psiquiátricos, que no la representan en términos epidemiológicos '
           '(pág. 226). Las comparaciones son las del texto del libro, sin intervalos; fechadas en 2014.'], t1=786, where='medcom')

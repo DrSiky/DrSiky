@@ -84,6 +84,9 @@ def frecuencia(c, n):
         ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta '
          'proceden de un solo grupo.'),
         consulta(h)])
+    sr = cita('Stanghellini 2015', n)
+    h.franja('¿Una sola «psicosis»?', 'Stanghellini y Raballo sostienen que el delirio depresivo y el esquizofrénico nacen de experiencias distintas, y que un mismo nombre '
+             'oculta esa diferencia ({0}). El contraste, punto por punto, en la {1}.'.format(sr, p('vivida')), 'Conceptual · E6', '{0} (revisión conceptual, 2015; E6)'.format(sr))
     c.showPage()
 
 
@@ -376,7 +379,9 @@ def sintesis5(c, n):
             ('Si es una enfermedad propia o una forma de tránsito hacia la bipolar. En la cohorte finlandesa su curso se pareció al del bipolar psicótico.',
              'E4 · %s · %s' % (r('Nietola 2018'), p('riesgos'))),
             ('Si las ideas incongruentes anuncian peor curso. El DSM-IV lo suponía, y el seguimiento de diez años no lo confirmó.',
-             'E4 · %s · %s' % (r('Maj 2007'), p('frecuencia')))]),
+             'E4 · %s · %s' % (r('Maj 2007'), p('frecuencia'))),
+            ('Si el delirio depresivo y el esquizofrénico comparten naturaleza. La fenomenología los separa, sin datos cuantitativos.',
+             'Conceptual · E6 · %s · %s' % (r('Stanghellini 2015'), p('vivida')))]),
         ('Abierto', [
             ('Cuánto tiempo mantener el antipsicótico. No hay ensayos con retiradas más tardías de dos meses.',
              'Laguna de estas fuentes · %s' % p('recaida')),
@@ -390,4 +395,4 @@ def sintesis5(c, n):
              'sertralina y olanzapina, y más respuesta a la terapia electroconvulsiva en otro estudio.', 'Comparación indirecta · E4 · %s · %s' % (
                  r('Flint 2022', 'van Diermen 2019'), p('respuesta', 'recaida')))])],
              'Resumen de las %s  |  Alucinaciones y conversión a bipolar, en las pp. 234 y 258 del Atlas clínico-geométrico' % p(
-                 'frecuencia', 'riesgos', 'agudo', 'recaida', 'mifepristona'))
+                 'frecuencia', 'riesgos', 'agudo', 'recaida', 'mifepristona', 'vivida'))

@@ -442,7 +442,7 @@ RUTAS = [
      ['Fenomenología más allá de los criterios', 'Vivencia y tiempo vivido en la depresión',
       'Tiempo vivido en la manía (I): Minkowski y sus tres hipótesis (1923–1933)',
       'Tiempo vivido en la manía (II): los dos modelos de Binswanger (1933 y 1960)',
-      'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)',
+      'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)',
       'Cuerpo, temple y mundo en la manía: de Binswanger a Fuchs (1933–2019)',
       'El otro, el yo y el delirio: desincronización, identidad y estructura (2001–2026)',
       'Typus melancholicus: de Tellenbach a los criterios operativos (1961–2007)',

@@ -537,6 +537,7 @@ OPEN5 = [
     (6, '¿Cuánto del límite comórbido es efecto del estado? (P454, 2006; P527, 2003). Discriminan la familia y el curso, no la impulsividad (P247, 2019).'),
     (6, '¿El TOC del bipolar es comorbilidad o síntoma del ánimo? (P460, 2014, opinión de los autores).'),
     (6, '¿Debe sobrevivir la categoría esquizoafectiva? Malhi propone suprimirla (P131, 2008); el metaanálisis de 2016 la sitúa entre ambos polos (P696).'),
+    (4, '¿Cuánto depende el diagnóstico de los criterios? De 116 esquizofrenias sin síntomas de primer rango, el 23,3 % cumplía criterios esquizoafectivos, afectivos o ambos (P1497, 1978).'),
 ]
 
 
@@ -1044,6 +1045,7 @@ OPEN11 = [
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
     (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),    (2, 'Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022).'),
+    (4, 'Privación de sueño y genotipo HTR2A: respuesta del 81 % en T/T y del 41 % en T/C; 80 pacientes (P1495, 2008).'),
     (1, 'Luz y rTMS: la guía VA/DoD de 2023 las sugiere como añadidos en la depresión bipolar, con recomendación débil (P1362).'),
 ]
 
@@ -1736,6 +1738,8 @@ OPEN1 = [
         'japoneses con depresión unipolar (P920, 1997).'),
     (6, 'Estados mixtos vividos. Exceso de impulso ante un mundo que resiste (L22, 2019) o cambio global de la intensidad del '
         'ánimo (L25, 2014); no hay estudios cualitativos de fases mixtas.'),
+    (4, 'Tiempo y espacio. La fragmentación fue más propia de la esquizofrenia que de los trastornos afectivos; la velocidad del tiempo, '
+        'común (P1494, 2026; 26 por grupo).'),
 ]
 
 def chap1cover(n, part):

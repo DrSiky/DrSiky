@@ -127,9 +127,9 @@ def fenbinsw(n, part):
 def fenclock(n, part):
     _sync()
     return _lamina(
-        n, part, 'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)',
+        n, part, 'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)',
         'FENOMENOLOGÍA · TIEMPO VIVIDO',
-        'E · P909 (2019) | E · P917 (2004), P918 (2008) | E · P685 (2015) | H · P910, P911, P912 | I · estado asignado por el '
+        'E · P909 (2019) | E · P917 (2004), P918 (2008) | E · P685 (2015), P1494 (2026) | H · P910, P911, P912 | I · estado asignado por el '
         'atlas | relación con pp. %d y %d' % (pg_old(26), pg_new('fenbinsw')),
         'Dos estudios controlados miden la velocidad y la duración del tiempo en la manía; las entrevistas de 2019 describen otra cosa: cómo se anticipa el futuro.',
         'Entrevistas en manía aguda (P909, 2019)',
@@ -161,7 +161,13 @@ def fenclock(n, part):
           'Vivencia del flujo'],
          ['Martin 2019 (P909)',
           'Protención positiva no templada por la retención, con la asimetría de insight descrita en la ficha.',
-          'Estructura de la anticipación']],
+          'Estructura de la anticipación'],
+         ['Lechner 2026 (P1494)',
+          'Escala STEP (25 ítems) en 26 personas del espectro de la esquizofrenia y 26 con depresión mayor o TB, sin separarlos. La '
+          'esquizofrenia puntuó más en el total (p = 0,004) y en espacio (p = 0,001); en tiempo, p = 0,06 (ajustada, 0,035). La fragmentación '
+          'fue más propia de la esquizofrenia; la velocidad del tiempo, el futuro bloqueado y la distancia social, comunes. Exploratorio, sin '
+          'corregir por comparaciones múltiples.',
+          'Vivencia del tiempo y del espacio']],
         [dict(title='Contrapunto depresivo', pill='H · P910 · E · P65', body=[
             'Ratcliffe (2012) sostiene que la depresión abarca cambios de calidad distinta en la experiencia temporal, que la categoría '
             '«depresión mayor» no separa. De 100 personas con depresión mayor, 96 refirieron alguna experiencia temporal anómala '

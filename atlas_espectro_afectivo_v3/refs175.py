@@ -1,4 +1,4 @@
-"""P1447–P1493 y L32–L35 · obras de los paneles de la v5.26."""
+"""P1447–P1497 y L32–L35 · obras de los paneles de la v5.26."""
 REFS175 = [
     ('P1447', 'Adding Increased Energy or Activity to Criterion (A) of the DSM-5 Definition of Hypomania and Mania: Effect on the Diagnoses of 907 Patients From the Bipolar Collaborative Network.',
      'Mette U Fredskild, Jim Mintz, Mark A Frye, Susan L McElroy, Willem A Nolen, et al.', 'J Clin Psychiatry. 2019;80(6).', '10.4088/JCP.19m12834', '31665571'),
@@ -94,6 +94,14 @@ REFS175 = [
      'Falk Leichsenring, Christiane Steinert, Sven Rabung, John P A Ioannidis', 'World Psychiatry. 2022;21(1):133-145.', '10.1002/wps.20941', '35015359'),
     ('P1493', 'Psychological interventions for adults with bipolar disorder: systematic review and meta-analysis.',
      'Matthijs Oud, Evan Mayo-Wilson, Ruth Braidwood, Peter Schulte, Steven H Jones, et al.', 'Br J Psychiatry. 2016;208(3):213-22.', '10.1192/bjp.bp.114.157123', '26932483'),
+    ('P1494', 'Shared and Distinct Time-Space Experiences Along the Psychotic-Affective Continuum.',
+     'Stephan Lechner, Filipe Arantes-Gonçalves, Stefan Fritze, Jonas Daub, Geva A Brandt, et al.', 'Schizophr Bull. 2026;52(3):sbag027.', '10.1093/schbul/sbag027', '42241477'),
+    ('P1495', 'Serotonin 5-HT2A receptor gene variants influence antidepressant response to repeated total sleep deprivation in bipolar depression.',
+     'Francesco Benedetti, Barbara Barbini, Alessandro Bernasconi, Mara Cigala Fulgosi, Cristina Colombo, et al.', 'Prog Neuropsychopharmacol Biol Psychiatry. 2008;32(8):1863-6.', '10.1016/j.pnpbp.2008.08.017', '18801406'),
+    ('P1496', 'Composition and Clinical Impacts of Physical Multimorbidity in a Psychiatric Inpatient Population of People With and Without Severe Mental Illness: A Retrospective Observational Study.',
+     'Sean Halstead, Urska Arnautovska, Steve Kisely, Dan Siskind, Nicola Warren', 'Schizophr Bull. 2026;52(6):sbaf238.', '10.1093/schbul/sbaf238', '43209267'),
+    ('P1497', 'Schneider-negative schizophrenia and schizo-affective illness.',
+     'K Koehler, I Brüske, C Jacoby', 'Psychiatr Clin (Basel). 1978;11(2):111-7.', '10.1159/000283739', '734138'),
     ('L32', 'Psychiatry after Kraepelin. Capítulos 2 (Ferrier) y 6 (Owen).',
      'George Ikkos, Thomas Becker (eds.).', 'Springer; 2026. Acceso abierto, CC BY 4.0.', '10.1007/978-3-032-09475-9', ''),
     ('L33', 'Rational Psychopharmacology: A Book of Clinical Skills.',

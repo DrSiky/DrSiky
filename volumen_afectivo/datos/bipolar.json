@@ -117,6 +117,10 @@
       [
        6,
        "Estados mixtos vividos. Exceso de impulso ante un mundo que resiste (L22, 2019) o cambio global de la intensidad del ánimo (L25, 2014); no hay estudios cualitativos de fases mixtas."
+      ],
+      [
+       4,
+       "Tiempo y espacio. La fragmentación fue más propia de la esquizofrenia que de los trastornos afectivos; la velocidad del tiempo, común (P1494, 2026; 26 por grupo)."
       ]
      ]
     ]
@@ -546,8 +550,8 @@
     },
     {
      "p": 58,
-     "title": "Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)",
-     "lead": "En la escala visual, el flujo del tiempo fue acelerado en la manía y lento en la depresión (P917, 2004; 93 sujetos). Al reproducir intervalos, la manía acortó los de 37 s y la depresión alargó los de 6 s (P918, 2008). Las entrevistas describen una anticipación positiva no templada por la retención (P909, 2019).",
+     "title": "Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)",
+     "lead": "En la escala visual, el flujo del tiempo fue acelerado en la manía y lento en la depresión (P917, 2004; 93 sujetos). Al reproducir intervalos, la manía acortó los de 37 s y la depresión alargó los de 6 s (P918, 2008). Las entrevistas describen una anticipación positiva no templada por la retención (P909, 2019). La fragmentación del tiempo y del espacio es más propia de la esquizofrenia que de los trastornos afectivos (P1494, 2026).",
      "keys": [],
      "levels": []
     },
@@ -1910,6 +1914,10 @@
       [
        6,
        "¿Debe sobrevivir la categoría esquizoafectiva? Malhi propone suprimirla (P131, 2008); el metaanálisis de 2016 la sitúa entre ambos polos (P696)."
+      ],
+      [
+       4,
+       "¿Cuánto depende el diagnóstico de los criterios? De 116 esquizofrenias sin síntomas de primer rango, el 23,3 % cumplía criterios esquizoafectivos, afectivos o ambos (P1497, 1978)."
       ]
      ]
     ]
@@ -4754,7 +4762,7 @@
     {
      "p": 486,
      "title": "Comorbilidad médica: tasas agrupadas y comparación con la población",
-     "lead": "Comorbilidad médica en el 48,7 % y síndrome metabólico en el 29,5 %; hepatitis C casi diez veces más que en la población (L14, 2015).",
+     "lead": "Comorbilidad médica en el 48,7 % y síndrome metabólico en el 29,5 %; hepatitis C casi diez veces más que en la población (L14, 2015). En ingresados con trastorno mental grave, cada sistema orgánico afectado se asoció a más mortalidad (HR 1,46; P1496, 2026).",
      "keys": [],
      "levels": []
     },
@@ -6139,6 +6147,10 @@
        "Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022)."
       ],
       [
+       4,
+       "Privación de sueño y genotipo HTR2A: respuesta del 81 % en T/T y del 41 % en T/C; 80 pacientes (P1495, 2008)."
+      ],
+      [
        1,
        "Luz y rTMS: la guía VA/DoD de 2023 las sugiere como añadidos en la depresión bipolar, con recomendación débil (P1362)."
       ]
@@ -6209,7 +6221,7 @@
     {
      "p": 615,
      "title": "Cronoterapia: privación de sueño, avance de fase y luz",
-     "lead": "La privación de sueño mejora en horas a cerca del 60 % de los deprimidos y el 80 % recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007).",
+     "lead": "La privación de sueño mejora en horas a cerca del 60 % de los deprimidos y el 80 % recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007). En 80 deprimidos bipolares, la respuesta varió con el genotipo HTR2A (P1495, 2008).",
      "keys": [],
      "levels": []
     },
@@ -21116,6 +21128,38 @@
    "Br J Psychiatry. 2016;208(3):213-22.",
    "10.1192/bjp.bp.114.157123",
    "26932483"
+  ],
+  [
+   "P1494",
+   "Shared and Distinct Time-Space Experiences Along the Psychotic-Affective Continuum.",
+   "Stephan Lechner, Filipe Arantes-Gonçalves, Stefan Fritze, Jonas Daub, Geva A Brandt, et al.",
+   "Schizophr Bull. 2026;52(3):sbag027.",
+   "10.1093/schbul/sbag027",
+   "42241477"
+  ],
+  [
+   "P1495",
+   "Serotonin 5-HT2A receptor gene variants influence antidepressant response to repeated total sleep deprivation in bipolar depression.",
+   "Francesco Benedetti, Barbara Barbini, Alessandro Bernasconi, Mara Cigala Fulgosi, Cristina Colombo, et al.",
+   "Prog Neuropsychopharmacol Biol Psychiatry. 2008;32(8):1863-6.",
+   "10.1016/j.pnpbp.2008.08.017",
+   "18801406"
+  ],
+  [
+   "P1496",
+   "Composition and Clinical Impacts of Physical Multimorbidity in a Psychiatric Inpatient Population of People With and Without Severe Mental Illness: A Retrospective Observational Study.",
+   "Sean Halstead, Urska Arnautovska, Steve Kisely, Dan Siskind, Nicola Warren",
+   "Schizophr Bull. 2026;52(6):sbaf238.",
+   "10.1093/schbul/sbaf238",
+   "43209267"
+  ],
+  [
+   "P1497",
+   "Schneider-negative schizophrenia and schizo-affective illness.",
+   "K Koehler, I Brüske, C Jacoby",
+   "Psychiatr Clin (Basel). 1978;11(2):111-7.",
+   "10.1159/000283739",
+   "734138"
   ],
   [
    "L32",

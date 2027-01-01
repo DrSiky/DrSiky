@@ -372,10 +372,10 @@ def estacional(c, n):
 
 
 def vivida(c, n):
-    st, fp = (cita(x, n) for x in ('Stanghellini 2023', 'Fusar-Poli 2023'))
+    st, fp, sr = (cita(x, n) for x in ('Stanghellini 2023', 'Fusar-Poli 2023', 'Stanghellini 2015'))
     h = Hoja(c, n, CAP, 'La experiencia vivida: cuatro maneras de hundirse',
              'Cada forma de vida se rompe por donde se sostenía. Quienes han estado deprimidos describen un cuerpo pesado, un yo preso y un tiempo detenido.' '',
-             'H · %s (ensayo fenomenológico, 2023; E6), %s (revisión escrita con personas con experiencia propia, 2023; E6)' % (st, fp))
+             'H · %s (ensayo fenomenológico, 2023; E6), %s (revisión escrita con personas con experiencia propia, 2023; E6), %s (revisión conceptual, 2015; E6)' % (st, fp, sr))
     h.panel(M0, T0, XF, T1, 'Los cuatro prototipos: del valor que sostiene a la vivencia que lo quiebra (%s)' % st)
     et = ['Lo que valora', 'Situación límite', 'Al deprimirse']
     for j, a in enumerate(et):
@@ -385,22 +385,35 @@ def vivida(c, n):
             ('«¡Puedo!»', 'Homo œconomicus', ('Rendimiento, utilidad y optimización', 'Insolvencia', 'Agotamiento, quiebra e imposibilidad de poder'), AZUL),
             ('«¡Quiero!»', 'Homo dissipans', ('Exceso, gasto e intensidad', 'Abandono', 'Vacío, rabia impotente y rabia persecutoria'), VINO),
             ('«No puedo…»', 'Homo nevroticus', ('Límite y prohibición', 'Conflicto', 'Frustración y desmoralización'), OCRE)]):
-        y = 200 + i * 62
-        h.caja(M0 + 18, y, XF - 18, y + 55, mezcla(col, .10), r=6)
-        h.caja(M0 + 18, y, M0 + 24, y + 55, col)
-        h.t(M0 + 36, y + 24, lema, NEG, 14, col)
-        h.t(M0 + 36, y + 42, nom, REG, 11, GRIS)
+        y = 197 + i * 46
+        h.caja(M0 + 18, y, XF - 18, y + 41, mezcla(col, .10), r=6)
+        h.caja(M0 + 18, y, M0 + 24, y + 41, col)
+        h.t(M0 + 36, y + 18, lema, NEG, 13.4, col)
+        h.t(M0 + 36, y + 33, nom, REG, 10.6, GRIS)
         for j, z in enumerate(v):
-            h.parrafo(222 + j * 178, y + 21, 164, z, NEG if j == 1 else REG, 11.4, 15, col if j == 1 else TINTA, 3)
-    h.linea(M0 + 18, 460, XF - 18, 460)
-    h.t(M0 + 18, 481, 'Lo que cuentan quienes la han vivido (%s)' % fp, NEG, 12.4, CIRUELA)
+            h.parrafo(222 + j * 178, y + 17, 166, z, NEG if j == 1 else REG, 11, 14, col if j == 1 else TINTA, 3)
+    h.linea(M0 + 18, 390, XF - 18, 390)
+    h.t(M0 + 18, 408, 'Lo que cuentan quienes la han vivido (%s)' % fp, NEG, 12.4, CIRUELA)
     for i, (a, b) in enumerate([('Emoción y cuerpo', 'Desbordados por lo negativo y sin acceso a lo positivo, en un cuerpo pesado, dolorido y sin energía.'),
                                 ('El yo', 'Sin propósito ni esperanza, encerrados con dolor, vacíos o muertos, sin mando sobre sus pensamientos.'),
                                 ('El tiempo', 'Un pasado que aplasta, un presente estancado y un futuro imposible.'),
                                 ('Los otros', 'Cuesta comunicarse. Hay soledad, extrañeza y estigma, distintos según la cultura y el género.')]):
         x = M0 + 18 + i * 176
-        h.t(x, 505, a, NEG, 11.8, VINO)
-        h.parrafo(x, 523, 162, b, REG, 11, 15, TINTA, 7)
+        h.t(x, 426, a, NEG, 11.4, VINO)
+        h.parrafo(x, 441, 164, b, REG, 10.8, 13.6, TINTA, 4)
+    h.linea(M0 + 18, 499, XF - 18, 499)
+    h.t(M0 + 18, 517, 'Según %s, el delirio depresivo confirma una identidad previa y el esquizofrénico revela una realidad nueva' % sr, NEG, 12.4, CIRUELA)
+    dx = 103
+    for i, a in enumerate(('Contenido', 'Campo previo', 'Sentimiento', 'Tiempo', 'Cuerpo', 'Yo y mundo')):
+        h.t(M0 + 92 + i * dx, 534, a, MED, 10.6, GRIS)
+    for y, al, nom, col, v in ((540, 34, 'Depresión', CIRUELA, ('Mundano: culpa, enfermedad, ruina', 'Contradicción sin salida y parálisis', 'Pérdida del sentir y autoacusación',
+                                                       'Detenido: el futuro solo repite', 'Pesado, con sus límites conservados', 'Identidad rígida, apegada a la norma')),
+                           (579, 44, 'Esquizofrenia', AZUL, ('Metafísico, escatológico o carismático', 'Humor delirante o trema', 'Extrañeza y perplejidad',
+                                                         'Fragmentado e inminente', 'Desintegrado o mecanizado', 'Yo prerreflexivo alterado, lejos del sentido común'))):
+        h.caja(M0 + 18, y, XF - 18, y + al, mezcla(col, .10), r=6)
+        h.t(M0 + 24, y + 15, nom, NEG, 10, col)
+        for i, z in enumerate(v):
+            h.parrafo(M0 + 92 + i * dx, y + 14, dx - 5, z, REG, 10, 12.4, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
         ('De dónde parte', 'El síntoma se entiende desde la vida en que aparece. Stanghellini propone identificar la estructura vulnerable y los valores de cada persona (%s).' % st),
         ('El melancólico', 'Se sobrecarga de tareas que no sabe aplazar, queda en deuda consigo mismo y enferma de culpa. Es la figura clásica de Tellenbach: Atlas '
@@ -410,7 +423,7 @@ def vivida(c, n):
         ('El neurótico', 'Su depresión es crónica y menos llamativa, y puede minar toda la existencia (%s). Se acerca a la %s.' % (st, p('neurotica')))])
     h.conclusiones(TC, 778, [
         ('Qué aporta', 'Fenomenológica · E6', 'Un vocabulario para lo que las escalas no preguntan: qué sentido se ha roto, cómo pesa el cuerpo y qué ha pasado con el tiempo.'),
-        ('Qué no demuestra', 'Límite', 'Que los cuatro prototipos existan como grupos separados o respondan a tratamientos distintos. No se han medido en una muestra.'),
+        ('Qué no demuestra', 'Límite', 'Que los cuatro prototipos existan como grupos separados o respondan a tratamientos distintos. No se han medido en una muestra. Tampoco hay datos cuantitativos en el contraste entre delirios (%s).' % sr),
         consulta(h)])
     c.showPage()
 
