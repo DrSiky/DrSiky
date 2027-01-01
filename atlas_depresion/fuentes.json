@@ -11745,5 +11745,26 @@
   "vol": "171",
   "num": "",
   "pags": "171-8"
+ },
+ "Toh 2025": {
+  "clave": "U512",
+  "pmid": "41022861",
+  "doi": "10.1038/s41537-025-00673-3",
+  "autores": [
+   "Toh WL",
+   "Richards S",
+   "Fernyhough C",
+   "Longden E",
+   "Moseley P",
+   "Ramachandran P",
+   "Thomas N",
+   "Rossell SL"
+  ],
+  "titulo": "Hearing voices and other altered perceptual experiences across psychotic, mood, and anxiety disorders: from phenomenology and mechanisms to future directions.",
+  "revista": "Schizophrenia (Heidelb)",
+  "anyo": "2025",
+  "vol": "11",
+  "num": "1",
+  "pags": "121"
  }
 }

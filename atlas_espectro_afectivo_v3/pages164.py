@@ -126,9 +126,11 @@ def _fig_sassint(it, x0, t0, x1, t1, cap, ext):
             ('Tiempo social', ['Lento', 'Acelerado', 'Desorganizado'])]
     y = P_matrix3(it, x0, x1, t0 + 2, 'Experiencia de los otros, según tipos ideales (P1010)', cols, rows, lw=130, pitch=25.0)
     lr = [('Delirios de grandeza', 60, RED, '60 %'), ('Delirios paranoides', 42, PURPLE, '42 %')]
-    y = P_lolli(it, x0, x1, y + 4, 'Delirios en maníacos, según la serie citada en P1010 (Taylor y Abrams, 1973)', lr, 0, 100,
+    y = P_lolli(it, x0, x1, y + 4, 'Delirios en 52 maníacos (Taylor y Abrams, 1973; P1498, citada en P1010)', lr, 0, 100,
                 [0, 25, 50, 75, 100], suffix=' %', lw=150, pitch=18.0, rpad=60)
-    return note(it, x0, y + 8, ext[0]['note'], x1)
+    y = note(it, x0, y + 8, ext[0]['note'], x1)
+    return P_matrix3(it, x0, x1, y + 12, 'El lenguaje en los tres cuadros, según tipos ideales (P1499; E6)', cols,
+                     [('Palabra y mundo', ['Conserva el contexto', 'Domina lo inefable', 'Pierde el anclaje'])], lw=130)
 
 
 rehacer('sassint', _fig_sassint, 'Los otros en la manía, la melancolía y la esquizofrenia (P1010)')

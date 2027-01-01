@@ -267,7 +267,7 @@ LEADS = {
     'TB y TDAH en la infancia: comorbilidad y diferencias (2015)':
         'El 48 % de los jóvenes con TB tiene TDAH; separan al TB el ánimo disfórico cambiante, la menor necesidad de sueño, la psicosis y el curso fluctuante (P982).',
     'F23 frente a esquizoafectivo bipolar: Halle (2002)':
-        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983).',
+        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983). Actividad y pasividad del yo, en ambas psicosis (P1503, 1993).',
     'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
         'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
         'suicidio y comorbilidad que los controles (P971, 1998).',
@@ -424,11 +424,11 @@ LEADS = {
     'Psicosis, catatonía y contexto perinatal':
         'Psicosis, catatonía y periparto se registran como capas con criterios formales (N3); el esquizoafectivo no es depresión más psicosis.',
     'Psicosis cicloide (Leonhard) en el diferencial':
-        'El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003).',
+        'El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003). Discuten la frontera de la esquizofrenia P1500 (1985) y P1501 (2020).',
     'Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco':
         'Cambia de diagnóstico el 36 % (P125, 2016); κ 0,57 y 0,50 (P126, P127); intermedio entre unipolar y esquizofrenia (P696, 2016).',
     'Psicosis en la depresión: frecuencia, polaridad y pronóstico':
-        'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026).',
+        'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026). Las voces surgen también fuera de los episodios (P1504, 2023).',
     'Transiciones y revisión diagnóstica':
         'Desde cualquier fase depresiva puede observarse hipomanía, manía o rasgos mixtos; los caminos son clínicos y no llevan probabilidad (P14, 2011; P18, 2005).',
     'Conversión de depresión a bipolar: tasas y predictores, 2017–2025':

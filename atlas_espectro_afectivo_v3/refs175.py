@@ -1,4 +1,4 @@
-"""P1447–P1497 y L32–L35 · obras de los paneles de la v5.26."""
+"""P1447–P1505 y L32–L35 · obras de los paneles de la v5.26."""
 REFS175 = [
     ('P1447', 'Adding Increased Energy or Activity to Criterion (A) of the DSM-5 Definition of Hypomania and Mania: Effect on the Diagnoses of 907 Patients From the Bipolar Collaborative Network.',
      'Mette U Fredskild, Jim Mintz, Mark A Frye, Susan L McElroy, Willem A Nolen, et al.', 'J Clin Psychiatry. 2019;80(6).', '10.4088/JCP.19m12834', '31665571'),
@@ -102,6 +102,22 @@ REFS175 = [
      'Sean Halstead, Urska Arnautovska, Steve Kisely, Dan Siskind, Nicola Warren', 'Schizophr Bull. 2026;52(6):sbaf238.', '10.1093/schbul/sbaf238', '43209267'),
     ('P1497', 'Schneider-negative schizophrenia and schizo-affective illness.',
      'K Koehler, I Brüske, C Jacoby', 'Psychiatr Clin (Basel). 1978;11(2):111-7.', '10.1159/000283739', '734138'),
+    ('P1498', 'The phenomenology of mania. A new look at some old patients.',
+     'M A Taylor, R Abrams', 'Arch Gen Psychiatry. 1973;29(4):520-2.', '10.1001/archpsyc.1973.04200040066011', '4748312'),
+    ('P1499', 'Beyond words: linguistic experience in melancholia, mania, and schizophrenia.',
+     'Louis Sass, Elizabeth Pienkos', 'Phenomenol Cogn Sci. 2015;14:475-495 (en línea, 2013).', '10.1007/s11097-013-9340-0', ''),
+    ('P1500', 'Diagnosis and prognosis in schizophrenia.',
+     'C R Cloninger, R L Martin, S B Guze, P J Clayton', 'Arch Gen Psychiatry. 1985;42(1):15-25.', '10.1001/archpsyc.1985.01790240017002', '3966849'),
+    ('P1501', 'An Investigation of Psychosis Subgroups With Prognostic Validation and Exploration of Genetic Underpinnings: The PsyCourse Study.',
+     'Dominic B Dwyer, Janos L Kalman, Monika Budde, Joseph Kambeitz, Anne Ruef, et al.', 'JAMA Psychiatry. 2020;77(5):523-533.', '10.1001/jamapsychiatry.2019.4910', '32049274'),
+    ('P1502', "Influencing and being influenced: the other side of 'bizarre delusions'. 1. Analysis of the concept.",
+     'M Rossi Monti, G Stanghellini', 'Psychopathology. 1993;26(3-4):159-64.', '10.1159/000284816', '8234629'),
+    ('P1503', "Influencing and being influenced: the other side of 'bizarre delusions'. 2. Clinical investigation.",
+     'G Stanghellini, M Rossi Monti', 'Psychopathology. 1993;26(3-4):165-9.', '10.1159/000284817', '8234630'),
+    ('P1504', 'The phenomenology of auditory verbal hallucinations in bipolar disorder.',
+     'Lindsay M Smith, Caitlin Yolland, Susan L Rossell, Wei Lin Toh', 'Psychol Psychother. 2023;96(2):399-409.', '10.1111/papt.12446', '36748805'),
+    ('P1505', 'Hearing voices and other altered perceptual experiences across psychotic, mood, and anxiety disorders: from phenomenology and mechanisms to future directions.',
+     'Wei Lin Toh, Sophie Richards, Charles Fernyhough, Eleanor Longden, Peter Moseley, et al.', 'Schizophrenia (Heidelb). 2025;11(1):121.', '10.1038/s41537-025-00673-3', '41022861'),
     ('L32', 'Psychiatry after Kraepelin. Capítulos 2 (Ferrier) y 6 (Owen).',
      'George Ikkos, Thomas Becker (eds.).', 'Springer; 2026. Acceso abierto, CC BY 4.0.', '10.1007/978-3-032-09475-9', ''),
     ('L33', 'Rational Psychopharmacology: A Book of Clinical Skills.',

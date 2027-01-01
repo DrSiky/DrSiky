@@ -313,7 +313,7 @@ def bpd(n, part):
 def psychdep(n, part):
     it = new_page('Psicosis en la depresión: frecuencia, polaridad y pronóstico', 'PARTE %s  ·  DIFERENCIAL · PSICOSIS AFECTIVA' % part,
                   tag_ok('E · P233 (2005), P234 (2007), P235 (2026), P217, P218 | I · señal de polaridad | relación con pp. 42–43'), n)
-    subtitle(it, 'Las alucinaciones son raras en la depresión unipolar; la depresión psicótica se asocia al bipolar I y anuncia peor curso.')
+    subtitle(it, 'En Berlín, las alucinaciones fueron raras en la depresión unipolar; la depresión psicótica se asocia al bipolar I y anuncia peor curso.')
     t0, t1 = 128.0, 540.0
     panel(it, 50, t0, 590, t1, 'Alucinaciones al ingreso · Berlín, 1981–2001 (P233)', accent=PURPLE)
     bars(it, 68, t0 + 70, [('Esquizofrenia', 61.1, PURPLE), ('TB · episodio mixto', 22.9, MAN), ('TB · episodio maníaco', 11.2, MAN),

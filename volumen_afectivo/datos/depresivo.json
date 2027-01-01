@@ -1420,7 +1420,7 @@
   "parte": "CAP. 5  ·  DEPRESIÓN PSICÓTICA",
   "titulo": "Una de cada cinco o seis depresiones mayores",
   "entradilla": "En la población, los síntomas psicóticos acompañan al 18,5 % de los episodios. No siempre se trata de cuadros graves, ni las ideas se separan con nitidez en congruentes e incongruentes.",
-  "fuentes": "E · U139 (18.980 personas de cinco países, 2002; E4), U031 (revisión de 99 artículos, 2018; E2), U140 (452 pacientes seguidos diez años, 2007; E4), U441 (65 pacientes, 2008; E4)  |  F · N02 (CIE-11)",
+  "fuentes": "E · U139 (18.980 personas de cinco países, 2002; E4), U031 (revisión de 99 artículos, 2018; E2), U140 (452 pacientes seguidos diez años, 2007; E4), U441 (65 pacientes, 2008; E4), U512 (revisión narrativa, 2025; E6)  |  F · N02 (CIE-11)",
   "prosa": [
    [
     "Cuánto se ve en la población",
@@ -1452,7 +1452,7 @@
    [
     "Qué no demuestra",
     "Límite",
-    "La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta proceden de un solo grupo."
+    "La frecuencia exacta. La encuesta fue telefónica; las cifras de consulta, de un solo grupo; y las de alucinaciones, de estudios muy distintos en tamaño y método (U512)."
    ],
    [
     "Para la consulta",

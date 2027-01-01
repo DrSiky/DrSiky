@@ -538,6 +538,7 @@ OPEN5 = [
     (6, '¿El TOC del bipolar es comorbilidad o síntoma del ánimo? (P460, 2014, opinión de los autores).'),
     (6, '¿Debe sobrevivir la categoría esquizoafectiva? Malhi propone suprimirla (P131, 2008); el metaanálisis de 2016 la sitúa entre ambos polos (P696).'),
     (4, '¿Cuánto depende el diagnóstico de los criterios? De 116 esquizofrenias sin síntomas de primer rango, el 23,3 % cumplía criterios esquizoafectivos, afectivos o ambos (P1497, 1978).'),
+    (4, '¿Es discreta la esquizofrenia? A favor, P1500 (1985); en contra, P1501 (2020).'),
 ]
 
 

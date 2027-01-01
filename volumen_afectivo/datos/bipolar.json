@@ -428,7 +428,8 @@
      "title": "Catatonía en la fase maníaca: 123 pacientes (1977)",
      "lead": "Más de un cuarto de los maníacos agudos tuvo signos catatónicos, sin peor respuesta al tratamiento ni otra carga familiar.",
      "keys": [
-      "P999"
+      "P999",
+      "P1498"
      ],
      "levels": []
     },
@@ -575,6 +576,8 @@
      "lead": "El maníaco busca fundirse con los otros sin miedo a perderse; el esquizofrénico teme esa fusión y el melancólico no la alcanza.",
      "keys": [
       "P1010",
+      "P1499",
+      "P1498",
       "L30"
      ],
      "levels": []
@@ -1918,6 +1921,10 @@
       [
        4,
        "¿Cuánto depende el diagnóstico de los criterios? De 116 esquizofrenias sin síntomas de primer rango, el 23,3 % cumplía criterios esquizoafectivos, afectivos o ambos (P1497, 1978)."
+      ],
+      [
+       4,
+       "¿Es discreta la esquizofrenia? A favor, P1500 (1985); en contra, P1501 (2020)."
       ]
      ]
     ]
@@ -2285,14 +2292,14 @@
     {
      "p": 231,
      "title": "Psicosis cicloide (Leonhard) en el diferencial",
-     "lead": "El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003).",
+     "lead": "El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003). Discuten la frontera de la esquizofrenia P1500 (1985) y P1501 (2020).",
      "keys": [],
      "levels": []
     },
     {
      "p": 232,
      "title": "F23 frente a esquizoafectivo bipolar: Halle (2002)",
-     "lead": "Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983).",
+     "lead": "Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983). Actividad y pasividad del yo, en ambas psicosis (P1503, 1993).",
      "keys": [],
      "levels": []
     },
@@ -2306,7 +2313,7 @@
     {
      "p": 234,
      "title": "Psicosis en la depresión: frecuencia, polaridad y pronóstico",
-     "lead": "La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026).",
+     "lead": "La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026). Las voces surgen también fuera de los episodios (P1504, 2023).",
      "keys": [],
      "levels": []
     }
@@ -21162,6 +21169,70 @@
    "734138"
   ],
   [
+   "P1498",
+   "The phenomenology of mania. A new look at some old patients.",
+   "M A Taylor, R Abrams",
+   "Arch Gen Psychiatry. 1973;29(4):520-2.",
+   "10.1001/archpsyc.1973.04200040066011",
+   "4748312"
+  ],
+  [
+   "P1499",
+   "Beyond words: linguistic experience in melancholia, mania, and schizophrenia.",
+   "Louis Sass, Elizabeth Pienkos",
+   "Phenomenol Cogn Sci. 2015;14:475-495 (en línea, 2013).",
+   "10.1007/s11097-013-9340-0",
+   ""
+  ],
+  [
+   "P1500",
+   "Diagnosis and prognosis in schizophrenia.",
+   "C R Cloninger, R L Martin, S B Guze, P J Clayton",
+   "Arch Gen Psychiatry. 1985;42(1):15-25.",
+   "10.1001/archpsyc.1985.01790240017002",
+   "3966849"
+  ],
+  [
+   "P1501",
+   "An Investigation of Psychosis Subgroups With Prognostic Validation and Exploration of Genetic Underpinnings: The PsyCourse Study.",
+   "Dominic B Dwyer, Janos L Kalman, Monika Budde, Joseph Kambeitz, Anne Ruef, et al.",
+   "JAMA Psychiatry. 2020;77(5):523-533.",
+   "10.1001/jamapsychiatry.2019.4910",
+   "32049274"
+  ],
+  [
+   "P1502",
+   "Influencing and being influenced: the other side of 'bizarre delusions'. 1. Analysis of the concept.",
+   "M Rossi Monti, G Stanghellini",
+   "Psychopathology. 1993;26(3-4):159-64.",
+   "10.1159/000284816",
+   "8234629"
+  ],
+  [
+   "P1503",
+   "Influencing and being influenced: the other side of 'bizarre delusions'. 2. Clinical investigation.",
+   "G Stanghellini, M Rossi Monti",
+   "Psychopathology. 1993;26(3-4):165-9.",
+   "10.1159/000284817",
+   "8234630"
+  ],
+  [
+   "P1504",
+   "The phenomenology of auditory verbal hallucinations in bipolar disorder.",
+   "Lindsay M Smith, Caitlin Yolland, Susan L Rossell, Wei Lin Toh",
+   "Psychol Psychother. 2023;96(2):399-409.",
+   "10.1111/papt.12446",
+   "36748805"
+  ],
+  [
+   "P1505",
+   "Hearing voices and other altered perceptual experiences across psychotic, mood, and anxiety disorders: from phenomenology and mechanisms to future directions.",
+   "Wei Lin Toh, Sophie Richards, Charles Fernyhough, Eleanor Longden, Peter Moseley, et al.",
+   "Schizophrenia (Heidelb). 2025;11(1):121.",
+   "10.1038/s41537-025-00673-3",
+   "41022861"
+  ],
+  [
    "L32",
    "Psychiatry after Kraepelin. Capítulos 2 (Ferrier) y 6 (Owen).",
    "George Ikkos, Thomas Becker (eds.).",
@@ -21201,7 +21272,7 @@
  ],
  "bib": [
   1069,
-  1389
+  1391
  ],
  "last": 843
 }

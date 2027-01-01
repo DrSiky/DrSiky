@@ -25,22 +25,22 @@ def frecuencia(c, n):
              'En la población, los síntomas psicóticos acompañan al 18,5 % de los episodios. No siempre se trata de cuadros graves, ni las ideas se '
              'separan con nitidez en congruentes e incongruentes.',
              'E · %s (18.980 personas de cinco países, 2002; E4), %s (revisión de 99 artículos, 2018; E2), %s (452 pacientes seguidos diez años, '
-             '2007; E4), %s (65 pacientes, 2008; E4)  |  F · %s (CIE-11)' % (o, j, m, ro, w))
+             '2007; E4), %s (65 pacientes, 2008; E4), %s (revisión narrativa, 2025; E6)  |  F · %s (CIE-11)' % (o, j, m, ro, cita('Toh 2025', n), w))
     h.panel(M0, T0, XF, T1, 'De cada mil adultos de la población, según la encuesta de 2002')
-    x0, y0, d, dy = M0 + 28, 200, 13.6, 11
+    x0, y0, d, dy = M0 + 23, 200, 6.85, 9.4
     for i in range(1000):
-        x, y = x0 + (i % 50) * d, y0 + (i // 50) * dy
+        x, y = x0 + (i % 100) * d, y0 + (i // 100) * dy
         if i < 4:
-            h.punto(x, y, 5, VINO)
+            h.punto(x, y, 3.2, VINO)
         elif i < 24:
-            h.punto(x, y, 5, mezcla(OCRE, .85))
+            h.punto(x, y, 3.2, mezcla(OCRE, .85))
         else:
-            h.punto(x, y, 2.2, mezcla(HUMO, .75))
+            h.punto(x, y, 1.9, mezcla(HUMO, .75))
     h.punto(M0 + 24, 179, 5, VINO)
     h.t(M0 + 34, 183, '4 con depresión psicótica', NEG, 11.4, VINO)
     h.punto(M0 + 196, 179, 5, OCRE)
     h.t(M0 + 206, 183, '20 con depresión mayor sin psicosis', NEG, 11.4, OCRE)
-    t = 440
+    t = 320
     h.linea(M0 + 18, t - 14, XF - 18, t - 14)
     h.t(M0 + 18, t + 5, 'En la consulta especializada: 452 episodios depresivos mayores', NEG, 13, CIRUELA)
     seg = [(20, 'Delirio', '20 %, aprox.', VINO), (5.3, '', '', OCRE), (74.7, 'Sin ideas delirantes', '75 %, aprox.', mezcla(HUMO, .55))]
@@ -56,9 +56,26 @@ def frecuencia(c, n):
     xm = M0 + 18 + an * .2265
     h.linea(xm, t + 50, xm, t + 60, OCRE, 1.4)
     h.t(xm + 6, t + 65, '5,3 %: convicción o proporción delirante, pero no las dos', MED, 11, OCRE)
-    h.parrafo(M0 + 18, t + 88, XF - M0 - 36, 'De los pacientes con delirio, cerca de la cuarta parte tenía un episodio que no era grave y casi el '
+    h.parrafo(M0 + 18, t + 86, XF - M0 - 36, 'De los pacientes con delirio, cerca de la cuarta parte tenía un episodio que no era grave y casi el '
               '10 % reunía ideas congruentes e incongruentes con el ánimo.', REG, 11.6, 16, TINTA, 2)
-    t = 572
+    to = cita('Toh 2025', n)
+    t = 446
+    h.linea(M0 + 18, t - 14, XF - 18, t - 14)
+    h.t(M0 + 18, t + 5, 'Alucinaciones en la depresión mayor, por modalidad (%s)' % to, NEG, 13, CIRUELA)
+    gx = lambda v: M0 + 178 + (XF - M0 - 290) * v / 50
+    for v in range(0, 51, 10):
+        h.linea(gx(v), t + 14, gx(v), t + 84, LINEA, .7)
+        h.t(gx(v), t + 94, '%d %%' % v, REG, 8.6, GRIS, 'c')
+    for k, (s, v, et) in enumerate((('Táctiles o somáticas', (39,), '39 %'), ('Visuales', (23,), '23 %'),
+                                    ('Olfativas o gustativas', (12,), '12 %'), ('Auditivas', (5, 40), 'del 5 al 40 %'))):
+        y = t + 22 + 18 * k
+        h.t(M0 + 168, y + 4, s, MED, 11, TINTA, 'd')
+        if len(v) == 2:
+            h.linea(gx(v[0]), y, gx(v[1]), y, VINO, 2.4)
+        for u in v:
+            h.punto(gx(u), y, 4.4, VINO)
+        h.t(gx(v[-1]) + 10, y + 4, et, NEG, 11, VINO)
+    t = 578
     h.linea(M0 + 18, t - 16, XF - 18, t - 16)
     h.t(M0 + 18, t + 3, 'En urgencias y en planta: 130 diagnósticos de 65 pacientes con depresión psicótica (%s)' % ro, NEG, 13, CIRUELA)
     xm = M0 + 18 + an * .73
@@ -81,8 +98,8 @@ def frecuencia(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'La forma psicótica es frecuente dentro de la depresión y no equivale a su extremo de gravedad. El '
          'límite entre preocupación sostenida y delirio es borroso.'),
-        ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta '
-         'proceden de un solo grupo.'),
+        ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica; las cifras de consulta, de un solo grupo; y las de '
+         'alucinaciones, de estudios muy distintos en tamaño y método (%s).' % to),
         consulta(h)])
     sr = cita('Stanghellini 2015', n)
     h.franja('¿Una sola «psicosis»?', 'Stanghellini y Raballo sostienen que el delirio depresivo y el esquizofrénico nacen de experiencias distintas, y que un mismo nombre '
