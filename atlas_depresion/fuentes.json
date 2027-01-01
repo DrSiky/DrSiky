@@ -11697,5 +11697,38 @@
   "vol": "21",
   "num": "1",
   "pags": "133-145"
+ },
+ "Valuck 2009": {
+  "clave": "U509",
+  "pmid": "19758520",
+  "doi": "10.4088/JCP.08m04943",
+  "autores": [
+   "Valuck RJ",
+   "Orton HD",
+   "Libby AM"
+  ],
+  "titulo": "Antidepressant discontinuation and risk of suicide attempt: a retrospective, nested case-control study.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2009",
+  "vol": "70",
+  "num": "8",
+  "pags": "1069-77"
+ },
+ "Hengartner 2020": {
+  "clave": "U510",
+  "pmid": "33489088",
+  "doi": "10.1177/2045125320980573",
+  "autores": [
+   "Hengartner MP",
+   "Schulthess L",
+   "Sorensen A",
+   "Framer A"
+  ],
+  "titulo": "Protracted withdrawal syndrome after stopping antidepressants: a descriptive quantitative analysis of consumer narratives from a large internet forum.",
+  "revista": "Ther Adv Psychopharmacol",
+  "anyo": "2020",
+  "vol": "10",
+  "num": "",
+  "pags": "2045125320980573"
  }
 }

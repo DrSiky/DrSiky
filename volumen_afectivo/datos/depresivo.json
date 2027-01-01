@@ -3676,7 +3676,12 @@
     "En adolescentes y jóvenes, CANMAT pide advertir del riesgo antes de empezar, acordar un plan de seguridad y vigilar sobre todo las cuatro primeras semanas (U086)."
    ]
   ],
-  "franja": null,
+  "franja": [
+   "Empezar, cambiar y dejar",
+   "En 10.456 casos de intento de suicidio y 41.815 controles, todos con depresión, tomar un antidepresivo se asoció a menos intentos (OR 0,62). Empezarlo se asoció a más (3,42), y también subir la dosis (2,62), bajarla (2,19) o dejarlo (1,61). Los autores advierten de una confusión sustancial con la propia depresión (U509).",
+   "Empírica · E4",
+   "U509 (EE. UU., 2009, resumen; E4)"
+  ],
   "paneles": [
    [
     48,
@@ -3952,6 +3957,10 @@
       [
        "Si el efecto se conserva pasados los 65 años.",
        "E2 · U284, U283"
+      ],
+      [
+       "Si empezar, cambiar o dejar el antidepresivo aumenta los intentos de suicidio, o lo explica la gravedad de la depresión.",
+       "E4 · U509"
       ],
       [
        "Si la depresión vascular es una entidad. Carece de criterios aceptados.",
@@ -6980,7 +6989,7 @@
   "parte": "CAP. 15  ·  CÓMO LEER LA EVIDENCIA",
   "titulo": "Dejar el antidepresivo: qué es retirada y qué es recaída",
   "entradilla": "Uno de cada tres nota algo al dejarlo, y también uno de cada seis que deja un placebo. Los síntomas graves son raros y dependen del fármaco.",
-  "fuentes": "E · U095 (79 estudios, 21.002 pacientes, 2024; E2), U393 (50 ensayos, 17.828 pacientes, 2025; E2), U086 (CANMAT, 2024; E1)",
+  "fuentes": "E · U095 (79 estudios, 21.002 pacientes, 2024; E2), U393 (50 ensayos, 17.828 pacientes, 2025; E2), U086 (CANMAT, 2024; E1), U510 (69 relatos, 2020; E5), U509 (2009; E4)",
   "prosa": [
    [
     "Cuánto es del fármaco",
@@ -6995,8 +7004,12 @@
     "En cinco estudios de pacientes con depresión, la retirada no se asoció a más síntomas depresivos en los primeros días (U393)."
    ],
    [
-    "Lo que se sabe mal",
-    "Hay relatos de cuadros de meses. Proceden de casos y encuestas, y su frecuencia se desconoce (U086)."
+    "Los cuadros prolongados",
+    "Su frecuencia se desconoce (U086). En 69 relatos de un foro de afectados que fundó una de las autoras, elegidos por pasar de seis semanas, duraban de 5 a 166 meses, con una mediana de 26. Hubo síntomas afectivos en 57 y somáticos en 51. Nadie los validó en consulta (U510)."
+   ],
+   [
+    "El intento de suicidio",
+    "Se asoció a dejar el fármaco (OR 1,61), y más aún a empezarlo (3,42) (U509; p. 59)."
    ]
   ],
   "concl": [
@@ -7269,8 +7282,8 @@
        "E2 · U391"
       ],
       [
-       "La frecuencia de los síntomas de retirada prolongados.",
-       "E1 · U086"
+       "La frecuencia de los síntomas de retirada prolongados. Los relatos reunidos describen el cuadro, no cuántos lo sufren.",
+       "E1 y E5 · U086, U510"
       ],
       [
        "Cómo dejar el fármaco tras muchos años de uso.",

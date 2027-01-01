@@ -1,6 +1,6 @@
 """Capítulo 15, cómo leer la evidencia: magnitud, publicación, escalas, gravedad, distribución, dosis, STAR*D, mantenimiento, retirada y desprescripción.
 
-Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Leichsenring 2022, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
+Leídos a texto completo: Cipriani 2018, Stone 2022, Pigott 2023, Furukawa 2018b, Leichsenring 2022, Hengartner 2020, Turner 2022 (de él proceden los datos de los treinta ensayos nuevos y los tamaños del efecto de las dos épocas) y CANMAT 2024.
 El resto se cita por su resumen. El recuento de los 74 ensayos antiguos sigue el resumen de Turner 2008."""
 import math
 from consulta import consulta
@@ -404,10 +404,10 @@ def mantener(c, n):
 
 
 def retirar(c, n):
-    he, ka, ca = (cita(x, n) for x in ('Henssler 2024', 'Kalfas 2025', 'Lam 2024'))
+    he, ka, ca, hg, va = (cita(x, n) for x in ('Henssler 2024', 'Kalfas 2025', 'Lam 2024', 'Hengartner 2020', 'Valuck 2009'))
     h = Hoja(c, n, CAP, 'Dejar el antidepresivo: qué es retirada y qué es recaída',
              'Uno de cada tres nota algo al dejarlo, y también uno de cada seis que deja un placebo. Los síntomas graves son raros y dependen del fármaco.',
-             'E · %s (79 estudios, 21.002 pacientes, 2024; E2), %s (50 ensayos, 17.828 pacientes, 2025; E2), %s (CANMAT, 2024; E1)' % (he, ka, ca))
+             'E · %s (79 estudios, 21.002 pacientes, 2024; E2), %s (50 ensayos, 17.828 pacientes, 2025; E2), %s (CANMAT, 2024; E1), %s (69 relatos, 2020; E5), %s (2009; E4)' % (he, ka, ca, hg, va))
     h.panel(M0, T0, XF, T1, 'Personas con síntomas tras la retirada, de cada cien (%s)' % he)
     for i, (tit, v, g, col) in enumerate([('Dejan un antidepresivo', 31, 3, VINO), ('Dejan un placebo', 17, 1, AZUL)]):
         x0 = 72 + i * 360
@@ -437,7 +437,9 @@ def retirar(c, n):
         ('Cómo distinguirlas', 'La retirada empieza en días, trae síntomas físicos nuevos, como mareo o sensación de descarga, y cede pronto al recuperar la dosis. La recaída llega más tarde y repite el '
          'episodio (%s).' % ca),
         ('El ánimo no cae', 'En cinco estudios de pacientes con depresión, la retirada no se asoció a más síntomas depresivos en los primeros días (%s).' % ka),
-        ('Lo que se sabe mal', 'Hay relatos de cuadros de meses. Proceden de casos y encuestas, y su frecuencia se desconoce (%s).' % ca)])
+        ('Los cuadros prolongados', 'Su frecuencia se desconoce (%s). En 69 relatos de un foro de afectados que fundó una de las autoras, elegidos por pasar de seis semanas, duraban de 5 a 166 meses, con una mediana de 26. '
+         'Hubo síntomas afectivos en 57 y somáticos en 51. Nadie los validó en consulta (%s).' % (ca, hg)),
+        ('El intento de suicidio', 'Se asoció a dejar el fármaco (OR 1,61), y más aún a empezarlo (3,42) (%s; %s).' % (va, p('suicidioedad')))], 12.4, 17.2)
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'El síndrome de retirada existe, sobre todo con mareo y náuseas, y suele ser leve durante la primera semana.'),
         ('Qué no demuestra', 'Límite', 'Qué pasa tras muchos años de tratamiento. Los ensayos siguen sobre todo a quien lo tomó unos meses, y los cuadros prolongados casi no se han estudiado.'),
@@ -549,6 +551,6 @@ def sintesis15(c, n):
                   ('Quién forma parte del 15 % que responde de verdad.', 'E2 · ' + r('Stone 2022')),
                   ('La eficacia en cada forma por separado. Se sabe algo en la psicótica, la melancólica y la crónica.', p('agudo', 'respuesta', 'cronicofarmaco')),
                   ('El efecto más allá del año. Casi todos los ensayos terminan antes.', 'E2 · ' + r('Geddes 2003')),
-                  ('La frecuencia de los síntomas de retirada prolongados.', 'E1 · ' + r('Lam 2024')),
+                  ('La frecuencia de los síntomas de retirada prolongados. Los relatos reunidos describen el cuadro, no cuántos lo sufren.', 'E1 y E5 · ' + r('Lam 2024', 'Hengartner 2020')),
                   ('Cómo dejar el fármaco tras muchos años de uso.', 'E2 · ' + r('Zaccoletti 2026'))])],
              'Resumen de las %s' % p('magnitud', 'publicacion', 'hamilton', 'gravedadini', 'trimodal', 'dosis', 'estrella', 'mantener', 'retirar', 'dejar', 'conjunto'))

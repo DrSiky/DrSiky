@@ -20,7 +20,7 @@ from reportlab.platypus import Paragraph, Table, TableStyle
 sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'atlas_espectro_afectivo_v3')]
 from replay import register_fonts  # noqa: E402
 
-FECHA = '31 de diciembre de 2026'
+FECHA = '1 de enero de 2027'
 NAVY, TEAL, OCRE, BG, GRIS, TINTA, FIL, VINO, CIR = map(HexColor, ('#10263A', '#3F7D77', '#B58B43', '#F5F1E9', '#58707F', '#17343F', '#C9D1D1', '#9A3B4E', '#3B2340'))
 W, H = 419.53, 595.28
 # clave, archivo, número, título, color, prefijo de página, descripción

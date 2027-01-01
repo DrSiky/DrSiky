@@ -175,6 +175,9 @@ def suicidioedad(c, n):
          'por mil.'),
         ('Qué no demuestra', 'Límite', 'Que los antidepresivos aumenten el suicidio consumado en jóvenes. Los ensayos registran ideas y conductas notificadas, en pocas semanas.'),
         consulta(h)])
+    va = cita('Valuck 2009', n)
+    h.franja('Empezar, cambiar y dejar', 'En 10.456 casos de intento de suicidio y 41.815 controles, todos con depresión, tomar un antidepresivo se asoció a menos intentos (OR 0,62). Empezarlo se asoció a más (3,42), y también subir la dosis (2,62), bajarla (2,19) o dejarlo (1,61). Los autores advierten de una confusión sustancial con la propia depresión ({0}).'.format(va),
+             'Empírica · E4', '{0} (EE. UU., 2009, resumen; E4)'.format(va))
     c.showPage()
 
 
@@ -370,6 +373,7 @@ def sintesis10(c, n):
                   ('Si la depresión es causa o pródromo de la demencia. Los dos grandes seguimientos llegan a respuestas distintas.', 'E4 · ' + r('Singh-Manoux 2017', 'Elser 2023')),
                   ('Si el antidepresivo sirve en la demencia. Los síntomas apenas cambian, aunque la remisión puede ser más frecuente.', 'E2 · ' + r('Dudas 2018', 'Banerjee 2011')),
                   ('Si el efecto se conserva pasados los 65 años.', 'E2 · ' + r('Tedeschini 2011', 'Kok 2012')),
+                  ('Si empezar, cambiar o dejar el antidepresivo aumenta los intentos de suicidio, o lo explica la gravedad de la depresión.', 'E4 · ' + r('Valuck 2009')),
                   ('Si la depresión vascular es una entidad. Carece de criterios aceptados.', 'E6 · ' + r('Aizenstein 2016')),
                   ('Si la combinación de fluoxetina y terapia cognitiva aventaja a la fluoxetina sola en jóvenes.', 'E2 y E3 · ' + r('Zhou 2020', 'March 2004'))]),
               ('Abierto', [
