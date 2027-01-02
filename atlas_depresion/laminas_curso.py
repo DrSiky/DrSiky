@@ -161,6 +161,9 @@ def recurrir(c, n):
         ('Qué no demuestra', 'Límite', 'Quién recaerá. Tras cinco años de bienestar, ninguna característica inicial distinguía ya a los que recayeron.'),
         ('Para la consulta', 'Orientación', 'Ante un primer episodio no se anuncia una enfermedad de por vida. Se enseñan las señales de recaída y se pacta qué hacer si '
          'aparecen.')])
+    fr = tuple(cita(x, n) for x in ('Ikkos 2026',))
+    h.franja('Depresión periódica y litio', 'En el siglo XIX, Carl Lange describió una depresión periódica, distinta de la enfermedad maníaco-depresiva y de la melancolía, y la trató con litio. Kraepelin creyó más probable que fuera una enfermedad maníaco-depresiva cuya manía había pasado inadvertida ({0}, pp. 22-23).'.format(*fr),
+             'Historia · E6', '{0} (2026; E6)'.format(*fr))
     c.showPage()
 
 
@@ -211,6 +214,9 @@ def residuo(c, n):
         ('Qué no demuestra', 'Límite', 'Que eliminar el residuo con más fármaco evite la recaída. Son estudios de observación de una misma cohorte.'),
         ('Para la consulta', 'Orientación', 'Se pregunta por lo que falta para estar como antes: sueño, interés, concentración, sexualidad. Y se decide si lo que queda es '
          'enfermedad, efecto del fármaco o biografía.')])
+    fr = tuple(cita(x, n) for x in ('Goodwin 2017',))
+    h.franja('El embotamiento emocional', 'Lo refirió el 46 % de 669 pacientes en tratamiento, con menos frecuencia si tomaban bupropión. Aumentaba con los síntomas depresivos ({0}). Puede ser efecto del fármaco, residuo de la enfermedad o las dos cosas.'.format(*fr),
+             'Empírica · E4', '{0} (encuesta, 669, 2017; E4)'.format(*fr))
     c.showPage()
 
 
@@ -325,6 +331,9 @@ def suicidio(c, n):
         ('Qué demuestra', 'Empírica · E2 y E4', 'El riesgo es mucho mayor que en la población y crece con la intensidad de la atención que se necesitó.'),
         ('Qué no demuestra', 'Límite', 'Quién se suicidará. Ningún factor, ni la suma de todos, predice el caso individual de forma fiable (%s).' % bo),
         ('Para la consulta', 'Orientación', 'Se pregunta siempre y de forma directa. Se actúa sobre lo modificable: gravedad, desesperanza, alcohol, ansiedad y acceso a los medios.')])
+    fr = tuple(cita(x, n) for x in ('Carter 2017', 'McHugh 2019'))
+    h.franja('Las escalas no predicen', 'De cada cien personas que una escala clasifica como de alto riesgo, entre cinco y seis mueren después por suicidio (5,5 %; IC 95 %: 3,9 a 7,9) ({0}). Solo el 41 % de quienes murieron por suicidio había expresado antes ideas suicidas ({1}). No expresarlas no descarta el riesgo.'.format(*fr),
+             'Empírica · E2', '{0} (2017; E2), {1} (2019; E2)'.format(*fr))
     c.showPage()
 
 
@@ -364,6 +373,9 @@ def buenfinal(c, n):
         ('Qué demuestra', 'Empírica · E2 y E4', 'Cerca de la mitad de los primeros episodios de la comunidad no se repite. Uno de cada seis o siete se cronifica.'),
         ('Qué no demuestra', 'Límite', 'Quién forma parte de cada grupo al empezar. Tampoco si el tratamiento cambió las proporciones.'),
         ('Para la consulta', 'Orientación', 'Es legítimo decir a quien sufre su primera depresión que tiene tantas posibilidades de no volver a pasarla como de repetirla.')])
+    fr = tuple(cita(x, n) for x in ('Reutfors 2018',))
+    h.franja('Los que no responden', 'En los registros suecos, el 13 % de 118.774 pacientes tratados cumplió criterios de resistencia. Su mortalidad por causas externas, que incluyen el suicidio y los accidentes, fue casi el doble que la de los demás (HR 1,97; IC 95 %: 1,69 a 2,29) ({0}).'.format(*fr),
+             'Empírica · E4', '{0} (118.774, 2018; E4)'.format(*fr))
     c.showPage()
 
 

@@ -343,6 +343,9 @@ def clases(c, n):
          'análisis, y lo que no se mide no puede aparecer.'),
         ('Para la consulta', 'Orientación', 'La melancolía, la psicosis o la atipicidad se buscan explorando. No surgen de un '
          'cuestionario de síntomas comunes.')])
+    fr = tuple(cita(x, n) for x in ('Kendell 2003',))
+    h.franja('Sin fronteras naturales', 'Kendell y Jablensky encontraron pocas pruebas de que los trastornos mentales estén separados entre sí, o de la normalidad, por una zona con pocos casos intermedios. Una categoría puede ser útil sin ser válida en ese sentido ({0}).'.format(*fr),
+             'Experto · E6', '{0} (2003; E6)'.format(*fr))
     c.showPage()
 
 

@@ -112,8 +112,8 @@ def p126():
         'habla y pensamiento es más típica que la euforia, y añadir el aumento de energía mejora la especificidad. El «pensamiento '
         'combinatorio», con fusión incongruente de ideas e imágenes, distingue el trastorno formal maníaco del esquizofrénico.'],
              where='p126', bsize=10.8, lead=15.2) + 10
-    card(it, gx0, t, 1141, t1=t1, title='Manía delirante y catatónica', pill='E · P193 · P200', body=[
-        'Delirante: obnubilación profunda, inicio brusco, desorientación, inquietud, miedo, confabulación. Diferencial urgente con el '
+    card(it, gx0, t, 1141, t1=t1, title='Manía confusional y catatónica', pill='E · P193 · P200', body=[
+        'Confusional: obnubilación profunda, inicio brusco, desorientación, inquietud, miedo, confabulación. Diferencial urgente con el '
         'delirium y los cuadros tóxicos. La catatonía se asoció a más episodios mixtos, más gravedad e ingresos más largos (p. 25).'],
          where='p126', bsize=10.8, lead=15.2)
     top = t1 + 14

@@ -1669,7 +1669,7 @@ MAP1 = [
                                                 ('sato02', 'Cuatro subtipos de manía (2002)', 'E · I'),
                                                 (('epiman', 'mvas01'), 'EPIMAN: clínico y paciente', 'E · I'),
                                                 (('gpinto03', 'schn88'), 'Dimensiones; manía de Schneider', 'E · I')]),
-     ('Manía delirante y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
+     ('Manía confusional y catatonía', RED, [('delmania', 'Concepto, historia y tratamiento', 'E · I'),
                                            ('nmdadm', 'Encefalitis anti-NMDAR (2020)', 'E · I'),
                                            ('catman77', 'Catatonía en 123 maníacos (1977)', 'E · I')]),
      ('Vivencia, fronteras y temperamento', GREEN, [(26, 'Vivencia y tiempo vivido en la depresión', 'I · E · H'),

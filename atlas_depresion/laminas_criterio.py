@@ -290,6 +290,9 @@ def duelo(c, n):
          '11 %.'),
         ('Para la consulta', 'Orientación', 'Ante una pérdida reciente se buscan minusvalía, psicosis, inhibición e ideas suicidas. Si faltan, '
          'cabe acompañar y revisar en semanas antes de diagnosticar.')])
+    fr = tuple(cita(x, n) for x in ('PDM-3',))
+    h.franja('Cómo se distingue el duelo', 'Según el PDM-3, en el duelo normal el dolor llega en oleadas, y entre ellas la persona funciona con normalidad. La causa se siente en una pérdida del mundo externo, y no en un fallo propio ({0}, p. 788).'.format(*fr),
+             'Manual · E6', '{0} (p. 788; E6)'.format(*fr))
     c.showPage()
 
 
@@ -456,4 +459,7 @@ def escalas(c, n):
          'cambio ni su valor pronóstico.'),
         ('Para la consulta', 'Orientación', 'Antes de atribuir a la enfermedad el insomnio, la fatiga o el cambio de peso, conviene fechar si '
          'aparecieron antes o después del fármaco.')])
+    fr = tuple(cita(x, n) for x in ('Levis 2020',))
+    h.franja('El corte no es el diagnóstico', 'En 44 estudios con 9.242 personas, el 24,6 % puntuó 10 o más en el PHQ-9 y el 12,1 % tenía depresión mayor en la entrevista SCID ({0}). Ese corte sirve para cribar y sobrestima la prevalencia.'.format(*fr),
+             'Empírica · E2', '{0} (datos individuales, 44 estudios, 2020; E2)'.format(*fr))
     c.showPage()

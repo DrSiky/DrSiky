@@ -118,14 +118,14 @@ def klerman81(n, part):
         n, part, 'El espectro de las elaciones: Klerman (1981)', 'ESPECTRO · HISTORIA',
         'H · P1007 (editorial de opinión, 1981) y P42 (manía secundaria, 1978) | I · el estado lo asigna el atlas | relación con '
         'pp. %d y %d' % (pg_new('kraepcrit'), pg_new('hist2')),
-        'De la alegría normal a la manía delirante: un continuo de elaciones y seis tipos de trastorno bipolar.',
+        'De la alegría normal a la manía confusional: un continuo de elaciones y seis tipos de trastorno bipolar.',
         'Contexto y propuestas (P1007)',
         [('Contexto', 'Editorial del vigésimo aniversario de Comprehensive Psychiatry, escrito por el director de la ADAMHA; '
                       'sitúa el origen de la era psicofarmacológica en el litio de Cade (1949) y no en la clorpromazina.'),
          ('Motores', 'El litio y sus ensayos controlados, el renacer de la psicopatología, la distinción unipolar-bipolar de '
                      'Leonhard (1962) y la epidemiología: prevalencia vital del 1,2 % de manía, hipomanía y TB (1978).'),
          ('Umbral', 'Hipomanía y manía se separan por convención por la pérdida del juicio de realidad; entre el 15 y el 25 % de '
-                    'los maníacos tiene alucinaciones o delirios con excitación, la «manía delirante» del siglo XIX.'),
+                    'los maníacos tiene alucinaciones o delirios con excitación, la manía confusional (delirious mania) del siglo XIX.'),
          ('Manía secundaria', 'Con Krauthammer (P42): síndrome de causas múltiples, como la hipertensión o el parkinsonismo; '
                               'esteroides, IMAO, L-dopa, trastornos metabólicos, infecciones, neoplasias y epilepsia.'),
          ('Estado', 'Parcial. Opinión de experto sin datos propios; varias propuestas anticipan el espectro bipolar posterior.',
@@ -136,7 +136,7 @@ def klerman81(n, part):
          ['Neurótica: personalidad ciclotímica', 'Psicoterapia'],
          ['Hipomaníaca: no psicótica', 'Psicoterapia, litio'],
          ['Maníaca: juicio alterado, delirios', 'Litio'],
-         ['Delirante: hostil, destructiva, paranoide', 'Antipsicóticos, litio']],
+         ['Confusional: hostil, destructiva, paranoide', 'Antipsicóticos, litio']],
         [dict(title='Seis tipos', pill='H · P1007', body=[
             'I manía; II hipomanía; III viraje con tricíclicos (un 10 % de 3.923 pacientes, según Bunney); IV personalidad '
             'ciclotímica; V depresión con familia bipolar; VI manía sin depresión.']),

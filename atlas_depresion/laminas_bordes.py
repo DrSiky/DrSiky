@@ -189,6 +189,9 @@ def bajoumbral(c, n):
          'modesto.'),
         ('Para la consulta', 'Orientación', 'Sin antecedentes se propone seguimiento activo y psicoterapia. Con episodios graves previos o un residuo, el '
          'umbral para tratar con fármaco es más bajo.')])
+    fr = tuple(cita(x, n) for x in ('Noetel 2024',))
+    h.franja('El ejercicio', 'En 218 ensayos con 14.170 participantes, caminar o correr (−0,62 desviaciones), el yoga (−0,55) y el entrenamiento de fuerza (−0,49) redujeron la depresión frente a controles activos. La certeza es baja o muy baja ({0}).'.format(*fr),
+             'Respaldada por ensayo · E2', '{0} (218 ensayos, 2024; E2)'.format(*fr))
     c.showPage()
 
 

@@ -15,7 +15,7 @@ M0, M1 = 48, 1143
 FUENTES_TTF = '/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/'
 OBRA = 'EL ESPECTRO DEPRESIVO MAYOR'
 AUTOR = 'FERNANDO JOSÉ SEGOVIA VERA'
-FECHA = '27 DIC 2026'
+FECHA = '28 DIC 2026'
 
 
 def _c(h):
@@ -89,7 +89,13 @@ NORMAS = {  # manuales y clasificaciones, sin registro en PubMed
     'FDA aprobaciones': dict(clave='N26', txt='Food and Drug Administration. Drugs@FDA: fechas de aprobación original. Consulta de diciembre de 2026.',
         url='https://www.accessdata.fda.gov/scripts/cder/daf/'),
     'AEMPS registro': dict(clave='N27', txt='Agencia Española de Medicamentos y Productos Sanitarios. CIMA, Centro de Información de Medicamentos: fechas de registro. Consulta de diciembre de 2026.',
-        url='https://cima.aemps.es/')}
+        url='https://cima.aemps.es/'),
+    'Ikkos 2026': dict(clave='N29', txt='Ikkos G, Becker T, editores. Psychiatry after Kraepelin. Cap. 2 (Ferrier). Cham: Springer; 2026. '
+                       'Acceso abierto, CC BY 4.0. doi:10.1007/978-3-032-09475-9.', url='https://doi.org/10.1007/978-3-032-09475-9'),
+    'Putman 2020': dict(clave='N30', txt='Putman HP. Rational Psychopharmacology: A Book of Clinical Skills. Washington: American Psychiatric Association Publishing; '
+                        '2020. ISBN 978-1-61537-313-0.', url='https://www.appi.org'),
+    'PDM-3': dict(clave='N31', txt='Lingiardi V, McWilliams N, editores. Psychodynamic Diagnostic Manual: PDM-3. 3.ª ed. Nueva York: The Guilford Press; 2026. '
+                  'ISBN 978-1-4625-5871-1.', url='https://www.guilford.com')}
 
 
 def registrar():

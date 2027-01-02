@@ -361,6 +361,9 @@ def chemsex(c, n):
          'muy dispares (%s).' % no),
         ('Para la consulta', 'Orientación', 'Se pregunta sin juicio por la sustancia, la vía, la última sesión y los días de bajón. Se explora el suicidio en los días '
          'posteriores y se ofrece revisión del VIH.')])
+    fr = tuple(cita(x, n) for x in ('King 2008', 'Heck 2017'))
+    h.franja('Personas LGB', 'En 25 estudios, el riesgo de haber intentado el suicidio alguna vez fue 2,47 veces mayor en personas lesbianas, gais y bisexuales (IC 95 %: 1,87 a 3,28), y el de depresión, al menos 1,5 veces mayor ({0}). De 232 ensayos de psicoterapia, uno informó de la orientación sexual ({1}).'.format(*fr),
+             'Empírica · E2', '{0}, {1} (E2)'.format(*fr))
     c.showPage()
 
 

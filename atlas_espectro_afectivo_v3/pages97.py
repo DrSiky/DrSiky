@@ -60,7 +60,7 @@ def tecbd(n, part):
             'respuesta, no en llevar al paciente a la eutimia en seis semanas.']),
          dict(title='La TEC en la manía', pill='H · P875', body=[
             'La revisión de Elias, Thomas y Sackeim recuerda que las guías ya no sitúan la TEC en primera línea de la manía, y que el estigma y la '
-            'logística la infrautilizan. Repasa la manía delirante, los estados mixtos y la TEC de mantenimiento.']),
+            'logística la infrautilizan. Repasa la manía confusional, los estados mixtos y la TEC de mantenimiento.']),
          dict(title='Viraje durante la TEC', pill='E · P877', body=[
             'La revisión sistemática de la hipomanía o manía emergente con TEC halló solo 12 artículos con 17 pacientes, 9 de ellos sin antecedentes '
             'bipolares. Los datos no permiten conclusiones firmes sobre cómo manejarla.'])],

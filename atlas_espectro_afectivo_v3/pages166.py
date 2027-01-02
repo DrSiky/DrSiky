@@ -1,4 +1,4 @@
-"""Atlas v4.88 · rediseño de láminas del molde antiguo (VII): manía delirante y catatónica, estructura de la manía,
+"""Atlas v4.88 · rediseño de láminas del molde antiguo (VII): manía confusional y catatónica, estructura de la manía,
 modelos del espectro y estados mixtos.
 
 Usa el mecanismo de pages159 y los paneles de pages160 a pages165. Las cifras y los textos son los de la tabla, las barras
@@ -29,18 +29,18 @@ def _fig_delmania(it, x0, t0, x1, t1, cap, ext):
     return note(it, x0, y + 8, ext[0]['note'], x1)
 
 
-rehacer('delmania', _fig_delmania, 'Manía delirante: frecuencia y tratamiento en las series publicadas (P994, P996)')
+rehacer('delmania', _fig_delmania, 'Manía confusional: frecuencia y tratamiento en las series publicadas (P994, P996)')
 
 
 # ================================================================== nmdadm
 def _fig_nmdadm(it, x0, t0, x1, t1, cap, ext):
-    s2 = [('Con manía delirante (20)', RED, 'o', True), ('Sin ella (59)', GRAY, 'o', False)]
+    s2 = [('Con manía confusional (20)', RED, 'o', True), ('Sin ella (59)', GRAY, 'o', False)]
     rows = [('Catatonía', [95, 69.5], '95 y 69,5'), ('Desinhibición', [80, 27.1], '80 y 27,1'),
             ('Impulsividad', [80, 33.9], '80 y 33,9'), ('Alteraciones de memoria', [80, 37.3], '80 y 37,3'),
             ('Ideas delirantes de grandeza', [65, 13.6], '65 y 13,6'), ('Crisis epiléptica única', [35, 11.9], '35 y 11,9')]
     y = P_multi(it, x0, x1, t0 + 2, 'Encefalitis anti-NMDAR: rasgos clínicos, % (P997)', s2, rows, 0, 100,
                 [0, 25, 50, 75, 100], suffix=' %', lw=190, rpad=90, pitch=18.0, legrow=True, legx=x0 + 200)
-    s2b = [('Con manía delirante', RED), ('Sin ella', GRAY)]
+    s2b = [('Con manía confusional', RED), ('Sin ella', GRAY)]
     rows = [('Días hasta el ingreso (p 0,046)', [33.5, 23.7], ['33,5', '23,7']),
             ('Días de estancia', [35.4, 56.0], ['35,4', '56,0'])]
     y = P_gbars(it, x0, x1, y + 20, 'Tiempos en días, media (P997)', s2b, rows, 0, 60, [0, 20, 40, 60], lw=190, rpad=50,
@@ -48,7 +48,7 @@ def _fig_nmdadm(it, x0, t0, x1, t1, cap, ext):
     return note(it, x0, y + 4, ext[0]['note'], x1)
 
 
-rehacer('nmdadm', _fig_nmdadm, 'Manía delirante en la encefalitis anti-NMDAR: 20 de 79 pacientes (P997)')
+rehacer('nmdadm', _fig_nmdadm, 'Manía confusional en la encefalitis anti-NMDAR: 20 de 79 pacientes (P997)')
 
 
 # ================================================================== catman77

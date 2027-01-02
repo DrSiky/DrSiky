@@ -210,6 +210,9 @@ def catatonia(c, n):
         ('Qué demuestra', 'Guía · E1', 'Las series coinciden: responden entre el 66 y el 100 % con benzodiacepinas en los estudios occidentales, y entre el 59 y el 100 % con terapia electroconvulsiva.'),
         ('Qué no demuestra', 'Límite', 'La eficacia frente a placebo. No hay ensayos de benzodiacepinas que la midan, y los de terapia electroconvulsiva se hicieron en psicosis primarias.'),
         ('Para la consulta', 'Orientación', f'Ante un deprimido mudo o inmóvil se exploran estos signos antes de añadir el antipsicótico de la {p("agudo")}. No hace falta esperar a todas las pruebas para tratar.')])
+    fr = tuple(cita(x, n) for x in ('Solmi 2018',))
+    h.franja('Más en la enfermedad médica', 'Ese metaanálisis reunió 74 estudios. En los pacientes con enfermedades médicas o neurológicas, sin trastorno mental de base, la frecuencia subió al 20,6 % ({0}). Los estudios fueron muy heterogéneos.'.format(*fr),
+             'Empírica · E2', '{0} (74 estudios, 2018; E2)'.format(*fr))
     c.showPage()
 
 
@@ -268,6 +271,9 @@ def cognicion(c, n):
         ('Qué se discute', 'E2', 'Si la ventaja de la vortioxetina en una prueba de velocidad se traduce en la vida diaria. El metaanálisis se apoya en una sola prueba.'),
         ('Para la consulta', 'Orientación', 'Al remitir el ánimo se pregunta por la lectura, el trabajo y los olvidos. Una baja laboral que termina con la remisión puede terminar '
          'demasiado pronto.')])
+    fr = tuple(cita(x, n) for x in ('Williams 2007', 'Nolen-Hoeksema 2008'))
+    h.franja('Memoria personal y rumiación', 'Las personas deprimidas tienden a recordar su vida en términos generales, sin episodios concretos ({0}). Dar vueltas al malestar predice el comienzo de la depresión de forma más constante que su duración ({1}).'.format(*fr),
+             'Revisiones · E6', '{0} (2007; E6), {1} (2008; E6)'.format(*fr))
     c.showPage()
 
 
@@ -364,6 +370,9 @@ def estacional(c, n):
         ('Qué no demuestra', 'Límite', 'Que falte luz en la causa. Que un tratamiento funcione no revela el mecanismo, y la latitud explica mal las cifras.'),
         ('Para la consulta', 'Orientación', 'Se piden dos inviernos seguidos con remisión en primavera. Ante un patrón claro se busca hipomanía estival, antes de la luz y antes del '
          'antidepresivo.')])
+    fr = tuple(cita(x, n) for x in ('Menegaz de Almeida 2025',))
+    h.franja('Fuera del invierno, en conjunto', 'En once ensayos de depresión no estacional, con 858 pacientes, añadir luz intensa elevó la remisión del 23,5 al 40,7 % (OR 2,42; IC 95 %: 1,50 a 3,91) ({0}).'.format(*fr),
+             'Respaldada por ensayo · E2', '{0} (E2)'.format(*fr))
     c.showPage()
 
 
