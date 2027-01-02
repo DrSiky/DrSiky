@@ -5311,7 +5311,7 @@
    [
     "Para la consulta",
     "Guía E1 y E4",
-    "CANMAT no recomienda las pruebas farmacogenéticas de rutina (U086). El trauma infantil multiplicó por 1,66 el riesgo donde los genes candidatos no mostraron efecto (U067)."
+    "CANMAT no recomienda las pruebas farmacogenéticas de rutina (U086; ensayos en la p. 129). El trauma infantil multiplicó por 1,66 el riesgo donde los genes candidatos no mostraron efecto (U067)."
    ]
   ],
   "franja": null,
@@ -5877,7 +5877,12 @@
     "Preguntado hacia atrás se olvidan episodios: del 16,9 al 19 %, frente al 41,4 % del seguimiento (U373). CANMAT aconseja completar la historia con terceros (U086)."
    ]
   ],
-  "franja": null,
+  "franja": [
+   "Días de baja y coste",
+   "En una empresa estadounidense, los 412 empleados tratados por depresión faltaron 9,86 días al año, frente a 7,47 con cardiopatía, 7,17 con diabetes y 3,32 sin ninguna de las enfermedades comparadas. El coste sanitario y de bajas fue de 5.415 dólares por persona (U515).",
+   "Empírica · E4",
+   "U515 (15.153 empleados, datos de 1995; E4)"
+  ],
   "paneles": [
    [
     48,
@@ -8228,7 +8233,7 @@
    ],
    [
     "Los que más prometen",
-    "Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina (U414). Otra dio el mayor efecto a los que actúan en el receptor NMDA (U405). Reúnen ensayos muy distintos. La psilocibina, en la p. 128."
+    "Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina (U414). Otra dio el mayor efecto a los que actúan en el receptor NMDA (U405). Reúnen ensayos muy distintos. La psilocibina, en la p. 128; otros, en la p. 130."
    ],
    [
     "Monografías",
@@ -8485,10 +8490,143 @@
  },
  {
   "p": 129,
+  "parte": "CAP. 16  ·  FÁRMACOS Y PSICOTERAPIA, FORMA POR FORMA",
+  "titulo": "Elegir el antidepresivo por los genes: ventaja breve, perdida a los seis meses",
+  "entradilla": "Once ensayos compararon el tratamiento guiado por una prueba farmacogenética con el habitual. La remisión fue más frecuente a las 8 y 12 semanas, y no a las 24. Casi todos tenían dinero de la industria.",
+  "fuentes": "E · U513 (11 ensayos, 5.347 pacientes, 2023; E2), U514 (2025; E6), U086 (CANMAT, 2024; E1)",
+  "prosa": [
+   [
+    "Qué se comparó",
+    "La prueba lee variantes de CYP2D6, CYP2C19 y otros genes, y ordena los fármacos. Cada ensayo usó la suya, y el número de genes cambia mucho de una a otra."
+   ],
+   [
+    "Llegar antes, no más lejos",
+    "Los autores lo interpretan como un atajo: se descarta antes el fármaco inadecuado, pero a los seis meses la remisión ya no difiere (U513)."
+   ],
+   [
+    "Quién paga",
+    "De los once ensayos, solo uno no recibió dinero de la industria. La ventaja fue mayor en los que pagó por completo, pequeños (U513)."
+   ],
+   [
+    "Otros sesgos",
+    "En el ensayo mayor los pacientes sabían su grupo. Los autores admiten análisis por protocolo, que puede exagerar el efecto (U513)."
+   ],
+   [
+    "En la resistente",
+    "Una revisión calcula unas 19 personas analizadas por cada remisión añadida (U514)."
+   ]
+  ],
+  "concl": [
+   [
+    "Qué demuestra",
+    "Empírica · E2",
+    "Con la prueba remiten más pacientes a las 8 y 12 semanas. A las 4 y a las 24, la diferencia no es significativa."
+   ],
+   [
+    "Qué no demuestra",
+    "Límite",
+    "Que convenga pedirla a todos, ni que sea rentable. La coste-efectividad sigue sin aclararse, y cada prueba comercial usa su propio método."
+   ],
+   [
+    "Para la consulta",
+    "Guía · E1",
+    "CANMAT no recomienda la prueba de rutina. Reserva la concentración en sangre a los tricíclicos y a la mala respuesta (U086)."
+   ]
+  ],
+  "franja": [
+   "Las guías no coinciden",
+   "CANMAT no recomienda la prueba de rutina (U086). Según el metaanálisis, la FDA advirtió de la validez y los posibles daños de estos paneles, mientras que guías neerlandesas y francesas los consideran útiles en potencia (U513).",
+   "Guía E1; E2",
+   "genes candidatos: p. 82"
+  ],
+  "paneles": [
+   [
+    48,
+    136,
+    772,
+    628,
+    "Tratamiento guiado frente al habitual (OR e intervalo del 95 %; U513)"
+   ]
+  ],
+  "sintesis": null,
+  "col": [
+   796,
+   136,
+   1143,
+   628
+  ],
+  "ct": 650
+ },
+ {
+  "p": 130,
+  "parte": "CAP. 16  ·  FÁRMACOS Y PSICOTERAPIA, FORMA POR FORMA",
+  "titulo": "Fármacos en investigación: muchos candidatos y pocos resultados firmes",
+  "entradilla": "Los registros de ensayos de Estados Unidos y Europa reunían 50 ensayos en depresión resistente a finales de 2024. El glutamato aporta más compuestos que ninguna otra vía, y varios ya han fracasado.",
+  "fuentes": "E · U514 (búsqueda en registros, cerrada el 15 de diciembre de 2024; E6), U093 (2022; E3)",
+  "prosa": [
+   [
+    "Por qué fallan",
+    "Cada ensayo define la resistencia a su manera: unos cuentan la psicoterapia o la intolerancia como fracaso, y otros ponen un máximo (U514)."
+   ],
+   [
+    "Resistentes que no lo son",
+    "Parte de los pacientes son falsos resistentes. El resto reúne mecanismos distintos, y un fármaco útil para unos pocos se pierde en la media."
+   ],
+   [
+    "Fuera de la resistente",
+    "Dextrometorfano con bupropión superó al placebo en 327 pacientes sin resistencia. La FDA lo aprobó en 2022 para la depresión mayor (U514)."
+   ],
+   [
+    "Por síntoma",
+    "Otros 20 ensayos buscaban tratar la anhedonia, y 25, la ideación o la conducta suicidas (U514)."
+   ],
+   [
+    "Otras láminas",
+    "Esketamina, p. 123; psilocibina, p. 128; antiinflamatorios, p. 67; anhedonia, p. 73; seltorexant, p. 77."
+   ]
+  ],
+  "concl": [
+   [
+    "Qué demuestra",
+    "Consenso · E6",
+    "Una fase 2 favorable no garantiza la fase 3. Rapastinel aumentaba la plasticidad sináptica y no mejoró la depresión."
+   ],
+   [
+    "Qué no demuestra",
+    "Límite",
+    "El resultado actual de cada fármaco. Los datos llegan a enero de 2025, no se combinan en un metaanálisis y un autor declara vínculos con empresas."
+   ],
+   [
+    "Para la consulta",
+    "Guía · E1",
+    "Ante la mala respuesta, CANMAT revisa antes el diagnóstico, la dosis, el tiempo y la toma. Considera la psilocibina en investigación (U086)."
+   ]
+  ],
+  "franja": null,
+  "paneles": [
+   [
+    48,
+    136,
+    772,
+    628,
+    "Resultado frente a la comparación, en depresión resistente o con respuesta insuficiente (U514)"
+   ]
+  ],
+  "sintesis": null,
+  "col": [
+   796,
+   136,
+   1143,
+   628
+  ],
+  "ct": 650
+ },
+ {
+  "p": 131,
   "parte": "CAP. 16  ·  SÍNTESIS",
   "titulo": "Fármacos y psicoterapia: igualdad en la media, diferencias en el detalle",
   "entradilla": "Los antidepresivos y las psicoterapias se parecen en eficacia. Se distinguen en lo que cuestan y en unas pocas formas de depresión que piden otra cosa.",
-  "fuentes": "Resumen de las pp. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127 y 128",
+  "fuentes": "Resumen de las pp. 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129 y 130",
   "prosa": [],
   "concl": [],
   "franja": null,
@@ -8561,6 +8699,10 @@
        "E2 · U500, U499 · p. 126"
       ],
       [
+       "Si conviene elegir el antidepresivo por los genes. La ventaja no se mantiene a los seis meses.",
+       "E2 · U513 · p. 129"
+      ],
+      [
        "Cuánto del efecto de la esketamina se debe a que el paciente reconoce lo que recibe.",
        "Interpretación · p. 123"
       ]
@@ -8603,34 +8745,10 @@
   }
  },
  {
-  "p": 130,
+  "p": 132,
   "parte": "ÍNDICE",
   "titulo": "Índice de fármacos y materias",
   "entradilla": "Hasta ocho láminas por entrada, las que más la tratan. En negrita, la principal.",
-  "fuentes": "",
-  "prosa": [],
-  "concl": [],
-  "franja": null,
-  "paneles": [],
-  "sintesis": null
- },
- {
-  "p": 131,
-  "parte": "BIBLIOGRAFÍA",
-  "titulo": "Fuentes",
-  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
-  "fuentes": "",
-  "prosa": [],
-  "concl": [],
-  "franja": null,
-  "paneles": [],
-  "sintesis": null
- },
- {
-  "p": 132,
-  "parte": "BIBLIOGRAFÍA",
-  "titulo": "Fuentes",
-  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
   "fuentes": "",
   "prosa": [],
   "concl": [],
@@ -8892,6 +9010,30 @@
  },
  {
   "p": 154,
+  "parte": "BIBLIOGRAFÍA",
+  "titulo": "Fuentes",
+  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
+  "fuentes": "",
+  "prosa": [],
+  "concl": [],
+  "franja": null,
+  "paneles": [],
+  "sintesis": null
+ },
+ {
+  "p": 155,
+  "parte": "BIBLIOGRAFÍA",
+  "titulo": "Fuentes",
+  "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",
+  "fuentes": "",
+  "prosa": [],
+  "concl": [],
+  "franja": null,
+  "paneles": [],
+  "sintesis": null
+ },
+ {
+  "p": 156,
   "parte": "BIBLIOGRAFÍA",
   "titulo": "Fuentes",
   "entradilla": "Los artículos se han comprobado en PubMed. Entre corchetes, las páginas en que se cita cada fuente.",

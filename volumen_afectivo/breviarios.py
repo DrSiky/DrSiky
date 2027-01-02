@@ -32,7 +32,7 @@ import fuentes_afectivo as F  # noqa: E402
 W, H = 419.53, 595.28
 ML, MR, MT, MB = 34.0, 32.0, 40.0, 40.0
 AN = W - ML - MR
-FECHA = '1 de enero de 2027'
+FECHA = '2 de enero de 2027'
 TEMAS = dict(
     bipolar=dict(osc='#10263A', tinta='#17343F', gris='#58707F', fil='#C9D1D1', ac='#3F7D77', ac2='#B58B43', bg='#F5F1E9', figf='#F6F4F9', figl='#785F8F',
                  rowf='#EDE8F2', nota='#F5EDDC', lat='BREVIARIO DEL ESPECTRO AFECTIVO', l1='BREVIARIO', l2=('DEL ESPECTRO', 'AFECTIVO'), pre='b',
@@ -429,7 +429,7 @@ CAP_DEP = {
     13: ('De los genes al acontecimiento', '¿Qué explica que una persona enferme, y qué de ello puede medirse hoy en la consulta?', (83, 84, 85), (81, 82, 86)),
     14: ('Episodio, recurrencia y cronicidad', '¿Volverá la depresión, y de qué depende?', (91, 93, 94, 95), (92, 94, 96)),
     15: ('Cómo leer la evidencia', '¿Cuánto mejora el antidepresivo, a quién y durante cuánto tiempo?', (99, 103, 106, 107, 109), (100, 102, 108)),
-    16: ('Fármacos y psicoterapia, forma por forma', '¿Con qué se empieza, y qué se hace si el primer tratamiento falla?', (114, 124, 125, 126, 127), (111, 113, 125))}
+    16: ('Fármacos y psicoterapia, forma por forma', '¿Con qué se empieza, y qué se hace si el primer tratamiento falla?', (114, 124, 125, 126, 127, 129), (111, 113, 125))}
 
 
 def cruces(L, x):

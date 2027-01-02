@@ -77,6 +77,9 @@ def poblacion(c, n):
         ('Qué demuestra', 'Empírica · E4', 'La depresión mayor es muy frecuente y, en su mayoría, moderada o grave. En 2002, solo una de cada cinco personas enfermas estaba bien tratada.'),
         ('Qué no demuestra', 'Límite', 'La frecuencia de cada forma. Las encuestas usan entrevistadores no clínicos y no separan melancolía, reacción o depresión secundaria.'),
         consulta(h)])
+    dr = cita('Druss 2000', n)
+    h.franja('Días de baja y coste', 'En una empresa estadounidense, los 412 empleados tratados por depresión faltaron 9,86 días al año, frente a 7,47 con cardiopatía, 7,17 con diabetes y 3,32 sin ninguna '
+             'de las enfermedades comparadas. El coste sanitario y de bajas fue de 5.415 dólares por persona (%s).' % dr, 'Empírica · E4', '%s (15.153 empleados, datos de 1995; E4)' % dr)
     c.showPage()
 
 

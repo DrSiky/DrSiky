@@ -71,7 +71,7 @@ CONSULTA = {
     78: ('Manual; E4', 'El DSM-5-TR exige dos años seguidos con ese patrón y remisión en la misma época (N01). La mayoría de los 29 primeros pacientes descritos era bipolar (U046).'),
     79: ('Experto · E6', 'La entrevista parte de los valores de la persona y de la estructura de su vulnerabilidad (U011).'),
     81: ('Guía E1 y E4', 'CANMAT cuenta la historia familiar y el maltrato entre los factores de riesgo (U086). Cuando la madre remitió con tratamiento, bajaron los diagnósticos de sus hijos (U497).'),
-    82: ('Guía E1 y E4', 'CANMAT no recomienda las pruebas farmacogenéticas de rutina (U086). El trauma infantil multiplicó por 1,66 el riesgo donde los genes candidatos no mostraron efecto (U067).'),
+    82: ('Guía E1 y E4', 'CANMAT no recomienda las pruebas farmacogenéticas de rutina (U086; ensayos en la p. 129). El trauma infantil multiplicó por 1,66 el riesgo donde los genes candidatos no mostraron efecto (U067).'),
     83: ('E4 y E2', 'La puntuación poligénica explica como mucho un 5,8 % de la susceptibilidad (U066). Un familiar de primer grado con depresión multiplica por 2,84 la posibilidad de tenerla (U064).'),
     84: ('Empírica · E4', 'La falta de desencadenante puede indicar carga genética o muchos episodios previos, y no una enfermedad distinta (U361).'),
     85: ('Guía E1 y E2', 'Los pacientes no siempre lo cuentan: CANMAT pide explorar con tacto el maltrato y el trauma (U086). El abuso y la negligencia emocionales fueron los más ligados a la depresión (U364).'),
@@ -115,6 +115,8 @@ CONSULTA = {
     126: ('Guía · E1', 'CANMAT sitúa la lamotrigina en la tercera línea de los fármacos que se añaden (U086).'),
     127: ('Guía · E1', 'CANMAT deja en segunda línea la quetiapina, por sedación y riesgo metabólico; la esketamina, por la vigilancia, y el litio, por las analíticas y sus ensayos antiguos (U086).'),
     128: ('Registro de ensayo', 'El ensayo de 104 pacientes (U402) excluyó la psicosis, el trastorno bipolar I y II y el consumo problemático moderado o grave (N35).'),
+    129: ('Guía · E1', 'CANMAT no recomienda la prueba de rutina. Reserva la concentración en sangre a los tricíclicos y a la mala respuesta (U086).'),
+    130: ('Guía · E1', 'Ante la mala respuesta, CANMAT revisa antes el diagnóstico, la dosis, el tiempo y la toma. Considera la psilocibina en investigación (U086).'),
 }
 
 _POR_CLAVE = {v['clave']: et for d in (REFS, NORMAS) for et, v in d.items()}

@@ -11766,5 +11766,53 @@
   "vol": "11",
   "num": "1",
   "pags": "121"
+ },
+ "Wang 2023": {
+  "clave": "U513",
+  "pmid": "37173736",
+  "doi": "10.1186/s12888-023-04756-2",
+  "autores": [
+   "Wang X",
+   "Wang C",
+   "Zhang Y",
+   "An Z"
+  ],
+  "titulo": "Effect of pharmacogenomics testing guiding on clinical outcomes in major depressive disorder: a systematic review and meta-analysis of RCT.",
+  "revista": "BMC Psychiatry",
+  "anyo": "2023",
+  "vol": "23",
+  "num": "1",
+  "pags": "334"
+ },
+ "Lucido 2025": {
+  "clave": "U514",
+  "pmid": "40002494",
+  "doi": "10.3390/brainsci15020161",
+  "autores": [
+   "Lucido MJ",
+   "Dunlop BW"
+  ],
+  "titulo": "Emerging Medications for Treatment-Resistant Depression: A Review with Perspective on Mechanisms and Challenges.",
+  "revista": "Brain Sci",
+  "anyo": "2025",
+  "vol": "15",
+  "num": "2",
+  "pags": ""
+ },
+ "Druss 2000": {
+  "clave": "U515",
+  "pmid": "10910790",
+  "doi": "10.1176/appi.ajp.157.8.1274",
+  "autores": [
+   "Druss BG",
+   "Rosenheck RA",
+   "Sledge WH"
+  ],
+  "titulo": "Health and disability costs of depressive illness in a major U.S. corporation.",
+  "revista": "Am J Psychiatry",
+  "anyo": "2000",
+  "vol": "157",
+  "num": "8",
+  "pags": "1274-8"
  }
 }

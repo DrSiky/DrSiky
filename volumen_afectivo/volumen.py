@@ -20,7 +20,7 @@ from reportlab.platypus import Paragraph, Table, TableStyle
 sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'atlas_espectro_afectivo_v3')]
 from replay import register_fonts  # noqa: E402
 
-FECHA = '1 de enero de 2027'
+FECHA = '2 de enero de 2027'
 NAVY, TEAL, OCRE, BG, GRIS, TINTA, FIL, VINO, CIR = map(HexColor, ('#10263A', '#3F7D77', '#B58B43', '#F5F1E9', '#58707F', '#17343F', '#C9D1D1', '#9A3B4E', '#3B2340'))
 W, H = 419.53, 595.28
 # clave, archivo, número, título, color, prefijo de página, descripción
@@ -49,7 +49,7 @@ TEMAS = [
     ('Tratamiento de la fase aguda', [11, 12], [15, 16], [39, 42, 44, 45, 49, 50, 51], [(607, 661)], [(99, 105), (109, 109), (111, 124)]),
     ('Mantenimiento y retirada', [12, 15], [15], [9, 21, 38, 41, 46, 52], [(643, 658)], [(106, 108)]),
     ('Seguridad y exposición', [13], [16], [40, 43], [(662, 683)], [(114, 117)]),
-    ('Resistencia al tratamiento', [16], [16], [18, 19, 20, 53, 54, 55], [(811, 822)], [(105, 105), (123, 127)]),
+    ('Resistencia al tratamiento', [16], [16], [18, 19, 20, 53, 54, 55], [(811, 822)], [(105, 105), (123, 130)]),
     ('Riesgo de suicidio', [16], [14], [], [(823, 832)], [(96, 96)])]
 
 
