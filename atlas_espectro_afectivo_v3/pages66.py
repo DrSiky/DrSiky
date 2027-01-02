@@ -283,7 +283,6 @@ def ocdbp(n, part):
             'Gradiente de gravedad bipolar > depresivo > sin trastorno afectivo (605 TOC, 2012). Con bipolaridad: curso episódico, '
             'más suicidalidad e ingresos, peor introspección (2011) y más trastornos de personalidad A y B (2007).']),
         dict(title='Lectura en el atlas', pill='I', body=[
-            'Ante un TOC episódico que empeora en la depresión, conviene explorar la hipomanía antes de subir el antidepresivo. '
             'Las cifras de viraje proceden de muestras pequeñas y de una revisión de 2014.'])],
         602, X3, where='ocdbp', bsize=10.8, lead=15.0)
     return it

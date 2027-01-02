@@ -537,6 +537,8 @@ OPEN5 = [
     (6, '¿Cuánto del límite comórbido es efecto del estado? (P454, 2006; P527, 2003). Discriminan la familia y el curso, no la impulsividad (P247, 2019).'),
     (6, '¿El TOC del bipolar es comorbilidad o síntoma del ánimo? (P460, 2014, opinión de los autores).'),
     (6, '¿Debe sobrevivir la categoría esquizoafectiva? Malhi propone suprimirla (P131, 2008); el metaanálisis de 2016 la sitúa entre ambos polos (P696).'),
+    (4, '¿Cuánto depende el diagnóstico de los criterios? De 116 esquizofrenias sin síntomas de primer rango, el 23,3 % cumplía criterios esquizoafectivos, afectivos o ambos (P1497, 1978).'),
+    (4, '¿Es discreta la esquizofrenia? A favor, P1500 (1985); en contra, P1501 (2020).'),
 ]
 
 
@@ -1020,8 +1022,8 @@ EST11 = [
         'a su eficacia (P136, 2020).'),
     (3, 'Psicoeducación de grupo, TCC individual y terapia familiar redujeron las recaídas; el ensayo mayor de TCC, con 253 '
         'pacientes, fue negativo (L13, 2007).'),
-    (2, 'En 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61); ninguna psicoterapia redujo '
-        'los síntomas depresivos (P903, 2017).'),
+    (2, 'En una red de 41 ensayos, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61), y ninguna, los síntomas '
+        'depresivos (P903, 2017). En otro metaanálisis, la terapia individual redujo ambos, con certeza moderada y baja (P1493, 2016).'),
     (2, 'Cronoterapia (ISBD): la luz brillante y la IPSRT reúnen más ensayos; la privación de sueño responde rápido; la terapia de oscuridad y la TCC del insomnio dependen de un ensayo cada una; todas se usan como complemento (P853, 2019).'),
 ]
 PROP11 = [
@@ -1044,6 +1046,7 @@ OPEN11 = [
     (1, 'Algoritmos sin grados. Los algoritmos bipolares de la RANZCP no llevan grados de evidencia, y el de estados mixtos es '
         'extrapolación y experiencia clínica (P136, 2020).'),
     (1, 'Antidepresivos: la guía VA/DoD de 2023 no se pronuncia, ni solos ni añadidos, por pruebas insuficientes (P1362).'),    (2, 'Psicoterapia en grupo: la psicoeducación reduce las recaídas (OR 0,43) y la TCC no demostró efecto (P1365, 2022).'),
+    (4, 'Privación de sueño y genotipo HTR2A: respuesta del 81 % en T/T y del 41 % en T/C; 80 pacientes (P1495, 2008).'),
     (1, 'Luz y rTMS: la guía VA/DoD de 2023 las sugiere como añadidos en la depresión bipolar, con recomendación débil (P1362).'),
 ]
 
@@ -1548,8 +1551,8 @@ def chap16cover(n, part):
     return _cover(n, part, '16', 'Resistencia y suicidio',
                   'Veintidós láminas sobre la resistencia al tratamiento, los coadyuvantes, el riesgo suicida como capa transversal y el litio frente al suicidio.',
                   '¿Cuándo se puede llamar resistente a un cuadro, y cómo se vigila el riesgo suicida en cada fase?',
-                  'La resistencia se declara después de descartar la pseudorresistencia. El riesgo suicida se evalúa aparte en toda '
-                  'fase: ningún perfil ni fármaco lo resuelve, y ninguna escala predice el caso individual.',
+                  'La resistencia se declara después de descartar la pseudorresistencia (P98). CANMAT/ISBD pide valorar el riesgo '
+                  'suicida en todas las visitas (P91). Ninguna escala predice el caso individual.',
                   IDEAS16, MAP16, 166)
 
 
@@ -1736,6 +1739,8 @@ OPEN1 = [
         'japoneses con depresión unipolar (P920, 1997).'),
     (6, 'Estados mixtos vividos. Exceso de impulso ante un mundo que resiste (L22, 2019) o cambio global de la intensidad del '
         'ánimo (L25, 2014); no hay estudios cualitativos de fases mixtas.'),
+    (4, 'Tiempo y espacio. La fragmentación fue más propia de la esquizofrenia que de los trastornos afectivos; la velocidad del tiempo, '
+        'común (P1494, 2026; 26 por grupo).'),
 ]
 
 def chap1cover(n, part):

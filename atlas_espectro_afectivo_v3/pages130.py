@@ -149,7 +149,7 @@ def perlis09(n, part):
             'Tres factores (interés, sueño y culpa) ajustaban bien el primer episodio, pero no el segundo: las correlaciones entre '
             'síntomas cambian, y con ellas cualquier subtipo hecho de grupos de síntomas.']),
          dict(title='Lectura', pill='I', body=[
-            'La ideación suicida en un episodio depresivo obliga a vigilarla en el siguiente. Para los subtipos (pp. %d y %d), lo '
+            'La ideación suicida tendió a repetirse en el episodio siguiente (OR 3,59; P1055). Para los subtipos (pp. %d y %d), lo '
             'estable es el síntoma suelto, no el perfil.' % (pg_new('perich16'), pg_new('henry07'))])],
         'perlis09')
     _extra(it, 401, 'Odds ratio de repetir el síntoma en el segundo episodio (P1055)',
@@ -242,8 +242,8 @@ def fletch13(n, part):
             '«Cuando me pongo muy acelerado, sé que vendrá una caída enorme». Esa certeza convive con la ambivalencia de dejarse '
             'llevar porque es agradable.']),
          dict(title='Lectura', pill='I', body=[
-            'Si la hipomanía se vive como el yo verdadero, la adherencia al tratamiento que la frena es frágil; ahí tiene una '
-            'diana la psicoterapia del TB II (cap. 11).'])],
+            'Ante los primeros signos de hipomanía, siete de los 13 la alimentaron y seis la frenaron; ninguno citó '
+            'la medicación (P1058). La psicoterapia del TB II, en el cap. 11.'])],
         'fletch13')
     _extra(it, 401, 'Avisos de cada polo: pacientes que los citan, de 13 (P1058)',
            [('Hipomanía: más energía', 9.0, '9'), ('Hipomanía: habla rápida', 8.0, '8'), ('Hipomanía: menos sueño', 8.0, '8'),

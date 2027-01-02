@@ -3,6 +3,7 @@
 A texto completo: Kruizinga 2021, Flint 2019, Voineskos 2020, Farahani 2012, Block 2017 y Chan 2025. El resto se cita por su resumen; Leadholm 2014, Gournellis 2018, Glassman 1975 y Rothschild 2008, también."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -24,22 +25,22 @@ def frecuencia(c, n):
              'En la población, los síntomas psicóticos acompañan al 18,5 % de los episodios. No siempre se trata de cuadros graves, ni las ideas se '
              'separan con nitidez en congruentes e incongruentes.',
              'E · %s (18.980 personas de cinco países, 2002; E4), %s (revisión de 99 artículos, 2018; E2), %s (452 pacientes seguidos diez años, '
-             '2007; E4), %s (65 pacientes, 2008; E4)  |  F · %s (CIE-11)' % (o, j, m, ro, w))
+             '2007; E4), %s (65 pacientes, 2008; E4), %s (revisión narrativa, 2025; E6)  |  F · %s (CIE-11)' % (o, j, m, ro, cita('Toh 2025', n), w))
     h.panel(M0, T0, XF, T1, 'De cada mil adultos de la población, según la encuesta de 2002')
-    x0, y0, d, dy = M0 + 28, 200, 13.6, 11
+    x0, y0, d, dy = M0 + 23, 200, 6.85, 9.4
     for i in range(1000):
-        x, y = x0 + (i % 50) * d, y0 + (i // 50) * dy
+        x, y = x0 + (i % 100) * d, y0 + (i // 100) * dy
         if i < 4:
-            h.punto(x, y, 5, VINO)
+            h.punto(x, y, 3.2, VINO)
         elif i < 24:
-            h.punto(x, y, 5, mezcla(OCRE, .85))
+            h.punto(x, y, 3.2, mezcla(OCRE, .85))
         else:
-            h.punto(x, y, 2.2, mezcla(HUMO, .75))
+            h.punto(x, y, 1.9, mezcla(HUMO, .75))
     h.punto(M0 + 24, 179, 5, VINO)
     h.t(M0 + 34, 183, '4 con depresión psicótica', NEG, 11.4, VINO)
     h.punto(M0 + 196, 179, 5, OCRE)
     h.t(M0 + 206, 183, '20 con depresión mayor sin psicosis', NEG, 11.4, OCRE)
-    t = 440
+    t = 320
     h.linea(M0 + 18, t - 14, XF - 18, t - 14)
     h.t(M0 + 18, t + 5, 'En la consulta especializada: 452 episodios depresivos mayores', NEG, 13, CIRUELA)
     seg = [(20, 'Delirio', '20 %, aprox.', VINO), (5.3, '', '', OCRE), (74.7, 'Sin ideas delirantes', '75 %, aprox.', mezcla(HUMO, .55))]
@@ -55,9 +56,26 @@ def frecuencia(c, n):
     xm = M0 + 18 + an * .2265
     h.linea(xm, t + 50, xm, t + 60, OCRE, 1.4)
     h.t(xm + 6, t + 65, '5,3 %: convicción o proporción delirante, pero no las dos', MED, 11, OCRE)
-    h.parrafo(M0 + 18, t + 88, XF - M0 - 36, 'De los pacientes con delirio, cerca de la cuarta parte tenía un episodio que no era grave y casi el '
+    h.parrafo(M0 + 18, t + 86, XF - M0 - 36, 'De los pacientes con delirio, cerca de la cuarta parte tenía un episodio que no era grave y casi el '
               '10 % reunía ideas congruentes e incongruentes con el ánimo.', REG, 11.6, 16, TINTA, 2)
-    t = 572
+    to = cita('Toh 2025', n)
+    t = 446
+    h.linea(M0 + 18, t - 14, XF - 18, t - 14)
+    h.t(M0 + 18, t + 5, 'Alucinaciones en la depresión mayor, por modalidad (%s)' % to, NEG, 13, CIRUELA)
+    gx = lambda v: M0 + 178 + (XF - M0 - 290) * v / 50
+    for v in range(0, 51, 10):
+        h.linea(gx(v), t + 14, gx(v), t + 84, LINEA, .7)
+        h.t(gx(v), t + 94, '%d %%' % v, REG, 8.6, GRIS, 'c')
+    for k, (s, v, et) in enumerate((('Táctiles o somáticas', (39,), '39 %'), ('Visuales', (23,), '23 %'),
+                                    ('Olfativas o gustativas', (12,), '12 %'), ('Auditivas', (5, 40), 'del 5 al 40 %'))):
+        y = t + 22 + 18 * k
+        h.t(M0 + 168, y + 4, s, MED, 11, TINTA, 'd')
+        if len(v) == 2:
+            h.linea(gx(v[0]), y, gx(v[1]), y, VINO, 2.4)
+        for u in v:
+            h.punto(gx(u), y, 4.4, VINO)
+        h.t(gx(v[-1]) + 10, y + 4, et, NEG, 11, VINO)
+    t = 578
     h.linea(M0 + 18, t - 16, XF - 18, t - 16)
     h.t(M0 + 18, t + 3, 'En urgencias y en planta: 130 diagnósticos de 65 pacientes con depresión psicótica (%s)' % ro, NEG, 13, CIRUELA)
     xm = M0 + 18 + an * .73
@@ -80,10 +98,12 @@ def frecuencia(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2 y E4', 'La forma psicótica es frecuente dentro de la depresión y no equivale a su extremo de gravedad. El '
          'límite entre preocupación sostenida y delirio es borroso.'),
-        ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica, sin exploración directa, y las cifras de consulta '
-         'proceden de un solo grupo.'),
-        ('Para la consulta', 'Orientación', 'Ante culpa intensa, ruina o hipocondría se pregunta por la certeza y por lo que el paciente haría si '
-         'fuese cierto. El delirio depresivo suele callarse, y la respuesta se anota.')])
+        ('Qué no demuestra', 'Límite', 'La frecuencia exacta. La encuesta fue telefónica; las cifras de consulta, de un solo grupo; y las de '
+         'alucinaciones, de estudios muy distintos en tamaño y método (%s).' % to),
+        consulta(h)])
+    sr = cita('Stanghellini 2015', n)
+    h.franja('¿Una sola «psicosis»?', 'Stanghellini y Raballo sostienen que el delirio depresivo y el esquizofrénico nacen de experiencias distintas, y que un mismo nombre '
+             'oculta esa diferencia ({0}). El contraste, punto por punto, en la {1}.'.format(sr, p('vivida')), 'Conceptual · E6', '{0} (revisión conceptual, 2015; E6)'.format(sr))
     c.showPage()
 
 
@@ -144,8 +164,7 @@ def riesgos(c, n):
          'bipolar.'),
         ('Qué se discute', 'E2 frente a E4', 'Si la psicosis eleva por sí misma el suicidio consumado. Entre episodios igual de graves, el mayor '
          'registro no encontró diferencia.'),
-        ('Para la consulta', 'Orientación', 'Pesan el antecedente de autolesión y la gravedad, haya o no delirio. Se pregunta por hipomanía y por '
-         'bipolaridad en los padres, y se repite en cada recaída.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -215,8 +234,7 @@ def agudo(c, n):
          'distinguió del placebo.'),
         ('Qué no demuestra', 'Límite', 'Que el tricíclico solo sea inferior a la combinación. Los ensayos son pocos, y los más graves o suicidas '
          'suelen quedar fuera.'),
-        ('Para la consulta', 'Orientación', 'Si el paciente no come, no bebe o corre riesgo inmediato, la terapia electroconvulsiva no debe esperar a '
-         'que fracasen dos combinaciones.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -273,8 +291,7 @@ def recaida(c, n):
          'siguientes.'),
         ('Qué no demuestra', 'Límite', 'Cuánto tiempo hay que mantenerla. El ensayo terminó a las 36 semanas, y no probó una retirada más tardía ni '
          'otro antipsicótico.'),
-        ('Para la consulta', 'Orientación', 'Con episodios previos o síntomas residuales conviene no apresurar la retirada. Al mantener el '
-         'antipsicótico se vigilan el peso, la cintura y el colesterol.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -345,8 +362,7 @@ def mifepristona(c, n):
          'se tradujo en un tratamiento.'),
         ('Qué no demuestra', 'Límite', 'Que el cortisol sea ajeno a la psicosis depresiva. Puede ser consecuencia del cuadro, o la dosis pudo ser '
          'insuficiente en muchos pacientes.'),
-        ('Para la consulta', 'Orientación', 'No hay base para indicar mifepristona en la depresión psicótica. Un efecto llamativo en treinta '
-         'pacientes pide confirmación antes que uso.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -355,8 +371,7 @@ def sintesis5(c, n):
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Depresión psicótica: la forma con más consecuencias prácticas',
              'Ninguna otra característica del episodio depresivo cambia tanto el tratamiento. Aun así, los ensayos son pocos y el delirio pasa con '
              'frecuencia por preocupación.',
-             'Reconocer el delirio cambia la conducta: dos fármacos o terapia electroconvulsiva, vigilancia del suicidio y del giro bipolar, y prudencia al '
-             'retirar el antipsicótico. La gravedad, por sí sola, no lo anuncia.', [
+             'CANMAT trata la forma psicótica con antidepresivo y antipsicótico o con terapia electroconvulsiva (%s). Retirar pronto la olanzapina eleva la recaída (%s). La gravedad no anuncia el delirio: en la cuarta parte de los casos el episodio no era grave (%s).' % (r('Lam 2024'), r('Flint 2019'), r('Maj 2007'),), [
         ('Establecido', [
             ('Tienen síntomas psicóticos el 18,5 % de los episodios depresivos mayores en la población y cerca del 20 % en la consulta especializada.',
              'Empírica · E4 · %s · %s' % (r('Ohayon 2002', 'Maj 2007'), p('frecuencia'))),
@@ -381,7 +396,9 @@ def sintesis5(c, n):
             ('Si es una enfermedad propia o una forma de tránsito hacia la bipolar. En la cohorte finlandesa su curso se pareció al del bipolar psicótico.',
              'E4 · %s · %s' % (r('Nietola 2018'), p('riesgos'))),
             ('Si las ideas incongruentes anuncian peor curso. El DSM-IV lo suponía, y el seguimiento de diez años no lo confirmó.',
-             'E4 · %s · %s' % (r('Maj 2007'), p('frecuencia')))]),
+             'E4 · %s · %s' % (r('Maj 2007'), p('frecuencia'))),
+            ('Si el delirio depresivo y el esquizofrénico comparten naturaleza. La fenomenología los separa, sin datos cuantitativos.',
+             'Conceptual · E6 · %s · %s' % (r('Stanghellini 2015'), p('vivida')))]),
         ('Abierto', [
             ('Cuánto tiempo mantener el antipsicótico. No hay ensayos con retiradas más tardías de dos meses.',
              'Laguna de estas fuentes · %s' % p('recaida')),
@@ -395,4 +412,4 @@ def sintesis5(c, n):
              'sertralina y olanzapina, y más respuesta a la terapia electroconvulsiva en otro estudio.', 'Comparación indirecta · E4 · %s · %s' % (
                  r('Flint 2022', 'van Diermen 2019'), p('respuesta', 'recaida')))])],
              'Resumen de las %s  |  Alucinaciones y conversión a bipolar, en las pp. 234 y 258 del Atlas clínico-geométrico' % p(
-                 'frecuencia', 'riesgos', 'agudo', 'recaida', 'mifepristona'))
+                 'frecuencia', 'riesgos', 'agudo', 'recaida', 'mifepristona', 'vivida'))

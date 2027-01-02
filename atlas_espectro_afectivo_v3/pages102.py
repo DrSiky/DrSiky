@@ -376,7 +376,7 @@ PARA = [
     (['Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer',
       'patología. Enlaza con el riesgo suicida (p. 415) y con el chemsex (p. 191). No se localizaron',
       'datos específicos de trastorno bipolar en personas LGTB que cumplieran los criterios de', 'selección del atlas.'],
-     'Preguntar por discriminación, ocultación y apoyo forma parte de la historia, sin presuponer patología. Enlaza con el riesgo '
+     'El modelo de Meyer cuenta el prejuicio, el rechazo esperado y la ocultación entre los procesos de estrés (P67). Enlaza con el riesgo '
      'suicida (p.\u00a0415) y con el chemsex (p.\u00a0191). Faltan datos de trastorno bipolar diagnosticado en personas LGTB; '
      'P709 (abajo) mide síntomas maníacos, no diagnósticos.', 4),
     (['Es un dato prospectivo sobre el polo maníaco, que faltaba en la lámina: la discriminación por orientación sexual precedió a más',
@@ -457,8 +457,8 @@ SUBP = [
           'Véase también: periparto pp. 189–190 · diferenciales p. 108 · vivencia y tiempo vivido p. 22 · tradición fenomenológica pp. 26–33 · psicosis cicloide p. 115.'),
     (115, 'E · P71 | I · P70 (revisión conceptual) | G · posición ordinal, sin escala | I · relación con pp. 108 y 114',
           'E · P71 (2003) | I · P70 (2002; revisión conceptual) | G · posición ordinal, sin escala | I · relación con pp. 108 y 114'),
-    (116, 'E · P116, P125–P131, P177 | E · P696 (2016) | I · categoría de frontera | relación con pp. 9, 114–115 y 223',
-          'E · P116 (2016), P125–P127 (2015–2016), P128 (2012), P129 (1999), P130 (2010), P131 (2008), P177 (2003) | E · P696 (2016) | I · categoría de frontera | relación con pp. 9, 114–115 y 223'),
+    (116, 'E · P116, P125–P131, P177 | E · P696 (2016), P1497 (1978) | I · categoría de frontera | relación con pp. 9, 114–115 y 223',
+          'E · P116 (2016), P125–P127 (2015–2016), P128 (2012), P129 (1999), P130 (2010), P131 (2008), P177 (2003) | E · P696 (2016), P1497 (1978) | I · categoría de frontera | relación con pp. 9, 114–115 y 223'),
     (117, 'E · P233 (2005), P234 (2007), P235 (2026), P217, P218 | I · señal de polaridad | relación con pp. 115–116',
           'E · P233 (2005), P234 (2007), P235 (2026), P217 (2017), P218 (2018) | I · señal de polaridad | relación con pp. 115–116 y 134'),
     # Cap. 6 (v4.10) · cabeceras, pastillas y líneas exactas
@@ -482,7 +482,7 @@ SUBP = [
           'E · P11 (2008), P473 (2016), P474 (2002), P475 (2026), P525 (2025), P537 (2020) | E · P149 (2000) | H · P523 (2004), opinión P524 (2009) | relación con pp. 146 y 147'),
     (149, 'E2 · P857 (metaanálisis, 2022) | E3 · P858 (ECA STEP-BD, análisis secundario a priori, 2015) | I · estado asignado por el atlas | relación con pp. 146 y 412',
           'E · P857 (metaanálisis, 2022) | E · P858 (ECA STEP-BD, análisis secundario a priori, 2015) | I · estado asignado por el atlas | relación con pp. 146 y 412'),
-    (149, 'E3 · P858', 'E · P858'),
+    (149, 'E3 · P858', 'E · P858', 2),
     (150, 'E · P180 (metaanálisis de 12 estudios naturalistas, 5.837 pacientes) | E · P697 (2006) | I · relación con pp. 141, 274–275 y 278',
           'E · P180 (2017; metaanálisis de 12 estudios naturalistas, 5.837 pacientes) | E · P697 (2006) | I · relación con pp. 141, 274–275 y 278'),
     (152, 'E · P52 (2003), P54 (2008), P55 (1999), P701 (1999) | H · P53 (1987), P185 | G · secuencia esquemática',
@@ -529,8 +529,8 @@ SUBP = [
           'H · P206 (2008), págs. 763 y 771–772 | E · P38 (2014), P39 (2010), P202 (2000), P210 (2000), P212 (2004), P214 (2001), P256 (2007) | I · cada afirmación remite a la lámina que la contrasta'),
     (180, 'E · P212, P211, P214–P216, P39, P206, L02 | I · definiciones y seguimientos distintos | relación con pp. 153 y 182',
           'E · P212 (2004), P211 (2006), P214–P216 (2001–2006), P39 (2010), P206 (2008), L02 (2006) | I · definiciones y seguimientos distintos | relación con pp. 153 y 182'),
-    (181, 'E2 · P904 (revisión sistemática sin metaanálisis, 2026) | E6 · P905 (revisión narrativa en jóvenes, 2020) | I · estado asignado por el atlas | relación con pp. 180 y 186',
-          'E · P904 (revisión sistemática sin metaanálisis, 2026) | H · P905 (revisión narrativa en jóvenes, 2020) | I · estado asignado por el atlas | relación con pp. 180 y 186'),
+    (181, 'E2 · P904 (revisión sistemática sin metaanálisis, 2026) | E6 · P905 (revisión narrativa en jóvenes, 2020) | E4 · P1491 (registro de Gales, 2025) | I · estado asignado por el atlas | relación con pp. 180 y 186',
+          'E · P904 (revisión sistemática sin metaanálisis, 2026) | H · P905 (revisión narrativa en jóvenes, 2020) | E · P1491 (registro de Gales, 2025) | I · estado asignado por el atlas | relación con pp. 180 y 186'),
     (182, 'E · P37, P38, P39, P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas',
           'E · P37 (2019), P38 (2014), P39 (2010), P706 (2015) | F · regla de atribución N4 (p. 183) | I · no prescriptivo: riesgos descritos, no pautas'),
     (186, 'E · P207, P210, P202, L02 (Kukopulos, ACID) | E · P705 (2010) | I · muestras terciarias y diseños no controlados | relación con pp. 130, 182 y 428',
@@ -545,8 +545,8 @@ SUBP = [
           'E · P45–P51 (2001–2021) | F · atribución por cronología (p. 183) | I · no prescriptivo: fenómenos descritos para ordenar la entrevista'),
     (193, 'E · L13 (2007; ECA 1990, estudios de 1969 a 2006) | E · P657–P659 (2015–2016) | E · opinión de expertos, 2007 | I · cifras que dependen del instrumento | relación con p. 191',
           'E · L13 (2007; ECA 1990, estudios de 1969 a 2006) | E · P657–P659 (2015–2016) | H · opinión de expertos, 2007 | I · cifras que dependen del instrumento | relación con p. 191'),
-    (195, 'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 185',
-          'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 192'),
+    (195, 'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | E · P1496 (2026) | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 185',
+          'E · L14 (2015), tablas 10.11–10.28 (págs. 261–306), estudios hasta 2013 | E · P1496 (2026) | I · media ponderada por tamaño, no metaanálisis | relación con pp. 194 y 192'),
     (196, 'E · P188 (520 pacientes, Corea del Sur), P187 (primer tratamiento, Noruega) | E · P708 (2016) | I · asociación, no causalidad | relación con pp. 23, 107–108 y 191',
           'E · P188 (2027; 520 pacientes, Corea del Sur), P187 (2021; primer tratamiento, Noruega) | E · P708 (2016) | I · asociación, no causalidad | relación con pp. 23, 107–108 y 191'),
     (200, 'E · P67–P69, P709 (2025) | H · modelo de estrés de minorías (P67) | I · el atlas sitúa el riesgo en el contexto, no en la orientación',
@@ -794,7 +794,7 @@ def apply(pages, log):
                 c = [v for v in (_remap(o), _remap(o, True)) if v != o and v in alltx]
                 fixed.append(c[0] if c else o)
             olds = fixed
-            new = _remap(new)
+            new = _remap(new).replace('(p. @', '(p. ')   # «p. @N»: página final, sin desplazar
         hits = []
         for n, items in pages.items():
             ts = _texts(items)
@@ -905,8 +905,8 @@ SUBP += [
           'E · P897 (1997), P899 (2020), P900 (2024, muestreo de conveniencia) | H · P898 (revisión narrativa, 2016) | I · estado asignado por el atlas | relación con pp. 239 y 63'),
     (240, 'E3 · P897', 'E · P897'),
     (240, 'E3 · P899', 'E · P899'),
-    (241, 'E6 · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E2 · P903 (metaanálisis en red, 2017) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240',
-          'H · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E · P903 (metaanálisis en red, 2017) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240'),
+    (241, 'E6 · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E2 · P903 (metaanálisis en red, 2017), P1492 (revisión de metaanálisis, 2022), P1493 (metaanálisis, 2016) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240',
+          'H · P901 (Personal View, 2016), P902 (respuesta del grupo de la guía, 2016) | E · P903 (metaanálisis en red, 2017), P1492 (revisión de metaanálisis, 2022), P1493 (metaanálisis, 2016) | I · estado asignado por el atlas | relación con pp. 238, 239 y 240'),
     (241, 'E2 · P903', 'E · P903', 2),
     (243, 'E2 · P853 (revisión sistemática del grupo de trabajo de la ISBD, 2019) | I · estado asignado por el atlas | relación con p. 242',
           'E · P853 (revisión sistemática del grupo de trabajo de la ISBD, 2019) | I · estado asignado por el atlas | relación con p. 242'),
@@ -1094,4 +1094,27 @@ PARA += [
       'del propio autor; el esquema de Akiskal suele empezar en ½.'],
      'Hace visible que la «bipolaridad» puede anclarse en un temperamento, en una exposición o en una enfermedad cerebral, y no '
      'solo en episodios espontáneos. P206 atribuye toda la escalera a Akiskal y colaboradores, cuyo esquema suele empezar en ½.', 3),
+]
+
+# v5.28 · textos de práctica clínica con su fuente
+SUB += [('I · Lectura clínica', 'E · Para la consulta', 1)]
+PARA += [
+    (['En la práctica, la infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del chemsex (p. 482), y en esa encrucijada conviene explorar a la vez la causa',
+      'médica, la tóxica y la afectiva primaria.'],
+     'La infección por VIH y el consumo de sustancias comparten a menudo el mismo escenario clínico, el del chemsex (p. @482): los '
+     'hombres con VIH participaron en él con más frecuencia que los VIH negativos (P48).', 2),
+    (['La elección del estabilizador en una persona con capacidad de gestación se documenta desde el inicio: método anticonceptivo, interacciones con anticonceptivos hormonales (carbamazepina,',
+      'lamotrigina), plan ante un embarazo y alternativas valoradas.'],
+     'CANMAT/ISBD incluye el consejo anticonceptivo en el plan de tratamiento, recuerda que carbamazepina y lamotrigina interactúan '
+     'con los anticonceptivos orales y sitúa el consejo preconcepcional al menos tres meses antes de un embarazo (P91).', 2),
+    (['El riesgo suicida es una capa transversal (p. 823): se reevalúa en cada lámina y cada cambio de fase. El plan de seguridad y el seguimiento activo tras el alta tienen apoyo empírico propio y no',
+      'dependen del fármaco elegido.'],
+     'CANMAT/ISBD pide valorar el riesgo suicida en todas las visitas y animar a quien lo tenga a escribir un plan de seguridad '
+     '(P91). El plan y el seguimiento tras el alta de urgencias tienen apoyo empírico propio (P103, P1475).', 2),
+    (['La polaridad predominante (p. 289) y el episodio índice orientan la elección preventiva; Severus',
+      'mostró, además, que el litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66',
+      '[0,44–1,00]) sin diferencias en la depresiva (P88). Las pautas combinadas se leen aparte.'],
+     'CANMAT/ISBD pide considerar la polaridad predominante (p. @289) y la del último episodio al elegir (P91). Severus mostró que el '
+     'litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66 [0,44–1,00]), sin diferencias en la depresiva '
+     '(P88). Las pautas combinadas se leen aparte.', 4),
 ]

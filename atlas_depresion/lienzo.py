@@ -15,7 +15,7 @@ M0, M1 = 48, 1143
 FUENTES_TTF = '/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/'
 OBRA = 'EL ESPECTRO DEPRESIVO MAYOR'
 AUTOR = 'FERNANDO JOSÉ SEGOVIA VERA'
-FECHA = '28 DIC 2026'
+FECHA = '2 ENE 2027'
 
 
 def _c(h):
@@ -95,7 +95,18 @@ NORMAS = {  # manuales y clasificaciones, sin registro en PubMed
     'Putman 2020': dict(clave='N30', txt='Putman HP. Rational Psychopharmacology: A Book of Clinical Skills. Washington: American Psychiatric Association Publishing; '
                         '2020. ISBN 978-1-61537-313-0.', url='https://www.appi.org'),
     'PDM-3': dict(clave='N31', txt='Lingiardi V, McWilliams N, editores. Psychodynamic Diagnostic Manual: PDM-3. 3.ª ed. Nueva York: The Guilford Press; 2026. '
-                  'ISBN 978-1-4625-5871-1.', url='https://www.guilford.com')}
+                  'ISBN 978-1-4625-5871-1.', url='https://www.guilford.com'),
+    'NICE NG134': dict(clave='N32', txt='National Institute for Health and Care Excellence. Depression in children and young people: identification and management. '
+                       'NICE guideline NG134; 2019. Recomendaciones 1.5.3, 1.6.7, 1.6.14 y 1.6.16.', url='https://www.nice.org.uk/guidance/ng134'),
+    'PNS 2020': dict(clave='N33', txt='Secretaría del Plan Nacional sobre el Sida. Abordaje del fenómeno del chemsex. Madrid: Ministerio de Sanidad; 2020, p. 18.',
+                     url='https://www.sanidad.gob.es/ciudadanos/enfLesiones/enfTransmisibles/sida/chemSex/docs/CHEMSEX._ABORDAJE.pdf'),
+    'Curto 2020': dict(clave='N34', txt='Curto J, Dolengevich H, Soriano R, Belza MJ. Documento técnico: abordaje de la salud mental del usuario con prácticas de '
+                       'chemsex. Madrid: MSD; 2020, p. 9. ISBN 978-84-09-25240-4.',
+                       url='https://www.sanidad.gob.es/ciudadanos/enfLesiones/enfTransmisibles/sida/chemSex/docs/Abordaje_salud_mental_chemsex.pdf'),
+    'NCT03866174': dict(clave='N35', txt='ClinicalTrials.gov. A Study of Psilocybin for Major Depressive Disorder. Registro NCT03866174 (Usona Institute): criterios de '
+                        'exclusión. Consulta de 29 de diciembre de 2026.', url='https://clinicaltrials.gov/study/NCT03866174'),
+    'AEMPS fenelzina': dict(clave='N36', txt='Agencia Española de Medicamentos y Productos Sanitarios. CIMA: búsqueda del principio activo fenelzina, sin medicamentos '
+                            'registrados. Consulta de 29 de diciembre de 2026.', url='https://cima.aemps.es')}
 
 
 def registrar():
@@ -145,6 +156,7 @@ class Hoja:
         self.linea(M0, 798, M1, 798)
         self.t(M0, 814, '%s  ·  %s' % (AUTOR, FECHA), MED, 9, GRIS)
         self.t(M1, 814, '%02d' % num, NEG, 10, CIRUELA, 'd')
+        self.fuentes = fuentes
         self.finf = self.t(M0, 790, fuentes, MED, 9, GRIS, maxw=M1 - M0)
         c.bookmarkPage('P%d' % num)
         c.addOutlineEntry(titulo, 'P%d' % num, 0)

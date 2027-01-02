@@ -4,6 +4,7 @@ Leídos a texto completo: CANMAT 2024, Cipriani 2018, Cuijpers 2021, Gillman 200
 técnicas de la FDA, la EMA y la AEMPS. El resto se cita por su resumen. En las psicoterapias, las razones son las inversas de las publicadas, que
 comparaban el cuidado habitual con cada terapia. Las fichas de cada fármaco se leen por separado y sus discrepancias se señalan."""
 import math
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, ancho, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_reproductiva import _bosque, coma
 from laminas_curso import _ejes
@@ -104,7 +105,7 @@ def eleccion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Guía · E1', 'La elección inicial depende más de la gravedad, el riesgo y la preferencia que del nombre del fármaco.'),
         ('Qué no demuestra', 'Límite', 'Que el primer tratamiento sea el mejor para esa persona. Las guías ordenan medias de ensayos y excluyen a muchos pacientes reales.'),
-        ('Para la consulta', 'Orientación', 'Antes de la primera receta se busca hipomanía, psicosis y riesgo suicida. Después se pregunta qué ha servido otras veces y qué efecto adverso no aceptaría.')])
+        consulta(h)])
     ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
     h.franja('No todas las guías coinciden', f'La de Australia y Nueva Zelanda empieza por el estilo de vida y la psicoterapia, y después elige entre escitalopram, venlafaxina, vortioxetina, agomelatina, mirtazapina, '
              f'bupropión y amitriptilina ({ra}). Tanta diferencia sugiere que ninguna estrategia es claramente superior ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
@@ -149,7 +150,7 @@ def matriz(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La forma cambia el tratamiento en la psicótica, la crónica, la mixta, la puerperal, la estacional y el duelo prolongado.'),
         ('Qué no demuestra', 'Límite', f'Que cada forma tenga su fármaco. CANMAT no da una recomendación específica para la melancólica ni la atípica ({ca}), y muchas filas descansan en uno o dos ensayos.'),
-        ('Para la consulta', 'Orientación', 'Se nombra la forma antes de elegir el tratamiento. Si el primero falla, esta tabla dice qué diagnóstico conviene volver a mirar.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('McHugh 2013',))
     h.franja('Lo que se prefiere', 'En 34 estudios de distintos trastornos psiquiátricos, tres de cada cuatro adultos prefirieron la psicoterapia al fármaco (75 %; IC 95 %: 69 a 80) ({0}). La preferencia se pregunta antes de elegir. No indica cuál será más eficaz.'.format(*fr),
              'Empírica · E2', '{0} (34 estudios, 2013; E2)'.format(*fr))
@@ -166,9 +167,9 @@ def subtipos(c, n):
     for x, s, col in zip(xs, ('Melancólica', 'Ansiosa', 'Atípica'), (CIRUELA, AZUL, SALVIA)):
         h.t(x, 184, s, NEG, 11, col, 'c')
     h.punto(x0 + 6, 180, 5, VINO)
-    h.t(x0 + 16, 184, 'iSPOT-D (1.006)', NEG, 11, VINO)
-    h.punto(x0 + 136, 180, 5, HUMO)
-    h.t(x0 + 146, 184, 'STAR*D, primer paso (2.874)', NEG, 11, GRIS)
+    h.t(x0 + 16, 184, 'iSPOT-D (1.006 con subtipo registrado)', NEG, 11, VINO)
+    h.punto(x0 + 246, 180, 5, HUMO)
+    h.t(x0 + 256, 184, 'STAR*D, primer paso (2.874)', NEG, 11, GRIS)
     X = lambda v: x0 + an * v / 35
     for i, (m, z, a, v, q) in enumerate([(0, 0, 0, 253, 958), (0, 0, 1, 153, 192), (0, 1, 0, 130, 817), (1, 0, 0, 107, 169), (0, 1, 1, 131, 232), (1, 0, 1, 71, 26), (1, 1, 0, 54, 390),
                                          (1, 1, 1, 107, 90)]):
@@ -201,7 +202,7 @@ def subtipos(c, n):
         h.t(xg, y, a, NEG, 11.6, col)
         h.parrafo(xg + 82, y, XF - 18 - xg - 82, b, REG, 11.4, 15.6, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
-        ('Los subtipos no son cajones', f'En iSPOT-D, el 39 % de los pacientes tenía un solo subtipo, el 36 % más de uno y el 25 % ninguno ({ar}). Comparar uno con todos los demás mezcla a quienes comparten rasgos.'),
+        ('Los subtipos no son cajones', f'iSPOT-D reunió a 1.008 pacientes, y en dos faltaba el subtipo. De los 1.006 restantes, el 39 % tenía uno solo, el 36 % más de uno y el 25 % ninguno ({ar}). Comparar uno con todos los demás mezcla a quienes comparten rasgos.'),
         ('Qué se comparó', f'iSPOT-D asignó al azar tres fármacos parecidos, con dosis medias bajas: 12 mg de escitalopram, 61 de sertralina y 83 de venlafaxina. A esa dosis, la venlafaxina puede '
          f'actuar solo como serotoninérgico ({ar}).'),
         ('El tricíclico, aparte', f'GENDEP sí incluyó uno, pero solo 468 de los 811 pacientes se asignaron al azar ({uh}). La ventaja del tricíclico se discute en la {p("respuesta")}.'),
@@ -209,7 +210,7 @@ def subtipos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E3', 'Entre antidepresivos de primera línea, saber si la depresión es melancólica, ansiosa o atípica no ayuda a escoger uno.'),
         ('Qué no demuestra', 'Límite', 'Que ningún subtipo importe. iSPOT-D no incluyó la forma psicótica, los IMAO ni la terapia electroconvulsiva, y duró ocho semanas.'),
-        ('Para la consulta', 'Orientación', 'Entre fármacos parecidos deciden los efectos adversos y la preferencia. Lo que cambia el plan es la psicosis, la mixticidad o la catatonia.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -243,7 +244,7 @@ def costes(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2 y E4', 'Los antidepresivos se distinguen por su efecto en el peso, la tensión y el pulso. El bupropión es el más favorable para el peso.'),
         ('Qué no demuestra', 'Límite', 'Que el promedio prediga lo que le pasará a una persona. La vida sexual se ha medido peor que el peso, y las pruebas son de certeza baja.'),
-        ('Para la consulta', 'Orientación', 'Peso, tensión y vida sexual se anotan antes de empezar. Sin ese punto de partida, el efecto adverso se confunde después con la depresión.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -284,7 +285,7 @@ def triciclicos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Mecanicista · E6', 'El nombre de la clase describe una estructura química. Dentro caben un inhibidor de la serotonina y otro de la noradrenalina.'),
         ('Qué no demuestra', 'Límite', 'Que una afinidad sea un efecto. Bloquear un receptor en el laboratorio no asegura que ocurra a la dosis clínica, ni que mejore el ánimo.'),
-        ('Para la consulta', 'Orientación', 'Se mide la concentración cuando falta respuesta, hay efectos adversos o se añade un inhibidor de CYP2D6. Un electrocardiograma previo es prudente.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Hawton 2010',))
     h.franja('Toxicidad en la sobredosis', 'En Inglaterra, la letalidad de las intoxicaciones fue mucho mayor con los tricíclicos (índice de 13,8) que con la venlafaxina (2,5), la mirtazapina (1,9, con solo 18 muertes) o los ISRS (0,5). Entre los tricíclicos, los más tóxicos fueron la dosulepina y la doxepina ({0}).'.format(*fr),
              'Empírica · E4', '{0} (2000-2006, 2010; E4)'.format(*fr))
@@ -331,7 +332,7 @@ def tricensayos(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Los tricíclicos superan al placebo a corto plazo y se toleran peor que los ISRS. En el ingresado podrían ser más eficaces.'),
         ('Qué no demuestra', 'Límite', 'Que su ventaja compense el riesgo. Ningún ensayo del metaanálisis pasó de doce semanas, y la certeza fue baja o muy baja.'),
-        ('Para la consulta', 'Orientación', 'En quien tiene ideas suicidas se dispensa para pocos días o se elige otro fármaco. La nortriptilina es la opción de la clase con mejor balance.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -374,7 +375,7 @@ def imao(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2 y E3', f'Son antidepresivos eficaces. En la depresión atípica, la fenelzina ganó a la imipramina ({p("atipica")}).'),
         ('Qué no demuestra', 'Límite', f'Que sean mejores en la depresión resistente. Hay muy pocos ensayos con esos pacientes, y también pocos en la atípica ({gp}).'),
-        ('Para la consulta', 'Orientación', 'Solo con quien pueda seguir la dieta y enseñar una lista de fármacos prohibidos en cada urgencia. En España, la fenelzina no está registrada.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -405,7 +406,7 @@ def mirtazapina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Actúa pronto. En la red de Cipriani su razón frente al placebo fue de 1,89, la segunda más alta ({ci}).'),
         ('Qué se discute', 'E2', f'Si esa rapidez es ánimo o sueño. Dormir y comer mejor puntúan en las escalas. Los ensayos no separan ambas cosas.'),
-        ('Para la consulta', 'Orientación', 'Encaja en quien ha perdido peso y no duerme. Se evita en la depresión con hiperfagia y riesgo metabólico, y el peso se revisa al mes.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Berling 2014',))
     h.franja('Más segura en la sobredosis', 'En 89 sobredosis de mirtazapina sola no hubo muertes, arritmias, convulsiones ni QT prolongado. Hubo taquicardia en un tercio y una somnolencia leve o moderada; nadie precisó cuidados intensivos ({0}). Con otros fármacos, la gravedad dependió de lo que se tomó a la vez.'.format(*fr),
              'Serie de casos · E5', '{0} (89, 2014; E5)'.format(*fr))
@@ -413,7 +414,7 @@ def mirtazapina(c, n):
 
 
 def trazodona(c, n):
-    fd, ae, ap, pa, ma, ci, ca, hu, dm, cm, we = _k(n, 'FDA trazodona', 'AEMPS Deprax', 'FDA aprobaciones', 'Papakostas 2007', 'Martiadis 2026', 'Cipriani 2018', 'Lam 2024', 'Husak 2022', 'de Meester 2001', 'Campleman 2020', 'Wen 2025')
+    fd, ae, ap, pa, ma, ci, ca, hu, dm, cm, we, ho = _k(n, 'FDA trazodona', 'AEMPS Deprax', 'FDA aprobaciones', 'Papakostas 2007', 'Martiadis 2026', 'Cipriani 2018', 'Lam 2024', 'Husak 2022', 'de Meester 2001', 'Campleman 2020', 'Wen 2025', 'Horowitz 2023')
     h = Hoja(c, n, CAP, 'Trazodona: dosis baja para dormir, dosis alta para la depresión',
              'La afinidad sugiere por qué. El receptor 5-HT2A se alcanza con diez veces menos concentración que el transportador de serotonina, que necesita dosis altas.',
              f'F · {fd} (única fuente de Ki), {ae}, {ap}  |  E · {pa} (9 comparaciones, 988 pacientes, 2007; E2), {ma} (5 ensayos, 1.329, 2026; E2), {ci} (2018; E2), {ca} (2024; E1)')
@@ -431,14 +432,14 @@ def trazodona(c, n):
         ('Dosis antidepresiva', f'Se empieza con 100 a 150 mg y se llega a 400 en consulta y a 600 en el hospital ({fd}, {ae}). El uso como hipnótico, a dosis menores, no figura en ninguna de las dos fichas.'),
         ('El metabolito', f'CYP3A4 la convierte en mCPP. Un inhibidor potente de esa enzima aumenta su concentración ({fd}).'),
         ('En sobredosis, el corazón', f'Prolonga el QT ({cm}) y puede causar arritmias graves ({ae}), a veces mortales ({dm}). La mayoría de las intoxicaciones fueron leves; el riesgo aumentó con la dosis ({hu}).'),
-        ('Náuseas y retirada', f'No causa más náuseas que el placebo ({we}). En la práctica, la retirada es moderada (E6); se reduce poco a poco ({ae}).')], 12.4, 17.4)
+        ('Náuseas y retirada', f'No causa más náuseas que el placebo ({we}). Una revisión con pocos datos sitúa su retirada entre las menos graves y frecuentes ({ho}). Se reduce poco a poco ({ae}).')], 12.3, 16.6)
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Es un antidepresivo cuando se usa a dosis plenas. Frente a otros, está entre los menos eficaces de la red de Cipriani ({ci}).'),
         ('Qué no demuestra', 'Límite', 'Que tomar 50 o 100 mg para dormir trate la depresión. A esa dosis no hay prueba de efecto antidepresivo en las fuentes revisadas.'),
-        ('Para la consulta', 'Orientación', 'A dosis de hipnótico no es un segundo antidepresivo. Se avisa del mareo al levantarse y del priapismo. Con riesgo suicida se prescriben cantidades pequeñas.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Fagiolini 2023', 'Khazaie 2015', 'Wang 2025'))
     h.franja('Afecta poco a la función sexual', 'Lo recoge una revisión reciente ({0}). En un ensayo con 195 pacientes la alteró menos que la fluoxetina y la sertralina ({1}). En una red, los problemas de eyaculación fueron tan frecuentes como con placebo ({2}). Puede causar priapismo, muy raro: es una urgencia y obliga a suspenderla.'.format(*fr),
-             'Ensayos · E2 y E3; experto · E6', f'{fr[0]} (E6), {fr[1]} (E3), {fr[2]} (E2), {hu} (E4), {cm} (E4), {dm} (E5), {we} (E2)')
+             'Ensayos · E2 y E3; experto · E6', f'{fr[0]} (E6), {fr[1]} (E3), {fr[2]} (E2), {hu} (E4), {cm} (E4), {dm} (E5), {we} (E2), {ho} (2023; E6)')
     c.showPage()
 
 
@@ -473,7 +474,7 @@ def vortioxetina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Supera al placebo: razón de respuesta de 1,35 (1,22 a 1,49). Las dosis más altas tienden a dar más ({ko}, {io}).'),
         ('Qué no demuestra', 'Límite', f'Que sea superior. Cochrane consideró su lugar poco claro, con pruebas de calidad baja o muy baja ({ko}).'),
-        ('Para la consulta', 'Orientación', 'Tiene sentido cuando importan la concentración o el sexo, y a dosis no máximas. En el metabolizador lento de CYP2D6 el tope son 10 mg.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -508,7 +509,7 @@ def agomelatina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', f'Supera al placebo y no se distingue de otros antidepresivos. Fue uno de los dos que se abandonan menos que el placebo ({ci}).'),
         ('Qué no demuestra', 'Límite', 'Que regular el ritmo sea la causa de la mejoría. El adelanto de fase se ha observado, y su relación con el ánimo es una hipótesis.'),
-        ('Para la consulta', 'Orientación', 'Sin la analítica previa no se empieza. Conviene en quien rechaza la sedación, el peso o la disfunción sexual, y se pregunta por el alcohol.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -552,7 +553,7 @@ def duloxetina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Es un antidepresivo eficaz de primera línea. En la recaptación de noradrenalina es mucho más potente que la venlafaxina en el laboratorio.'),
         ('Qué se discute', 'Regulatoria', 'Si alivia el dolor crónico sin depresión. Estados Unidos autorizó la fibromialgia y Europa no.'),
-        ('Para la consulta', 'Orientación', 'Es una opción razonable cuando coinciden depresión y dolor neuropático. Se vigilan la tensión y la glucosa, y se retira despacio.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -587,7 +588,7 @@ def esketamina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'Alivia la depresión resistente en cuatro semanas, y continuar reduce las recaídas. El tamaño medio es moderado.'),
         ('Qué no demuestra', 'Límite', f'Que el paciente ignore lo que recibe: la disociación lo delata. Con 84 mg fijos y desde los 65 años, la diferencia no fue significativa ({em}).'),
-        ('Para la consulta', 'Orientación', f'Se reserva a dos fracasos bien documentados. Antes se miden la tensión y se pregunta por aneurisma, psicosis y consumo. En bipolares, véase el Atlas, p. 818.')])
+        consulta(h)])
     gi, = _k(n, 'Gill 2025')
     h.franja('El óxido nitroso', f'De siete ensayos con 247 participantes, los tres de una sola inhalación al 50 % dieron 3,3 puntos menos de depresión a las 24 horas (IC 95 %: 1,6 a 5,1). A la semana la diferencia, de 1,5 puntos, ya no era '
              f'significativa (−1,0 a 4,1). Es también un antagonista NMDA, aún en investigación ({gi}).', 'Respaldada por ensayo · E2', f'{gi} (7 ensayos, 2025; E2)')
@@ -618,7 +619,7 @@ def terapias(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'La psicoterapia estructurada mejora la depresión. Ninguna de las estudiadas se separa con claridad de las otras.'),
         ('Qué no demuestra', 'Límite', 'Que todas sirvan a todos. La revisión de vida tiene pocos ensayos, casi siempre en mayores, y la psicodinámica se abandona más que el cuidado habitual.'),
-        ('Para la consulta', 'Orientación', 'Pesan más la formación del terapeuta, la alianza y lo que la persona prefiere que la escuela. Un fracaso con una terapia no descarta otra.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Fonagy 2015', 'Karyotaki 2021'))
     h.franja('La larga y la de internet', 'En 129 pacientes con depresión resistente, dos años después de una terapia psicoanalítica larga persistía la remisión parcial en el 30,0 %, y en el 4,4 % con el tratamiento habitual ({0}). Por internet, la terapia guiada superó a la no guiada en 0,8 puntos del PHQ-9 ({1}).'.format(*fr),
              'Ensayos · E2 y E3', '{0} (2015; E3), {1} (39 ensayos, 2021; E2)'.format(*fr))
@@ -626,10 +627,10 @@ def terapias(c, n):
 
 
 def anadir(c, n):
-    zh, ba, cr, gu, ca = _k(n, 'Zhou 2015', 'Bai 2025', 'Carter 2020', 'Guo 2024', 'Lam 2024')
+    zh, ba, cr, gu, ca, bg = _k(n, 'Zhou 2015', 'Bai 2025', 'Carter 2020', 'Guo 2024', 'Lam 2024', 'Barroilhet 2020')
     h = Hoja(c, n, CAP, 'Cuando el primero falla, añadir vence a cambiar',
              'Cambiar de fármaco no ha superado a seguir con el mismo. Añadir otro sí mejora la respuesta, y el precio es la tolerancia.',
-             f'E · {zh} (red, 48 ensayos, 6.654 pacientes, 2015; E2), {ba} (23 ensayos, 10.679, 2025; E2), {cr} (2020; E2), {gu} (red, 72 ensayos, 12.105, 2024; E2), {ca} (CANMAT, 2024; E1)')
+             f'E · {zh} (red, 48 ensayos, 6.654 pacientes, 2015; E2), {ba} (23 ensayos, 10.679, 2025; E2), {cr} (2020; E2), {gu} (red, 72 ensayos, 12.105, 2024; E2), {ca} (CANMAT, 2024; E1), {bg} (revisión, 2020; E6)')
     h.panel(M0, T0, XF, T1, f'Respuesta al añadir, frente a añadir placebo: razón de posibilidades e intervalo ({zh})')
     _bosque(h, 170, 420, 200, 30, [('Quetiapina', None, 1.92, 1.39, 3.13, SALVIA), ('Aripiprazol', None, 1.85, 1.27, 2.27, SALVIA), ('Hormona tiroidea', None, 1.84, 1.06, 3.56, SALVIA),
                                    ('Litio', None, 1.56, 1.05, 2.55, SALVIA)], .8, 4, (1, 2, 4), 1)
@@ -641,23 +642,70 @@ def anadir(c, n):
     for y, l, s in [(490, 'Primera', 'Aripiprazol (2 a 10 mg) y brexpiprazol (0,5 a 2 mg).'),
                     (513, 'Segunda', 'Quetiapina (150 a 300 mg), litio (0,5 a 0,8 mmol/l), T3 (25 a 50 µg), olanzapina, risperidona, cariprazina, bupropión, mirtazapina, mianserina, modafinilo, esketamina '
                      'intranasal y ketamina intravenosa.'),
-                    (556, 'Tercera', 'Tricíclicos y otros antidepresivos, estimulantes, lamotrigina, pramipexol, ziprasidona y ketamina por otras vías. Los psicodélicos, solo en investigación. El cannabis no se '
+                    (556, 'Tercera', f'Tricíclicos y otros antidepresivos, estimulantes, lamotrigina ({p("lamotrigina")}), pramipexol, ziprasidona y ketamina por otras vías. Los psicodélicos, solo en investigación. El cannabis no se '
                      'recomienda.')]:
         h.t(M0 + 18, y, l, NEG, 11.6, VINO)
         h.parrafo(M0 + 96, y, XF - 18 - M0 - 96, s, REG, 11.2, 15.4, TINTA, 3)
+    h.linea(M0 + 18, 582, XF - 18, 582)
+    h.t(M0 + 18, 599, 'Litemia', NEG, 11.6, SALVIA)
+    h.parrafo(M0 + 96, 599, XF - 18 - M0 - 96, f'La guía da de 0,5 a 0,8 mmol/l. Una revisión propone 0,6, con un intervalo de 0,4 a 1,0: se empieza entre 0,4 y 0,6, y se sube si no hay respuesta. '
+              f'Reconoce que los datos sobre litemias bajas no son definitivos ({bg}; E6).', REG, 11.2, 15.4, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
         ('Antes de añadir', 'Se comprueban el diagnóstico, la dosis, el tiempo, la toma real, el alcohol y la enfermedad médica. Muchas resistencias son otra cosa.'),
         ('Cambiar', f'CANMAT concluye que cambiar no supera a continuar, y que añadir supera a cambiar ({ca}). Se cambia si el primero no aporta nada o no se tolera.'),
         ('Antipsicóticos', f'El efecto medio es pequeño: de 0,11 a 0,28 desviaciones. El aripiprazol ofrece el mejor equilibrio ({ba}).'),
-        ('Los que más prometen', f'Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina ({gu}). Otra dio el mayor efecto a los que actúan en el receptor NMDA ({cr}). Reúnen ensayos muy distintos. La psilocibina, en la {p("psilocibina")}.'),
+        ('Los que más prometen', f'Una red reciente sitúa arriba la TEC, la ketamina, la esketamina y la psilocibina ({gu}). Otra dio el mayor efecto a los que actúan en el receptor NMDA ({cr}). Reúnen ensayos muy distintos. La psilocibina, en la {p("psilocibina")}; otros, en la {p("investigacion")}.'),
         ('Monografías', 'Atlas clínico-geométrico: litio, pp. 687–698; aripiprazol, 714–717; quetiapina, 730–733; brexpiprazol, 746–749; bupropión, 761–764; hormona tiroidea, 777–780.')], 12.4, 17.4)
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E2', 'Un antipsicótico atípico, el litio o la hormona tiroidea mejoran la respuesta. Quetiapina, olanzapina, aripiprazol y litio se abandonan más que el placebo.'),
         ('Qué no demuestra', 'Límite', f'Que el orden de una red sea el orden real. Tampoco qué hacer después del segundo fracaso: en STAR*D la remisión cae a cada paso ({p("estrella")}).'),
-        ('Para la consulta', 'Orientación', 'Quien respondió a medias pide añadir. Quien no notó nada pide cambiar. En ambos casos se fija una fecha para retirar lo que no sirvió.')])
+        consulta(h)])
     ra, ml = _k(n, 'Malhi 2020', 'Malhi 2026')
     h.franja('El orden de los pasos', f'La guía de Australia y Nueva Zelanda propone subir la dosis, después añadir y por último cambiar, y repetir el ciclo con al menos tres antidepresivos antes de la TEC, que se adelanta si hay psicosis ({ra}). El '
              f'seminario de The Lancet reserva añadir para la respuesta parcial y reconoce que en la práctica se cambia más a menudo ({ml}).', 'Guía · E1; experto · E6', f'{ra} (RANZCP, 2020; E1), {ml} (2026; E6)')
+    c.showPage()
+
+
+def lamotrigina(c, n):
+    ar, go, so, bb, sa, bo, nm = _k(n, 'Arnone 2025', 'Goh 2019', 'Solmi 2016', 'Barbee 2011', 'Santos 2008', 'Barbosa 2003', 'Normann 2002')
+    h = Hoja(c, n, CAP, 'Lamotrigina: dos metaanálisis que se contradicen',
+             'Uno halla que añadirla mejora la depresión unipolar resistente. El otro, seis años posterior y con ensayos sin publicar, no encuentra diferencia con el placebo, ni sola ni añadida.',
+             f'E · {ar} (24 ensayos, 2025; E2), {go} (8, 2019; E2), {so} (18, 2016; E2), {bb} (96 pacientes, 2011; E3), {sa} (34, 2008; E3), {bo} (23, 2003; E3), {nm} (40, 2002; E3)')
+    h.panel(M0, T0, XF, T1, 'Lamotrigina en el episodio agudo de la depresión unipolar: lo que dice cada metaanálisis')
+    a, b, w = M0 + 104, 460, 296
+    h.t(a, 184, f'Goh y colaboradores, 2019 ({go})', NEG, 12.6, SALVIA)
+    h.t(b, 184, f'Arnone y colaboradores, 2025 ({ar})', NEG, 12.6, VINO)
+    y = 205
+    for l, s, t, k in [('Pregunta', 'Añadirla a un antidepresivo en la depresión resistente.', 'Darla sola, o añadirla a un ISRS.', 1),
+                       ('Ensayos', '8 doble ciego, 677 pacientes. Seis son chinos.', 'Sola, 4 ensayos (395 y 394 pacientes), tres de ellos sin publicar. Añadida, 3 ensayos.', 2),
+                       ('Resultado', 'Mejora significativa en la escala de Hamilton y en la respuesta.', 'Sin diferencia significativa con el placebo, ni sola ni añadida.', 2),
+                       ('Por origen', 'Los seis chinos, a favor. Los otros dos, sin diferencia significativa.', 'No incluye los chinos: sus búsquedas no permitían localizarlos.', 2)]:
+        h.t(M0 + 18, y, l, NEG, 11.4, CIRUELA)
+        h.parrafo(a, y, w, s, REG, 11.2, 15, TINTA, k)
+        h.parrafo(b, y, w, t, REG, 11.2, 15, TINTA, k)
+        y += 15 * k + 8
+    h.linea(M0 + 18, 334, XF - 18, 334)
+    h.t(M0 + 18, 354, 'Sola: diferencia de medias estandarizada frente a placebo e intervalo del 95 %', NEG, 12.2, CIRUELA)
+    _bosque(h, 250, 340, 380, 25, [(f'Arnone, 2025 ({ar})', '', .10, -.20, .41, VINO), (f'Solmi, 2016 ({so})', '', .06, -.28, .41, GRIS)], -.6, .6, (-.5, 0, .5), 0, False)
+    h.t(M0 + 18, 456, 'Añadida: razón de respuesta frente a placebo e intervalo del 95 %', NEG, 12.2, CIRUELA)
+    _bosque(h, 250, 340, 482, 25, [(f'Arnone, 2025 ({ar})', '', .95, .73, 1.23, VINO), (f'Solmi, 2016 ({so})', '', 1.13, .80, 1.60, GRIS)], .5, 2, (.5, 1, 2), 1)
+    h.parrafo(M0 + 18, 560, XF - M0 - 36, f'A la derecha de la línea, a favor de la lamotrigina. Solmi publicó su diferencia con el signo contrario, y sus dos datos se toman de {ar}. El resumen de Goh no da '
+              'la magnitud del efecto, y por eso no figura en el gráfico.', REG, 11, 15, GRIS, 2)
+    h.parrafo(M0 + 18, 597, XF - M0 - 36, f'Al reunir la depresión unipolar y la bipolar, Solmi sí halló un efecto pequeño (0,15; 0,02 a 0,27), sin diferencia entre las dos. Solo 187 de sus 2.152 pacientes procedían de '
+              f'ensayos en depresión unipolar ({so}).', REG, 11, 15, GRIS, 2)
+    h.columna(XT, T0, M1, T1, [
+        ('El ensayo mayor', f'En 96 pacientes resistentes, añadirla a la paroxetina durante diez semanas no superó al placebo en la MADRS. Los análisis secundarios la favorecieron en los más graves y en quienes terminaron ({bb}).'),
+        ('Los pequeños', f'Tres ensayos de 23, 40 y 34 pacientes tampoco hallaron diferencia en la escala principal. En dos mejoraron medidas secundarias ({bo}, {nm}, {sa}).'),
+        ('Una clasificación discrepante', f'Arnone cuenta como monoterapia un ensayo cuyos autores describen como potenciación ({sa}).'),
+        ('A quién beneficiaría', f'En Goh el efecto fue mayor con más gravedad, con más duración y al añadirla a un ISRS que a un dual ({go}).'),
+        ('Después del episodio', f'No hay ensayos de mantenimiento en la depresión unipolar ({ar}). Para la bipolar, Atlas clínico-geométrico, pp. 726–729.')], 12.2, 16.6)
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Respaldada por ensayo · E2', 'Que el resultado depende de qué ensayos se reúnen: con los chinos es favorable, y sin ellos no difiere del placebo.'),
+        ('Qué no demuestra', 'Límite', 'Cuál de los dos conjuntos se acerca más al efecto real. Ninguno de los dos reúne los ensayos chinos y los que quedaron sin publicar.'),
+        consulta(h)])
+    sc, ca = _k(n, 'Schindler 2007', 'Calabrese 2002')
+    h.franja('Exantema y otros fármacos', f'En doce estudios de trastornos del ánimo hubo exantema benigno en el 8,3 % con lamotrigina y en el 6,4 % con placebo, y un caso leve de síndrome de Stevens-Johnson ({ca}). No se distinguió de la '
+             f'desipramina ({ar}). Frente al litio, en un ensayo abierto de 34 pacientes, remitió el 23 y el 18 % ({sc}).', 'Respaldada por ensayo · E2 y E3', f'{ca} (2002; E2), {sc} (34, 2007; E3)')
     c.showPage()
 
 
@@ -695,11 +743,11 @@ def cabeza(c, n):
         ('Qué ganó la esketamina', f'Casi diez puntos más de remisión a las ocho semanas (P = 0,003), y siete y medio en quienes remitieron sin recaer después ({re}).'),
         ('Qué ganó la quetiapina', f'Menos síntomas a lo largo de un año que con el litio. Los dos se dejaron por igual ({cl}).'),
         ('En el mayor', f'Añadir aripiprazol mejoró el bienestar 2,79 puntos más que cambiar a bupropión (0,56 a 5,02). Las caídas fueron más frecuentes al añadir bupropión ({le}, {p("mayores")}).'),
-        ('El litio, en otro sitio', 'El Atlas clínico-geométrico recoge su efecto en la depresión recurrente y el suicidio (pp. 688 y 827–830).')])
+        ('El litio, en otro sitio', 'El Atlas clínico-geométrico recoge su efecto en la prevención de la depresión bipolar y del suicidio (pp. 688 y 827–830).')])
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'La esketamina logra más remisiones que la quetiapina, y la quetiapina alivia algo más que el litio a un año.'),
         ('Qué no demuestra', 'Límite', 'Que la cadena se cumpla. Son tres poblaciones distintas, y nadie ha comparado la esketamina con el litio en estos ensayos. Incluso el mejor deja sin remitir a siete de cada diez.'),
-        ('Para la consulta', 'Orientación', 'La quetiapina es accesible y engorda. La esketamina pide medios. El litio exige analíticas y conserva su sitio si hay recurrencias o riesgo suicida.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Ekstrand 2022',))
     h.franja('Ketamina o electroconvulsiva', 'En 186 pacientes ingresados remitió el 63 % con terapia electroconvulsiva y el 46 % con ketamina intravenosa. En los doce meses siguientes recayó el 63 y el 70 % de quienes habían remitido, sin diferencia significativa ({0}).'.format(*fr),
              'Respaldada por ensayo · E3', '{0} (186, 2022; E3)'.format(*fr))
@@ -733,10 +781,110 @@ def psilocibina(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Respaldada por ensayo · E3', 'Una dosis con apoyo psicológico reduce los síntomas durante semanas frente a comparaciones que el paciente reconoce.'),
         ('Qué no demuestra', 'Límite', f'Que supere a un antidepresivo corriente, ni cuánto se debe a la sustancia. El ensayo frente a escitalopram no halló diferencias en su objetivo principal ({ch}).'),
-        ('Para la consulta', 'Orientación', 'A quien pregunta se le explica que fuera de un ensayo no hay pauta segura. Se indaga en psicosis y bipolaridad, propias y familiares, y en la automedicación.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Lii 2023', 'Jelovac 2025a'))
     h.franja('Lo mismo pasa con la ketamina', 'Administrada durante una anestesia, que oculta sus efectos, no superó al placebo en 40 pacientes: −5,8 puntos en la MADRS (IC 95 %: −13,3 a 1,6) ({0}). En 62 ingresados, una serie de infusiones no superó al midazolam: −3,2 puntos (−8,5 a 2,2) ({1}).'.format(*fr),
              'Respaldada por ensayo · E3', '{0} (40, 2023; E3), {1} (KARMA-Dep 2, 2025; E3)'.format(*fr))
+    c.showPage()
+
+
+def farmacogenetica(c, n):
+    wa, lu, ca = _k(n, 'Wang 2023', 'Lucido 2025', 'Lam 2024')
+    h = Hoja(c, n, CAP, 'Elegir el antidepresivo por los genes: ventaja breve, perdida a los seis meses',
+             'Once ensayos compararon el tratamiento guiado por una prueba farmacogenética con el habitual. La remisión fue más frecuente a las 8 y 12 semanas, y no a las 24. Casi todos tenían dinero de la industria.',
+             f'E · {wa} (11 ensayos, 5.347 pacientes, 2023; E2), {lu} (2025; E6), {ca} (CANMAT, 2024; E1)')
+    h.panel(M0, T0, XF, T1, f'Tratamiento guiado frente al habitual (OR e intervalo del 95 %; {wa})')
+    x0, an = 290, 300
+    X = lambda v: x0 + an * (math.log(v) - math.log(.7)) / (math.log(9) - math.log(.7))
+    for q in (1, 2, 4, 8):
+        h.linea(X(q), 192, X(q), 578, GRIS if q == 1 else mezcla(HUMO, .5), 1.1 if q == 1 else .7)
+        h.t(X(q), 593, str(q), REG, 9.8, GRIS, 'c')
+    h.t(M0 + 18, 188, 'Respuesta', NEG, 12.4, AZUL)
+    _bosque(h, x0, an, 206, 27, [
+        ('Semana 4', '2 ensayos, 2.261 personas', 1.12, .89, 1.41, GRIS), ('Semana 8', '8 ensayos, 4.328', 1.32, 1.15, 1.53, AZUL),
+        ('Semana 12', '4 ensayos, 2.814', 1.36, 1.15, 1.62, AZUL), ('Semana 24', '2 ensayos, 2.252', 1.16, .96, 1.41, GRIS)], .7, 9, (), 1, base=300)
+    h.t(M0 + 18, 322, 'Remisión', NEG, 12.4, SALVIA)
+    _bosque(h, x0, an, 340, 27, [
+        ('Semana 4', '2 ensayos, 2.261 personas', 1.26, .93, 1.72, GRIS), ('Semana 8', '8 ensayos, 3.971', 1.58, 1.31, 1.92, SALVIA),
+        ('Semana 12', '5 ensayos, 2.664', 2.23, 1.23, 4.04, SALVIA), ('Semana 24', '2 ensayos, 2.252', 1.06, .83, 1.34, GRIS)], .7, 9, (), 1, base=434)
+    h.t(M0 + 18, 456, 'Remisión hasta la semana 12', NEG, 12.4, CIRUELA)
+    _bosque(h, x0, an, 478, 27, [
+        ('Lo pagó todo la industria', '3 ensayos, 290 personas', 4.89, 2.81, 8.52, VINO), ('Lo pagó en parte', '6 ensayos, 3.929', 1.57, 1.30, 1.90, OCRE),
+        ('Un solo centro', '3 ensayos, 268', 3.96, 2.32, 6.78, VINO), ('Varios centros', '7 ensayos, 4.022', 1.62, 1.34, 1.95, OCRE)], .7, 9, (), 1, base=572)
+    h.t(X(1) + 2, 613, 'más de 1: mejor con la prueba. En gris, diferencias no significativas', REG, 10.4, GRIS)
+    h.columna(XT, T0, M1, T1, [
+        ('Qué se comparó', 'La prueba lee variantes de CYP2D6, CYP2C19 y otros genes, y ordena los fármacos. Cada ensayo usó la suya, y el número de genes cambia mucho de una a otra.'),
+        ('Llegar antes, no más lejos', f'Los autores lo interpretan como un atajo: se descarta antes el fármaco inadecuado, pero a los seis meses la remisión ya no difiere ({wa}).'),
+        ('Quién paga', f'De los once ensayos, solo uno no recibió dinero de la industria. La ventaja fue mayor en los que pagó por completo, pequeños ({wa}).'),
+        ('Otros sesgos', f'En el ensayo mayor los pacientes sabían su grupo. Los autores admiten análisis por protocolo, que puede exagerar el efecto ({wa}).'),
+        ('En la resistente', f'Una revisión calcula unas 19 personas analizadas por cada remisión añadida ({lu}).')])
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Empírica · E2', 'Con la prueba remiten más pacientes a las 8 y 12 semanas. A las 4 y a las 24, la diferencia no es significativa.'),
+        ('Qué no demuestra', 'Límite', 'Que convenga pedirla a todos, ni que sea rentable. La coste-efectividad sigue sin aclararse, y cada prueba comercial usa su propio método.'),
+        consulta(h)])
+    h.franja('Las guías no coinciden', f'CANMAT no recomienda la prueba de rutina ({ca}). Según el metaanálisis, la FDA advirtió de la validez y los posibles daños de estos paneles, mientras que guías neerlandesas y francesas los consideran útiles en potencia ({wa}).',
+             'Guía E1; E2', f'genes candidatos: {p("candidato")}')
+    c.showPage()
+
+
+def investigacion(c, n):
+    lu, go = _k(n, 'Lucido 2025', 'Goodwin 2022')
+    h = Hoja(c, n, CAP, 'Fármacos en investigación: muchos candidatos y pocos resultados firmes',
+             'Los registros de ensayos de Estados Unidos y Europa reunían 50 ensayos en depresión resistente a finales de 2024. El glutamato aporta más compuestos que ninguna otra vía, y varios ya han fracasado.',
+             f'E · {lu} (búsqueda en registros, cerrada el 15 de diciembre de 2024; E6), {go} (2022; E3)')
+    h.panel(M0, T0, XF, T1, f'Resultado frente a la comparación, en depresión resistente o con respuesta insuficiente ({lu})')
+    G, S, O, V = 'GLUTAMATO', SALVIA, OCRE, VINO
+    filas = [
+        (G, 'Dextrometorfano y bupropión', '312', O, 'No superior a bupropión a las 6 semanas; sí en la primera'),
+        (G, 'Esmetadona', '62', O, 'Mejor en fase 2; análisis intermedio desfavorable en fase 3 *'),
+        (G, 'MIJ821', '70', O, 'Mejor a las 24 y 48 horas; no a las 6 semanas'),
+        (G, 'Óxido nitroso', '24', S, 'Mejor a las 2 semanas de una sola sesión; ensayo cruzado'),
+        (G, 'Rapastinel', '', V, 'Fracasó en tres ensayos de fase 3, tras una fase 2 favorable'),
+        (G, 'AV-101', '185', V, 'Sin eficacia como fármaco añadido'),
+        (G, 'Arketamina', '102', V, 'Sin diferencia con el placebo en fase 2 *'),
+        (G, 'Decoglurant', '', V, 'Sin eficacia demostrada'),
+        ('MONOAMINAS', 'Psilocibina, 25 mg', '233', S, f'Mejor que 1 mg en la semana 3 ({go})'),
+        ('MONOAMINAS', 'Lumateperona, añadida', '', S, 'Mejor que el placebo en fase 3'),
+        ('MONOAMINAS', 'Liafensina', '', O, 'Nula al principio; fase 2 favorable con un marcador genético *'),
+        ('INMUNIDAD', 'Infliximab', '', O, 'Sin diferencia global; señal a posteriori con PCR elevada'),
+        ('INMUNIDAD', 'Sirukumab, minociclina, celecoxib', '', V, 'Sin eficacia constante'),
+        ('OPIOIDES', 'Buprenorfina y samidorfán', '', V, 'La FDA rechazó la combinación en 2019'),
+        ('OPIOIDES', 'Aticaprant', '', V, 'No significativo; ensayo detenido por lentitud al reclutar'),
+        ('OREXINA', 'Seltorexant, añadido', '', S, 'Mejor en ensayos limitados, sobre todo con mal sueño; en fase 3')]
+    y0, paso = 212, 24.2
+    xn, xp, xd, xr = M0 + 122, 388, 408, 424
+    for x, s, al in ((xn, 'Fármaco', 'i'), (xp, 'Personas', 'd'), (xr, 'Resultado', 'i')):
+        h.t(x, 189, s, NEG, 11, GRIS, al)
+    cols = {G: CIRUELA, 'MONOAMINAS': AZUL, 'INMUNIDAD': OCRE, 'OPIOIDES': VINO, 'OREXINA': SALVIA}
+    grupos = list(dict.fromkeys(f[0] for f in filas))
+    for g in grupos:
+        idx = [i for i, f in enumerate(filas) if f[0] == g]
+        a, b = y0 + idx[0] * paso - 15, y0 + idx[-1] * paso + 7
+        h.caja(M0 + 14, a, XF - 14, b, mezcla(cols[g], .07), r=4)
+        h.caja(M0 + 14, a, M0 + 18, b, cols[g])
+        h.t(M0 + 26, (a + b) / 2 + 4, g, NEG, 10.4, cols[g])
+    for i, (g, f, k, col, s) in enumerate(filas):
+        y = y0 + i * paso
+        h.t(xn, y, f, MED, 11, TINTA, maxw=xp - xn - 24)
+        if k:
+            h.t(xp, y, k, REG, 10.8, GRIS, 'd')
+        h.punto(xd, y - 4, 5.6, col)
+        h.t(xr, y, s, REG, 10.8, TINTA, maxw=XF - 20 - xr)
+    yy = 613
+    for x, col, s in ((M0 + 22, S, 'superó'), (M0 + 84, O, 'solo en parte'), (M0 + 172, V, 'no superó')):
+        h.punto(x, yy - 4, 5, col)
+        h.t(x + 10, yy, s, REG, 10.4, GRIS)
+    h.t(XF - 20, yy, '* Conocido por una nota de prensa de la empresa', REG, 10.4, GRIS, 'd')
+    h.columna(XT, T0, M1, T1, [
+        ('Por qué fallan', f'Cada ensayo define la resistencia a su manera: unos cuentan la psicoterapia o la intolerancia como fracaso, y otros ponen un máximo ({lu}).'),
+        ('Resistentes que no lo son', 'Parte de los pacientes son falsos resistentes. El resto reúne mecanismos distintos, y un fármaco útil para unos pocos se pierde en la media.'),
+        ('Fuera de la resistente', f'Dextrometorfano con bupropión superó al placebo en 327 pacientes sin resistencia. La FDA lo aprobó en 2022 para la depresión mayor ({lu}).'),
+        ('Por síntoma', f'Otros 20 ensayos buscaban tratar la anhedonia, y 25, la ideación o la conducta suicidas ({lu}).'),
+        ('Otras láminas', f'Esketamina, {p("esketamina")}; psilocibina, {p("psilocibina")}; antiinflamatorios, {p("antiinflamatorio")}; anhedonia, {p("anhedonia")}; seltorexant, {p("sueno")}.')])
+    h.conclusiones(TC, 778, [
+        ('Qué demuestra', 'Consenso · E6', 'Una fase 2 favorable no garantiza la fase 3. Rapastinel aumentaba la plasticidad sináptica y no mejoró la depresión.'),
+        ('Qué no demuestra', 'Límite', 'El resultado actual de cada fármaco. Los datos llegan a enero de 2025, no se combinan en un metaanálisis y un autor declara vínculos con empresas.'),
+        consulta(h)])
     c.showPage()
 
 
@@ -744,7 +892,7 @@ def sintesis16(c, n):
     r = _r(n)
     sintesis(c, n, 'CAP. 16  ·  SÍNTESIS', 'Fármacos y psicoterapia: igualdad en la media, diferencias en el detalle',
              'Los antidepresivos y las psicoterapias se parecen en eficacia. Se distinguen en lo que cuestan y en unas pocas formas de depresión que piden otra cosa.',
-             'La elección empieza por la forma y la gravedad, sigue por lo que cada persona no quiere pagar en peso, sueño o sexo y termina con una fecha para decidir si sirve. Ningún paso de la escalera sustituye a revisar el diagnóstico.',
+             'CANMAT pide contar con la gravedad, el riesgo, la respuesta en episodios anteriores, la preferencia y la disponibilidad, y preguntar por los efectos adversos en dos semanas. Si el primer tratamiento falla, empieza por revisar el diagnóstico (%s).' % (r('Lam 2024'),),
              [('Establecido', [
                  ('En la depresión leve se empieza por psicoterapia. En la grave se combina con fármaco.', f'E1 · {r("Lam 2024")} · {p("eleccion")}'),
                  ('Ser melancólica, ansiosa o atípica no orienta entre los antidepresivos de primera línea.', f'E3 · {r("Arnow 2015")} · {p("subtipos")}'),
@@ -760,6 +908,8 @@ def sintesis16(c, n):
                   ('Cuánto aporta la vortioxetina a la cognición, una vez descontado el ánimo.', f'Ficha · {r("EMA Brintellix")} · {p("vortioxetina")}'),
                   ('Si la duloxetina trata el dolor crónico sin depresión. Las agencias discrepan.', f'Ficha · {r("FDA duloxetina", "EMA Cymbalta")} · {p("duloxetina")}'),
                   ('Si la psilocibina supera a un antidepresivo corriente cuando nadie va a ciegas.', f'E2 · {r("Williams 2026")} · {p("psilocibina")}'),
+                  ('Si añadir lamotrigina sirve en la depresión resistente. Dos metaanálisis se contradicen.', f'E2 · {r("Goh 2019", "Arnone 2025")} · {p("lamotrigina")}'),
+                  ('Si conviene elegir el antidepresivo por los genes. La ventaja no se mantiene a los seis meses.', f'E2 · {r("Wang 2023")} · {p("farmacogenetica")}'),
                   ('Cuánto del efecto de la esketamina se debe a que el paciente reconoce lo que recibe.', f'Interpretación · {p("esketamina")}')]),
               ('Abierto', [
                   ('Qué tratamiento conviene a cada forma. La mayoría de los ensayos no las separa.', p('matriz')),
@@ -770,4 +920,4 @@ def sintesis16(c, n):
                   ('Qué hacer tras el segundo fracaso. Las redes ordenan opciones que casi nadie ha comparado de frente.', f'E2 · {r("Zhou 2015", "Guo 2024")} · {p("estrella", "anadir", "cabeza")}'),
                   ('Si la trazodona a dosis de hipnótico tiene algún efecto sobre la depresión.', p('trazodona'))])],
              'Resumen de las %s' % p('eleccion', 'matriz', 'subtipos', 'costes', 'triciclicos', 'tricensayos', 'imao', 'mirtazapina', 'trazodona', 'vortioxetina', 'agomelatina', 'duloxetina', 'esketamina', 'terapias', 'anadir',
-                                     'cabeza', 'psilocibina'))
+                                     'lamotrigina', 'cabeza', 'psilocibina', 'farmacogenetica', 'investigacion'))

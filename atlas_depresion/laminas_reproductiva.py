@@ -5,6 +5,7 @@ A texto completo: Salk 2017, Schmidt 2017, Jespersen 2024, Wisner 2013, Yonkers 
 Deligiannidis 2021, Bromberger 2011, Gordon 2018. El resto se cita por su resumen."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_mixta import _pal
@@ -85,8 +86,7 @@ def diferencia(c, n):
          'la mayoría de los casos son chicas.'),
         ('Qué se discute', 'E4', 'Si la anticoncepción hormonal deprime. La asociación fue mayor entre los 15 y los 19 años, con RR 1,8 para la píldora combinada. Un registro '
          'no prueba causa (%s).' % sk),
-        ('Para la consulta', 'Orientación', 'En el varón irritable que bebe más o se arriesga, se explora depresión. En la adolescente, se pregunta por la relación '
-         'temporal con la regla y la anticoncepción.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -143,8 +143,7 @@ def premenstrual(c, n):
         ('Qué demuestra', 'Ensayo · E3', 'El desencadenante es el cambio de concentración. Con hormonas estables, el síntoma cedió desde el segundo mes en quienes habían '
          'mejorado con la supresión.'),
         ('Qué no demuestra', 'Límite', 'Son doce mujeres elegidas por responder. Y el 68 %% de los ensayos con ISRS tuvo financiación industrial (%s).' % je),
-        ('Para la consulta', 'Orientación', 'Primero el diario. Si los síntomas no desaparecen tras la regla, se piensa en una depresión que empeora con el ciclo, y '
-         'se trata como depresión.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -199,8 +198,7 @@ def perinatal(c, n):
          'hubo antes.'),
         ('Qué no demuestra', 'Límite', 'Que el 22,6 %% de las madres sea bipolar. La cifra es de mujeres con cribado positivo en un solo hospital de '
          'maternidad (%s).' % wi),
-        ('Para la consulta', 'Orientación', 'Antes de recetar un antidepresivo, se pregunta por manía e hipomanía propias y familiares. El 19,3 % de las positivas tenía '
-         'ideas de hacerse daño: se pregunta siempre.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -235,8 +233,7 @@ def embarazo(c, n):
          'ese aumento.'),
         ('Qué no demuestra', 'Límite', 'Nadie asignó al azar quién dejaba el fármaco. Y comparar hermanos corrige lo familiar compartido, pero no todo lo que cambia '
          'entre dos embarazos.'),
-        ('Para la consulta', 'Orientación', 'Se decide antes de la concepción si se puede. Con episodios graves previos, se mantiene lo que funcionó; con episodio leve y '
-         'remitido, cabe retirar despacio y con psicoterapia.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -308,8 +305,7 @@ def posparto(c, n):
          'última dosis.'),
         ('Qué no demuestra', 'Límite', 'Que sean mejores que un ISRS. El placebo ya redujo entre 12 y 14 puntos, y ningún ensayo de la figura siguió a las mujeres más '
          'de 45 días.'),
-        ('Para la consulta', 'Orientación', 'La sertralina sigue siendo un comienzo razonable si se da el pecho. La rapidez pesa cuando la madre está grave y no puede '
-         'esperar semanas; con riesgo inminente, se ingresa.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -360,8 +356,7 @@ def perimenopausia(c, n):
          'moderado.'),
         ('Qué se discute', 'E2 y E3', 'Si el estradiol es un antidepresivo. Los ensayos favorables suman 84 mujeres, y solo 26 de las 50 del segundo tenían depresión '
          'mayor (%s).' % so),
-        ('Para la consulta', 'Orientación', 'Antidepresivo o psicoterapia como en cualquier otra edad. El estradiol se valora con ginecología cuando hay sofocos o insomnio, y '
-         'como complemento.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -369,8 +364,7 @@ def sintesis9(c, n):
     r = _r(n)
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Sexo y vida reproductiva: importa el cambio, y también la historia',
              'Pubertad, ciclo, embarazo, parto y menopausia concentran riesgo. En cada etapa enferma una minoría, y casi siempre la historia previa ayuda a saber quién.',
-             'Las transiciones hormonales revelan en algunas mujeres una vulnerabilidad al cambio, y no una depresión de otra clase. Por eso se pregunta por la relación con cada '
-             'etapa y por la bipolaridad, y se trata según la gravedad y los episodios anteriores.', [
+             'En el trastorno disfórico premenstrual las hormonas son normales y la respuesta a su cambio no lo es (%s, %s). Tras un cribado positivo en el posparto, el 22,6 %% tenía un trastorno bipolar (%s). Dejar el antidepresivo en el embarazo pesa más si la depresión es grave o recurrente (%s).' % (r('Schmidt 1998'), r('Schmidt 2017'), r('Wisner 2013'), r('Bayrampour 2020'),), [
         ('Establecido', [
             ('La depresión mayor es casi dos veces más frecuente en mujeres. La diferencia es máxima entre los 13 y los 15 años, con una OR de 3,02.',
              'Empírica · E2 · %s · %s' % (r('Salk 2017'), p('diferencia'))),

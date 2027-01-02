@@ -171,9 +171,9 @@ def unityhet(n, part):
             'Los probandos procedían de registros hospitalarios y ambulatorios, no de la población; el mismo entrevistador evaluó casi '
             'siempre a los dos gemelos, y la potencia de algunos subanálisis fue escasa. Las cifras suecas usan otra muestra y otra '
             'definición.']),
-         dict(title='Lectura clínica', pill='I', body=[
-            'Una herencia común no impide que el curso difiera entre tipos, y unas diferencias de curso no prueban causas distintas. '
-            'Para el clínico, el tipo orienta el seguimiento; para el investigador, la frontera sigue abierta (P931).'])],
+         dict(title='Dos resultados a la vez', pill='E · H', body=[
+            'La herencia es del mismo orden con definiciones estrechas y amplias (P930), y el curso difiere entre los tipos I y II '
+            '(P848). Los criterios de frontera seguían en discusión en 1992 (P931).'])],
         'unityhet')
     _extra(it, 340, 'Heredabilidad estimada, en porcentaje',
            [('Noruega · TB I', 73, '73 %'), ('Noruega · TB I + II', 77, '77 %'), ('Noruega · TB I + II + ciclotimia', 71, '71 %'),

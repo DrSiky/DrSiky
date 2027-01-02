@@ -313,7 +313,7 @@ def carta(n, S):
     calib, esq, lect = S['cards']
     tc = card_row(it, [dict(title='Lo calibrado', pill='E', body=[calib]),
                   dict(title='Lo esquemático', pill='G', body=[esq]),
-                  dict(title='Lectura clínica', pill='I', body=[lect])],
+                  dict(title='Para la consulta', pill='E · F', body=[lect])],
              664.0, [(48, 405), (419, 776), (790, 1143)], tsize=12.5, bsize=9.8, lead=12.8)
     assert tc < 798, (S['title'], tc)
     return it
@@ -382,9 +382,9 @@ def curso01(n, part=None):
                'de los recuadros llevan su clave y su año.',
                CARD_G + ', y también la curva de funcionamiento. La línea gris discontinua dibuja la otra salida posible: un '
                'residuo subsindrómico que no se extingue.',
-               'Un episodio no define todavía un curso: el diagnóstico se revisa con cada episodio nuevo. Se busca el residuo, porque la '
-               'remisión completa es el objetivo, y las elevaciones previas no reconocidas, con un informante. La reclasificación tras '
-               'una hipomanía se dibuja en el curso 12 (p. %d).' % p(181)),
+               'Un primer episodio no excluye un curso bipolar: pasó a él el 3,9 %% el primer año (P568). CANMAT/ISBD '
+               'pide preguntar siempre por la manía y la hipomanía, que sin una entrevista completa o sin información de '
+               'terceros se escapan (P91). La reclasificación se dibuja en el curso 12 (p. %d).' % (p(181))),
     )
     return carta(n, S)
 
@@ -423,9 +423,9 @@ def curso02(n, part=None):
         cards=('Lo calibrado es la regla de recurrencia: cada intervalo dibujado supera los dos meses sin criterios (N4). Las cifras de '
                'los recuadros llevan su clave y su año.',
                CARD_G + '. La carta no sugiere que los intervalos se acorten ni que los episodios se alarguen con el tiempo.',
-               'Para hablar de recurrencia deben mediar dos meses sin criterios. Cada episodio nuevo reabre la pregunta bipolar: la '
-               'hipomanía rara vez se refiere de forma espontánea y se contrasta con un informante; si aparece, el curso se reclasifica '
-               '(curso 12).'),
+               'La recurrencia exige dos meses sin criterios (N4), y cada episodio nuevo añade riesgo de manía (P18). La '
+               'hipomanía no suele referirse si no se pregunta; la entrevista completa y la información de terceros '
+               'ayudan a establecerla (P91). Si aparece, el curso se reclasifica (curso 12).'),
     )
     return carta(n, S)
 
@@ -464,9 +464,9 @@ def curso03(n, part=None):
                'recuadros llevan su clave y su año; P58 y P59 proceden de muestras bipolares.',
                'La altura de la base, la duración de las exacerbaciones y la curva de funcionamiento son ilustrativas. La oscilación entre '
                'menor y subsindrómico no reproduce ninguna serie.',
-               'El curso persistente es la línea de base; las exacerbaciones que cumplen criterios de episodio mayor se recogen con los '
-               'especificadores (N4). Separar lo crónico de lo episódico cambia el objetivo. Ninguna elevación forma parte de este '
-               'curso.'),
+               'El curso persistente es la línea de base; las exacerbaciones que cumplen criterios de episodio mayor se '
+               'recogen con los especificadores (N4). La discapacidad aumenta con cada escalón de gravedad y empieza en '
+               'lo subsindrómico (P58). Ninguna elevación forma parte de este curso.'),
     )
     return carta(n, S)
 
@@ -507,9 +507,9 @@ def curso07(n, part=None):
         cards=('La regla: cuatro o más episodios en 12 meses, separados por remisión o por viraje de polaridad; las oscilaciones de horas '
                'o días no cuentan (N4; p. %d). Las cifras llevan clave y año.' % p(6),
                CARD_G + '. La exposición antidepresiva traduce una asociación de grupo del STEP-BD (P858), no una causa individual.',
-               'Es un especificador del curso, no un diagnóstico, y a menudo una fase transitoria. Antes de aceptarlo se revisan '
-               'antidepresivos, tiroides, sustancias y adherencia. Pruebas de tratamiento en las pp. %d–%d; resistencia, curso 27.'
-               % (p(143), p(146))),
+               'Es un especificador del curso (N4) y a menudo una fase transitoria (P11). CANMAT/ISBD considera '
+               'imprescindible estudiar el tiroides y suspender los antidepresivos, estimulantes y otros psicótropos que '
+               'contribuyan a ciclar (P91). Pruebas de tratamiento en las pp. %d–%d; resistencia, curso 27.' % (p(143), p(146))),
         accent=ELEC,
     )
     return carta(n, S)
@@ -553,8 +553,9 @@ def curso08(n, part=None):
                'depresiones con activación sigue P179 (28 frente a 14,5 semanas) y su origen depresivo, P184.',
                CARD_G + '. Las marcas de intento y la exposición antidepresiva ilustran asociaciones de grupo (P179, P176), no riesgos '
                'individuales.',
-               'La coocurrencia de ambos polos es un rasgo fenomenológico; sin el umbral formal se describe, pero no se codifica. Las '
-               'depresiones con activación duran más y concentran los intentos. Frecuencia y modelos: pp. %d–%d.' % (p(76), p(88))),
+               'La coocurrencia de ambos polos sin el umbral formal (N4) se describe, pero no se codifica. Las '
+               'depresiones con síntomas maníacos duraron más y tuvieron más intentos (P179). Ningún fármaco llega a la '
+               'primera línea para los rasgos mixtos (P142). Frecuencia y modelos: pp. %d–%d.' % (p(76), p(88))),
     )
     return carta(n, S)
 
@@ -595,8 +596,9 @@ def curso09(n, part=None):
         cards=('Lo calibrado son las reglas: la psicosis dentro del episodio no cambia el polo, la hipomanía no la admite y dos semanas sin '
                'episodio afectivo mayor plantean el esquizoafectivo (N4). Las cifras llevan clave y año.',
                CARD_G + ', y también la duración de la psicosis dentro de cada uno.',
-               'La psicosis se fecha respecto del episodio. Si solo aparece durante episodios afectivos, el curso sigue siendo afectivo; la '
-               'franja gris señala la pregunta que lo decide. Una depresión psicótica obliga a explorar el espectro bipolar (p. %d).' % p(117)),
+               'Si la psicosis solo aparece durante los episodios afectivos, el curso sigue siendo afectivo (N4); la '
+               'franja gris señala la pregunta que lo decide. En una depresión, la psicosis figura entre los rasgos que '
+               'orientan a bipolar, sin ser patognomónica (P63; p. %d).' % (p(117))),
     )
     return carta(n, S)
 
@@ -637,9 +639,9 @@ def curso10(n, part=None):
                '(P55) son de grupo; las cifras llevan clave y año.',
                'La duración de cada fase, la curva de sueño y la trayectoria alternativa son ilustrativas; la línea gris no representa '
                'la probabilidad de detener un pródromo.',
-               'El sueño es el primer signo dibujado y la manía llega después. Enseñar al paciente sus signos precoces y a pedir ayuda '
-               'alargó el tiempo hasta la recaída maníaca y la redujo un 30 %%, sin efecto sobre las depresivas (P55). Pródromos: p. %d.'
-               % p(148)),
+               'La alteración del sueño es el primer signo más frecuente de la manía (P52). Enseñar al paciente sus '
+               'signos precoces y a pedir ayuda alargó el tiempo hasta la recaída maníaca y la redujo un 30 %%, sin '
+               'efecto sobre las depresivas (P55). Pródromos: p. %d.' % (p(148))),
         accent=ELEC,
     )
     return carta(n, S)
@@ -682,8 +684,9 @@ def curso11(n, part=None):
                'diagnóstica; uno o dos signos de activación no bastan (N4). No hay un plazo universal de un mes.',
                'La forma de la curva, la duración de la exposición y la trayectoria alternativa son ilustrativas; no se asignan dosis ni '
                'tiempos de eliminación.',
-               'La cronología se reconstruye con fechas, no con impresiones. Si el síndrome remite al cesar la exposición, gana peso el '
-               'trastorno inducido; si la precede o persiste, el primario. Sustancias emergentes: p. %d; viraje: p. %d.' % (p(188), p(179))),
+               'El trastorno se atribuye por su cronología (N4): si remite al cesar la exposición, gana peso el '
+               'inducido; si la precede o persiste, el primario. CANMAT/ISBD incluye sustancias, fármacos y causas '
+               'médicas en el diferencial (P91). Sustancias emergentes: p. %d; viraje: p. %d.' % (p(188), p(179))),
         accent=BROWN,
     )
     return carta(n, S)
@@ -723,9 +726,9 @@ def curso12(n, part=None):
         cards=('Lo calibrado es la regla de reclasificación: una hipomanía observada con criterios completos y sin otra causa (N4). Las '
                'cifras de los recuadros llevan su clave y su año.',
                CARD_G + '; también los tratamientos dibujados, que no son una pauta.',
-               'La hipomanía observada reordena el curso entero: los episodios previos se leen en adelante como depresiones bipolares. '
-               'Cambia el plan terapéutico, porque el antidepresivo en monoterapia se asoció a más manía (P38; curso 13). La hipomanía se '
-               'documenta con fechas e informantes.'),
+               'La hipomanía con criterios completos cambia el diagnóstico (N4): los episodios previos se leen en '
+               'adelante como depresiones bipolares. El antidepresivo en monoterapia se asoció a más manía (P38; curso '
+               '13). La información de terceros ayuda a establecer la hipomanía (P91).'),
         accent=MIXC,
     )
     return carta(n, S)
@@ -765,8 +768,9 @@ def curso13(n, part=None):
                'más allá de su efecto fisiológico cuenta para el diagnóstico (N4).',
                'La duración de la exposición, la curva de activación y la trayectoria alternativa son ilustrativas; las tasas de los '
                'recuadros no son comparables entre sí.',
-               'La distinción es de umbral y de tiempo. En el registro sueco, el riesgo de manía aumentó con el antidepresivo en '
-               'monoterapia (HR 2,83) y no con un eutimizante asociado (HR 0,79; P38). Viraje por fuente: pp. %d–%d.' % (p(177), p(179))),
+               'La activación aislada no basta: el síndrome completo que persiste más allá del efecto del fármaco cuenta '
+               'como bipolar (N4). En el registro sueco, el riesgo de manía aumentó con el antidepresivo en monoterapia '
+               '(HR 2,83) y no con un eutimizante asociado (HR 0,79; P38). Viraje por fuente: pp. %d–%d.' % (p(177), p(179))),
         accent=MIXC,
     )
     return carta(n, S)
@@ -779,7 +783,7 @@ def curso14(n, part=None):
     assert len(w) == 80, len(w)
     S = dict(
         title='Curso 14 · Periparto', right='CAP. 8 · CARTA VITAL',
-        tag='F · ventana según el sistema (N1, N3) | E · P40 (2014), P41 (2016) | H · P53 (1987) | G · ejemplo sobre un curso bipolar previo',
+        tag='F · ventana según el sistema (N1, N3) | E · P40 (2014), P41 (2016), P1490 (2016) | H · P53 (1987) | G · ejemplo sobre un curso bipolar previo',
         sub='Una manía con psicosis en las dos primeras semanas tras el parto y una depresión posterior: la urgencia se planifica antes del parto.',
         ptitle='Carta vital: 80 semanas, una barra por semana (arriba, elevación; abajo, depresión)',
         weeks=w, accent=VIOL,
@@ -809,8 +813,9 @@ def curso14(n, part=None):
                'del sistema y se toma del texto oficial (N1, N3).',
                'El momento de la manía, su duración, la depresión posterior y la curva de sueño son ilustrativos: un ejemplo, no un '
                'promedio.',
-               'La psicosis posparto es una urgencia; el plan se pacta antes del parto (P40). Con trastorno bipolar recayó el 66 % sin '
-               'profilaxis en el embarazo y el 23 % con ella (P41). La vigilancia no se limita a una casilla temporal.'),
+               'La psicosis o la manía tras el parto es una urgencia psiquiátrica (P1490). Con trastorno bipolar recayó el 66 % sin '
+               'profilaxis en el embarazo y el 23 % con ella (P41). CANMAT/ISBD aconseja tratar el plan de embarazo al menos tres '
+               'meses antes de la concepción (P91).'),
     )
     return carta(n, S)
 
@@ -859,9 +864,9 @@ def curso15(n, part=None):
                'ciclación de la muestra lo era.',
                'La secuencia de los días, la altura de cada barra, la trayectoria sin respuesta y la curva de peso son ilustrativas. La '
                'muestra TEAM es extrema y no se traslada a la adolescencia con episodios definidos.',
-               'La viñeta reproduce el perfil del estudio TEAM: manía mixta con psicosis y ciclación diaria en casi todos. La risperidona '
-               'casi duplicó la respuesta del litio, a costa del peso y la prolactina, que se vigilan desde el inicio (pp. %d y %d).'
-               % (p(288), p(292))),
+               'La viñeta reproduce el perfil del estudio TEAM: manía mixta con psicosis y ciclación diaria en casi '
+               'todos (P92). La risperidona casi duplicó la respuesta del litio, con más aumento de peso y de prolactina '
+               '(P92; pp. %d y %d).' % (p(288), p(292))),
     )
     return carta(n, S)
 
@@ -902,9 +907,9 @@ def curso16(n, part=None):
                'continuación son ilustrativos.',
                'La forma de la manía, las curvas de litemia y de temblor y su escala son esquemáticas; la banda marca el intervalo del '
                'protocolo, no una recomendación.',
-               'Litio y divalproato tuvieron respuestas parecidas a las 9 semanas, con más temblor con litio. En la edad avanzada, la '
-               'función renal, las interacciones y la neurotoxicidad condicionan la litemia; la manía tardía exige descartar causas '
-               'médicas y neurológicas (p. %d).' % p(107)),
+               'Litio y divalproato tuvieron respuestas parecidas a las 9 semanas, con más temblor con litio (P94). En '
+               'los mayores, CANMAT/ISBD pide atención estricta a la farmacocinética, las interacciones y los efectos '
+               'adversos, e investigar una manía orgánica si la primera llega después de los 50 años (P91; p. %d).' % (p(107))),
     )
     return carta(n, S)
 
@@ -972,9 +977,9 @@ def curso17(n, part=None):
                'BALANCE (P335, 2010) son datos publicados, con su fecha.',
                'Los episodios previos, su orden, la depresión subumbral residual, la trayectoria sin litio y las curvas de litemia y de '
                'funcionamiento son ilustrativos.',
-               'Tras el inicio del litio desaparecen las manías y persiste una depresión subumbral, coherente con una protección mayor '
-               'del polo maníaco (RR 0,52) que del depresivo (0,78). Prevenir la depresión pudo exigir litemias más altas (P561), con '
-               'más carga renal y tiroidea; esa depresión se trata sin darla por fracaso del litio (pp. %d–%d).' % (p(308), p(310))),
+               'El litio protege más del polo maníaco (RR 0,52) que del depresivo (0,78; P88), y prevenir la depresión '
+               'exigió litemias más altas (P561). CANMAT/ISBD advierte que los síntomas depresivos subsindrómicos '
+               'persisten pese al tratamiento, deterioran la función y deben tratarse (P91; pp. %d–%d).' % (p(308), p(310))),
     )
     return carta(n, S)
 
@@ -1015,9 +1020,9 @@ def curso18(n, part=None):
                'al litio (D04) y el índice de polaridad (P89, 2012) proceden de fuentes fechadas.',
                'El orden de los episodios, la hipomanía del mantenimiento, la trayectoria sin lamotrigina y la curva de '
                'funcionamiento son ilustrativos.',
-               'La titulación lenta, exigida por el riesgo de exantema grave, deja unas seis semanas sin dosis eficaz: no es una opción '
-               'de acción rápida. En el mantenimiento espacia las depresiones, pero protege menos que el litio frente a la manía (RR '
-               '2,13); una hipomanía entra en ese límite conocido (pp. %d–%d).' % (p(335), p(337))),
+               'La titulación lenta, exigida por el riesgo de exantema grave (N15), deja unas seis semanas hasta la '
+               'dosis de 200 mg. En el mantenimiento espacia las depresiones (D04 · L2), pero protege menos que el litio '
+               'frente a la manía (RR 2,13; D04 · E3; pp. %d–%d).' % (p(335), p(337))),
     )
     return carta(n, S)
 
@@ -1059,9 +1064,9 @@ def curso19(n, part=None):
         cards=('Las respuestas de BOLDER I y las HR de continuación (D05), la diferencia en la MADRS y el peso a 6–8 semanas (P85, 2021) '
                'y las cifras metabólicas de la ficha (N19, 4/2025) son datos publicados.',
                'La forma del episodio, la trayectoria con placebo y las curvas de sedación y de peso son ilustrativas.',
-               'Es una de las opciones autorizadas en España para la depresión del TB I y del TB II. La continuación protegió sobre todo '
-               'frente a la recaída depresiva; la antimaníaca no alcanzó significación. La sedación inicial y el peso lento orientan la '
-               'vigilancia metabólica (pp. %d–%d).' % (p(338), p(340))),
+               'Es una de las opciones autorizadas en España para la depresión del TB I y del TB II (CIMA). La '
+               'continuación protegió frente a la recaída depresiva; la antimaníaca no alcanzó significación (D05 · T7). '
+               'La glucemia y el peso subieron más que con placebo (pp. %d–%d).' % (p(338), p(340))),
     )
     return carta(n, S)
 
@@ -1102,9 +1107,9 @@ def curso20(n, part=None):
                '2018) y de la BAP (P300, 2016) proceden de fuentes fechadas.',
                'La forma del episodio, la trayectoria con placebo y las curvas de litemia y de funcionamiento son ilustrativas; la banda '
                'marca la media alcanzada, no un objetivo.',
-               'En EMBOLDEN I el litio no separó del placebo. CANMAT/ISBD lo mantiene en primera línea por el conjunto de las fases y la '
-               'BAP califica de decepcionante su eficacia aguda; el termómetro de la p. %d ordena esa discrepancia. Su papel preventivo '
-               'y antisuicida sigue en pie (pp. %d–%d).' % (p(243), p(308), p(310))),
+               'En EMBOLDEN I el litio no separó del placebo (D01 · T3). CANMAT/ISBD lo mantiene en primera línea por el '
+               'conjunto de las fases (P91) y la BAP califica de decepcionante su eficacia aguda (P300); el termómetro '
+               'de la p. %d ordena esa discrepancia. Previene recaídas (P88) y redujo el suicidio (P100; pp. %d–%d).' % (p(243), p(308), p(310))),
     )
     return carta(n, S)
 
@@ -1144,9 +1149,9 @@ def curso21(n, part=None):
                'polaridad (P89, 2012) son datos publicados, con su fecha.',
                'La forma de la manía, la depresión intercurrente, la recaída tras retirar el fármaco y la curva de acatisia son '
                'ilustrativas.',
-               'La prevención demostrada es antimaníaca (HR 0,35); la depresiva no fue significativa en ningún ensayo. Una depresión '
-               'durante el mantenimiento señala el límite conocido de su espectro y no un fallo inesperado. La acatisia y los impulsos '
-               'se preguntan activamente (pp. %d–%d).' % (p(326), p(328))),
+               'La prevención demostrada es antimaníaca (HR 0,35; D09 · T4); la depresiva no fue significativa en ningún '
+               'ensayo (P807, P646, P818). La ficha pide preguntar por las conductas impulsivas (D09), y la acatisia fue '
+               'más frecuente que con placebo (P809; pp. %d–%d).' % (p(326), p(328))),
     )
     return carta(n, S)
 
@@ -1188,9 +1193,9 @@ def curso22(n, part=None):
                '2021) y las autorizaciones (N68, D07) son datos publicados, con su fecha.',
                'La forma del episodio, la activación subumbral, la trayectoria con placebo y la curva de peso son ilustrativas; el peso '
                'real varía mucho entre pacientes.',
-               'En ocho semanas casi duplicó la respuesta del placebo sin más manía emergente. En España no existe como producto, la '
-               'duración de la continuación sigue sin definir y el peso y los lípidos, que crecen con la exposición, pesan en la '
-               'elección (pp. %d–%d).' % (p(320), p(322))),
+               'En ocho semanas casi duplicó la respuesta del placebo sin más manía emergente (P255). En España no '
+               'existe como producto y la duración óptima de la continuación sigue sin definir (D07). El peso y los '
+               'lípidos crecen con la exposición (N56; pp. %d–%d).' % (p(320), p(322))),
     )
     return carta(n, S)
 
@@ -1230,9 +1235,9 @@ def curso23(n, part=None):
         cards=('Las diferencias en la MADRS (P884–P886), el ensayo negativo (P887), el mantenimiento sin superioridad (P583, 2024), la '
                'autorización de la FDA (N74, 2019) y el peso (P85, 2021) son datos publicados, con su fecha.',
                'La forma del episodio, la recurrencia, la trayectoria con placebo y la curva de acatisia son ilustrativas.',
-               'Respuesta depresiva aguda con 1,5 mg/d; en el mantenimiento no hubo superioridad, de modo que una recaída no contradice '
-               'los ensayos. La actualización de 2023 la sube a primera línea en la depresión del TB I. Fuera de ficha en España; la '
-               'acatisia se vigila (pp. %d–%d).' % (p(353), p(354))),
+               'Respuesta depresiva aguda con 1,5 mg/d (P884–P886); en el mantenimiento no hubo superioridad sobre el '
+               'placebo (P583). La actualización de 2023 la sube a primera línea en la depresión del TB I (P201). Fuera '
+               'de ficha en España; la acatisia aparece en todos los ensayos (P580; pp. %d–%d).' % (p(353), p(354))),
     )
     return carta(n, S)
 
@@ -1272,9 +1277,9 @@ def curso24(n, part=None):
         cards=('La prevención por polo (P830, 2010; P772), el peso (P830), la prolactina (N71), las autorizaciones (N71, D08) y el índice '
                'de polaridad (P89, 2012) son datos publicados.',
                'La secuencia de las manías, la depresión, la trayectoria oral sin adherencia y la curva de prolactina son ilustrativas.',
-               'El inyectable previno las recurrencias con elevación del ánimo y no las depresivas. La viñeta ilustra la manía '
-               'recurrente con mala adherencia oral, con cobertura oral durante la latencia de unas tres semanas. En España no tiene '
-               'indicación bipolar (pp. %d–%d).' % (p(329), p(331))),
+               'El inyectable previno las recurrencias con elevación del ánimo y no las depresivas (P830, P772). '
+               'CANMAT/ISBD aconseja ofrecer inyectables de acción prolongada cuando la psicoeducación no corrige la '
+               'falta de adherencia (P91). En España no tiene indicación bipolar (D08; pp. %d–%d).' % (p(329), p(331))),
     )
     return carta(n, S)
 
@@ -1316,9 +1321,9 @@ def curso25(n, part=None):
                'cutáneo y hematológico son datos de ficha o de ensayo, con su fecha.',
                'La forma de la manía, la reactivación, el momento del ajuste y las curvas de exposición y de funcionamiento son '
                'esquemáticos.',
-               'La autoinducción acorta la semivida en las primeras semanas: la exposición cae aunque la dosis no cambie, y cae más con '
-               'otros inductores. Una reactivación en ese periodo obliga a revisar la cinética y las interacciones antes de concluir que '
-               'el fármaco no es eficaz (pp. %d–%d).' % (p(317), p(319))),
+               'La autoinducción acorta la semivida en las primeras semanas (N65, N66): la exposición cae aunque la '
+               'dosis no cambie, y cae más con otros inductores. Ante una respuesta insuficiente, CANMAT/ISBD pide '
+               'revisar la adherencia y la optimización del tratamiento antes de hablar de resistencia (P91; pp. %d–%d).' % (p(317), p(319))),
     )
     return carta(n, S)
 
@@ -1362,9 +1367,9 @@ def curso26(n, part=None):
                '(N13, 2014); las interacciones, del dosier (D01).',
                'El momento de la interacción, la forma de la curva de litemia, la escala relativa y la duración de la toxicidad son '
                'esquemáticos.',
-               'La toxicidad llega por un cambio externo (una tiazida, un IECA o ARA-II, un AINE o la deshidratación) en un paciente '
-               'estable. Ante vómitos, temblor grosero, ataxia o confusión, se suspende el litio y se mide la litemia con urgencia; '
-               'después, nueva litemia a los 3 días de cada cambio (pp. %d–%d).' % (p(308), p(310))),
+               'Una tiazida, un IECA o ARA-II, un AINE o la deshidratación elevan la litemia en un paciente estable (D01 '
+               '· R1–R2). Ante signos de toxicidad se suspende el litio y se mide la litemia con urgencia (D01, N12); se '
+               'repite a los 3 días de cada cambio (N12; pp. %d–%d).' % (p(308), p(310))),
     )
     return carta(n, S)
 
@@ -1409,9 +1414,10 @@ def curso27(n, part=None):
                'mantenimiento (P858, 2015), la revisión de la clozapina (P99, 2015) y los calendarios de las fichas son datos publicados.',
                'La secuencia de los episodios, la duración de cada ensayo y la respuesta a la clozapina son ilustrativas; la clozapina '
                'en el TB se apoya solo en series y estudios abiertos.',
-               'La resistencia se define antes de cambiar de estrategia: sin remisión sostenida de 8 semanas tras dos ensayos adecuados. '
-               'Retirar el antidepresivo forma parte de la revisión. La clozapina queda como opción con evidencia limitada y controles '
-               'hematológicos obligatorios (pp. %d–%d).' % (p(347), p(349))),
+               'La resistencia es la falta de una remisión sostenida de 8 semanas tras dos ensayos adecuados (P98). '
+               'Mantener el antidepresivo dio más episodios (P858), y CANMAT/ISBD pide suspenderlo en la ciclación '
+               'rápida (P91). La clozapina tiene evidencia limitada (P99) y controles hematológicos obligatorios (N27, '
+               'N28; pp. %d–%d).' % (p(347), p(349))),
     )
     return carta(n, S)
 
@@ -1454,9 +1460,9 @@ def curso28(n, part=None):
                'del mantenimiento (P583, 2024) y la acatisia son datos publicados, con su fecha.',
                'La forma de la manía, la trayectoria con placebo, la recurrencia depresiva y la curva de acatisia son ilustrativas; la '
                'carta encadena en una persona ensayos que se hicieron en muestras distintas.',
-               'El efecto antimaníaco es rápido y descansa en ensayos de tres semanas; la prevención no se demostró, de modo que una '
-               'recaída durante el mantenimiento no contradice los ensayos. La acatisia es la señal constante (pp. %d–%d).'
-               % (p(353), p(354))),
+               'El efecto antimaníaco es rápido y descansa en ensayos de tres semanas (P580, P581); la prevención no se '
+               'demostró (P583), en parte, según los autores, por una recaída del placebo inusualmente baja. La acatisia '
+               'es la señal constante (P580; pp. %d–%d).' % (p(353), p(354))),
     )
     return carta(n, S)
 
@@ -1495,9 +1501,9 @@ def curso29(n, part=None):
         cards=('Las cifras de manía (P353–P355; 2004–2005), los tres ensayos de mantenimiento (P358, 2008; P359, 2009; P362, 2011) y '
                'las indicaciones de las fichas son datos publicados, con su fecha.',
                'La forma de la manía, el síntoma subumbral, la rama retirada a placebo y la curva de funcionamiento son ilustrativas.',
-               'Es el único fármaco del capítulo de monografías con ensayos positivos en manía, depresión y mantenimiento. La prevención se demostró en '
-               'quien ya había respondido en la fase aguda; ese diseño enriquecido no se extiende a quien empieza la quetiapina en '
-               'eutimia (pp. %d–%d).' % (p(338), p(340))),
+               'Tiene ensayos positivos en la manía (P353–P355), la depresión (P356) y el mantenimiento (P358, P359, '
+               'P362). La prevención se demostró en quien ya había respondido en la fase aguda; ese diseño enriquecido '
+               'no se extiende a quien empieza la quetiapina en eutimia (pp. %d–%d).' % (p(338), p(340))),
     )
     return carta(n, S)
 
@@ -1538,9 +1544,9 @@ def curso30(n, part=None):
         cards=('Las respuestas a tres semanas (P332, 1994; P735, 2006), el ensayo negativo en la manía leve (P744, 2008), el intervalo '
                'de niveles (P734, 1991) y la respuesta al placebo en 21 ensayos (P722, 2007) son datos publicados, con su fecha.',
                'La forma de la manía día a día, la trayectoria con placebo y la curva de valproemia son ilustrativas.',
-               'Valproato y litio responden en tres semanas en la misma proporción (48 y 49 %%), y el placebo, en uno de cada cuatro. El '
-               'valproato se da con niveles; falló en la manía leve y en los niños, y en la prevención queda por detrás del litio. Las '
-               'cohortes de exposición fetal cambian su lugar en mujeres en edad fértil (pp. %d–%d).' % (p(314), p(316))),
+               'Valproato y litio responden en tres semanas en la misma proporción (48 y 49 %%), y el placebo, en uno de '
+               'cada cuatro (P332). El valproato falló en la manía leve (P744) y rindió menos que la risperidona en los '
+               'niños (P92). CANMAT/ISBD pide cautela en mujeres en edad fértil por su teratogenia (P91; pp. %d–%d).' % (p(314), p(316))),
     )
     return carta(n, S)
 
@@ -1580,9 +1586,9 @@ def curso31(n, part=None):
         cards=('Las diferencias en la MADRS (P251, P648; 2014), el ensayo añadido negativo (P791, 2016), el mantenimiento (P796, 2017), '
                'la curva dosis-respuesta (P803, 2024) y la ciclación rápida (P801, 2023) son datos publicados, con su fecha.',
                'La forma de los episodios, la trayectoria con placebo, la recurrencia y la curva de funcionamiento son ilustrativas.',
-               'Respuesta depresiva aguda con 20–60 mg y poco efecto metabólico. El mantenimiento no alcanzó su objetivo principal, '
-               'aunque la señal fue mayor tras una depresión índice. En la ciclación rápida la ventaja desaparece (pp. %d–%d).'
-               % (p(323), p(325))),
+               'Respuesta depresiva aguda con 20–60 mg (P251) y poco efecto metabólico (P802). El mantenimiento no '
+               'alcanzó su objetivo principal, aunque la señal fue mayor tras una depresión índice (P796). En la '
+               'ciclación rápida la ventaja desaparece (P801; pp. %d–%d).' % (p(323), p(325))),
     )
     return carta(n, S)
 
@@ -1623,8 +1629,8 @@ def curso32(n, part=None):
         cards=('Las diferencias en la MADRS (P266, 2021; P889, 2023), el análisis de los rasgos mixtos (P890, 2023), el ensayo de '
                'depresión mixta (P891, 2025) y la ficha (N75, 2021) son datos publicados, con su fecha.',
                'La forma del episodio, la trayectoria con placebo, la duración de los rasgos mixtos y la continuación son ilustrativas.',
-               'Única de estas opciones con ensayo positivo que nombra el TB II en la ficha. Con 42 mg el efecto se mantiene con o sin '
-               'rasgos mixtos; la dosis de 28 mg no separó y no hay datos de prevención (p. %d).' % p(355)),
+               'La ficha de la FDA nombra la depresión del TB I y la del TB II (N75). Con 42 mg el efecto se mantiene '
+               'con o sin rasgos mixtos (P890); la dosis de 28 mg no separó (P889) y no hay datos de prevención (p. %d).' % (p(355))),
     )
     return carta(n, S)
 
@@ -1669,8 +1675,9 @@ def curso33(n, part=None):
                'depresión y de manía (P873, 2019; P876, 2021) y la definición de resistencia (P98, 2019) son datos publicados.',
                'La duración de cada ensayo farmacológico, la forma del episodio, la rama farmacológica y la curva de memoria son '
                'ilustrativas.',
-               'La TEC duplicó la respuesta, pero no la remisión: la persona mejora sin llegar a la eutimia en seis semanas. La memoria '
-               'autobiográfica se evalúa antes y después; la cognición general no empeoró (p. %d).' % p(402)),
+               'La TEC duplicó la respuesta, pero no la remisión, en seis semanas (P870). La memoria autobiográfica '
+               'quedó por debajo de la del grupo con fármacos al terminar (P872) y la cognición general no difirió '
+               '(P871; p. %d).' % (p(402))),
     )
     return carta(n, S)
 
@@ -1711,8 +1718,9 @@ def curso34(n, part=None):
                'dosis son datos de la revisión de 2023 (P868); la vía oral, de P869 (2023).',
                'La respuesta en el día siguiente a la infusión, su duración y el regreso de los síntomas son esquemáticos: la revisión '
                'no da la duración del efecto.',
-               'Evidencia preliminar y siempre con eutimizante de base. La respuesta de la práctica real es la mitad que la de los '
-               'ensayos; faltan infusiones repetidas y mantenimiento. Se vigilan la disociación y el viraje (p. %d).' % p(401)),
+               'Evidencia preliminar y siempre con eutimizante de base (P868). La respuesta de la práctica real es la '
+               'mitad que la de los ensayos; faltan infusiones repetidas y mantenimiento. Hubo viraje en el 2 %% de los '
+               'participantes (P868; p. %d).' % (p(401))),
     )
     return carta(n, S)
 

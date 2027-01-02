@@ -149,8 +149,8 @@ def hcl32es(n, part):
             'El 26 % de los unipolares y el 15 % de los controles puntuaron 14 o más; los autores lo leen como falsos positivos o '
             'como hipomanía blanda en depresiones «unipolares».']),
          dict(title='Lectura', pill='I', body=[
-            'La HCL-32 sirve para sospechar, no para confirmar: un positivo obliga a buscar la hipomanía en la entrevista '
-            'longitudinal. Su estabilidad en bipolares, en la p. %d.' % pg_new('troger26')])],
+            'La HCL-32 sirve para sospechar, no para confirmar: el 26 %% de los unipolares y el 15 %% de los '
+            'controles dieron positivo (P1014). Su estabilidad en bipolares, en la p. %d.' % (pg_new('troger26'))])],
         'hcl32es')
     _extra(it, 405, 'HCL-32 española: sensibilidad y especificidad (P1014)',
            [('Sensibilidad, 14 o más', 0.85, '0,85'), ('Especificidad, 14 o más', 0.79, '0,79'),

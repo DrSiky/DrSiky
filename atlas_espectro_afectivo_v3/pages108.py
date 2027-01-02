@@ -61,7 +61,7 @@ def dsmhist(n, part):
             'El DSM-5 cuenta la manía que persiste más allá del efecto fisiológico; uno o dos síntomas no bastan para hipomanía.']),
          dict(title='Lectura', pill='I', body=[
             'Cada edición movió el umbral. Las prevalencias y las tasas de viraje medidas con ediciones distintas no se pueden '
-            'comparar sin más, y conviene anotar con qué criterios se hizo cada estudio.'])],
+            'comparar sin más.'])],
         'dsmhist')
     _extra(it, 405, 'Viñeta de manía DSM-IV con alucinaciones auditivas: qué diagnosticaron los psiquiatras (P953, %)',
            [('Trastorno psicótico', 41.5, '41,5 %'), ('Episodio maníaco', 37.3, '37,3 %'),
@@ -291,8 +291,8 @@ def barlong(n, part):
             'De las variables basales, solo la mayor gravedad de los síntomas maníacos se asoció a la transición. Seis de las ocho '
             'procedían del grupo de hipomanía subumbral; ninguna del de depresión con antecedente familiar.']),
          dict(title='Lectura', pill='I', body=[
-            'La diferencia es grande y el número, pequeño: ocho casos. La ventana para vigilar o prevenir se extiende a la tercera '
-            'y la cuarta década, y los criterios BAR siguen sin ensayos de intervención.'])],
+            'La diferencia es grande y el número, pequeño: ocho casos. Las transiciones siguieron apareciendo en la '
+            'segunda mitad del seguimiento (P954), y los criterios BAR siguen sin ensayos de intervención.'])],
         'barlong')
     _extra(it, 395, 'Jóvenes BAR aún sin trastorno bipolar a lo largo del seguimiento (P954, figura; n en riesgo)',
            [('Inicio', 28, '28'), ('1,5 años', 26, '26'), ('3 años', 25, '25'), ('4,5 años', 24, '24'),

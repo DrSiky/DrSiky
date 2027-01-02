@@ -127,9 +127,9 @@ def fenbinsw(n, part):
 def fenclock(n, part):
     _sync()
     return _lamina(
-        n, part, 'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)',
+        n, part, 'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)',
         'FENOMENOLOGÍA · TIEMPO VIVIDO',
-        'E · P909 (2019) | E · P917 (2004), P918 (2008) | E · P685 (2015) | H · P910, P911, P912 | I · estado asignado por el '
+        'E · P909 (2019) | E · P917 (2004), P918 (2008) | E · P685 (2015), P1494 (2026) | H · P910, P911, P912 | I · estado asignado por el '
         'atlas | relación con pp. %d y %d' % (pg_old(26), pg_new('fenbinsw')),
         'Dos estudios controlados miden la velocidad y la duración del tiempo en la manía; las entrevistas de 2019 describen otra cosa: cómo se anticipa el futuro.',
         'Entrevistas en manía aguda (P909, 2019)',
@@ -161,7 +161,13 @@ def fenclock(n, part):
           'Vivencia del flujo'],
          ['Martin 2019 (P909)',
           'Protención positiva no templada por la retención, con la asimetría de insight descrita en la ficha.',
-          'Estructura de la anticipación']],
+          'Estructura de la anticipación'],
+         ['Lechner 2026 (P1494)',
+          'Escala STEP (25 ítems) en 26 personas del espectro de la esquizofrenia y 26 con depresión mayor o TB, sin separarlos. La '
+          'esquizofrenia puntuó más en el total (p = 0,004) y en espacio (p = 0,001); en tiempo, p = 0,06 (ajustada, 0,035). La fragmentación '
+          'fue más propia de la esquizofrenia; la velocidad del tiempo, el futuro bloqueado y la distancia social, comunes. Exploratorio, sin '
+          'corregir por comparaciones múltiples.',
+          'Vivencia del tiempo y del espacio']],
         [dict(title='Contrapunto depresivo', pill='H · P910 · E · P65', body=[
             'Ratcliffe (2012) sostiene que la depresión abarca cambios de calidad distinta en la experiencia temporal, que la categoría '
             '«depresión mayor» no separa. De 100 personas con depresión mayor, 96 refirieron alguna experiencia temporal anómala '
@@ -170,9 +176,10 @@ def fenclock(n, part):
             'Kent, Nelson y Northoff (2023) sitúan la depresión y la manía entre las alteraciones del tiempo vivido «de nivel macro», en '
             'un mapa heurístico de ocho diagnósticos. Kyzar y Denfield (2023) defienden que la fenomenología de la manía y la psicosis '
             'genere hipótesis para la neurociencia. Son propuestas, no marcadores.']),
-         dict(title='Preguntas para la entrevista', pill='I', body=[
-            '«¿Qué espera de los próximos meses? ¿Podría salir algo mal?» «Lo que le ocurrió en otros episodios, ¿le sirve para lo que '
-            'viene?» «¿El tiempo va más deprisa, más despacio o igual?» Enriquecen la descripción; no se puntúan ni orientan el diagnóstico.'])],
+         dict(title='Lo que recogió la entrevista', pill='E · P909', body=[
+            'El estudio cualitativo de Martin (2019) describe tres rasgos: un futuro que se espera bueno, lo ya '
+            'vivido que no corrige esa expectativa y un insight asimétrico (P909). Describe la vivencia; no '
+            'diagnostica.'])],
         'fenclock')
 
 
@@ -363,12 +370,12 @@ def fenmixed(n, part):
             'Tellenbach describe la desesperación premelancólica como ir y venir sin poder decidir, con inquietud frenética y lo '
             'sucesivo vuelto simultáneo (p. %d). La tradición la sitúa antes de la melancolía; su relación con lo mixto es una pregunta '
             'abierta.' % pg_new('fentypus')]),
-         dict(title='Riesgos de uso', pill='I', body=[
-            'Llamar mixto a toda mezcla de rasgos vividos; leer la fenomenología como criterio diagnóstico; romantizar la manía como '
-            'apertura o la depresión como profundidad; extender lo hallado en manía sin comorbilidad a episodios con consumo.']),
-         dict(title='Qué registrar en una fase mixta', pill='I', body=[
-            'Con las palabras de la persona: qué espera del futuro y con qué tono, el ritmo vivido, qué hace con lo ya vivido y cómo está '
-            'el contacto con los demás. Es descripción, no escala ni especificador.'])],
+         dict(title='Alcance', pill='I', body=[
+            'Ninguna de estas lecturas propone un criterio diagnóstico. El estudio cualitativo de la manía fue '
+            'pequeño (P909), y faltan estudios de este tipo diseñados para las fases mixtas.']),
+         dict(title='Lo medido en la fase mixta', pill='E · P921', body=[
+            'La excitación, la inhibición y la reactividad emocional separaron tres grupos en el bipolar I agudo '
+            '(P921). El mixto se distinguió por la reactividad y no por la tristeza, que fue igual en los tres.'])],
         'fenmixed')
 
 
@@ -422,9 +429,9 @@ def fenmatrix(n, part):
          dict(title='Lo que queda abierto', pill='I', body=[
             'Cómo se relacionan la velocidad vivida y la estructura de la anticipación (P909); si la asimetría inductiva de la manía se '
             'confirma con pruebas experimentales; y cómo se vive el paso de un polo a otro, que nadie ha estudiado con entrevistas.']),
-         dict(title='Uso clínico', pill='I', body=[
-            'Aporta lenguaje para la entrevista y la formulación del caso, y una manera de entender por qué la persona en manía no '
-            'incorpora el riesgo. No decide un diagnóstico ni evalúa por sí sola el riesgo.'])],
+         dict(title='Insight asimétrico', pill='H · P909', body=[
+            'La expectativa positiva sin freno explicaría por qué la persona en manía no incorpora la evidencia '
+            'contraria (P909). No es un criterio diagnóstico ni una medida del riesgo.'])],
         'fenmatrix')
 
 

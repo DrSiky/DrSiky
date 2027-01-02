@@ -184,9 +184,9 @@ def lima18(n, part):
         [dict(title='Implicación', pill='E · P1201', body=[
             'Si la cognición impulsa la desregulación emocional, tratar el déficit cognitivo, con remediación o fármacos, '
             'podría mejorar también la emoción; es una hipótesis sin ensayos.']),
-         dict(title='Medir en caliente', pill='I', body=[
-            'Las baterías neutras pueden infravalorar el déficit funcionalmente relevante: conviene añadir tareas con '
-            'estímulos emocionales al evaluar al paciente eutímico.']),
+         dict(title='Medir en caliente', pill='E · P1201', body=[
+            'Los bipolares rindieron peor en el Go/No-Go afectivo y en las antisacadas con caras que en las versiones '
+            'neutras (P1201). Una batería neutra puede infravalorar ese déficit.']),
          dict(title='Lectura', pill='I', body=[
             'La revisión de la cognición afectiva está en la p. %d; el déficit en el TB I y el II, en la p. %d.'
             % (pg_new('misk19'), pg_new('cogbp'))])],
@@ -336,9 +336,9 @@ def misk21(n, part):
         [dict(title='Selección', pill='E · P1203', body=[
             'Como solo una minoría tiene déficit, un ensayo de entrenamiento social con pacientes no seleccionados diluye '
             'el efecto: de ahí la propuesta de un cribador breve.']),
-         dict(title='Clínica', pill='I', body=[
-            'Ante un paciente eutímico con mala función social pese a una cognición general aceptable, conviene explorar '
-            'la teoría de la mente y el reconocimiento emocional.']),
+         dict(title='En remisión', pill='E · P1203', body=[
+            'En remisión, el déficit persiste sobre todo en la teoría de la mente y en el reconocimiento de '
+            'emociones, y afecta a un tercio de los pacientes (P1203).']),
          dict(title='Lectura', pill='I', body=[
             'La revisión de la cognición afectiva está en la p. %d; las pruebas de cognición social, en la p. %d.'
             % (pg_new('misk19'), pg_new('neurotests'))])],

@@ -206,8 +206,8 @@ def ymrsyouth(n, part):
             'Los cuatro grupos no formaron una gradación del TDM al TB I. Los síntomas maníacos fueron de baja intensidad, con medias '
             'por ítem por debajo de 2 y totales por debajo de 15.']),
          dict(title='Lectura', pill='I', body=[
-            'En el adolescente deprimido, los síntomas maníacos subsindrómicos son hoy la pista más útil para sospechar un TB, como '
-            'en los adultos con rasgos mixtos. Una YMRS de 13 no diagnostica: deja fuera a cuatro de cada diez bipolares.'])],
+            'La YMRS separó a los adolescentes bipolares de los unipolares solo en parte (P961): una puntuación de 13 '
+            'deja fuera a cuatro de cada diez bipolares.'])],
         'ymrsyouth')
     _extra(it, 405, 'Puntuación total de la YMRS al ingreso (P961, media)',
            [('TB I (39)', 14.4, '14,4'), ('TB II (84)', 13.8, '13,8'), ('TDM con rasgos (53)', 14.3, '14,3'),

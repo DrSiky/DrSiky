@@ -407,8 +407,8 @@ def p60():
             'Cariprazina MD-25: HR 0,83 y 0,89, ambos IC cruzan 1 [D10 · T4]. Paliperidona: manía sí, depresión no, y redes no '
             'uniformes [D08 · T8]. Risperidona inyectable: elevación del ánimo p<0,001 y depresión p=0,805 en Quiroz [D08 · T2]. '
             'Lamotrigina previene la depresión (57 % frente a 45 % sin intervención al año), no la manía [D04 · L2].']),
-        dict(title='I · Lectura clínica', body=[
-            'La polaridad predominante (p. 45) y el episodio índice orientan la elección preventiva; Severus mostró, además, que el '
+        dict(title='E · Para la consulta', body=[
+            'CANMAT/ISBD pide considerar la polaridad predominante (p. 45) y la del último episodio al elegir (P91). Severus mostró que el '
             'litio supera a los anticonvulsivos en la prevención de la manía (RR 0,66 [0,44–1,00]) sin diferencias en la depresiva '
             '(P88). Las pautas combinadas se leen aparte.']),
     ], top, X2, where='p60', bsize=11.5, lead=16.6)
@@ -840,9 +840,10 @@ def p68():
             'No incluyen datos reproductivos específicos de litio ni de los antipsicóticos atípicos. Para el periparto, la ventana '
             'formal y el riesgo de recaída posparto se remiten a las pp. 32–33 (P40, P41).']),
     ], top, X3, where='p68', bsize=11.2, lead=16.2) + 12
-    note(it, 50, top, 1141, 'I · Consecuencia clínica', [
-        'La elección del estabilizador en una persona con capacidad de gestación se documenta desde el inicio: método anticonceptivo, '
-        'interacciones con anticonceptivos hormonales (carbamazepina, lamotrigina), plan ante un embarazo y alternativas valoradas.'],
+    note(it, 50, top, 1141, 'F · Lo que piden la guía y las fichas', [
+        'CANMAT/ISBD incluye el consejo anticonceptivo en el plan de tratamiento y pide tener en cuenta que '
+        'carbamazepina y lamotrigina interactúan con los anticonceptivos orales (P91). El consejo preconcepcional '
+        'se da al menos tres meses antes de un embarazo (P91).'],
          kind='info', where='p68')
     return it
 

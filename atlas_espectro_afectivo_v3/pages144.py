@@ -156,7 +156,7 @@ def josl16(n, part):
             'La duración de la enfermedad, y en especial la no tratada, puede explicar parte de la asociación con el suicidio '
             'y la comorbilidad; por eso repitieron el análisis solo con estudios multivariantes.']),
          dict(title='Lectura', pill='I', body=[
-            'Lo que más se asocia al inicio precoz (ansiedad, sustancias, suicidio) es tratable; la psicosis no lo marca. La '
+            'El inicio precoz se asoció a la ansiedad, las sustancias y el suicidio, y no a la psicosis (P1121). La '
             'comorbilidad con sustancias está en la p. %d.' % pg_new('sudbp')])],
         'josl16')
     _extra(it, 401, 'Odds ratio del inicio precoz (P1121)',

@@ -201,7 +201,7 @@ def zesch13(n, part):
             'La labilidad del ánimo, las ideas extrañas y el índice de psicosis variaron según la polaridad del episodio '
             'siguiente; la mayoría de los síntomas surgió en la fase proximal del pródromo.']),
          dict(title='Lectura', pill='I', body=[
-            'La depresión se anuncia con más antelación que la (hipo)manía y deja más margen para intervenir. La labilidad '
+            'La depresión se anuncia con más antelación que la (hipo)manía (P1128). La labilidad '
             'como predictor prospectivo está en la p. %d.' % pg_new('lability21')])],
         'zesch13')
     _extra(it, 401, 'Pródromo y comienzo de síntomas, meses (P1128)',

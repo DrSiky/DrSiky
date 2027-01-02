@@ -11355,5 +11355,464 @@
   "vol": "52",
   "num": "1",
   "pags": "20-4"
+ },
+ "Horowitz 2023": {
+  "clave": "U493",
+  "pmid": "36513909",
+  "doi": "10.1007/s40263-022-00960-y",
+  "autores": [
+   "Horowitz MA",
+   "Framer A",
+   "Hengartner MP",
+   "Sørensen A",
+   "Taylor D"
+  ],
+  "titulo": "Estimating Risk of Antidepressant Withdrawal from a Review of Published Data.",
+  "revista": "CNS Drugs",
+  "anyo": "2023",
+  "vol": "37",
+  "num": "2",
+  "pags": "143-157"
+ },
+ "Barroilhet 2020": {
+  "clave": "U494",
+  "pmid": "32526812",
+  "doi": "10.1111/acps.13202",
+  "autores": [
+   "Barroilhet SA",
+   "Ghaemi SN"
+  ],
+  "titulo": "When and how to use lithium.",
+  "revista": "Acta Psychiatr Scand",
+  "anyo": "2020",
+  "vol": "142",
+  "num": "3",
+  "pags": "161-172"
+ },
+ "Findling 2017": {
+  "clave": "U495",
+  "pmid": "28179447",
+  "doi": "10.1530/EJE-16-0946",
+  "autores": [
+   "Findling JW",
+   "Raff H"
+  ],
+  "titulo": "DIAGNOSIS OF ENDOCRINE DISEASE: Differentiation of pathologic/neoplastic hypercortisolism (Cushing's syndrome) from physiologic/non-neoplastic hypercortisolism (formerly known as pseudo-Cushing's syndrome).",
+  "revista": "Eur J Endocrinol",
+  "anyo": "2017",
+  "vol": "176",
+  "num": "5",
+  "pags": "R205-R216"
+ },
+ "Nieman 2008": {
+  "clave": "U496",
+  "pmid": "18334580",
+  "doi": "10.1210/jc.2008-0125",
+  "autores": [
+   "Nieman LK",
+   "Biller BM",
+   "Findling JW",
+   "Newell-Price J",
+   "Savage MO",
+   "Stewart PM",
+   "Montori VM"
+  ],
+  "titulo": "The diagnosis of Cushing's syndrome: an Endocrine Society Clinical Practice Guideline.",
+  "revista": "J Clin Endocrinol Metab",
+  "anyo": "2008",
+  "vol": "93",
+  "num": "5",
+  "pags": "1526-40"
+ },
+ "Weissman 2006": {
+  "clave": "U497",
+  "pmid": "16551710",
+  "doi": "10.1001/jama.295.12.1389",
+  "autores": [
+   "Weissman MM",
+   "Pilowsky DJ",
+   "Wickramaratne PJ",
+   "Talati A",
+   "Wisniewski SR",
+   "Fava M",
+   "Hughes CW",
+   "Garber J",
+   "Malloy E",
+   "King CA",
+   "Cerda G",
+   "Sood AB",
+   "Alpert JE",
+   "Trivedi MH",
+   "Rush AJ",
+   "STAR*D-Child Team"
+  ],
+  "titulo": "Remissions in maternal depression and child psychopathology: a STAR*D-child report.",
+  "revista": "JAMA",
+  "anyo": "2006",
+  "vol": "295",
+  "num": "12",
+  "pags": "1389-98"
+ },
+ "Riemann 2023": {
+  "clave": "U498",
+  "pmid": "38016484",
+  "doi": "10.1111/jsr.14035",
+  "autores": [
+   "Riemann D",
+   "Espie CA",
+   "Altena E",
+   "Arnardottir ES",
+   "Baglioni C",
+   "Bassetti CLA",
+   "Bastien C",
+   "Berzina N",
+   "Bjorvatn B",
+   "Dikeos D",
+   "Dolenc Groselj L",
+   "Ellis JG",
+   "Garcia-Borreguero D",
+   "Geoffroy PA",
+   "Gjerstad M",
+   "Gonçalves M",
+   "Hertenstein E",
+   "Hoedlmoser K",
+   "Hion T",
+   "Holzinger B",
+   "Janku K",
+   "Jansson-Fröjmark M",
+   "Järnefelt H",
+   "Jernelöv S",
+   "Jennum PJ",
+   "Khachatryan S",
+   "Krone L",
+   "Kyle SD",
+   "Lancee J",
+   "Leger D",
+   "Lupusor A",
+   "Marques DR",
+   "Nissen C",
+   "Palagini L",
+   "Paunio T",
+   "Perogamvros L",
+   "Pevernagie D",
+   "Schabus M",
+   "Shochat T",
+   "Szentkiralyi A",
+   "Van Someren E",
+   "van Straten A",
+   "Wichniak A",
+   "Verbraecken J",
+   "Spiegelhalder K"
+  ],
+  "titulo": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+  "revista": "J Sleep Res",
+  "anyo": "2023",
+  "vol": "32",
+  "num": "6",
+  "pags": "e14035"
+ },
+ "Arnone 2025": {
+  "clave": "U499",
+  "pmid": "41155702",
+  "doi": "10.3390/ph18101590",
+  "autores": [
+   "Arnone D",
+   "Östlundh L",
+   "Mosa M",
+   "MacDonald B",
+   "Oldershaw J",
+   "Qassem T",
+   "Young AH"
+  ],
+  "titulo": "Efficacy of Lamotrigine in the Treatment of Unipolar and Bipolar Depression: Meta-Analysis of Acute and Maintenance Randomised Controlled Trials.",
+  "revista": "Pharmaceuticals (Basel)",
+  "anyo": "2025",
+  "vol": "18",
+  "num": "10",
+  "pags": ""
+ },
+ "Goh 2019": {
+  "clave": "U500",
+  "pmid": "31081449",
+  "doi": "10.1177/0269881119844199",
+  "autores": [
+   "Goh KK",
+   "Chen CH",
+   "Chiu YH",
+   "Lu ML"
+  ],
+  "titulo": "Lamotrigine augmentation in treatment-resistant unipolar depression: A comprehensive meta-analysis of efficacy and safety.",
+  "revista": "J Psychopharmacol",
+  "anyo": "2019",
+  "vol": "33",
+  "num": "6",
+  "pags": "700-713"
+ },
+ "Solmi 2016": {
+  "clave": "U501",
+  "pmid": "27686028",
+  "doi": "10.1017/S1092852916000523",
+  "autores": [
+   "Solmi M",
+   "Veronese N",
+   "Zaninotto L",
+   "van der Loos ML",
+   "Gao K",
+   "Schaffer A",
+   "Reis C",
+   "Normann C",
+   "Anghelescu IG",
+   "Correll CU"
+  ],
+  "titulo": "Lamotrigine compared to placebo and other agents with antidepressant activity in patients with unipolar and bipolar depression: a comprehensive meta-analysis of efficacy and safety outcomes in short-term trials.",
+  "revista": "CNS Spectr",
+  "anyo": "2016",
+  "vol": "21",
+  "num": "5",
+  "pags": "403-418"
+ },
+ "Barbee 2011": {
+  "clave": "U502",
+  "pmid": "21367355",
+  "doi": "10.4088/JCP.09m05355gre",
+  "autores": [
+   "Barbee JG",
+   "Thompson TR",
+   "Jamhour NJ",
+   "Stewart JW",
+   "Conrad EJ",
+   "Reimherr FW",
+   "Thompson PM",
+   "Shelton RC"
+  ],
+  "titulo": "A double-blind placebo-controlled trial of lamotrigine as an antidepressant augmentation agent in treatment-refractory unipolar depression.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2011",
+  "vol": "72",
+  "num": "10",
+  "pags": "1405-12"
+ },
+ "Santos 2008": {
+  "clave": "U503",
+  "pmid": "18615166",
+  "doi": "10.4088/pcc.v10n0302",
+  "autores": [
+   "Santos MA",
+   "Rocha FL",
+   "Hara C"
+  ],
+  "titulo": "Efficacy and safety of antidepressant augmentation with lamotrigine in patients with treatment-resistant depression: a randomized, placebo-controlled, double-blind study.",
+  "revista": "Prim Care Companion J Clin Psychiatry",
+  "anyo": "2008",
+  "vol": "10",
+  "num": "3",
+  "pags": "187-90"
+ },
+ "Barbosa 2003": {
+  "clave": "U504",
+  "pmid": "12716240",
+  "doi": "10.4088/jcp.v64n0407",
+  "autores": [
+   "Barbosa L",
+   "Berk M",
+   "Vorster M"
+  ],
+  "titulo": "A double-blind, randomized, placebo-controlled trial of augmentation with lamotrigine or placebo in patients concomitantly treated with fluoxetine for resistant major depressive episodes.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2003",
+  "vol": "64",
+  "num": "4",
+  "pags": "403-7"
+ },
+ "Normann 2002": {
+  "clave": "U505",
+  "pmid": "12000208",
+  "doi": "10.4088/jcp.v63n0411",
+  "autores": [
+   "Normann C",
+   "Hummel B",
+   "Schärer LO",
+   "Hörn M",
+   "Grunze H",
+   "Walden J"
+  ],
+  "titulo": "Lamotrigine as adjunct to paroxetine in acute depression: a placebo-controlled, double-blind study.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2002",
+  "vol": "63",
+  "num": "4",
+  "pags": "337-44"
+ },
+ "Schindler 2007": {
+  "clave": "U506",
+  "pmid": "17414745",
+  "doi": "10.1097/YIC.0b013e328014823d",
+  "autores": [
+   "Schindler F",
+   "Anghelescu IG"
+  ],
+  "titulo": "Lithium versus lamotrigine augmentation in treatment resistant unipolar depression: a randomized, open-label study.",
+  "revista": "Int Clin Psychopharmacol",
+  "anyo": "2007",
+  "vol": "22",
+  "num": "3",
+  "pags": "179-82"
+ },
+ "Calabrese 2002": {
+  "clave": "U507",
+  "pmid": "12444815",
+  "doi": "10.4088/jcp.v63n1110",
+  "autores": [
+   "Calabrese JR",
+   "Sullivan JR",
+   "Bowden CL",
+   "Suppes T",
+   "Goldberg JF",
+   "Sachs GS",
+   "Shelton MD",
+   "Goodwin FK",
+   "Frye MA",
+   "Kusumakar V"
+  ],
+  "titulo": "Rash in multicenter trials of lamotrigine in mood disorders: clinical relevance and management.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2002",
+  "vol": "63",
+  "num": "11",
+  "pags": "1012-9"
+ },
+ "Leichsenring 2022": {
+  "clave": "U508",
+  "pmid": "35015359",
+  "doi": "10.1002/wps.20941",
+  "autores": [
+   "Leichsenring F",
+   "Steinert C",
+   "Rabung S",
+   "Ioannidis JPA"
+  ],
+  "titulo": "The efficacy of psychotherapies and pharmacotherapies for mental disorders in adults: an umbrella review and meta-analytic evaluation of recent meta-analyses.",
+  "revista": "World Psychiatry",
+  "anyo": "2022",
+  "vol": "21",
+  "num": "1",
+  "pags": "133-145"
+ },
+ "Valuck 2009": {
+  "clave": "U509",
+  "pmid": "19758520",
+  "doi": "10.4088/JCP.08m04943",
+  "autores": [
+   "Valuck RJ",
+   "Orton HD",
+   "Libby AM"
+  ],
+  "titulo": "Antidepressant discontinuation and risk of suicide attempt: a retrospective, nested case-control study.",
+  "revista": "J Clin Psychiatry",
+  "anyo": "2009",
+  "vol": "70",
+  "num": "8",
+  "pags": "1069-77"
+ },
+ "Hengartner 2020": {
+  "clave": "U510",
+  "pmid": "33489088",
+  "doi": "10.1177/2045125320980573",
+  "autores": [
+   "Hengartner MP",
+   "Schulthess L",
+   "Sorensen A",
+   "Framer A"
+  ],
+  "titulo": "Protracted withdrawal syndrome after stopping antidepressants: a descriptive quantitative analysis of consumer narratives from a large internet forum.",
+  "revista": "Ther Adv Psychopharmacol",
+  "anyo": "2020",
+  "vol": "10",
+  "num": "",
+  "pags": "2045125320980573"
+ },
+ "Stanghellini 2015": {
+  "clave": "U511",
+  "pmid": "25443763",
+  "doi": "10.1016/j.jad.2014.09.027",
+  "autores": [
+   "Stanghellini G",
+   "Raballo A"
+  ],
+  "titulo": "Differential typology of delusions in major depression and schizophrenia. A critique to the unitary concept of 'psychosis'.",
+  "revista": "J Affect Disord",
+  "anyo": "2015",
+  "vol": "171",
+  "num": "",
+  "pags": "171-8"
+ },
+ "Toh 2025": {
+  "clave": "U512",
+  "pmid": "41022861",
+  "doi": "10.1038/s41537-025-00673-3",
+  "autores": [
+   "Toh WL",
+   "Richards S",
+   "Fernyhough C",
+   "Longden E",
+   "Moseley P",
+   "Ramachandran P",
+   "Thomas N",
+   "Rossell SL"
+  ],
+  "titulo": "Hearing voices and other altered perceptual experiences across psychotic, mood, and anxiety disorders: from phenomenology and mechanisms to future directions.",
+  "revista": "Schizophrenia (Heidelb)",
+  "anyo": "2025",
+  "vol": "11",
+  "num": "1",
+  "pags": "121"
+ },
+ "Wang 2023": {
+  "clave": "U513",
+  "pmid": "37173736",
+  "doi": "10.1186/s12888-023-04756-2",
+  "autores": [
+   "Wang X",
+   "Wang C",
+   "Zhang Y",
+   "An Z"
+  ],
+  "titulo": "Effect of pharmacogenomics testing guiding on clinical outcomes in major depressive disorder: a systematic review and meta-analysis of RCT.",
+  "revista": "BMC Psychiatry",
+  "anyo": "2023",
+  "vol": "23",
+  "num": "1",
+  "pags": "334"
+ },
+ "Lucido 2025": {
+  "clave": "U514",
+  "pmid": "40002494",
+  "doi": "10.3390/brainsci15020161",
+  "autores": [
+   "Lucido MJ",
+   "Dunlop BW"
+  ],
+  "titulo": "Emerging Medications for Treatment-Resistant Depression: A Review with Perspective on Mechanisms and Challenges.",
+  "revista": "Brain Sci",
+  "anyo": "2025",
+  "vol": "15",
+  "num": "2",
+  "pags": ""
+ },
+ "Druss 2000": {
+  "clave": "U515",
+  "pmid": "10910790",
+  "doi": "10.1176/appi.ajp.157.8.1274",
+  "autores": [
+   "Druss BG",
+   "Rosenheck RA",
+   "Sledge WH"
+  ],
+  "titulo": "Health and disability costs of depressive illness in a major U.S. corporation.",
+  "revista": "Am J Psychiatry",
+  "anyo": "2000",
+  "vol": "157",
+  "num": "8",
+  "pags": "1274-8"
  }
 }

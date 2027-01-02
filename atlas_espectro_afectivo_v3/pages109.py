@@ -152,8 +152,8 @@ def subm3y(n, part):
             'Entre quienes nunca habían tenido un TB, la manía subumbral moderada persistió en el 29,1 % y progresó en el 3,5 %: el '
             'riesgo no se explica solo por bipolares ya conocidos.']),
          dict(title='Lectura', pill='I', body=[
-            'Lo subumbral es siete veces más frecuente que el TB manifiesto y casi siempre remite, pero se acompaña de depresión, '
-            'ansiedad y sustancias y multiplica el riesgo de TB. Es una diana de vigilancia, no un diagnóstico.'])],
+            'Lo subumbral es siete veces más frecuente que el TB manifiesto y casi siempre remite, pero se acompaña '
+            'de depresión, ansiedad y sustancias y multiplica el riesgo de TB (P959). No es un diagnóstico.'])],
         'subm3y')
     _extra(it, 405, 'Odds ratio de pasar a TB manifiesto frente a quien no tuvo síntomas (P959)',
            [('Manía subumbral leve', 29, 'OR 29'), ('Manía subumbral moderada', 72, 'OR 72'),

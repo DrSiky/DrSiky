@@ -164,8 +164,9 @@ def dualdx(n, part):
             'menos deterioro cognitivo y menos síntomas negativos secundarios, pero más aumento de peso y alteraciones metabólicas. Vincula '
             'cada efecto adverso con el perfil farmacodinámico y con el marco de la «toxicidad conductual».']),
         dict(title='Por qué aquí', pill='I', body=[
-            'En la patología dual se suman los riesgos metabólicos del fármaco y los del consumo (tabaco, alcohol, estimulantes); la elección '
-            'del antipsicótico se apoya más en su perfil de seguridad que en una eficacia diferencial no demostrada.'])],
+            'En la patología dual se suman los riesgos metabólicos del fármaco y los del consumo (tabaco, alcohol, '
+            'estimulantes). La lámina separa los antipsicóticos por sus efectos adversos porque su eficacia '
+            'diferencial no está demostrada.'])],
         tq + 14, [(50, 781), (792, 1141)], where='dualdx2', bsize=11.2, lead=15.8)
     return it
 

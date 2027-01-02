@@ -23,8 +23,8 @@ def guia(c, n):
          'seguimientos, una matriz para los perfiles.'),
         ('Prosa', 'Explica de dónde sale el dato, qué lo limita y con qué otra lámina se relaciona. La historia se cuenta dentro de cada '
          'tema.'),
-        ('Franja inferior', 'Separa lo que el estudio demuestra, lo que no demuestra o se discute, y una orientación para la consulta. Esta '
-         'última es interpretación y no procede de la fuente.'),
+        ('Franja inferior', 'Separa lo que el estudio demuestra, lo que no demuestra o se discute, y un dato útil para la consulta, '
+         'con su fuente y su nivel.'),
         ('Línea de fuentes', 'Al pie, encima del autor: tipo de afirmación, claves, año y nivel de evidencia.'),
         ('Síntesis de capítulo', 'Resume lo establecido, lo discutido y lo abierto. Puede leerse sin haber visto las láminas.'),
         ('Remisiones al otro atlas', 'Lo que ya tiene lámina en el Atlas clínico-geométrico del espectro afectivo se cita por su página, '

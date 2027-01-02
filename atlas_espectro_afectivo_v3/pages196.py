@@ -130,8 +130,62 @@ def f_insomnio(it, x, y):
         ('Gafas claras', 1.7, -4.0, 7.4, '1,7', GRAY)], -5, 20, (0, 10, 20), 0, lab=66, plot=120, log=False, lead=17)(it, x + 316, y)
 
 
+def f_voces(it, x, y):
+    barras('Voces en 21 personas con TB (P1504)', [('Hablan en segunda persona', 71.4, '71,4 %', PURPLE), ('Dan órdenes', 52.4, '52,4 %', PURPLE),
+           ('Comentan actos o pensamientos', 47.6, '47,6 %', PURPLE)], tope=100, lab=138, plot=110, lead=19)(it, x, y)
+    x += 318
+    _head(it, x, y, 'Alucinaciones por modalidad, % (P1505)')
+    X = _lin(x + 112, x + 330, 0, 80)
+    _eje(it, X, y + 6, y + 82, (0, 20, 40, 60, 80))
+    for k, (s, tb, dm, ez) in enumerate((('Auditivas', (11, 63), (5, 40), (64, 80)), ('Visuales', (26,), (23,), ()),
+                                         ('Táctiles o somáticas', (29,), (39,), ()), ('Olfativas o gustativas', (17,), (12,), ()))):
+        yy = y + 16 + 18.5 * k
+        it.append(text(x, yy + 3, s, M, 8.6, INK))
+        for vs, c, dy in ((tb, PURPLE, -3.6), (dm, BLUE, 3.6), (ez, GRAY, 0)):
+            if len(vs) == 2:
+                it.append(line_top(X(vs[0]), yy + dy, X(vs[1]), yy + dy, stroke=c, lw=3.2))
+            elif vs:
+                dot(it, X(vs[0]), yy + dy, 3.2, c)
+    lx = x + 112
+    for s, c in (('Bipolar', PURPLE), ('Depresión mayor', BLUE), ('Esquizofrenia (auditivas)', GRAY)):
+        dot(it, lx + 3, y + 102, 3, c)
+        it.append(text(lx + 9, y + 105, s, M, 8.0, INK))
+        lx += 9 + sw(s, M, 8.0) + 10
+
+
 NM = '−'
 PANELES = [
+    ('catman77', 'P1498 (1973)', TEAL, 440, 'El precedente: la manía tomada por esquizofrenia (P1498, 1973)',
+     'Taylor y Abrams describieron a 52 pacientes con manía, 48 de ellos ingresados con el diagnóstico de esquizofrenia. La irritabilidad fue mucho '
+     'más frecuente que la euforia. Remitieron siete de los ocho pacientes con catatonía o síntomas de primer rango. Es un solo centro '
+     'y una muestra marcada por el error diagnóstico previo (E5).',
+     barras('Síntomas en 52 pacientes con manía (P1498)', [
+         ('Irritabilidad', 80.8, '80,8 %', RED), ('Alucinaciones auditivas', 48.1, '48,1 %', PURPLE),
+         ('Delirios de persecución', 42.3, '42,3 %', PURPLE), ('Euforia', 30.8, '30,8 %', RED),
+         ('Catatonía', 13.5, '13,5 %', NAVY), ('Primer rango', 11.5, '11,5 %', PURPLE)], lab=140, plot=330, lead=11.2, h=7.4)),
+    ('p48', 'P1500 (1985), P1501 (2020)', PURPLE, 400, '¿Hay una frontera entre la esquizofrenia y las demás psicosis? (P1500 y P1501)',
+     'Dos estudios amplios llegan a conclusiones opuestas. Cloninger y colaboradores hallaron una distribución bimodal de los síntomas, con un punto '
+     'de rareza que separa la esquizofrenia de los demás trastornos. Dwyer y colaboradores obtuvieron cinco subgrupos que no '
+     'coinciden con los diagnósticos: el depresivo reunía un 40,5 % de esquizofrenia y un 46,6 % de TB. La discrepancia sigue abierta (E4).',
+     tab([('', 0), ('Discontinuidad: P1500 (1985)', 62), ('Continuidad: P1501 (2020)', 338)],
+         [('Muestra', '500 pacientes ambulatorios, de 6 a 12 años', '1.223 pacientes de 18 centros'),
+          ('Medida', 'cuatro síntomas psicóticos, menos uno por euforia', '188 variables, agrupadas sin el diagnóstico'),
+          ('Hallazgo', 'más de un punto: sensibilidad 69 %, especificidad 98 %', 'cinco subgrupos, con validación en 458'),
+          ('Bipolares', '2 de 19 clasificados como esquizofrenia', '46,6 % del subgrupo depresivo'),
+          ('Herencia', 'parecido familiar en la presencia de esquizofrenia', 'riesgo poligénico diagnóstico: sin diferencias'),
+          ('Límite', 'diagnóstico y escala comparten síntomas', 'validación de la misma cohorte')], size=8.3, lead=13)),
+    ('atpd02', 'P1502, P1503 (1993)', PURPLE, 440, 'Influir y ser influido: la otra cara del primer rango (P1502 y P1503, 1993)',
+     'La vivencia de influir en los demás con el propio pensamiento es la inversa de la pasividad, y la clínica suele olvidarla (P1502; E6). En 25 '
+     'pacientes, ambas aparecieron en la manía y en la esquizofrenia. Los autores concluyen que sus características no '
+     'permiten el diagnóstico diferencial. La muestra es muy pequeña y no hay comparación estadística (P1503; E5).',
+     tab([('Grupo (P1503)', 0), ('Pasividad', 170), ('Actividad', 310)],
+         [('Manía o episodio mixto (10)', 'presente', 'presente'),
+          ('Esquizofrenia paranoide (15)', 'presente', 'presente, nunca sin pasividad'),
+          ('Sentido de la influencia', 'de los otros al paciente', 'del paciente a los otros')], lead=18)),
+    ('psychdep', 'P1504 (2023), P1505 (2025)', PURPLE, 330, 'Cómo son las voces y las demás alucinaciones (P1504 y P1505)',
+     'En 21 personas con TB que oían voces, estas aparecían también fuera de los episodios, y solo un tercio reconocía que el humor de la voz se '
+     'parecía al propio; no hay grupo de comparación y son casos graves (E5). Las frecuencias por modalidad proceden de una '
+     'revisión narrativa de estudios muy distintos en tamaño y método (E6).', f_voces),
     # ---------------------------------------------------------------- nosología, historia y clínica
     ('energya', 'P1447 (2019), P1448 (2021), P1449 (2017)', TEAL, 470, 'Tres cohortes: cuánto se estrecha el diagnóstico (P1447–P1449)',
      'Exigir ánimo y energía a la vez excluye entre un tercio y dos tercios de los cuadros, según la muestra (E4). En la red BCN, '
@@ -328,8 +382,7 @@ PANELES = [
     ('adherence', 'P1472 (2018), P1474 (2022)', TEAL, 440, 'Temperamento y refuerzo de la adherencia (P1472 y P1474)',
      'En nueve estudios y 1.138 personas, los temperamentos ciclotímico, irritable y depresivo se asociaron a peor adherencia, con mucha '
      'heterogeneidad (I² del 88 al 95 %; E2). Un programa que trata el obstáculo de cada paciente se probó en 184 personas con mala adherencia: '
-     'a los seis meses mejoraron la toma (p = 0,001) y el funcionamiento más que con educación, sin diferencias en los síntomas (E3). '
-     'La adherencia se explora y se trata como parte del cuadro (I).',
+     'a los seis meses mejoraron la toma (p = 0,001) y el funcionamiento más que con educación, sin diferencias en los síntomas (E3).',
      bos('Peor adherencia según el temperamento: SMD (IC 95 %) (P1474)', [
          ('Ciclotímico', -0.872, -1.51, -0.24, '−0,87 (−1,51 a −0,24)', PURPLE), ('Irritable', -0.773, -1.17, -0.37, '−0,77 (−1,17 a −0,37)', RED),
          ('Depresivo', -0.758, -1.38, -0.14, '−0,76 (−1,38 a −0,14)', BLUE)], -1.6, 0.2, (-1.5, -1, -0.5, 0), 0, lab=90, plot=300, log=False, lead=22)),
@@ -358,7 +411,7 @@ PANELES = [
          ('Anhedonia, 9 semanas', -4.04, -6.89, -1.18, '−4,04 (−6,89 a −1,18)', TEAL)], -8, 2, (-8, -4, 0), 0, lab=120, plot=270, log=False, lead=22)),
     ('tecbd', 'P1470 (2017)', TEAL, 440, 'La práctica de un centro: 500 pacientes con TEC (P1470, 2017)',
      'En Pisa, siete de cada diez pacientes con trastorno bipolar grave o resistente respondieron, en todas las fases y sobre todo en la catatonía. '
-     'La mayor duración del episodio predijo la falta de respuesta: es un argumento para no dejar la TEC como último recurso (I). '
+     'La mayor duración del episodio predijo la falta de respuesta. '
      'Es una serie sin grupo de control (E5).',
      barras('Respuesta (CGI de mejoría de 2 o menos)', [
          ('Catatonía', 80.8, '80,8 %', PURPLE), ('Manía', 75, '75 %', RED), ('Estado mixto', 72.9, '72,9 %', OCHRE),
@@ -407,7 +460,7 @@ def apply(pages, pos):
     pos = dict(pos)
     for k, n, tit in (('rec402', 402, 'Discapacidad psicosocial según'), ('p508', 508, 'Embarazo y lactancia'),
                       ('repro678', 678, 'Seguridad reproductiva'), ('res811', 811, 'Resistencia al tratamiento: definiciones'),
-                      ('sui823', 823, 'Riesgo suicida: evaluación'), ('sui832', 832, 'Cronograma de riesgo')):
+                      ('sui823', 823, 'Riesgo suicida: evaluación'), ('sui832', 832, 'Cronograma de riesgo'), ('p48', 231, 'Psicosis cicloide (Leonhard)')):
         assert any(x['k'] == 'text' and x['text'].startswith(tit) for x in pages[n]), (k, n, tit)
         pos[k] = n
     pan = [tuple(re.sub(r'\{(\w+)\}', lambda m: str(pos[m.group(1)]), v) if isinstance(v, str) else v for v in p) for p in PANELES]

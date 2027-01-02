@@ -2,6 +2,7 @@
 
 A texto completo: Halahakoon 2020, Uher 2012, Baune 2018, Stanghellini 2023, Semkovska 2019, Badenoch 2026 y Rogers 2023 (definición, causas, exploración, prueba y tratamiento). De Fusar-Poli 2023, Nussbaumer-Streit 2021, Gartlehner 2019 y Cheng 2019 solo se usa
 el resumen, igual que del resto. CIE-11: OMS 2026, pp. 42 y 207."""
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO, REG, MED, NEG)
 from laminas_edades import _par
 from laminas_reproductiva import _bosque, coma
@@ -63,8 +64,7 @@ def transversal(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Clasificación · F y H', 'Las formas se definen por combinaciones, y casi todas las dimensiones aparecen en más de una. Ninguna es patognomónica.'),
         ('Qué no demuestra', 'Límite', 'Que las formas sean enfermedades distintas. La tabla resume definiciones de épocas y autores diferentes, sin compararlas en una misma muestra.'),
-        ('Para la consulta', 'Orientación', 'Además de la forma, se anota la dimensión que más pesa. «Melancólica con insomnio de madrugada» dice más que «depresión mayor '
-         'grave».')])
+        consulta(h)])
     c.showPage()
 
 
@@ -103,8 +103,7 @@ def anhedonia(c, n):
          'añadido.'),
         ('Qué se discute', 'E4 y E6', 'Si un dopaminérgico trata la anhedonia mejor que otro antidepresivo. Los análisis de CAN-BIND no tuvieron un grupo aleatorizado sin '
          'aripiprazol.'),
-        ('Para la consulta', 'Orientación', 'Se pregunta por lo que apetece, no solo por lo que se disfruta. Con pramipexol se vigilan náuseas, sueño y conductas impulsivas, y antes '
-         'se descarta bipolaridad.')])
+        consulta(h)])
     pu, ish = cita('Pugh 2026', n), cita('Ishizaki 2011', n)
     h.franja('Se alivia poco', 'Frente a controles inactivos, psicoterapias y antidepresivos la redujeron en 0,26 desviaciones (IC 95 %: 0,10 a 0,43; 22 ensayos). Frente al placebo la diferencia no fue significativa: 0,19 '
              '(−0,11 a 0,49) ({}). En la apatía del mayor deprimido, los ISRS rinden menos y pueden agravarla, según una revisión ({}).'.format(pu, ish), 'Ensayo · E2; experto · E6', '%s (2026; E2), %s (2011; E6)' % (pu, ish))
@@ -150,8 +149,7 @@ def psicomotor(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'Sentirse enlentecido es muy común en la depresión de atención primaria y señala a quienes irán peor.'),
         ('Qué no demuestra', 'Límite', 'Que la inhibición empeore por sí misma el pronóstico. Al ajustar por gravedad, el efecto se pierde.'),
-        ('Para la consulta', 'Orientación', 'Se mira al paciente entrar, sentarse y contestar. El tiempo que tarda en responder aporta un dato que ningún cuestionario '
-         'recoge.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -209,7 +207,7 @@ def catatonia(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Guía · E1', 'Las series coinciden: responden entre el 66 y el 100 % con benzodiacepinas en los estudios occidentales, y entre el 59 y el 100 % con terapia electroconvulsiva.'),
         ('Qué no demuestra', 'Límite', 'La eficacia frente a placebo. No hay ensayos de benzodiacepinas que la midan, y los de terapia electroconvulsiva se hicieron en psicosis primarias.'),
-        ('Para la consulta', 'Orientación', f'Ante un deprimido mudo o inmóvil se exploran estos signos antes de añadir el antipsicótico de la {p("agudo")}. No hace falta esperar a todas las pruebas para tratar.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Solmi 2018',))
     h.franja('Más en la enfermedad médica', 'Ese metaanálisis reunió 74 estudios. En los pacientes con enfermedades médicas o neurológicas, sin trastorno mental de base, la frecuencia subió al 20,6 % ({0}). Los estudios fueron muy heterogéneos.'.format(*fr),
              'Empírica · E2', '{0} (74 estudios, 2018; E2)'.format(*fr))
@@ -269,8 +267,7 @@ def cognicion(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2', 'La remisión del ánimo no equivale a la recuperación cognitiva. La memoria verbal es lo más afectado.'),
         ('Qué se discute', 'E2', 'Si la ventaja de la vortioxetina en una prueba de velocidad se traduce en la vida diaria. El metaanálisis se apoya en una sola prueba.'),
-        ('Para la consulta', 'Orientación', 'Al remitir el ánimo se pregunta por la lectura, el trabajo y los olvidos. Una baja laboral que termina con la remisión puede terminar '
-         'demasiado pronto.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Williams 2007', 'Nolen-Hoeksema 2008'))
     h.franja('Memoria personal y rumiación', 'Las personas deprimidas tienden a recordar su vida en términos generales, sin episodios concretos ({0}). Dar vueltas al malestar predice el comienzo de la depresión de forma más constante que su duración ({1}).'.format(*fr),
              'Revisiones · E6', '{0} (2007; E6), {1} (2008; E6)'.format(*fr))
@@ -320,8 +317,7 @@ def sueno(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Empírica · E2; ensayo · E3', 'El insomnio precede a la depresión, y tratarlo en jóvenes con síntomas leves reduce los casos nuevos.'),
         ('Qué se discute', 'E3', 'Si sumar terapia del insomnio aumenta la remisión de la depresión ya establecida. El ensayo piloto lo sugería y el mayor no lo confirmó.'),
-        ('Para la consulta', 'Orientación', 'El insomnio residual se trata como un problema propio, con terapia cognitiva antes que con hipnóticos. El despertar precoz con angustia '
-         'apunta a melancolía.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -368,8 +364,7 @@ def estacional(c, n):
     h.conclusiones(TC, 778, [
         ('Qué demuestra', 'Ensayo · E2', 'El bupropión iniciado antes del invierno previene episodios, y la luz intensa mejora los que ya han empezado.'),
         ('Qué no demuestra', 'Límite', 'Que falte luz en la causa. Que un tratamiento funcione no revela el mecanismo, y la latitud explica mal las cifras.'),
-        ('Para la consulta', 'Orientación', 'Se piden dos inviernos seguidos con remisión en primavera. Ante un patrón claro se busca hipomanía estival, antes de la luz y antes del '
-         'antidepresivo.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Menegaz de Almeida 2025',))
     h.franja('Fuera del invierno, en conjunto', 'En once ensayos de depresión no estacional, con 858 pacientes, añadir luz intensa elevó la remisión del 23,5 al 40,7 % (OR 2,42; IC 95 %: 1,50 a 3,91) ({0}).'.format(*fr),
              'Respaldada por ensayo · E2', '{0} (E2)'.format(*fr))
@@ -377,10 +372,10 @@ def estacional(c, n):
 
 
 def vivida(c, n):
-    st, fp = (cita(x, n) for x in ('Stanghellini 2023', 'Fusar-Poli 2023'))
+    st, fp, sr = (cita(x, n) for x in ('Stanghellini 2023', 'Fusar-Poli 2023', 'Stanghellini 2015'))
     h = Hoja(c, n, CAP, 'La experiencia vivida: cuatro maneras de hundirse',
              'Cada forma de vida se rompe por donde se sostenía. Quienes han estado deprimidos describen un cuerpo pesado, un yo preso y un tiempo detenido.' '',
-             'H · %s (ensayo fenomenológico, 2023; E6), %s (revisión escrita con personas con experiencia propia, 2023; E6)' % (st, fp))
+             'H · %s (ensayo fenomenológico, 2023; E6), %s (revisión escrita con personas con experiencia propia, 2023; E6), %s (revisión conceptual, 2015; E6)' % (st, fp, sr))
     h.panel(M0, T0, XF, T1, 'Los cuatro prototipos: del valor que sostiene a la vivencia que lo quiebra (%s)' % st)
     et = ['Lo que valora', 'Situación límite', 'Al deprimirse']
     for j, a in enumerate(et):
@@ -390,22 +385,35 @@ def vivida(c, n):
             ('«¡Puedo!»', 'Homo œconomicus', ('Rendimiento, utilidad y optimización', 'Insolvencia', 'Agotamiento, quiebra e imposibilidad de poder'), AZUL),
             ('«¡Quiero!»', 'Homo dissipans', ('Exceso, gasto e intensidad', 'Abandono', 'Vacío, rabia impotente y rabia persecutoria'), VINO),
             ('«No puedo…»', 'Homo nevroticus', ('Límite y prohibición', 'Conflicto', 'Frustración y desmoralización'), OCRE)]):
-        y = 200 + i * 62
-        h.caja(M0 + 18, y, XF - 18, y + 55, mezcla(col, .10), r=6)
-        h.caja(M0 + 18, y, M0 + 24, y + 55, col)
-        h.t(M0 + 36, y + 24, lema, NEG, 14, col)
-        h.t(M0 + 36, y + 42, nom, REG, 11, GRIS)
+        y = 197 + i * 46
+        h.caja(M0 + 18, y, XF - 18, y + 41, mezcla(col, .10), r=6)
+        h.caja(M0 + 18, y, M0 + 24, y + 41, col)
+        h.t(M0 + 36, y + 18, lema, NEG, 13.4, col)
+        h.t(M0 + 36, y + 33, nom, REG, 10.6, GRIS)
         for j, z in enumerate(v):
-            h.parrafo(222 + j * 178, y + 21, 164, z, NEG if j == 1 else REG, 11.4, 15, col if j == 1 else TINTA, 3)
-    h.linea(M0 + 18, 460, XF - 18, 460)
-    h.t(M0 + 18, 481, 'Lo que cuentan quienes la han vivido (%s)' % fp, NEG, 12.4, CIRUELA)
+            h.parrafo(222 + j * 178, y + 17, 166, z, NEG if j == 1 else REG, 11, 14, col if j == 1 else TINTA, 3)
+    h.linea(M0 + 18, 390, XF - 18, 390)
+    h.t(M0 + 18, 408, 'Lo que cuentan quienes la han vivido (%s)' % fp, NEG, 12.4, CIRUELA)
     for i, (a, b) in enumerate([('Emoción y cuerpo', 'Desbordados por lo negativo y sin acceso a lo positivo, en un cuerpo pesado, dolorido y sin energía.'),
                                 ('El yo', 'Sin propósito ni esperanza, encerrados con dolor, vacíos o muertos, sin mando sobre sus pensamientos.'),
                                 ('El tiempo', 'Un pasado que aplasta, un presente estancado y un futuro imposible.'),
                                 ('Los otros', 'Cuesta comunicarse. Hay soledad, extrañeza y estigma, distintos según la cultura y el género.')]):
         x = M0 + 18 + i * 176
-        h.t(x, 505, a, NEG, 11.8, VINO)
-        h.parrafo(x, 523, 162, b, REG, 11, 15, TINTA, 7)
+        h.t(x, 426, a, NEG, 11.4, VINO)
+        h.parrafo(x, 441, 164, b, REG, 10.8, 13.6, TINTA, 4)
+    h.linea(M0 + 18, 499, XF - 18, 499)
+    h.t(M0 + 18, 517, 'Según %s, el delirio depresivo confirma una identidad previa y el esquizofrénico revela una realidad nueva' % sr, NEG, 12.4, CIRUELA)
+    dx = 103
+    for i, a in enumerate(('Contenido', 'Campo previo', 'Sentimiento', 'Tiempo', 'Cuerpo', 'Yo y mundo')):
+        h.t(M0 + 92 + i * dx, 534, a, MED, 10.6, GRIS)
+    for y, al, nom, col, v in ((540, 34, 'Depresión', CIRUELA, ('Mundano: culpa, enfermedad, ruina', 'Contradicción sin salida y parálisis', 'Pérdida del sentir y autoacusación',
+                                                       'Detenido: el futuro solo repite', 'Pesado, con sus límites conservados', 'Identidad rígida, apegada a la norma')),
+                           (579, 44, 'Esquizofrenia', AZUL, ('Metafísico, escatológico o carismático', 'Humor delirante o trema', 'Extrañeza y perplejidad',
+                                                         'Fragmentado e inminente', 'Desintegrado o mecanizado', 'Yo prerreflexivo alterado, lejos del sentido común'))):
+        h.caja(M0 + 18, y, XF - 18, y + al, mezcla(col, .10), r=6)
+        h.t(M0 + 24, y + 15, nom, NEG, 10, col)
+        for i, z in enumerate(v):
+            h.parrafo(M0 + 92 + i * dx, y + 14, dx - 5, z, REG, 10, 12.4, TINTA, 3)
     h.columna(XT, T0, M1, T1, [
         ('De dónde parte', 'El síntoma se entiende desde la vida en que aparece. Stanghellini propone identificar la estructura vulnerable y los valores de cada persona (%s).' % st),
         ('El melancólico', 'Se sobrecarga de tareas que no sabe aplazar, queda en deuda consigo mismo y enferma de culpa. Es la figura clásica de Tellenbach: Atlas '
@@ -415,9 +423,8 @@ def vivida(c, n):
         ('El neurótico', 'Su depresión es crónica y menos llamativa, y puede minar toda la existencia (%s). Se acerca a la %s.' % (st, p('neurotica')))])
     h.conclusiones(TC, 778, [
         ('Qué aporta', 'Fenomenológica · E6', 'Un vocabulario para lo que las escalas no preguntan: qué sentido se ha roto, cómo pesa el cuerpo y qué ha pasado con el tiempo.'),
-        ('Qué no demuestra', 'Límite', 'Que los cuatro prototipos existan como grupos separados o respondan a tratamientos distintos. No se han medido en una muestra.'),
-        ('Para la consulta', 'Orientación', 'Dos preguntas abren la entrevista: «¿qué era lo que le sostenía?» y «¿cómo pasa el tiempo para usted ahora?». Los prototipos '
-         'orientan, no etiquetan.')])
+        ('Qué no demuestra', 'Límite', 'Que los cuatro prototipos existan como grupos separados o respondan a tratamientos distintos. No se han medido en una muestra. Tampoco hay datos cuantitativos en el contraste entre delirios (%s).' % sr),
+        consulta(h)])
     c.showPage()
 
 
@@ -425,8 +432,7 @@ def sintesis12(c, n):
     r = _r(n)
     sintesis(c, n, 'CAP. 12  ·  SÍNTESIS', 'Lo que cruza todas las formas: medir la dimensión, no solo nombrar la forma',
              'El interés, el movimiento, la cognición, el sueño y la estación atraviesan las clasificaciones. Algunas anuncian una respuesta peor al tratamiento.' '',
-             'La forma dice a qué se parece el cuadro. La dimensión dice qué sufre este paciente, qué hay que medir y qué quedará por tratar cuando el ánimo mejore. La experiencia '
-             'vivida dice qué ha perdido.',
+             'La pérdida de interés y actividad predice menos remisión con tres antidepresivos (%s). Los déficits de memoria, atención y velocidad persisten tras la remisión (%s). El insomnio duplica el riesgo de una depresión posterior (%s, %s).' % (r('Uher 2012'), r('Semkovska 2019'), r('Baglioni 2011'), r('Hertenstein 2019'),),
              [('Establecido', [
                  ('La pérdida de interés y actividad predice menos remisión con tres antidepresivos.', 'E4 · ' + r('Uher 2012')),
                  ('Los déficits de memoria, atención y velocidad persisten tras la remisión y crecen con los episodios.', 'E2 · ' + r('Semkovska 2019')),

@@ -3,6 +3,7 @@
 A texto completo: Garyfallos 1999, El-Mallakh 2011, Meister 2016, Blanco 2010, Machmutow 2019, Kocsis 2009. El resto se cita por su resumen."""
 import math
 
+from consulta import consulta
 from lienzo import (H, Hoja, cita, mezcla, partir, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_sintesis import _r, p, sintesis
@@ -71,8 +72,7 @@ def cronicas(c, n):
          'episódica.'),
         ('Qué se discute', 'E6', 'Si fundirlas en una sola categoría aclara o esconde. Schramm y Klein proponen describir el curso y la gravedad como '
          'dimensiones (%s).' % s),
-        ('Para la consulta', 'Orientación', 'Ante un episodio mayor se pregunta cómo estaba la persona dos años antes. Una distimia previa '
-         'pasa inadvertida si solo se explora el episodio.')])
+        consulta(h)])
     be, ya = cita('Benazzi 1999', n), cita('Yang 2001', n)
     h.franja('Separar los subtipos', 'En 257 pacientes ambulatorios, las formas crónicas del DSM-IV solo difirieron entre sí en la comorbilidad (%s). En otros 344, la distimia se distinguió por su menor gravedad, implícita '
              'en su definición, y por una peor función (%s). Ninguno respaldó la división.' % (be, ya), 'Empírica · E4', '%s (1999; E4), %s (2001; E4)' % (be, ya))
@@ -134,8 +134,7 @@ def diezanos(c, n):
          'atrás la cronicidad.'),
         ('Qué no demuestra', 'Límite', 'Que toda distimia evolucione así. Son 97 pacientes de consulta con inicio temprano, y los estudios más amplios '
          'dan un curso más variado.'),
-        ('Para la consulta', 'Orientación', 'Una mejoría de semanas no basta para dar el alta. Conviene pactar revisiones durante años y acordar qué '
-         'señales anuncian la recaída.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Klein 2016',))
     h.franja('Un salto y no una pendiente', 'En 127 pacientes seguidos diez años, a partir de cierto grado de cronicidad durante los primeros treinta meses, más tiempo deprimido anunciaba peor evolución. Por debajo de ese punto no guardaba relación con ella ({0}).'.format(*fr),
              'Empírica · E4', '{0} (127 pacientes, 2016; E4)'.format(*fr))
@@ -202,8 +201,7 @@ def subafectiva(c, n):
          'falla en la familia y la infancia.'),
         ('Qué se discute', 'E4 y E6', 'Si existe un límite entre temperamento, personalidad y distimia. La clasificación de 1983 no se incorporó a los '
          'manuales.'),
-        ('Para la consulta', 'Orientación', 'Que alguien diga «siempre he sido así» no prueba que sea carácter. Merece un ensayo terapéutico y '
-         'preguntar por hipomanía y por la familia.')])
+        consulta(h)])
     a4 = cita('Akiskal 1994', n)
     h.franja('El balance de 1994', 'Akiskal defendió que la distimia es un trastorno subafectivo que precede a los episodios mayores, a menudo en más de una década. Se apoyaba en la carga familiar, en alteraciones del sueño y '
              'del eje tiroideo parecidas a las de la depresión mayor y en la respuesta a todas las clases de antidepresivos (%s).' % a4, 'Experto · E6', '%s (revisión, 1994; E6)' % a4)
@@ -274,8 +272,7 @@ def cronicofarmaco(c, n):
          'en eficacia.'),
         ('Qué no demuestra', 'Límite', 'Que protejan durante años. La revisión Cochrane reunió diez estudios de continuación y consideró incierta la '
          'conclusión (%s).' % ma),
-        ('Para la consulta', 'Orientación', 'Una distimia sin tratar no se da por carácter hasta haber probado un fármaco a dosis y tiempo suficientes. Si '
-         'no aporta nada, también hay que saber retirarlo.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -335,8 +332,7 @@ def cbasp(c, n):
          'en el primer año.'),
         ('Qué no demuestra', 'Límite', 'Que añadirla después de fracasar el fármaco sirva. REVAMP no lo confirmó, quizá porque la '
          'dosis de psicoterapia fue breve.'),
-        ('Para la consulta', 'Orientación', 'En la depresión crónica se ofrecen ambos tratamientos desde el inicio, sobre todo si hubo maltrato. La '
-         'psicoterapia necesita continuidad después de la mejoría.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -345,8 +341,7 @@ def sintesis6(c, n):
     sintesis(c, n, CAP + '  ·  SÍNTESIS', 'Depresión persistente: leve por día, grave por años',
              'La duración ordena estas formas mejor que sus nombres. Responden al tratamiento más de lo que su fama sugiere y recaen más de lo que se '
              'espera.',
-             'La cronicidad es un dato de primer orden, y no un adjetivo. Obliga a preguntar por los años anteriores al episodio, a tratar con fármaco y '
-             'psicoterapia desde el inicio y a seguir a la persona cuando ya está bien.', [
+             'Uno de cada cuatro pacientes con un episodio mayor arrastraba antes una depresión menor crónica (%s). Iniciados juntos, el fármaco y CBASP superan a cada uno por separado (%s). La mayoría de las distimias de inicio temprano se recupera, y la mayoría de las recuperadas recae (%s).' % (r('Keller 1983'), r('Furukawa 2018'), r('Klein 2006'),), [
         ('Establecido', [
             ('Una depresión de dos años o más afecta a entre el 3 y el 5 % de la población a lo largo de la vida.', 'Empírica · E4 · %s · %s' % (
                 r('Blanco 2010', 'Murphy 2012'), p('cronicas'))),

@@ -53,9 +53,9 @@ def bp2debate(n, part):
          dict(title='La objeción de diseño', pill='H · P847 | I', body=[
             'Si psicosis y hospitalización ya asignan al TB I, las diferencias en psicosis, ingresos y gravedad están garantizadas por el diseño. Probar dos síndromes exigiría '
             'validadores ajenos a los criterios: genética, biología o respuesta al tratamiento (I).']),
-         dict(title='Lectura clínica', pill='I', body=[
-            'Mientras el debate siga abierto, la etiqueta TB II no equivale a «leve»: el curso depresivo y el riesgo suicida marcan la intensidad del seguimiento, '
-            'se use una categoría o una dimensión.'])],
+         dict(title='No equivale a leve', pill='E · P848 | H · P847', body=[
+            'El TB II no es un TB I leve: P848 subraya su morbilidad prolongada y su riesgo suicida, y P847 remite a '
+            'guías que tratan todas las formas del trastorno, se use una categoría o una dimensión.'])],
         'bp2debate')
 
 

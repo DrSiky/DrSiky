@@ -71,7 +71,7 @@ def sassint(n, part):
     _sync()
     it = _lamina(
         n, part, 'Los otros en la manía, la melancolía y la esquizofrenia (2015)', 'MANÍA · FENOMENOLOGÍA',
-        'H · E · P1010 (fenomenología comparativa: literatura clásica y relatos en primera persona, 2015) | I · el estado lo '
+        'H · E · P1010 (fenomenología comparativa: literatura clásica y relatos en primera persona, 2015) y P1499 (2015) | E · P1498 (1973) | I · el estado lo '
         'asigna el atlas | relación con pp. %d y %d' % (pg_new('fenother'), pg_new('fenbody')),
         'El maníaco busca fundirse con los otros sin miedo a perderse; el esquizofrénico teme esa fusión y el melancólico no la alcanza.',
         'Método y hallazgos (P1010)',

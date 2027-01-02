@@ -1255,7 +1255,7 @@ T_SCHAF = 'Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco'
 def add_schaf(items, n):
     t0, t1 = 580.0, 781.0
     _free(items, t0, n)
-    _retag(items, 'E · P116, P125–P131, P177', '| I · categoría de frontera', '| E · P696 (2016) | I · categoría de frontera')
+    _retag(items, 'E · P116, P125–P131, P177', '| I · categoría de frontera', '| E · P696 (2016), P1497 (1978) | I · categoría de frontera')
     panel(items, 50, t0, 1141, t1, 'Entre la depresión unipolar y la esquizofrenia: 24 estudios y 3714 pacientes (Rink y colaboradores, 2016; P696)',
           accent=PURPLE)
     rows = [
@@ -1275,6 +1275,13 @@ def add_schaf(items, n):
          'que en la depresión unipolar (esta fue un 5 % mayor) ni mucho mayor que en la esquizofrenia. La baja fiabilidad '
          'del diagnóstico (κ 0,57 y 0,50, arriba) no se explica, por tanto, por una población más dispersa.'),
     ), 'add_schaf')
+    items.append(line_top(68, 737, 1123, 737, LINE, 0.8))
+    items.append(text(68, 751, 'Esquizofrenias sin síntomas de primer rango: 116 historias de primeros ingresos en Homburg, 1962–1971 (P1497, 1978)', 'Roboto-Bold', 9.6, NAVY))
+    y = para(items, 68, 763, 'El 23,3 % cumplía criterios de investigación de trastorno esquizoafectivo, de enfermedad afectiva o de ambos, y solo el 31 %, los de esquizofrenia. '
+             'Criterios esquizoafectivos, 19,8 % (23 casos); afectivos, 14,6 % (17: manía 5,2 % y depresión 9,4 %); ambos conjuntos, 13 casos. Estudio retrospectivo con criterios provisionales.',
+             1055, size=8.9, lead=11.4, color=INK)
+    if y > t1 + 6:
+        L.WARN.append('add_schaf: P1497 hasta %.0f' % y)
 
 
 ADD_OLD[T_SCHAF] = add_schaf

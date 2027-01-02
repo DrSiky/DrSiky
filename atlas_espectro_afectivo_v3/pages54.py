@@ -695,7 +695,7 @@ CHR = [  # terapia, latencia (0 horas, 1 días, 2 semanas), duración (0 un día
 
 def chrono(n, part):
     it = new_page('Cronoterapia: privación de sueño, avance de fase y luz', 'PARTE %s  ·  TRATAMIENTO · NO FARMACOLÓGICO' % part,
-                  tag_ok(f'E · L13 (2007), tabla 16–1 (pág. 674; Wirz-Justice 2005) y págs. 674–676 | F · recomendaciones ISAD 2004 | I · latencias y duraciones ordinales | relación con pp. {pg_new("rhythms")} y {pg_old(75)}'), n)
+                  tag_ok(f'E · L13 (2007), tabla 16–1 (pág. 674; Wirz-Justice 2005) y págs. 674–676 | F · recomendaciones ISAD 2004 | E · P1495 (2008) | I · latencias y duraciones ordinales | relación con pp. {pg_new("rhythms")} y {pg_old(75)}'), n)
     subtitle(it, 'La privación de sueño mejora en horas a la mitad o más de los deprimidos, pero casi todos recaen tras dormir; la luz, el litio o el avance de fase prolongan el efecto.')
     t0, t1 = 128.0, 556.0
     panel(it, 50, t0, 700, t1, 'Cuándo actúa y cuánto dura cada técnica · tabla 16–1', accent=BLUE)
@@ -736,6 +736,19 @@ def chrono(n, part):
     for big, s in facts:
         it.append(text(729, y + 4, big, 'Roboto-Bold', 15, OCHRE))
         y = para(it, 729, y + 22, s, 394, size=9.6, lead=13.0) + 16
+    y = 424.0
+    it.append(line_top(729, y, 1123, y, LINE, 0.8))
+    it.append(text(729, y + 17, 'Respuesta final según el genotipo HTR2A rs6313 (P1495, 2008)', 'Roboto-Bold', 10.4, NAVY))
+    for k, (g, lab, v, col) in enumerate((('T/T', '13 de 16 · 81,3 %', 81.3, OCHRE), ('T/C', '19 de 46 · 41,3 %', 41.3, BLUE), ('C/C', '10 de 18 · 55,6 %', 55.6, BLUE))):
+        yb = y + 27 + k * 16
+        it.append(text(729, yb + 9, g, 'Roboto-Medium', 9.4, INK))
+        it.append(rect_top(757, yb, 757 + 2.5 * 100, yb + 11, 2, fill=HX('#ECEFF2')))
+        it.append(rect_top(757, yb, 757 + 2.5 * v, yb + 11, 2, fill=col))
+        it.append(text(1017, yb + 9, lab, 'Roboto-Medium', 9.4, INK))
+    yb = para(it, 729, y + 88, '80 ingresados con depresión bipolar I sin psicosis, tres ciclos de privación total; respuesta: HDRS < 8 (p = 0,0215). El grupo T/T partía de '
+              'menor gravedad (18,75 frente a unos 22). Un solo centro, sin placebo: no permite elegir el tratamiento por el genotipo.', 394, size=8.8, lead=11.6)
+    if yb > t1:
+        L.WARN.append('chrono: genotipo hasta %.0f' % yb)
     card_row(it, [
         dict(title='Más respuesta en el bipolar', pill='E · L13', body=[
             'Barbini (1998) halló más respuesta en los bipolares que en los unipolares a tres ciclos de privación total, y ningún unipolar viró. La mejoría subjetiva solo '

@@ -109,10 +109,11 @@ LEADS = {
         'El modelo de 1933, heideggeriano, reduce la temporalización a un mero hacer-presente y no resiste las entrevistas; el de '
         '1960, husserliano, describe una trama de retenciones y protenciones que se afloja, y su variante explica mejor el insight '
         'de la manía aguda (L19; L20; P909, 2019).',
-    'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2023)':
+    'Tiempo vivido en la manía (III): entrevistas y cronometría (2004–2026)':
         'En la escala visual, el flujo del tiempo fue acelerado en la manía y lento en la depresión (P917, 2004; 93 sujetos). Al '
         'reproducir intervalos, la manía acortó los de 37 s y la depresión alargó los de 6 s (P918, 2008). Las entrevistas '
-        'describen una anticipación positiva no templada por la retención (P909, 2019).',
+        'describen una anticipación positiva no templada por la retención (P909, 2019). La fragmentación del tiempo y del espacio es más '
+        'propia de la esquizofrenia que de los trastornos afectivos (P1494, 2026).',
     'Cuerpo, temple y mundo en la manía: de Binswanger a Fuchs (1933–2019)':
         'Frente a la constricción depresiva, el cuerpo vivido de la manía se expande y pierde la resistencia que frena cada '
         'impulso; el espacio se llena de posibilidades y el tiempo se acelera. La euforia es más exaltación por exceso de impulso '
@@ -266,7 +267,7 @@ LEADS = {
     'TB y TDAH en la infancia: comorbilidad y diferencias (2015)':
         'El 48 % de los jóvenes con TB tiene TDAH; separan al TB el ánimo disfórico cambiante, la menor necesidad de sueño, la psicosis y el curso fluctuante (P982).',
     'F23 frente a esquizoafectivo bipolar: Halle (2002)':
-        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983).',
+        'Frente al esquizoafectivo bipolar, el F23 fue más abrupto (42,9 frente a 9,5 %), más breve (17,5 frente a 73,4 días) y de mejor pronóstico (empleo 44,7 frente a 10,8 %) (P983). Actividad y pasividad del yo, en ambas psicosis (P1503, 1993).',
     'Hipomanía breve en Zúrich: prevalencia y validadores (1998)':
         'Hasta los 35 años, hipomanía o manía DSM-IV en el 5,5 % y breve en el 2,8 %, con más antecedentes familiares, intentos de '
         'suicidio y comorbilidad que los controles (P971, 1998).',
@@ -423,11 +424,11 @@ LEADS = {
     'Psicosis, catatonía y contexto perinatal':
         'Psicosis, catatonía y periparto se registran como capas con criterios formales (N3); el esquizoafectivo no es depresión más psicosis.',
     'Psicosis cicloide (Leonhard) en el diferencial':
-        'El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003).',
+        'El 10,3 % de 660 psicóticos ingresados era cicloide, con escasa concordancia con DSM y CIE (κ < 0,22) (P71, 2003). Discuten la frontera de la esquizofrenia P1500 (1985) y P1501 (2020).',
     'Trastorno esquizoafectivo: estabilidad, fiabilidad y parentesco':
         'Cambia de diagnóstico el 36 % (P125, 2016); κ 0,57 y 0,50 (P126, P127); intermedio entre unipolar y esquizofrenia (P696, 2016).',
     'Psicosis en la depresión: frecuencia, polaridad y pronóstico':
-        'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026).',
+        'La depresión psicótica señala el bipolar I (OR 4,61; P234, 2007), predice el viraje (P217, 2017) y peor curso (P235, 2026). Las voces surgen también fuera de los episodios (P1504, 2023).',
     'Transiciones y revisión diagnóstica':
         'Desde cualquier fase depresiva puede observarse hipomanía, manía o rasgos mixtos; los caminos son clínicos y no llevan probabilidad (P14, 2011; P18, 2005).',
     'Conversión de depresión a bipolar: tasas y predictores, 2017–2025':
@@ -529,7 +530,7 @@ LEADS = {
     # Cap. 8 (v4.12)
     'Antidepresivos en el bipolar: la regla de Fountoulakis (2008)': 'La regla de 2008 (nunca en monoterapia; viraje del 14 frente al 25\xa0%) se contrasta con los datos posteriores: registro sueco, ensayos y series de ciclación (P206, 2008; P38, 2014; P212, 2004).',
     'Viraje con antidepresivos: lo que miden ensayos y observación': 'Viraje del 3,8\xa0% con antidepresivo frente al 4,7\xa0% con placebo en los ensayos (P212, 2004); en la observación, 20–25\xa0% con ISRS y 30–60\xa0% con tricíclicos (L02, 2006).',
-    'Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo': 'Veintinueve estudios: más viraje en el TB que en el TDM, con tricíclicos (33,7\xa0% en ingresados), venlafaxina y monoterapia (P904, 2026); en jóvenes de riesgo, cautela de experto (P905, 2020).',
+    'Viraje con antidepresivos: revisión de 2026 y jóvenes en riesgo': 'Veintinueve estudios: más viraje en el TB que en el TDM, con tricíclicos (33,7\xa0% en ingresados), venlafaxina y monoterapia (P904, 2026); en jóvenes de riesgo, cautela de experto (P905, 2020); en adolescentes con depresión unipolar, la asociación entre ISRS y manía no se mantuvo con variable instrumental (P1491, 2025).',
     'Antidepresivos, activación y reclasificación': 'Manía del 12,5\xa0% con antidepresivo frente al 7,5\xa0% (P39, 2010); HR 2,83 en monoterapia (P38, 2014); en la depresión unipolar, HR 1,34 con ISRS (P706, 2015).',
     'Curso 11 · Exposición, síntomas y reevaluación': 'Curso 11: decide lo que ocurre al cesar la exposición; un síndrome completo que persiste cuenta para el diagnóstico (N4). Cronologías por sustancia (P45–P51).',
     'Curso 12 · Reclasificación tras hipomanía observada': 'Curso 12: una hipomanía observada reclasifica dos depresiones previas; conversión del 3,9\xa0% el primer año (P568, 2017) y del 7,4\xa0% en 15 años tras un ingreso (P469, 2020).',
@@ -543,7 +544,7 @@ LEADS = {
     'Patología dual: psicosis, ánimo y consumo de sustancias': 'Solo hay ensayos en psicosis por cannabis y metanfetamina, sin preferencia de antipsicótico (P306, 2025); la guía canadiense pide tratamiento integrado (P304, 2017).',
     'Comorbilidad bipolar: alcohol y ansiedad, con su fecha': 'Alcohol en el 46\xa0% del TB I del ECA (L13, 2007) y en el 42\xa0% de los pacientes en tratamiento (P657, 2015); ansiedad de por vida, 45\xa0% (P659, 2016).',
     'Comorbilidad psiquiátrica: tasas agrupadas, actuales y de por vida': 'Otro trastorno mental en el 64,5\xa0%; la ansiedad pasa del 13,9\xa0% actual al 41,8\xa0% de por vida. Medias ponderadas, no metaanálisis (L14, 2015).',
-    'Comorbilidad médica: tasas agrupadas y comparación con la población': 'Comorbilidad médica en el 48,7\xa0% y síndrome metabólico en el 29,5\xa0%; hepatitis C casi diez veces más que en la población (L14, 2015).',
+    'Comorbilidad médica: tasas agrupadas y comparación con la población': 'Comorbilidad médica en el 48,7\xa0% y síndrome metabólico en el 29,5\xa0%; hepatitis C casi diez veces más que en la población (L14, 2015). En ingresados con trastorno mental grave, cada sistema orgánico afectado se asoció a más mortalidad (HR 1,46; P1496, 2026).',
     'Rasgos límite elevados y trayectorias de consumo': 'Rasgos límite en el 45,5\xa0% por cuestionario (P188, 2027) y trastorno límite en el 21,6\xa0% por diagnóstico (P708, 2016); seguir con el alcohol, OR 3,51 de recaída (P187, 2021).',
     'Impulsividad rasgo: del bipolar a la agresión y el consumo': 'Impulsividad rasgo elevada entre episodios y en hermanos sanos (P532, 2012); con trastorno antisocial, la gravedad se suma (P477, 2010).',
     'Sustancias en el bipolar: cifras basales y riesgo de sobrediagnóstico': 'Hacia 2000, abuso de sustancias en torno al 60\xa0% de los ingresados por manía (P529, 2001); solo 9 de 21 consumidores con diagnóstico bipolar lo confirmaron en la SCID (P480, 2007).',
@@ -580,8 +581,8 @@ LEADS = {
     'Psicoterapias (1): psicoeducación y terapia cognitivo-conductual': 'Psicoeducación de grupo (Colom 2003) y TCC individual (Lam 2003) redujeron las recaídas; el ensayo mayor, Scott 2006, con 253 pacientes, fue negativo (L13, 2007).',
     'Psicoterapias (2): ritmos sociales y familia': 'La terapia familiar redujo las recaídas frente al manejo de crisis y la terapia individual; la IPSRT alargó el tiempo sin episodio (Frank 2005; L13, 2007).',
     'Ritmos sociales en la práctica: de Pittsburgh a Tanta (1997–2024)': 'La IPSRT regularizó la rutina sin cambiar más los síntomas (P897, 1997); dos ensayos de 44 y 60 pacientes añaden mejoría a corto plazo (P899, 2020; P900, 2024).',
-    'Psicoterapias a examen: la polémica NICE (2016) y la red de 2017': 'La crítica a NICE halló metaanálisis de pocos ensayos (P901, 2016); en la red de 41 ECA, solo las intervenciones para cuidadores redujeron las recaídas (RR 0,61; P903, 2017).',
-    'Cronoterapia: privación de sueño, avance de fase y luz': 'La privación de sueño mejora en horas a cerca del 60\xa0% de los deprimidos y el 80\xa0% recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007).',
+    'Psicoterapias a examen: la polémica NICE (2016) y la red de 2017': 'La crítica a NICE halló metaanálisis de pocos ensayos (P901, 2016); en la red de 41 ECA, solo las dirigidas a cuidadores redujeron las recaídas (RR 0,61; P903, 2017); en otro metaanálisis, también las individuales (RR 0,66; P1493, 2016).',
+    'Cronoterapia: privación de sueño, avance de fase y luz': 'La privación de sueño mejora en horas a cerca del 60\xa0% de los deprimidos y el 80\xa0% recae tras dormir; luz, litio o avance de fase prolongan el efecto (L13, 2007). En 80 deprimidos bipolares, la respuesta varió con el genotipo HTR2A (P1495, 2008).',
     'Cronoterapia: revisión y recomendaciones de la ISBD (2019)': 'La ISBD apoya la luz brillante y la IPSRT; la privación de sueño respondió en el 43,9–59,4\xa0%; oscuridad y TCC del insomnio, un ensayo cada una (P853, 2019).',
     'Cómo leer la evidencia farmacológica': 'La ocupación D2 de la asenapina cae del 79\xa0% al 38\xa0% en 12 horas (D11); en 38 ensayos de manía, más centros, más respuesta al placebo (P719, 2011).',
     'Cuando los ensayos discrepan: cómo razona una guía': 'Litio y lamotrigina siguen en primera línea en la depresión bipolar I pese a ensayos negativos: litemias bajas, titulación larga y ensayos fallidos pesan (P91, 2018).',

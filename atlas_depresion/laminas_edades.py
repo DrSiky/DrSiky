@@ -4,6 +4,7 @@ depresión vascular, frontera con la demencia y tratamiento en mayores.
 A texto completo: Solmi 2022, Hetrick 2021, Stone 2009, Aizenstein 2016, Lenze 2023, Coupland 2011, Hegeman 2012 y Banerjee 2011. El resto se cita por su resumen."""
 import math
 
+from consulta import consulta
 from lienzo import (Hoja, cita, mezcla, M0, M1, CIRUELA, TINTA, GRIS, LINEA, VINO, OCRE, SALVIA, AZUL, HUMO, BLANCO,
                     REG, MED, NEG)
 from laminas_mixta import _pal
@@ -78,8 +79,7 @@ def inicio(c, n):
          'años, con la mitad central entre 21 y 44.'),
         ('Qué se discute', 'E4', 'Si la depresión infantil anuncia bipolaridad. En un seguimiento la predijo la manía de padres o abuelos (%s). Otro halló también más riesgo, sin continuidad '
          'clara de la depresión (%s).' % (ge, wn)),
-        ('Para la consulta', 'Orientación', 'En un niño deprimido se preguntan los antecedentes familiares de manía. En un adolescente se exploran además ansiedad, '
-         'consumo y escuela.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -123,8 +123,7 @@ def jovenes(c, n):
         ('Qué demuestra', 'Ensayo · E2 y E3', 'La fluoxetina supera al placebo en jóvenes. En el TADS, la terapia cognitiva sola no se distinguió con claridad de él a las '
          'doce semanas.'),
         ('Qué no demuestra', 'Límite', 'Que un fármaco sea mejor que otro. La red combina ensayos muy distintos y excluye a menudo a los jóvenes con riesgo suicida.'),
-        ('Para la consulta', 'Orientación', 'En la depresión leve se empieza por psicoterapia y seguimiento. En la moderada o grave, fluoxetina con psicoterapia y '
-         'visitas frecuentes el primer mes.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -175,8 +174,10 @@ def suicidioedad(c, n):
         ('Qué demuestra', 'Ensayo · E2', 'El efecto cambia de signo con la edad. El aumento en los jóvenes es real en los ensayos y se cuenta en unos pocos casos por cien o '
          'por mil.'),
         ('Qué no demuestra', 'Límite', 'Que los antidepresivos aumenten el suicidio consumado en jóvenes. Los ensayos registran ideas y conductas notificadas, en pocas semanas.'),
-        ('Para la consulta', 'Orientación', 'Por debajo de 25 años se avisa del riesgo, se acuerda con la familia a quién llamar y se ve al paciente en la primera '
-         'semana.')])
+        consulta(h)])
+    va = cita('Valuck 2009', n)
+    h.franja('Empezar, cambiar y dejar', 'En 10.456 casos de intento de suicidio y 41.815 controles, todos con depresión, tomar un antidepresivo se asoció a menos intentos (OR 0,62). Empezarlo se asoció a más (3,42), y también subir la dosis (2,62), bajarla (2,19) o dejarlo (1,61). Los autores advierten de una confusión sustancial con la propia depresión ({0}).'.format(va),
+             'Empírica · E4', '{0} (EE. UU., 2009, resumen; E4)'.format(va))
     c.showPage()
 
 
@@ -235,8 +236,7 @@ def vascular(c, n):
          'mayor que en el inicio temprano.'),
         ('Qué no demuestra', 'Límite', 'La causa. La relación puede ir en los dos sentidos, porque la depresión se asocia también a más enfermedad vascular posterior '
          '(%s).' % ai),
-        ('Para la consulta', 'Orientación', 'Ante una primera depresión tardía se mide la tensión, se explora la función ejecutiva y se pregunta a la familia por la '
-         'iniciativa perdida.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -283,8 +283,7 @@ def demencia(c, n):
         ('Qué demuestra', 'Empírica · E2', 'La asociación es constante y mayor con la demencia vascular. Una parte de las depresiones tardías puede ser el comienzo de una '
          'demencia.'),
         ('Qué no demuestra', 'Límite', 'Que tratar la depresión evite la demencia. Ninguno de estos trabajos asignó un tratamiento para comprobarlo.'),
-        ('Para la consulta', 'Orientación', 'Una primera depresión después de los 60 años justifica una exploración cognitiva al remitir y otra al año. En la demencia, el fármaco '
-         'no es el primer paso.')])
+        consulta(h)])
     c.showPage()
 
 
@@ -349,8 +348,7 @@ def mayores(c, n):
         ('Qué demuestra', 'Ensayo · E3', 'Añadir bupropión produjo más caídas que añadir aripiprazol: la razón a favor de este fue 0,59 (0,38 a 0,92), con remisiones '
          'similares.'),
         ('Qué no demuestra', 'Límite', 'Que un segundo paso sea mejor que otro. Entre litio y nortriptilina, la diferencia de bienestar fue de 0,99 puntos (−1,92 a 3,91).'),
-        ('Para la consulta', 'Orientación', 'Se pregunta por caídas en cada visita y se mide el sodio al empezar un ISRS. Si remite, se '
-         'mantiene el fármaco.')])
+        consulta(h)])
     fr = tuple(cita(x, n) for x in ('Kellner 2016b', 'Jelovac 2025b'))
     h.franja('Tras la electroconvulsiva', 'En 120 pacientes de 60 años o más en remisión, añadir sesiones de continuación al fármaco dejó la escala de Hamilton 4,2 puntos más baja a los seis meses (IC 95 %: 1,6 a 6,9) ({0}). En cuatro ensayos con 254 pacientes redujo las recaídas (RR 0,57; 0,37 a 0,88) ({1}).'.format(*fr),
              'Respaldada por ensayo · E2 y E3', '{0} (PRIDE, 2016; E3), {1} (2025; E2)'.format(*fr))
@@ -362,8 +360,7 @@ def sintesis10(c, n):
     sintesis(c, n, 'CAP. 10  ·  SÍNTESIS', 'Edades de la vida: la edad cambia el síntoma, el riesgo y el sentido',
              'Los criterios son los mismos a los diez años que a los ochenta. No lo son la presentación, la respuesta al tratamiento ni lo que la depresión puede '
              'anunciar.',
-             'La depresión del adolescente obliga a pensar en lo que vendrá, y la que empieza en la vejez, en el estado del cerebro. En ambos extremos el fármaco ayuda menos '
-             'de lo que se espera y exige vigilancia: de la conducta suicida en el joven, y de las caídas y el sodio en el mayor.',
+             'La manía de padres o abuelos predijo la bipolaridad en la depresión infantil (%s). En el joven, el antidepresivo tiene un efecto medio pequeño (%s) y aumenta la ideación y la conducta suicidas (%s, %s). CANMAT relaciona los ISRS con caídas e hiponatremia en el mayor (%s).' % (r('Geller 2001'), r('Hetrick 2021'), r('Stone 2009'), r('Hammad 2006'), r('Lam 2024'),),
              [('Establecido', [
                  ('La mitad de los trastornos depresivos empieza antes de los 30 años, y solo el 3 % antes de los 14. La ansiedad suele precederlos.', 'E2 · ' + r('Solmi 2022')),
                  ('La fluoxetina supera al placebo en jóvenes, con un efecto medio pequeño.', 'E2 · ' + r('Hetrick 2021', 'Cipriani 2016')),
@@ -376,6 +373,7 @@ def sintesis10(c, n):
                   ('Si la depresión es causa o pródromo de la demencia. Los dos grandes seguimientos llegan a respuestas distintas.', 'E4 · ' + r('Singh-Manoux 2017', 'Elser 2023')),
                   ('Si el antidepresivo sirve en la demencia. Los síntomas apenas cambian, aunque la remisión puede ser más frecuente.', 'E2 · ' + r('Dudas 2018', 'Banerjee 2011')),
                   ('Si el efecto se conserva pasados los 65 años.', 'E2 · ' + r('Tedeschini 2011', 'Kok 2012')),
+                  ('Si empezar, cambiar o dejar el antidepresivo aumenta los intentos de suicidio, o lo explica la gravedad de la depresión.', 'E4 · ' + r('Valuck 2009')),
                   ('Si la depresión vascular es una entidad. Carece de criterios aceptados.', 'E6 · ' + r('Aizenstein 2016')),
                   ('Si la combinación de fluoxetina y terapia cognitiva aventaja a la fluoxetina sola en jóvenes.', 'E2 y E3 · ' + r('Zhou 2020', 'March 2004'))]),
               ('Abierto', [
